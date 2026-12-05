@@ -2911,9 +2911,9 @@ function rpgDodge(i){const R=G.rp,q=R.dq,en=R.en[R.ei],st=pstats(),D=R.deb||{};q
  const ch=Math.min(90,(D.slow?st.eva/2:st.eva)+(q.ok?(D.slow?25:45):0)+(fast?10:0)+((R.buf&&R.buf.eva)?20:0));if(D.armorbreak)st.def=0;const roll=Math.random()*100;
  let dmg=Math.max(1,Math.round(en.atk*(0.9+Math.random()*0.2)*defMul(st.def)));if(R.buf&&R.buf.def)dmg=Math.max(1,Math.round(dmg*.65));if(R.edb&&R.edb.weak)dmg=Math.max(1,Math.round(dmg*.65));let msg;const pty=$('pty'),mon=$('mon');let gnote='';
  mon.classList.add('matk');
- if(roll<ch){dmg=0;msg=q.ok?(fast?'⚡ 번개 같은 회피! 공격을 완벽히 피했다!':'💨 회피 성공! 공격을 피했다!'):'🍀 운 좋게 피했다!';sfx('retreat');}
- else if(q.ok){const d0=dmg;dmg=Math.max(1,Math.round(dmg/2));msg=`😖 회피에 실패했다.<br>🔰 방어에 성공해서 피해 <b>${d0}</b>${njosa(d0,'을')} <b>${dmg}</b>${njosa(dmg,'로')} 줄였다.`;sfx('hit');pty.classList.add('shake');}
- else{msg=`😖 회피에 실패했다.<br>💥 방어에도 실패해서 <b>${dmg}</b>의 피해를 받았다!`;sfx('wrong');pty.classList.add('shake');}
+ if(roll<ch){dmg=0;msg=q.ok?(fast?'✅ 정답! ⚡ 번개 같은 회피! 공격을 완벽히 피했다!':'✅ 정답! 💨 회피 성공! 공격을 피했다!'):'❌ 오답이었지만 🍀 운 좋게 피했다!';sfx('retreat');}
+ else if(q.ok){const d0=dmg;dmg=Math.max(1,Math.round(dmg/2));msg=`✅ 정답! 하지만 😖 회피에는 실패했다.<br>🔰 정답 덕분에 방어에 성공해서 피해 <b>${d0}</b>${njosa(d0,'을')} <b>${dmg}</b>${njosa(dmg,'로')} 줄였다.`;sfx('hit');pty.classList.add('shake');}
+ else{msg=`❌ 오답! 😖 회피에도 실패했다.<br>💥 방어에도 실패해서 <b>${dmg}</b>의 피해를 받았다!`;sfx('wrong');pty.classList.add('shake');}
  if(dmg>0&&R.buf&&R.buf.share){dmg=Math.max(1,Math.round(dmg/2));gnote='<br>🛡️ 방패 전사가 피해를 나눠 받아 <b>절반</b>!';}
  if(dmg>0&&R.buf&&R.buf.cover&&R.php<=R.pmax*0.5){dmg=Math.max(1,Math.round(dmg/2));gnote+='<br>🤝 위험한 동료 대신 방패 전사가 맞아 <b>절반</b>!';if(R.php-dmg<=0){dmg=R.php-1;gnote+=' 치명타를 버텨 냈다!';delete R.buf.cover;}}
  R.php=Math.max(0,R.php-dmg);R.dres={hurt:dmg>0};if(dmg>0&&R.php>0&&Math.random()<(en.boss?0.6:0.4)*(HPERK[rhero()].resist||1)){const k=pick(debOf(en.mon));msg+='<br>'+addDeb(R,k);sfx('wrong');}setTimeout(rpgSaveRun,500);R.log=msg+gnote+(gnote?'<br>➡️ 실제로 받은 피해 <b>'+dmg+'</b>':'')+(R.php<=0?' 파티가 쓰러졌다…':'');R.phase='defres';
