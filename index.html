@@ -5532,40 +5532,6 @@ QX.gq={label:'✏️ 빈칸 채우기',
   h.parentNode.insertBefore(t,h);}}catch(e){}
  return r;};
  battle=wrap(battle);rbattle=wrap(rbattle);})();
-/* --- 시제·태 법의: 문제 화면 연동 (효과 막대 · 완료 버튼 · 경험=같은 유형 두 번째 오답 보기 제거) --- */
-(function(){const _rd=QX.gq.render,_bd=QX.gq.bind;
- QX.gq.render=function(e){
-  if(setOn('exp')&&!e._expDone){e._expDone=1;const key=String(e.why||'').slice(0,5),seen=G.set.seen;
-   if(key&&seen.includes(key)){const w=e.options.map((o,i)=>i).filter(i=>i!==e.answer);e._dim=w[Math.floor(Math.random()*w.length)];}
-   if(key&&!seen.includes(key))seen.push(key);}
-  let h=_rd.call(this,e);
-  if(setOn('exp')&&e._dim!=null&&!G.done)h=h.replace(`class="choice" data-i="${e._dim}"`,`class="choice dim" data-i="${e._dim}" disabled`);
-  const I=setEffInfo();
-  if(I){h+=`<div class="setbar">${I.S.sym} <b>${I.S.nm}</b> · ${I.E.ic} <b>${I.E.nm}</b>${e._dim!=null&&!G.done?' — 지워진 보기 1개!':''}</div>`;
-   if(setOn('done')&&!G.done&&!G.set.used)h+=`<button class="btn-s" id="setdone" style="margin-top:6px">✅ 완료 사용 (1회)</button>`;}
-  return h;};
- QX.gq.bind=function(e){_bd.call(this,e);const b=document.getElementById('setdone');
-  if(b)b.onclick=()=>{if(G.done||!setOn('done')||G.set.used)return;G.set.used=1;G.sel=e.answer;sfx('fanfare');resolve(e,true,e.ansText);};};
-})();
-/* --- GPT 검수 반영: 구문 문항(POOL) 수정 — 첫 던전 생성 때 한 번 적용 --- */
-(function(){const SF=[{"l":"intermediate","d":"d1","p":["B"],"i":32,"n":{"c":[["The man","S","남자(는)"],["sitting on the bench","M","벤치에 앉은"],["dozed off","V","잠들었다"]],"tr":"벤치에 앉은 남자가 잠들었다.","n":"doze off는 잠이 들다는 뜻의 자동사구입니다."}},{"l":"intermediate","d":"d1","p":["J"],"i":44,"n":{"c":[["The kids","S","아이들(은)"],["in the back seat","M","뒷좌석의"],["dozed off","V","잠들었다"]],"tr":"뒷좌석의 아이들이 잠들었다.","n":"doze off는 잠이 들다는 뜻의 자동사구입니다."}},{"l":"intermediate","d":"d1","p":["BJ"],"i":7,"n":{"c":[["The guardian tree","S","수호목(은)"],["that had attacked us","M","우리를 공격했던"],["dozed off","V","잠들었다"],["again","M","다시"]],"tr":"우리를 공격했던 수호목은 다시 잠들었다.","n":"doze off는 잠이 들다는 뜻의 자동사구입니다."}},{"l":"expert","d":"d1","p":["P"],"i":32,"n":{"c":[["The child","S","아이(는)"],["who had been crying","M","울고 있던"],["dozed off","V","잠들었다"],["in his mother's arms","M","엄마 품(에서)"]],"tr":"울고 있던 아이가 엄마 품에서 잠들었다.","n":"doze off는 잠이 들다는 뜻의 자동사구입니다."}},{"l":"expert","d":"d2","p":["BC"],"i":7,"n":{"c":[["What saved us","S","우리를 구한 것(은)"],["was","V","이었다"],["the paladin's shield","C","성기사의 방패"]],"tr":"우리를 구한 것은 성기사의 방패였다.","n":"주격보어는 이 문장에서 명사구 the paladin’s shield입니다."}},{"l":"expert","d":"d2","p":["BC"],"i":11,"n":{"c":[["This","S","이곳(이)"],["is","V","이다"],["where the slime king fell","C","슬라임 킹이 쓰러진 곳"]],"tr":"여기가 슬라임 킹이 쓰러진 곳이다.","n":"주격보어는 이 문장에서 절 where the slime king fell입니다."}},{"l":"expert","d":"d5","p":["P"],"i":2,"n":{"c":[["I","S","나(는)"],["found","V","알게 되었다"],["it","O","(가목적어)"],["easy","OC","쉽다(는 것을)"],["to make friends at my new school","O","새 학교에서 친구를 사귀는 것(이)"]],"tr":"새 학교에서는 친구를 사귀는 것이 쉬웠다."}},{"l":"expert","d":"d5","p":["P"],"i":17,"n":{"c":[["I","S","나(는)"],["found","V","알게 되었다"],["it","O","(가목적어)"],["difficult","OC","어렵다(는 것을)"],["to sleep on the plane","O","비행기에서 잠드는 것(이)"]],"tr":"비행기에서 잠들기 어려웠다."}},{"l":"expert","d":"d5","p":["BC"],"i":1,"n":{"c":[["We","S","우리(는)"],["found","V","알게 되었다"],["it","O","(가목적어)"],["hard","OC","어렵다(는 것을)"],["to believe that we had won","O","우리가 이겼다고 믿는 것(이)"]],"tr":"우리는 우리가 이겼다는 것이 믿기지 않았다."}},{"l":"verbal","d":"d8","p":["V"],"i":36,"n":{"c":[["The man","S","남자(는)"],["sitting next to me","M","내 옆에 앉은"],["fell","V","되었다"],["asleep","C","잠든 (상태로)"]],"tr":"내 옆에 앉은 남자가 잠들었다.","n":"fell은 연결동사이고 asleep은 주격보어입니다."}},{"l":"verbal","d":"d8","p":["V"],"i":104,"n":{"c":[["Our favorite activity","S","우리가 가장 좋아하는 활동(은)"],["is","V","이다"],["watching birds","C","새를 관찰하는 것"]],"tr":"우리가 가장 좋아하는 활동은 새를 관찰하는 것이다.","n":"watching birds는 주어의 내용을 설명하는 동명사구 보어입니다."}},{"l":"verbal","d":"d8","p":["V"],"i":156,"n":{"c":[["Opening the door,","M","문을 열자"],["I","S","나(는)"],["saw","V","보았다"],["a puppy","O","강아지(를)"]],"tr":"문을 열자 강아지가 보였다."}},{"l":"verbal","d":"d8","p":["BV"],"i":5,"n":{"c":[["Smiling at last,","M","마침내 미소 지으며"],["the elder","S","장로(는)"],["welcomed","V","환영했다"],["us","O","우리(를)"]],"tr":"마침내 미소 지으며 장로는 우리를 환영했다."}}];let done=false;
- const apply=()=>{if(done||typeof POOL==='undefined')return;done=true;SF.forEach(x=>{try{let a=POOL[x.l][x.d];x.p.forEach(k=>a=a[k]);const it=a[x.i];if(it)Object.assign(it,x.n);}catch(e){}});};
- const _g=genRun;genRun=function(d){apply();return _g.apply(this,arguments);};})();
-/* --- 전투 화면 2열 진형(쿼터뷰 느낌): 5명 이상이면 앞줄·뒷줄로 나눠 서서 덜 겹치게 --- */
-(function(){
- const lay=()=>{const p=document.getElementById('pty');if(!p||!p.classList.contains('party'))return;
-  const cv=[...p.querySelectorAll('canvas')];cv.forEach(c=>c.classList.remove('bk'));p.classList.remove('qv2');
-  if(cv.length<5)return;const per=Math.ceil(cv.length/2);p.style.setProperty('--per',per);p.classList.add('qv2');
-  cv.slice(per).forEach(c=>c.classList.add('bk'));};
- const _f=fill;fill=function(root){const r=_f.apply(this,arguments);try{lay();}catch(e){}return r;};
-})();
-/* --- 전투 화면: 위쪽 메뉴(이름·소리·도감 등)는 평소 접어 두고 필요할 때만 펼치기 --- */
-(function(){const _b=battle;battle=function(){const r=_b.apply(this,arguments);
- try{const h=document.querySelector('#app .hud');if(h&&!document.getElementById('hudtog')){h.classList.add('hudc');if(G.hudOpen)h.classList.add('open');
-  const t=document.createElement('button');t.id='hudtog';t.className='hudtog';t.textContent=G.hudOpen?'✕ 메뉴 닫기':'☰ 메뉴';
-  t.onclick=()=>{G.hudOpen=!G.hudOpen;h.classList.toggle('open',!!G.hudOpen);t.textContent=G.hudOpen?'✕ 메뉴 닫기':'☰ 메뉴';};
-  h.parentNode.insertBefore(t,h);}}catch(e){}
- return r;};})();
 /* --- 시제·태 법의: 전투 파티 줄의 사제를 법의 그림으로 교체 --- */
 (function(){const IM={};const get=id=>{if(!IM[id]){const i=new Image();i.onload=()=>{try{robeDraw();}catch(e){}};i.src='robe_'+id+'.webp';IM[id]=i;}return IM[id];};
  const robeDraw=function(){if(typeof G==='undefined'||!G.set)return;const i=get(G.set.dg);if(!i.complete||!i.naturalWidth)return;
