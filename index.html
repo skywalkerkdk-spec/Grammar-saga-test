@@ -242,6 +242,10 @@ body.muted-wait .sndhint{display:block}
 .hudtog{display:block;margin:0 0 6px auto;padding:4px 12px;font:inherit;font-size:.82em;color:#cfc8ee;background:rgba(40,34,70,.75);border:1px solid #5b5390;border-radius:999px;cursor:pointer}
 .hud.hudc:not(.open):not(.keepg){display:none!important}
 .hud.keepg:not(.open)>*:not(.gauge){display:none!important}
+.hud.hudc.open{display:flex!important;flex-wrap:wrap;align-items:center;gap:8px 10px}
+.hud.hudc.open>.sp{display:none!important}
+.hud.hudc.open>.btn-s{flex:1 1 44%;margin:0!important;text-align:center;justify-content:center}
+.hud.hudc.open>.gauge{flex:1 1 100%;margin:0!important}
 
 /* 2열 진형: 앞줄(먼저 나오는 동료)이 아래, 뒷줄이 위로 반 칸 어긋나 서기 */
 #pty.party.qv2.qv2{display:flex!important;flex-direction:row!important;flex-wrap:wrap-reverse!important;align-items:flex-end!important;align-content:flex-start!important;justify-content:flex-end!important;--cw:clamp(44px,13.6vw,78px);--ov:.1;row-gap:calc(var(--cw)*-.78);width:calc(var(--per)*var(--cw)*(1 - var(--ov)) + var(--cw)*.5)!important;max-width:70%!important;right:2%!important}
@@ -5531,7 +5535,7 @@ QX.gq={label:'✏️ 빈칸 채우기',
   t.onclick=()=>{G.hudOpen=!G.hudOpen;h.classList.toggle('open',!!G.hudOpen);t.textContent=G.hudOpen?'✕ 메뉴 닫기':'☰ 메뉴';};
   h.parentNode.insertBefore(t,h);}}catch(e){}
  return r;};
- battle=wrap(battle);rbattle=wrap(rbattle);})();
+ battle=wrap(battle);rbattle=wrap(rbattle);rdBattle=wrap(rdBattle);pvBattle=wrap(pvBattle);})();
 /* --- 시제·태 법의: 전투 파티 줄의 사제를 법의 그림으로 교체 --- */
 (function(){const IM={};const get=id=>{if(!IM[id]){const i=new Image();i.onload=()=>{try{robeDraw();}catch(e){}};i.src='robe_'+id+'.webp';IM[id]=i;}return IM[id];};
  const robeDraw=function(){if(typeof G==='undefined'||!G.set)return;const i=get(G.set.dg);if(!i.complete||!i.naturalWidth)return;
