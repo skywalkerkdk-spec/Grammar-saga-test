@@ -1478,6 +1478,9 @@ function genRun6(){
 const DEPLOY=['paladin','dealer','shaman','trader','item'];
 const needMates=e=>DEPLOY.filter(k=>e.c.some(x=>x[1]===CL[k].r));
 const needPet=e=>e.c.some(x=>x[1]==='M');
+/* 덩어리 안에 전치사구(수식어)가 들어 있는 문장은 펫을 데려가도·안 데려가도 정답으로 인정 (예: not to go near the river) */
+const PETIN=/^(?:\S+\s+){1,4}?(?:in|on|at|near|by|with|for|from|under|through|about|into|onto|across|behind|during|before|after|over|around|between|beside|along|without|within|outside|inside|above|below)\s/i;
+const petOk=(e,pet)=>needPet(e)?pet:(!pet||e.c.some(x=>x[1]!=='M'&&PETIN.test(String(x[0]||'')+' ')));
 
 /* ---------- 몬스터 대사 (밈 포함) ---------- */
 const MT={
@@ -2196,7 +2199,7 @@ function bindQ(e){flav();bubbleSync();
  } else if(e.type==='deploy'){
   document.querySelectorAll('#qc .dep').forEach(b=>b.onclick=()=>{const k=b.dataset.k,B=G.b;if(k==='pet'){B.pet=!B.pet;sfx(B.pet?'meow':'click');rerQ(e);return;}if(B.on.includes(k))B.on=B.on.filter(x=>x!==k);else B.on.push(k);sfx('select');rerQ(e);});
   $('sub').onclick=()=>{const need=needMates(e),on=G.b.on,pet=!!G.b.pet;const names=on.map(k=>CL[k].nm).concat(pet?['펫']:[]);
-   resolve(e,need.length===on.length&&need.every(k=>on.includes(k))&&pet===needPet(e),names.length?'출전: '+names.join(', '):'추가 출전 없음');};
+   resolve(e,need.length===on.length&&need.every(k=>on.includes(k))&&petOk(e,pet),names.length?'출전: '+names.join(', '):'추가 출전 없음');};
  } else if(QX[e.type]){
   QX[e.type].bind(e);
  } else if(e.type==='choose'){
