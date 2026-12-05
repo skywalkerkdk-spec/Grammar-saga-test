@@ -1,0 +1,134 @@
+.c2-dialog{width:min(92vw,620px);max-height:85dvh;overflow:auto;color:#f8f2e6;background:#1c2538;border:1px solid #b9a06d;border-radius:14px;padding:0}
+.c2-dialog::backdrop{background:#080b13c9}
+.c2-body{padding:clamp(14px,4vw,24px)}
+.c2-body h2{margin:0 0 10px;color:#ffdfa5}
+.c2-actions{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.c2-actions select{padding:8px;background:#2d3b57;color:#fff;border:1px solid #a79b84;border-radius:6px}
+.c2-actions [aria-pressed=true]{outline:1px solid #ffda87}
+.c2-lines{background:#101827;padding:14px;border-radius:9px}
+.c2-line{margin:8px 0;line-height:1.6;overflow-wrap:anywhere;white-space:normal}
+.c2-line span{white-space:normal}
+.c2-body li{margin:.4em 0}
+.twn .btn-s{margin-top:6px}
+.c2-evidence li{padding:3px 0}
+.c2-task{margin:12px 0;padding:8px 12px;border:1px solid #526787;border-radius:8px;min-width:0;overflow-wrap:anywhere}
+.c2-task legend{color:#ffdfa5;max-width:100%}
+.c2-task [role=status]:empty{display:none}
+.c2-case{display:grid;gap:8px}
+.c2-case h4,.c2-case p{margin:.3em 0}
+.c2-case .c2-task{margin:0}
+.c2-case>.btn-s{justify-self:start}
+.c2-placement{min-height:2em;padding:6px 9px;border:1px dashed #92a5c4;border-radius:6px;background:#101827}
+.c2-podium::before{content:attr(data-place) "위";display:inline-block;padding:2px 7px;background:#846a3e;border-radius:5px}
+.c2-timeline li{padding:4px 8px;border-bottom:1px solid #526787}
+.c2-timeline .c2-actions{margin:4px 0}
+.c2-map{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 10px;padding:18px 12px;min-height:150px;border:1px solid #6d8c91;border-radius:8px;background:linear-gradient(146deg,#395452 0 38%,#527785 39% 60%,#395452 61%);align-items:center}
+.c2-map-point{min-width:0;min-height:44px;white-space:normal;overflow-wrap:anywhere}
+.c2-map-point:last-child{grid-column:2}
+.c2-map-ot{background:linear-gradient(152deg,#294768 0 45%,#54768a 46% 63%,#626048 64%)}
+.c2-map-rs{background:linear-gradient(90deg,#5e593d 0 29%,#354553 30% 70%,#5e593d 71%)}
+.c2-feedback:empty{display:none}
+.c2-body details{padding:.65rem 0;border-bottom:1px solid #526787}
+.c2-body summary{cursor:pointer}
+.c2-portrait canvas{width:96px;height:auto;image-rendering:auto}
+.c2-scene-art{display:block;width:100%;max-height:180px;object-fit:cover;border-radius:8px;margin-bottom:10px}
+.c2-field-viewport{height:min(50dvh,435px);overflow:hidden;border:1px solid #bfa375;border-radius:9px;background:#30472c}
+.c2-field-world{position:relative;background-size:100% 100%;background-repeat:no-repeat;touch-action:manipulation}
+.c2-field-hero{position:absolute;width:60px;aspect-ratio:1;transform:translate(-50%,-83%);background-size:800% 400%;pointer-events:none;filter:drop-shadow(0 2px 2px #14190aab)}
+.c2-field-pin{position:absolute;display:grid;justify-items:center;min-width:44px;min-height:44px;background:transparent;border:0;transform:translate(-50%,-85%);padding:0}
+.c2-field-pin img{width:48px;height:48px;object-fit:contain;filter:drop-shadow(0 2px 2px #1724119e);pointer-events:none}
+.c2-field-pin span{padding:2px 5px;border:1px solid #f0d49c91;background:#19221de8;border-radius:4px;white-space:nowrap;font-size:11px;pointer-events:none}
+.c2-field-controls{display:flex;align-items:center;justify-content:center;gap:26px;margin:9px 0}
+.c2-field-controls .btn-s{min-height:44px;touch-action:manipulation}
+.c2-field-stick{position:relative;display:grid;place-items:center;width:112px;height:112px;padding:0;border:1px solid #b79760;border-radius:50%;background:radial-gradient(circle,#48443c 31%,#2a2928 65%,#151715);box-shadow:inset 0 2px 5px #0009,0 2px 5px #0005;touch-action:none;user-select:none;cursor:grab}
+.c2-field-stick::before{content:'';position:absolute;inset:9px;border:1px solid #bc9c674d;border-radius:50%;pointer-events:none}
+.c2-field-stick:active{cursor:grabbing}
+.c2-field-knob{width:43px;height:43px;border:1px solid #dec191;border-radius:50%;background:radial-gradient(circle at 38% 30%,#ad9580,#665042 65%,#3d3026);box-shadow:0 3px 7px #0009;pointer-events:none}
+.c2-field-monster{pointer-events:none}
+.c2-field-monster canvas{display:block;width:86px;height:86px}
+.c2-body select[aria-label="탐험 목적지"]{box-sizing:border-box;max-width:100%;margin:8px 0;padding:8px;border-radius:6px;background:#243852;color:#fff;border:1px solid #a79b84}
+.c2-field-dialogue{position:fixed;inset:auto 0 max(8px,env(safe-area-inset-bottom));margin:0 auto;width:min(calc(100% - 16px),620px);max-height:70dvh;background:#141d2bea;border-color:#dec191;box-shadow:0 6px 24px #080b13b3}
+.c2-field-dialogue::backdrop{background:#080b1333}
+.c2-field-dialogue .c2-body{padding:12px}
+.c2-field-dialogue .c2-lines{padding:10px 12px;background:#0e1624}
+.c2-field-dialogue .c2-actions{margin:8px 0 0}
+.c2-field-speaker{display:flex;align-items:center;gap:8px;color:#ffdfa5}
+.c2-field-speaker img{width:48px;height:48px;object-fit:contain}
+.c2-shelf-art{width:44px;height:46px;border:4px solid #9d7046;border-radius:4px 4px 1px 1px;background:repeating-linear-gradient(0deg,#3d291f 0 3px,transparent 3px 12px),repeating-linear-gradient(90deg,#8c453f 0 5px,#cfa162 5px 8px,#536275 8px 13px,#457866 13px 17px);box-shadow:0 3px 8px #0008;pointer-events:none}
+.c2-book-text{margin:.7rem 0;padding:.75rem;border-radius:8px;background:#151d2d;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere}
+.c2-body label:has(textarea),.c2-body label:has(input[aria-label="메모 제목"]),.c2-body label:has(input[aria-label="인용문"]){display:grid;gap:4px;margin:.7rem 0}
+.c2-body textarea{width:100%;min-height:7rem;resize:vertical}
+.c2-book-pair{padding:.45rem 0;border-bottom:1px solid #63809a40}
+.c2-book-pair p{margin:.25rem 0}
+.c2-chest-art{width:43px;height:30px;border:3px solid #ce9b58;border-top-width:8px;border-radius:9px 9px 4px 4px;background:linear-gradient(90deg,#573629 0 44%,#d6a461 44% 56%,#573629 56%);box-shadow:0 4px 8px #0009;pointer-events:none}
+.c2-field-extra span{max-width:86px;overflow:hidden;text-overflow:ellipsis}
+.c2-next-step{margin:8px 0;padding:8px 10px;border-left:3px solid #e4b868;background:#28354a;color:#fff0cc}
+.c2-next-step p{margin:5px 0}
+.c2-field-dialogue{width:min(calc(100% - 12px),760px);max-height:78dvh}
+.c2-quest-dialogue{max-height:84dvh}
+.c2-speaker-identity{display:grid;gap:3px;min-width:0}
+.c2-speaker-name{color:#ffe0a3}
+.c2-speaker-job,.c2-field-extra small{color:#9de3ee}
+.c2-field-extra small{display:block;line-height:1.2}
+.c2-field-speaker{gap:12px}
+.c2-field-speaker .c2-speaker-name{font-size:1.25rem}
+.c2-speaker-photo{flex:none;width:66px;height:66px;display:grid;place-items:center;border-radius:10px;overflow:hidden;background:#263952}
+.c2-field-speaker .c2-speaker-photo img{width:100%;height:100%;object-fit:contain}
+.c2-quest-dialogue .c2-speaker-photo{width:clamp(92px,28vw,148px);height:clamp(88px,25vw,130px);display:block;background:radial-gradient(ellipse,#536183,#26334a 75%)}
+.c2-quest-dialogue .c2-speaker-photo img{width:100%;height:auto;display:block;transform:scale(1.68);transform-origin:50% 0}
+.c2-talk-label{color:#a9d4ff;font-weight:700;font-size:.82rem}
+.c2-quest-dialogue .c2-talk-label,.c2-dialogue-quest-title{color:#ffe0a3}
+.c2-dialogue-quest-title{font-weight:700;overflow-wrap:anywhere}
+.c2-talk-menu .c2-body>button{margin:4px}
+
+.c2-npc-sprite{width:56px;height:56px;background-size:800% 400%;background-repeat:no-repeat;filter:drop-shadow(0 2px 2px #1724119e);pointer-events:none}
+
+/* 새 NPC 정면 그림(256 정사각, 머리 위쪽)을 대화창 얼굴 칸에 맞춰 보여 준다 */
+.c2-speaker-photo.is-art{background:radial-gradient(ellipse at 50% 38%,#f7ebcc,#d9bb82 80%)}
+.c2-field-speaker .c2-speaker-photo.is-art img{width:100%;height:100%;object-fit:cover;object-position:50% 0;transform:scale(1.5);transform-origin:50% 22%}
+.c2-quest-dialogue .c2-speaker-photo.is-art{background:radial-gradient(ellipse at 50% 38%,#f7ebcc,#d9bb82 80%)}
+.c2-quest-dialogue .c2-speaker-photo.is-art img{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 0;transform:scale(1.45);transform-origin:50% 22%}
+.c2-field-extra span{max-width:112px}
+.c2-field-extra small{white-space:normal;overflow:visible;font-size:.78em;line-height:1.15;text-overflow:clip}
+.c2-field-extra span{white-space:normal;overflow:visible;text-overflow:clip;text-align:center;max-width:124px;width:max-content}
+
+.c2-name{display:inline-block;padding:0 .3em;margin:0 .08em;border:1.5px solid currentColor;border-radius:5px;background:#ffffff14;font-weight:700;line-height:1.35}
+.c2-field-speaker.is-hero{flex-direction:row-reverse;text-align:right}
+.c2-field-speaker.is-hero .c2-speaker-identity{justify-items:end}
+.c2-speaker-photo.is-hero-photo{background:radial-gradient(ellipse at 50% 38%,#cfe6ff,#7ea6d6 80%)}
+.c2-field-speaker .c2-speaker-photo.is-hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 8%;transform:scale(1.55);transform-origin:50% 18%}
+.c2-world .c2-field-hero{width:28px}
+.c2-world .c2-field-pin{opacity:.92}
+.c2-world .c2-field-pin span{font-size:10px;padding:1px 4px;opacity:.9;position:absolute;top:100%;margin-top:4px}
+.c2-world-confirm{display:grid;gap:6px;margin:4px 0;position:absolute;left:50%;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 132px);transform:translateX(-50%);width:min(86vw,380px);z-index:6;padding:10px 12px;background:#141d2bf2;border:1px solid #dec191;border-radius:10px;box-shadow:0 6px 22px #080b13b3}
+.c2-world-confirm:empty{display:none}
+.c2-world-confirm span{font-size:12px;opacity:.85}
+
+/* 월드맵 걷기: 화면 전체를 지도로 쓰고, 조이스틱·버튼·닫기는 지도 위에 겹쳐 놓습니다(가로·세로 모두). */
+.c2-dialog.c2-fullfield{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;border:0;border-radius:0;overflow:hidden;background:#30472c}
+.c2-fullfield .c2-body{position:relative;height:100%;padding:0}
+.c2-fullfield .c2-body>h2,.c2-fullfield .c2-body>p{display:none}
+.c2-fullfield .c2-body>p[role=status]:not(:empty){display:block;position:absolute;top:calc(max(8px,env(safe-area-inset-top)) + 92px);left:50%;transform:translateX(-50%);z-index:5;max-width:80vw;margin:0;padding:6px 12px;background:#141d2bee;border:1px solid #dec191;border-radius:8px;font-size:13px;text-align:center}
+.c2-fullfield .c2-body>h2+button{position:absolute;top:max(8px,env(safe-area-inset-top));right:max(8px,env(safe-area-inset-right));z-index:5;min-height:40px;opacity:.92}
+.c2-fullfield select[aria-label="탐험 목적지"]{position:absolute;top:max(8px,env(safe-area-inset-top));left:max(8px,env(safe-area-inset-left));z-index:5;max-width:48vw;margin:0;opacity:.92}
+.c2-fullfield .c2-field-viewport{position:absolute;inset:0;height:auto;border:0;border-radius:0}
+.c2-fullfield .c2-field-controls{position:absolute;left:0;right:0;bottom:max(14px,env(safe-area-inset-bottom));margin:0;padding:0 max(18px,env(safe-area-inset-right)) 0 max(18px,env(safe-area-inset-left));justify-content:space-between;pointer-events:none;z-index:4}
+.c2-fullfield .c2-field-controls>*{pointer-events:auto}
+.c2-fullfield .c2-field-stick{opacity:.88}
+@media (orientation:landscape) and (max-height:560px){
+.c2-world-confirm{left:calc(max(18px,env(safe-area-inset-left)) + 130px);bottom:max(14px,env(safe-area-inset-bottom));transform:none;width:min(44vw,330px);padding:8px 10px}
+}
+
+.c2-field-act{display:grid;place-items:center;align-content:center;width:80px;height:80px;padding:0;border:1px solid #dec191;border-radius:50%;background:radial-gradient(circle at 38% 30%,#7a6347,#43352a 68%,#261c15);box-shadow:inset 0 2px 4px #ffffff26,0 3px 9px #000a;color:#ffe9c4;font-weight:700;touch-action:manipulation;user-select:none;cursor:pointer}
+.c2-field-act span{font-size:27px;line-height:1}
+.c2-field-act small{font-size:11px;line-height:1.2;margin-top:2px}
+.c2-field-act:active{transform:scale(.94);filter:brightness(1.18)}
+
+.c2-fullfield .c2-field-infobtn{position:absolute;top:calc(max(8px,env(safe-area-inset-top)) + 48px);left:max(8px,env(safe-area-inset-left));z-index:5;min-height:38px;max-width:48vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;opacity:.94}
+.c2-fullfield .c2-field-infobtn.has-news::after{content:'';display:inline-block;width:9px;height:9px;margin-left:6px;border-radius:50%;background:#ff6b5a;box-shadow:0 0 6px #ff6b5a}
+.c2-fullfield .c2-field-info{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(88vw,460px);max-height:78%;overflow:auto;z-index:8;padding:14px;background:#1c2538f7;border:1px solid #dec191;border-radius:12px;box-shadow:0 8px 30px #000c}
+.c2-fullfield .c2-field-info[hidden]{display:none}
+.c2-fullfield .c2-field-info h3{margin:0 0 8px;color:#ffdfa5}
+.c2-fullfield .c2-field-info .c2-actions{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.c2-fullfield .c2-field-info .c2-next-step{margin:8px 0}
+.c2-fullfield .c2-field-viewport{z-index:0;isolation:isolate}

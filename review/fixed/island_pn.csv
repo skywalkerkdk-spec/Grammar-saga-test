@@ -1,0 +1,829 @@
+﻿번호,난이도(1쉬움~3어려움),완성문장(정답 채움),해석,정답,보기,해설
+1,1,I have a dog. Its name is Max.,나는 개가 있다. 그 개의 이름은 맥스이다.,Its,Its / It / Their,dog의 소유격 → its
+2,1,This is an umbrella.,이것은 우산이다.,an,an / a / the,모음 소리 앞에는 an
+3,2,He hurt himself in the game.,그는 경기에서 다쳤다.,himself,himself / him / his,주어와 목적어가 같을 때 재귀대명사
+4,2,The sun rises in the east.,해는 동쪽에서 뜬다.,the,the / a / an,방위 앞에는 the
+5,3,"Some like tea, and others like coffee.","어떤 사람은 차를, 어떤 사람은 커피를 좋아한다.",others,others / other / another,"some ~, others ~ (일부는 ~, 다른 일부는 ~)"
+6,1,My mother calls me every day.,엄마는 매일 나를 부른다.,me,me / I / my,동사의 목적어 자리 → 목적격 (I → me)
+7,1,Tom meets him every day.,톰은 매일 그를 만난다.,him,him / he / his,동사의 목적어 자리 → 목적격 (he → him)
+8,1,Mina thanks them every day.,미나는 매일 그들을 고마워한다.,them,them / they / their,동사의 목적어 자리 → 목적격 (they → them)
+9,1,My mother loves me every day.,엄마는 매일 나를 사랑한다.,me,me / I / my,동사의 목적어 자리 → 목적격 (I → me)
+10,1,The teacher follows me every day.,선생님은 매일 나를 따라간다.,me,me / I / my,동사의 목적어 자리 → 목적격 (I → me)
+11,1,Tom loves them every day.,톰은 매일 그들을 사랑한다.,them,them / they / their,동사의 목적어 자리 → 목적격 (they → them)
+12,1,The teacher loves them every day.,선생님은 매일 그들을 사랑한다.,them,them / they / their,동사의 목적어 자리 → 목적격 (they → them)
+13,1,Jack likes me every day.,잭은 매일 나를 좋아한다.,me,me / I / my,동사의 목적어 자리 → 목적격 (I → me)
+14,1,The teacher likes him every day.,선생님은 매일 그를 좋아한다.,him,him / he / his,동사의 목적어 자리 → 목적격 (he → him)
+15,1,My mother helps him every day.,엄마는 매일 그를 도와준다.,him,him / he / his,동사의 목적어 자리 → 목적격 (he → him)
+16,1,Tom likes them every day.,톰은 매일 그들을 좋아한다.,them,them / they / their,동사의 목적어 자리 → 목적격 (they → them)
+17,1,Our neighbor visits them every day.,이웃은 매일 그들을 방문한다.,them,them / they / their,동사의 목적어 자리 → 목적격 (they → them)
+18,1,Jack meets them every day.,잭은 매일 그들을 만난다.,them,them / they / their,동사의 목적어 자리 → 목적격 (they → them)
+19,1,My mother follows me every day.,엄마는 매일 나를 따라간다.,me,me / I / my,동사의 목적어 자리 → 목적격 (I → me)
+20,1,Our neighbor loves them every day.,이웃은 매일 그들을 사랑한다.,them,them / they / their,동사의 목적어 자리 → 목적격 (they → them)
+21,1,Tom sees them every day.,톰은 매일 그들을 본다.,them,them / they / their,동사의 목적어 자리 → 목적격 (they → them)
+22,1,Jack thanks us every day.,잭은 매일 우리를 고마워한다.,us,us / we / our,동사의 목적어 자리 → 목적격 (we → us)
+23,1,Mina invites us every day.,미나는 매일 우리를 초대한다.,us,us / we / our,동사의 목적어 자리 → 목적격 (we → us)
+24,1,Jack visits us every day.,잭은 매일 우리를 방문한다.,us,us / we / our,동사의 목적어 자리 → 목적격 (we → us)
+25,1,Tom thanks them every day.,톰은 매일 그들을 고마워한다.,them,them / they / their,동사의 목적어 자리 → 목적격 (they → them)
+26,1,Mina likes me every day.,미나는 매일 나를 좋아한다.,me,me / I / my,동사의 목적어 자리 → 목적격 (I → me)
+27,1,Tom visits him every day.,톰은 매일 그를 방문한다.,him,him / he / his,동사의 목적어 자리 → 목적격 (he → him)
+28,1,My mother visits them every day.,엄마는 매일 그들을 방문한다.,them,them / they / their,동사의 목적어 자리 → 목적격 (they → them)
+29,1,Tom follows them every day.,톰은 매일 그들을 따라간다.,them,them / they / their,동사의 목적어 자리 → 목적격 (they → them)
+30,1,My mother likes us every day.,엄마는 매일 우리를 좋아한다.,us,us / we / our,동사의 목적어 자리 → 목적격 (we → us)
+31,1,Our neighbor calls me every day.,이웃은 매일 나를 부른다.,me,me / I / my,동사의 목적어 자리 → 목적격 (I → me)
+32,1,Mina calls them every day.,미나는 매일 그들을 부른다.,them,them / they / their,동사의 목적어 자리 → 목적격 (they → them)
+33,1,Our neighbor sees me every day.,이웃은 매일 나를 본다.,me,me / I / my,동사의 목적어 자리 → 목적격 (I → me)
+34,1,Tom invites us every day.,톰은 매일 우리를 초대한다.,us,us / we / our,동사의 목적어 자리 → 목적격 (we → us)
+35,1,My mother sees them every day.,엄마는 매일 그들을 본다.,them,them / they / their,동사의 목적어 자리 → 목적격 (they → them)
+36,1,The teacher calls them every day.,선생님은 매일 그들을 부른다.,them,them / they / their,동사의 목적어 자리 → 목적격 (they → them)
+37,1,Jack invites us every day.,잭은 매일 우리를 초대한다.,us,us / we / our,동사의 목적어 자리 → 목적격 (we → us)
+38,1,Our neighbor helps us every day.,이웃은 매일 우리를 도와준다.,us,us / we / our,동사의 목적어 자리 → 목적격 (we → us)
+39,1,The teacher visits me every day.,선생님은 매일 나를 방문한다.,me,me / I / my,동사의 목적어 자리 → 목적격 (I → me)
+40,1,Tom helps me every day.,톰은 매일 나를 도와준다.,me,me / I / my,동사의 목적어 자리 → 목적격 (I → me)
+41,1,Our neighbor invites them every day.,이웃은 매일 그들을 초대한다.,them,them / they / their,동사의 목적어 자리 → 목적격 (they → them)
+42,1,Jack follows him every day.,잭은 매일 그를 따라간다.,him,him / he / his,동사의 목적어 자리 → 목적격 (he → him)
+43,1,The teacher sees us every day.,선생님은 매일 우리를 본다.,us,us / we / our,동사의 목적어 자리 → 목적격 (we → us)
+44,1,Jack sees me every day.,잭은 매일 나를 본다.,me,me / I / my,동사의 목적어 자리 → 목적격 (I → me)
+45,1,Our neighbor thanks me every day.,이웃은 매일 나를 고마워한다.,me,me / I / my,동사의 목적어 자리 → 목적격 (I → me)
+46,1,Jack loves him every day.,잭은 매일 그를 사랑한다.,him,him / he / his,동사의 목적어 자리 → 목적격 (he → him)
+47,1,The teacher meets them every day.,선생님은 매일 그들을 만난다.,them,them / they / their,동사의 목적어 자리 → 목적격 (they → them)
+48,1,My mother invites me every day.,엄마는 매일 나를 초대한다.,me,me / I / my,동사의 목적어 자리 → 목적격 (I → me)
+49,1,Mina meets them every day.,미나는 매일 그들을 만난다.,them,them / they / their,동사의 목적어 자리 → 목적격 (they → them)
+50,1,Jack helps us every day.,잭은 매일 우리를 도와준다.,us,us / we / our,동사의 목적어 자리 → 목적격 (we → us)
+51,1,Mina sees them every day.,미나는 매일 그들을 본다.,them,them / they / their,동사의 목적어 자리 → 목적격 (they → them)
+52,1,Mina visits them every day.,미나는 매일 그들을 방문한다.,them,them / they / their,동사의 목적어 자리 → 목적격 (they → them)
+53,1,The teacher helps us every day.,선생님은 매일 우리를 도와준다.,us,us / we / our,동사의 목적어 자리 → 목적격 (we → us)
+54,1,The teacher invites us every day.,선생님은 매일 우리를 초대한다.,us,us / we / our,동사의 목적어 자리 → 목적격 (we → us)
+55,1,My mother thanks us every day.,엄마는 매일 우리를 고마워한다.,us,us / we / our,동사의 목적어 자리 → 목적격 (we → us)
+56,1,Our neighbor likes us every day.,이웃은 매일 우리를 좋아한다.,us,us / we / our,동사의 목적어 자리 → 목적격 (we → us)
+57,1,Mina loves them every day.,미나는 매일 그들을 사랑한다.,them,them / they / their,동사의 목적어 자리 → 목적격 (they → them)
+58,1,Mina follows us every day.,미나는 매일 우리를 따라간다.,us,us / we / our,동사의 목적어 자리 → 목적격 (we → us)
+59,1,Jack calls us every day.,잭은 매일 우리를 부른다.,us,us / we / our,동사의 목적어 자리 → 목적격 (we → us)
+60,1,Tom calls them every day.,톰은 매일 그들을 부른다.,them,them / they / their,동사의 목적어 자리 → 목적격 (they → them)
+61,1,The teacher thanks us every day.,선생님은 매일 우리를 고마워한다.,us,us / we / our,동사의 목적어 자리 → 목적격 (we → us)
+62,1,Mina helps me every day.,미나는 매일 나를 도와준다.,me,me / I / my,동사의 목적어 자리 → 목적격 (I → me)
+63,1,Our neighbor follows us every day.,이웃은 매일 우리를 따라간다.,us,us / we / our,동사의 목적어 자리 → 목적격 (we → us)
+64,1,My mother meets me every day.,엄마는 매일 나를 만난다.,me,me / I / my,동사의 목적어 자리 → 목적격 (I → me)
+65,1,Our neighbor meets them every day.,이웃은 매일 그들을 만난다.,them,them / they / their,동사의 목적어 자리 → 목적격 (they → them)
+66,1,This is my book.,이것은 내 책이다.,my,my / me / I,명사 앞 소유격 (I → my)
+67,2,The book is mine.,그 책은 내 것이다.,mine,mine / my / me,"소유대명사: ~의 것 (mine, yours, his, hers, ours, theirs)"
+68,1,This is my bag.,이것은 내 가방이다.,my,my / me / I,명사 앞 소유격 (I → my)
+69,2,The bag is mine.,그 가방은 내 것이다.,mine,mine / my / me,"소유대명사: ~의 것 (mine, yours, his, hers, ours, theirs)"
+70,1,This is my pen.,이것은 내 펜이다.,my,my / me / I,명사 앞 소유격 (I → my)
+71,2,The pen is mine.,그 펜은 내 것이다.,mine,mine / my / me,"소유대명사: ~의 것 (mine, yours, his, hers, ours, theirs)"
+72,1,This is my house.,이것은 내 집이다.,my,my / me / I,명사 앞 소유격 (I → my)
+73,2,The house is mine.,그 집은 내 것이다.,mine,mine / my / me,"소유대명사: ~의 것 (mine, yours, his, hers, ours, theirs)"
+74,1,This is my bike.,이것은 내 자전거이다.,my,my / me / I,명사 앞 소유격 (I → my)
+75,2,The bike is mine.,그 자전거는 내 것이다.,mine,mine / my / me,"소유대명사: ~의 것 (mine, yours, his, hers, ours, theirs)"
+76,1,This is my dog.,이것은 내 개이다.,my,my / me / I,명사 앞 소유격 (I → my)
+77,2,The dog is mine.,그 개는 내 것이다.,mine,mine / my / me,"소유대명사: ~의 것 (mine, yours, his, hers, ours, theirs)"
+78,1,This is my phone.,이것은 내 휴대폰이다.,my,my / me / I,명사 앞 소유격 (I → my)
+79,2,The phone is mine.,그 휴대폰은 내 것이다.,mine,mine / my / me,"소유대명사: ~의 것 (mine, yours, his, hers, ours, theirs)"
+80,1,This is my room.,이것은 내 방이다.,my,my / me / I,명사 앞 소유격 (I → my)
+81,2,The room is mine.,그 방은 내 것이다.,mine,mine / my / me,"소유대명사: ~의 것 (mine, yours, his, hers, ours, theirs)"
+82,1,This is my teacher.,이것은 내 선생님이다.,my,my / me / I,명사 앞 소유격 (I → my)
+83,2,The teacher is mine.,그 선생님은 내 것이다.,mine,mine / my / me,"소유대명사: ~의 것 (mine, yours, his, hers, ours, theirs)"
+84,1,This is my friend.,이것은 내 친구이다.,my,my / me / I,명사 앞 소유격 (I → my)
+85,2,The friend is mine.,그 친구는 내 것이다.,mine,mine / my / me,"소유대명사: ~의 것 (mine, yours, his, hers, ours, theirs)"
+86,1,This is my car.,이것은 내 차이다.,my,my / me / I,명사 앞 소유격 (I → my)
+87,2,The car is mine.,그 차는 내 것이다.,mine,mine / my / me,"소유대명사: ~의 것 (mine, yours, his, hers, ours, theirs)"
+88,1,This is my desk.,이것은 내 책상이다.,my,my / me / I,명사 앞 소유격 (I → my)
+89,2,The desk is mine.,그 책상은 내 것이다.,mine,mine / my / me,"소유대명사: ~의 것 (mine, yours, his, hers, ours, theirs)"
+90,2,I hurt myself while cooking.,나는 요리하다가 다쳤다.,myself,myself / me / my,재귀대명사: 주어 자신
+91,2,I enjoyed myself at the party.,나는 파티에서 즐거운 시간을 보냈다.,myself,myself / me / my,"주어와 목적어가 같다 → 재귀대명사 (enjoy oneself, teach oneself 등)"
+92,2,I cut myself with a knife.,나는 칼에 베였다.,myself,myself / me / my,재귀대명사: 주어 자신
+93,2,I looked at myself in the mirror.,나는 거울 속의 나를 쳐다봤다.,myself,myself / me / my,주어와 목적어가 같을 때 → 재귀대명사 (-self/-selves)
+94,2,I introduced myself to the class.,나는 반 친구들에게 자기 자신을 소개했다.,myself,myself / me / my,주어 = 목적어 → 재귀대명사
+95,2,I blamed myself for the mistake.,나는 자신을 탓했다.,myself,myself / me / my,"주어와 목적어가 같다 → 재귀대명사 (enjoy oneself, teach oneself 등)"
+96,2,I taught myself English.,나는 영어를 독학했다.,myself,myself / me / my,"주어와 목적어가 같다 → 재귀대명사 (enjoy oneself, teach oneself 등)"
+97,2,I talked to myself in the room.,나는 혼잣말을 했다.,myself,myself / me / my,"주어와 목적어가 같다 → 재귀대명사 (enjoy oneself, teach oneself 등)"
+98,2,You hurt yourself while cooking.,너는 요리하다가 다쳤다.,yourself,yourself / you / your,재귀대명사: 주어 자신
+99,2,You enjoyed yourself at the party.,너는 파티에서 즐거운 시간을 보냈다.,yourself,yourself / you / your,"주어와 목적어가 같다 → 재귀대명사 (enjoy oneself, teach oneself 등)"
+100,2,You cut yourself with a knife.,너는 칼에 베였다.,yourself,yourself / you / your,재귀대명사: 주어 자신
+101,2,You looked at yourself in the mirror.,너는 거울 속의 너를 쳐다봤다.,yourself,yourself / you / your,주어와 목적어가 같을 때 → 재귀대명사 (-self/-selves)
+102,2,You introduced yourself to the class.,너는 반 친구들에게 자기 자신을 소개했다.,yourself,yourself / you / your,주어 = 목적어 → 재귀대명사
+103,2,You blamed yourself for the mistake.,너는 자신을 탓했다.,yourself,yourself / you / your,"주어와 목적어가 같다 → 재귀대명사 (enjoy oneself, teach oneself 등)"
+104,2,You taught yourself English.,너는 영어를 독학했다.,yourself,yourself / you / your,"주어와 목적어가 같다 → 재귀대명사 (enjoy oneself, teach oneself 등)"
+105,2,You talked to yourself in the room.,너는 혼잣말을 했다.,yourself,yourself / you / your,"주어와 목적어가 같다 → 재귀대명사 (enjoy oneself, teach oneself 등)"
+106,2,He hurt himself while cooking.,그는 요리하다가 다쳤다.,himself,himself / him / his,재귀대명사: 주어 자신
+107,2,He enjoyed himself at the party.,그는 파티에서 즐거운 시간을 보냈다.,himself,himself / him / his,"주어와 목적어가 같다 → 재귀대명사 (enjoy oneself, teach oneself 등)"
+108,2,He cut himself with a knife.,그는 칼에 베였다.,himself,himself / him / his,재귀대명사: 주어 자신
+109,2,He looked at himself in the mirror.,그는 거울 속의 그를 쳐다봤다.,himself,himself / him / his,주어와 목적어가 같을 때 → 재귀대명사 (-self/-selves)
+110,2,He introduced himself to the class.,그는 반 친구들에게 자기 자신을 소개했다.,himself,himself / him / his,주어 = 목적어 → 재귀대명사
+111,2,He blamed himself for the mistake.,그는 자신을 탓했다.,himself,himself / him / his,"주어와 목적어가 같다 → 재귀대명사 (enjoy oneself, teach oneself 등)"
+112,2,He taught himself English.,그는 영어를 독학했다.,himself,himself / him / his,"주어와 목적어가 같다 → 재귀대명사 (enjoy oneself, teach oneself 등)"
+113,2,He talked to himself in the room.,그는 혼잣말을 했다.,himself,himself / him / his,"주어와 목적어가 같다 → 재귀대명사 (enjoy oneself, teach oneself 등)"
+114,2,We hurt ourselves while cooking.,우리는 요리하다가 다쳤다.,ourselves,ourselves / us / our,재귀대명사: 주어 자신
+115,2,We enjoyed ourselves at the party.,우리는 파티에서 즐거운 시간을 보냈다.,ourselves,ourselves / us / our,"주어와 목적어가 같다 → 재귀대명사 (enjoy oneself, teach oneself 등)"
+116,2,We cut ourselves with a knife.,우리는 칼에 베였다.,ourselves,ourselves / us / our,재귀대명사: 주어 자신
+117,2,We looked at ourselves in the mirror.,우리는 거울 속의 우리를 쳐다봤다.,ourselves,ourselves / us / our,주어와 목적어가 같을 때 → 재귀대명사 (-self/-selves)
+118,2,We introduced ourselves to the class.,우리는 반 친구들에게 자기 자신을 소개했다.,ourselves,ourselves / us / our,주어 = 목적어 → 재귀대명사
+119,2,We blamed ourselves for the mistake.,우리는 자신을 탓했다.,ourselves,ourselves / us / our,"주어와 목적어가 같다 → 재귀대명사 (enjoy oneself, teach oneself 등)"
+120,2,We taught ourselves English.,우리는 영어를 독학했다.,ourselves,ourselves / us / our,"주어와 목적어가 같다 → 재귀대명사 (enjoy oneself, teach oneself 등)"
+121,2,We talked to ourselves in the room.,우리는 혼잣말을 했다.,ourselves,ourselves / us / our,"주어와 목적어가 같다 → 재귀대명사 (enjoy oneself, teach oneself 등)"
+122,2,They hurt themselves while cooking.,그들은 요리하다가 다쳤다.,themselves,themselves / them / their,재귀대명사: 주어 자신
+123,2,They enjoyed themselves at the party.,그들은 파티에서 즐거운 시간을 보냈다.,themselves,themselves / them / their,"주어와 목적어가 같다 → 재귀대명사 (enjoy oneself, teach oneself 등)"
+124,2,They cut themselves with a knife.,그들은 칼에 베였다.,themselves,themselves / them / their,재귀대명사: 주어 자신
+125,2,They looked at themselves in the mirror.,그들은 거울 속의 그들을 쳐다봤다.,themselves,themselves / them / their,주어와 목적어가 같을 때 → 재귀대명사 (-self/-selves)
+126,2,They introduced themselves to the class.,그들은 반 친구들에게 자기 자신을 소개했다.,themselves,themselves / them / their,주어 = 목적어 → 재귀대명사
+127,2,They blamed themselves for the mistake.,그들은 자신을 탓했다.,themselves,themselves / them / their,"주어와 목적어가 같다 → 재귀대명사 (enjoy oneself, teach oneself 등)"
+128,2,They taught themselves English.,그들은 영어를 독학했다.,themselves,themselves / them / their,"주어와 목적어가 같다 → 재귀대명사 (enjoy oneself, teach oneself 등)"
+129,2,They talked to themselves in the room.,그들은 혼잣말을 했다.,themselves,themselves / them / their,"주어와 목적어가 같다 → 재귀대명사 (enjoy oneself, teach oneself 등)"
+130,2,"I have two sisters. One is a doctor, and the other is a nurse.","나는 자매이 둘 있다. 한 명은 의사, 다른 한 명은 간호사.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+131,2,"I have two brothers. One is a doctor, and the other is a nurse.","나는 형제이 둘 있다. 한 명은 의사, 다른 한 명은 간호사.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+132,2,"I have two cousins. One is a doctor, and the other is a nurse.","나는 사촌이 둘 있다. 한 명은 의사, 다른 한 명은 간호사.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+133,2,"I have two friends. One is a doctor, and the other is a nurse.","나는 친구이 둘 있다. 한 명은 의사, 다른 한 명은 간호사.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+134,2,"I have two uncles. One is a doctor, and the other is a nurse.","나는 삼촌이 둘 있다. 한 명은 의사, 다른 한 명은 간호사.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+135,3,"I have two pens. One is new, and the other is old.",펜이 두 자루 있다. 하나는 새것이고 다른 하나는 낡았다.,the other,the other / others / another,둘 중 나머지 하나 → the other
+136,2,"I have two sisters. One is a teacher, and the other is a pilot.","나는 자매이 둘 있다. 한 명은 교사, 다른 한 명은 조종사.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+137,2,"I have two brothers. One is a teacher, and the other is a pilot.","나는 형제이 둘 있다. 한 명은 교사, 다른 한 명은 조종사.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+138,2,"I have two cousins. One is a teacher, and the other is a pilot.","나는 사촌이 둘 있다. 한 명은 교사, 다른 한 명은 조종사.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+139,2,"I have two friends. One is a teacher, and the other is a pilot.","나는 친구이 둘 있다. 한 명은 교사, 다른 한 명은 조종사.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+140,2,"I have two uncles. One is a teacher, and the other is a pilot.","나는 삼촌이 둘 있다. 한 명은 교사, 다른 한 명은 조종사.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+141,2,"I have two sisters. One is a singer, and the other is a painter.","나는 자매이 둘 있다. 한 명은 가수, 다른 한 명은 화가.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+142,2,"I have two brothers. One is a singer, and the other is a painter.","나는 형제이 둘 있다. 한 명은 가수, 다른 한 명은 화가.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+143,2,"I have two cousins. One is a singer, and the other is a painter.","나는 사촌이 둘 있다. 한 명은 가수, 다른 한 명은 화가.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+144,2,"I have two friends. One is a singer, and the other is a painter.","나는 친구이 둘 있다. 한 명은 가수, 다른 한 명은 화가.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+145,2,"I have two uncles. One is a singer, and the other is a painter.","나는 삼촌이 둘 있다. 한 명은 가수, 다른 한 명은 화가.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+146,3,"I have two pens. One is red, and the other is old.",펜이 두 자루 있다. 하나는 새것이고 다른 하나는 낡았다.,the other,the other / others / another,둘 중 나머지 하나 → the other
+147,2,"I have two sisters. One is a student, and the other is a worker.","나는 자매이 둘 있다. 한 명은 학생이고, 다른 한 명은 직장인이다.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+148,2,"I have two brothers. One is a student, and the other is a worker.","나는 형제이 둘 있다. 한 명은 학생이고, 다른 한 명은 직장인이다.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+149,2,"I have two cousins. One is a student, and the other is a worker.","나는 사촌이 둘 있다. 한 명은 학생이고, 다른 한 명은 직장인이다.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+150,2,"I have two friends. One is a student, and the other is a worker.","나는 친구이 둘 있다. 한 명은 학생이고, 다른 한 명은 직장인이다.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+151,2,"I have two uncles. One is a student, and the other is a worker.","나는 삼촌이 둘 있다. 한 명은 학생이고, 다른 한 명은 직장인이다.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+152,2,"I have two sisters. One is a cat, and the other is a dog.","나는 자매이 둘 있다. 한 명은 고양이이고, 다른 한 명은 개이다.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+153,2,"I have two brothers. One is a cat, and the other is a dog.","나는 형제이 둘 있다. 한 명은 고양이이고, 다른 한 명은 개이다.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+154,2,"I have two cousins. One is a cat, and the other is a dog.","나는 사촌이 둘 있다. 한 명은 고양이이고, 다른 한 명은 개이다.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+155,2,"I have two friends. One is a cat, and the other is a dog.","나는 친구이 둘 있다. 한 명은 고양이이고, 다른 한 명은 개이다.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+156,2,"I have two uncles. One is a cat, and the other is a dog.","나는 삼촌이 둘 있다. 한 명은 고양이이고, 다른 한 명은 개이다.",the other,the other / another / others,"둘 중 하나는 one, 나머지 하나는 the other"
+157,3,"I have two pens. One is sweet, and the other is old.",펜이 두 자루 있다. 하나는 새것이고 다른 하나는 낡았다.,the other,the other / others / another,둘 중 나머지 하나 → the other
+158,3,"Some like tea, and others like coffee.","어떤 사람들은 차를, 다른 사람들은 커피를 좋아한다.",others,others / the other / another,"some ~, others ~ (불특정 다수 중 일부)"
+159,3,"Some students walk, and others take the bus.",어떤 학생들은 걸어가고 다른 학생들은 버스를 탄다.,others,others / the other / another,"some ~, others ~"
+160,3,This shirt is too small. Show me another.,이 셔츠는 너무 작아요. 다른 걸 보여 주세요.,another,another / other / the others,another = 또 다른 하나
+161,3,I don't like this one. Do you have another?,이건 마음에 안 들어요. 다른 것 있나요?,another,another / other / others,another + 단수
+162,3,"One of my friends is Korean, and the others are Japanese.",친구 한 명은 한국인이고 나머지는 일본인이다.,others,others / other / another,the others = 나머지 전부
+163,3,"I have three cats. One is white, another is black, and the other is gray.","고양이가 세 마리 있다. 하나는 흰색, 다른 하나는 검은색, 나머지 하나는 회색이다.",other,other / others / another,셋 중 마지막 하나 → the other
+164,3,Each of the students has a book.,학생들은 각자 책을 한 권씩 가지고 있다.,has,has / have / having,each of + 복수 → 단수 동사
+165,3,Every student has to wear a uniform.,모든 학생은 교복을 입어야 한다.,has,has / have / having,every + 단수명사 → 단수 동사
+166,3,All of the water is gone.,물이 모두 없어졌다.,is,is / are / were,all of + 불가산 → 단수
+167,3,All of the students are present.,학생들 모두 출석했다.,are,are / is / was,all of + 복수 → 복수 동사
+168,3,Both of my parents are teachers.,부모님은 두 분 모두 교사이다.,are,are / is / was,both → 복수
+169,3,Neither of the answers is correct.,두 답 모두 맞지 않다.,is,is / are / were,neither of ~ → 단수 취급(구어체 복수 허용)
+170,3,There are two bags. Either of them is fine.,가방이 두 개 있다. 어느 쪽이든 괜찮다.,is,is / are / were,either of ~ → 단수
+171,3,There is little milk in the fridge.,냉장고에 우유가 거의 없다.,little,little / few / many,little + 불가산 (거의 없는)
+172,3,There are few apples in the basket.,바구니에 사과가 거의 없다.,few,few / little / much,few + 가산 복수
+173,3,I have a little time to read.,나는 책 읽을 시간이 조금 있다.,a little,a little / a few / many,a little + 불가산 (조금 있는)
+174,3,I have a few friends in this city.,나는 이 도시에 친구가 몇 명 있다.,a few,a few / a little / much,a few + 가산 복수
+175,3,Do you have any questions?,질문 있나요?,any,any / some / a,의문문 → any
+176,3,I don't have any money.,나는 돈이 없다.,any,any / some / a,부정문 → any
+177,3,Would you like some tea?,차 좀 드시겠어요?,some,some / any / a,권유 의문문 → some
+178,3,There isn't any sugar left.,남은 설탕이 없다.,any,any / some / a,부정문 any
+179,3,How much water do you drink a day?,하루에 물을 얼마나 마시니?,much,much / many / few,불가산 → how much
+180,3,How many books did you read?,책을 몇 권 읽었니?,many,many / much / little,가산 복수 → how many
+181,3,It is ten o'clock. It is time to go.,10시이다. 갈 시간이다.,It,It / That / This,비인칭/가주어 it
+182,3,It is raining outside.,밖에 비가 오고 있다.,It,It / This / There,날씨의 비인칭 주어 it
+183,3,The weather here is different from that of Seoul.,이곳의 날씨는 서울과 다르다.,that,that / it / those,앞의 명사 반복 → that of
+184,3,I lost my pen. I must buy a new one.,펜을 잃어버렸다. 새 걸 사야 한다.,a new one,a new one / new one / a new,a + 형용사 + one (부정 대용)
+185,3,I like the red shirt better than the blue one.,나는 파란 것보다 빨간 셔츠가 더 좋다.,one,one / it / that,one = 앞 명사 대신
+186,3,I need a pen. Do you have one?,펜이 필요한데 하나 있니?,one,one / it / that,불특정 명사 → one
+187,3,"I bought a pen, but I lost it.",펜을 샀는데 잃어버렸다.,it,it / one / that,특정(앞에 언급한 것) → it
+188,3,The books on the desk are mine.,책상 위의 책은 내 것이다.,mine,mine / me / my,소유대명사
+189,3,A friend of mine called me.,내 친구 한 명이 나에게 전화했다.,mine,mine / me / my,이중소유격: a friend of mine
+190,3,She made the cake herself.,그녀가 직접 케이크를 만들었다.,herself,herself / her / she,재귀대명사의 강조 용법
+191,3,Help yourself to some cake.,케이크를 마음껏 드세요.,yourself,yourself / you / your,help yourself to ~
+192,3,Please make yourself at home.,편히 계세요.,yourself,yourself / you / your,make yourself at home
+193,3,He lives by himself.,그는 혼자 산다.,himself,himself / him / his,by oneself = 혼자서
+194,3,She is proud of herself.,그녀는 자신이 자랑스럽다.,herself,herself / her / she,전치사 + 재귀대명사
+195,3,"Between you and me, it is a secret.",너와 나 사이의 비밀이다.,me,me / I / my,전치사의 목적어 → 목적격 (between you and me)
+196,3,My brother and I went to the park.,형과 나는 공원에 갔다.,I,I / me / myself,주어 자리 → 주격
+197,3,The teacher gave us some advice.,선생님은 우리에게 조언을 해 주셨다.,us,us / we / our,간접목적어 → 목적격
+198,3,I know someone who broke the window.,나는 창문을 깬 사람이 누군지 안다.,someone,someone / anyone / nobody,긍정문 someone
+199,3,Is there anyone in the room?,방에 누구 있니?,anyone,anyone / someone / everyone,의문문 anyone
+200,3,Nobody knows the answer.,아무도 답을 모른다.,knows,knows / know / knowing,nobody → 단수 동사
+201,1,I have an apple.,나는 사과를 가지고 있다.,an,an / a / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+202,1,She saw an apple.,그녀는 사과를 봤다.,an,an / a / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+203,1,He wants an apple.,그는 사과를 원한다.,an,an / a / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+204,1,I have an egg.,나는 달걀을 가지고 있다.,an,an / a / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+205,1,She saw an egg.,그녀는 달걀을 봤다.,an,an / a / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+206,1,He wants an egg.,그는 달걀을 원한다.,an,an / a / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+207,1,I have an hour.,나는 시간을 가지고 있다.,an,an / a / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+208,1,She waited for an hour.,그녀는 한 시간 동안 기다렸다.,an,an / a / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+209,1,He wants an hour.,그는 시간을 원한다.,an,an / a / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+210,1,I have an umbrella.,나는 우산을 가지고 있다.,an,an / a / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+211,1,She saw an umbrella.,그녀는 우산을 봤다.,an,an / a / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+212,1,He wants an umbrella.,그는 우산을 원한다.,an,an / a / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+213,1,I have an orange.,나는 오렌지를 가지고 있다.,an,an / a / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+214,1,She saw an orange.,그녀는 오렌지를 봤다.,an,an / a / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+215,1,He wants an orange.,그는 오렌지를 원한다.,an,an / a / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+216,1,I met an honest boy.,나는 정직한 소년을 만났다.,an,an / a / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+217,1,She saw an honest boy.,그녀는 정직한 소년을 봤다.,an,an / a / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+218,1,He wants an honest boy.,그는 정직한 소년을 원한다.,an,an / a / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+219,1,There is a university near my house.,우리 집 근처에 대학교가 있다.,a,a / an / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+220,1,She saw a university.,그녀는 대학을 봤다.,a,a / an / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+221,1,He wants a university.,그는 대학을 원한다.,a,a / an / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+222,1,I have a uniform.,나는 교복을 가지고 있다.,a,a / an / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+223,1,She saw a uniform.,그녀는 교복을 봤다.,a,a / an / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+224,1,He wants a uniform.,그는 교복을 원한다.,a,a / an / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+225,1,I met a European tourist.,나는 유럽인 관광객을 만났다.,a,a / an / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+226,1,She saw a European.,그녀는 유럽인을 봤다.,a,a / an / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+227,1,He wants a European.,그는 유럽인을 원한다.,a,a / an / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+228,1,I have a book.,나는 책을 가지고 있다.,a,a / an / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+229,1,She saw a book.,그녀는 책을 봤다.,a,a / an / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+230,1,He wants a book.,그는 책을 원한다.,a,a / an / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+231,1,I have a dog.,나는 개를 가지고 있다.,a,a / an / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+232,1,She saw a dog.,그녀는 개를 봤다.,a,a / an / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+233,1,He wants a dog.,그는 개를 원한다.,a,a / an / the,"첫소리가 모음이면 an, 자음이면 a (철자가 아니라 발음)"
+235,2,Look at the moon.,달을 봐.,the,the / a / an,유일한 것(the sun/moon/sky/earth)에는 the
+236,2,Look at the sky.,하늘을 봐.,the,the / a / an,유일한 것(the sun/moon/sky/earth)에는 the
+237,2,Look at the earth.,지구를 봐.,the,the / a / an,유일한 것(the sun/moon/sky/earth)에는 the
+238,2,Look at the world.,세계를 봐.,the,the / a / an,유일한 것(the sun/moon/sky/earth)에는 the
+239,2,She plays the piano well.,그녀는 피아노를 잘 연주한다.,the,the / a / ×,악기 앞에는 the
+240,2,He plays the piano well.,그는 피아노를 잘 연주한다.,the,the / a / ×,악기 앞에는 the
+241,2,I play the piano well.,나는 피아노를 잘 연주한다.,the,the / a / ×,악기 앞에는 the
+242,2,She plays the guitar well.,그녀는 기타를 잘 연주한다.,the,the / a / ×,악기 앞에는 the
+243,2,He plays the guitar well.,그는 기타를 잘 연주한다.,the,the / a / ×,악기 앞에는 the
+244,2,I play the guitar well.,나는 기타를 잘 연주한다.,the,the / a / ×,악기 앞에는 the
+245,2,She plays the violin well.,그녀는 바이올린을 잘 연주한다.,the,the / a / ×,악기 앞에는 the
+246,2,He plays the violin well.,그는 바이올린을 잘 연주한다.,the,the / a / ×,악기 앞에는 the
+247,2,I play the violin well.,나는 바이올린을 잘 연주한다.,the,the / a / ×,악기 앞에는 the
+248,2,She plays the flute well.,그녀는 플루트를 잘 연주한다.,the,the / a / ×,악기 앞에는 the
+249,2,He plays the flute well.,그는 플루트를 잘 연주한다.,the,the / a / ×,악기 앞에는 the
+250,2,I play the flute well.,나는 플루트를 잘 연주한다.,the,the / a / ×,악기 앞에는 the
+251,2,She plays the drums well.,그녀는 드럼을 잘 연주한다.,the,the / a / ×,악기 앞에는 the
+252,2,He plays the drums well.,그는 드럼을 잘 연주한다.,the,the / a / ×,악기 앞에는 the
+253,2,I play the drums well.,나는 드럼을 잘 연주한다.,the,the / a / ×,악기 앞에는 the
+254,2,She plays soccer every weekend.,그녀는 주말마다 축구를 한다.,×,× / the / a,운동 경기 앞에는 관사를 쓰지 않는다 (×)
+255,2,He plays soccer every weekend.,그는 주말마다 축구를 한다.,×,× / the / a,운동 경기 앞에는 관사를 쓰지 않는다 (×)
+256,2,I play soccer every weekend.,나는 주말마다 축구를 한다.,×,× / the / a,운동 경기 앞에는 관사를 쓰지 않는다 (×)
+257,2,She plays tennis every weekend.,그녀는 주말마다 테니스를 한다.,×,× / the / a,운동 경기 앞에는 관사를 쓰지 않는다 (×)
+258,2,He plays tennis every weekend.,그는 주말마다 테니스를 한다.,×,× / the / a,운동 경기 앞에는 관사를 쓰지 않는다 (×)
+259,2,I play tennis every weekend.,나는 주말마다 테니스를 한다.,×,× / the / a,운동 경기 앞에는 관사를 쓰지 않는다 (×)
+260,2,She plays baseball every weekend.,그녀는 주말마다 야구를 한다.,×,× / the / a,운동 경기 앞에는 관사를 쓰지 않는다 (×)
+261,2,He plays baseball every weekend.,그는 주말마다 야구를 한다.,×,× / the / a,운동 경기 앞에는 관사를 쓰지 않는다 (×)
+262,2,I play baseball every weekend.,나는 주말마다 야구를 한다.,×,× / the / a,운동 경기 앞에는 관사를 쓰지 않는다 (×)
+263,2,She plays basketball every weekend.,그녀는 주말마다 농구를 한다.,×,× / the / a,운동 경기 앞에는 관사를 쓰지 않는다 (×)
+264,2,He plays basketball every weekend.,그는 주말마다 농구를 한다.,×,× / the / a,운동 경기 앞에는 관사를 쓰지 않는다 (×)
+265,2,I play basketball every weekend.,나는 주말마다 농구를 한다.,×,× / the / a,운동 경기 앞에는 관사를 쓰지 않는다 (×)
+266,2,She plays golf every weekend.,그녀는 주말마다 골프를 한다.,×,× / the / a,운동 경기 앞에는 관사를 쓰지 않는다 (×)
+267,3,He is an honest man.,그는 정직한 사람이다.,an,an / a / the,honest의 h는 묵음 → an
+268,3,It takes an hour to get there.,거기 가는 데 한 시간이 걸린다.,an,an / a / the,hour의 h는 묵음 → an
+269,3,She goes to a university in Seoul.,그녀는 서울에 있는 대학에 다닌다.,a,a / an / the,university는 [ju:] 소리 → a
+270,3,He is the only son.,그는 외아들이다.,the,the / an / a,only 앞에는 보통 the
+271,3,Seoul is the capital of Korea.,서울은 한국의 수도이다.,the,the / a / an,유일한 지위 → the
+272,3,She is the tallest girl in the class.,그녀는 반에서 가장 키가 큰 소녀이다.,the,the / a / an,최상급 앞에는 the
+273,3,I want to be a doctor.,나는 의사가 되고 싶다.,a,a / an / the,직업(보어) → a
+274,3,We go to school by bus.,우리는 버스로 학교에 간다.,×,× / the / a,본래 목적(공부)의 school → 관사 ×
+275,3,My mother went to the school to meet the teacher.,엄마는 선생님을 만나러 학교에 가셨다.,the,the / × / a,건물 자체를 가리킬 때 → the school
+276,3,"In British English, he is in hospital with a broken leg.",영국 영어 표현으로 그는 다리가 부러져 입원 중이다.,×,× / an / some,입원 상태(본래 목적) → ×
+277,3,I caught him by the arm.,나는 그의 팔을 잡았다.,the,the / his / an,신체 일부 → by the arm
+278,3,He hit me on the head.,그는 내 머리를 때렸다.,the,the / my / a,hit + 사람 + on the + 신체
+279,3,Do you have the time?,지금 몇 시니?,the,the / a / ×,Do you have the time? = 몇 시인지 묻는 말
+280,3,He is one of the best players in the team.,그는 팀에서 최고의 선수 중 한 명이다.,one of,one of / one / some,one of the + 최상급 + 복수
+281,3,What a beautiful day!,정말 아름다운 날이다!,a,a / an / the,What + a + 형용사 + 명사!
+282,3,Such a nice day it is!,정말 좋은 날이다!,a,a / an / the,such + a + 형용사 + 명사
+283,3,He is quite a tall boy.,그는 꽤 키가 큰 소년이다.,a,a / an / the,quite + a + 형용사 + 명사
+284,3,She earns about 300 dollars a week.,그녀는 일주일에 약 300달러를 번다.,a,a / the / an,a/an = 매 ~마다 (per)
+285,3,I need some information.,나는 정보가 좀 필요하다.,some,some / an / many,information은 불가산 → a ✕
+286,3,She gave me some advice.,그녀는 나에게 조언을 해 주었다.,some,some / an / many,advice 불가산
+287,3,We bought some furniture.,우리는 가구를 샀다.,some,some / a / many,furniture 불가산
+288,3,He gave me two pieces of advice.,그는 나에게 두 가지 조언을 해 주었다.,advice,advice / advices / an advice,a piece of + 불가산
+289,3,There is a lot of furniture.,가구가 많이 있다.,is,is / are / were,furniture 불가산 → 단수 취급
+290,3,The news is surprising.,그 소식은 놀랍다.,is,is / are / were,news는 단수 취급
+291,3,Mathematics is my favorite subject.,수학은 내가 가장 좋아하는 과목이다.,is,is / are / were,학문명은 단수 취급
+292,3,The police are coming.,경찰이 오고 있다.,are,are / is / was,the police는 복수 취급
+293,3,Ten dollars is a lot of money.,10달러는 큰돈이다.,is,is / are / were,금액은 한 덩어리로 단수 취급
+294,3,The rich are not always happy.,부자들이 항상 행복한 것은 아니다.,are,are / is / was,the + 형용사 = 복수 보통명사
+295,3,The number of students is increasing.,학생 수가 늘고 있다.,is,is / are / were,the number of ~ → 단수
+296,3,A number of students are absent.,많은 학생이 결석했다.,are,are / is / was,a number of ~ → 복수
+297,3,One of my friends is a singer.,내 친구 중 한 명은 가수이다.,is,is / are / were,one of + 복수 → 단수 동사
+298,3,Everyone was happy to see her.,모두가 그녀를 보고 기뻐했다.,was,was / were / are,everyone → 단수
+299,3,Everything is ready now.,이제 모든 준비가 끝났다.,is,is / are / were,everything → 단수
+300,3,Here are the books you wanted.,네가 원하던 책들이 여기 있다.,are,are / is / was,도치 구문: 동사는 뒤의 주어에 일치
+301,3,He has two sons. Both of them are doctors.,그에게는 아들이 둘 있다. 둘 다 의사이다.,Both,Both / Either / Neither,둘 모두 → Both (복수)
+302,3,Each of the students has a ticket.,학생들은 각자 표를 한 장씩 가지고 있다.,has,has / have / having,each of + 복수명사 → 단수 동사
+303,3,All of the students are happy.,학생들은 모두 행복하다.,are,are / is / was,all of + 복수명사 → 복수 동사
+304,3,Both of the students are ready.,두 학생 모두 준비되었다.,are,are / is / was,both of + 복수명사 → 복수 동사
+305,3,Every one of the students is here.,학생들 모두가 여기 있다.,is,is / are / were,every one of + 복수명사 → 단수 동사
+306,3,Some of the students were late.,학생 몇 명이 늦었다.,were,were / was / is,some of + 복수명사 → 복수 동사
+307,3,Each of the girls has a ticket.,소녀들은 각자 표를 한 장씩 가지고 있다.,has,has / have / having,each of + 복수명사 → 단수 동사
+308,3,All of the girls are happy.,소녀들은 모두 행복하다.,are,are / is / was,all of + 복수명사 → 복수 동사
+309,3,Both of the girls are ready.,두 소녀 모두 준비되었다.,are,are / is / was,both of + 복수명사 → 복수 동사
+310,3,Every one of the girls is here.,소녀들 모두가 여기 있다.,is,is / are / were,every one of + 복수명사 → 단수 동사
+311,1,This book is mine. That book is hers.,이 책은 내 것이고 저 책은 그녀의 것이다.,hers,hers / her / she,소유대명사: hers (= her book)
+312,2,"I have two sisters. One is a teacher, and the other is a nurse.",나는 여동생(언니)이 둘 있다. 한 명은 선생님이고 다른 한 명은 간호사이다.,the other,the other / another / others,둘 중 나머지 하나는 the other
+313,2,I lost my pen. I need to buy one.,펜을 잃어버려서 하나 사야 한다.,one,one / it / them,불특정한 같은 종류 하나는 one
+314,2,Each of the boys has a bike.,소년들은 각각 자전거가 있다.,has,has / have / are,each of ~ 는 단수 취급
+315,3,"Some like tea, and others like coffee.","어떤 사람들은 차를, 다른 사람들은 커피를 좋아한다.",others,others / the others / other,"여러 개 중 일부는 some, 또 다른 일부는 others"
+316,3,Neither of them is here.,그들 중 누구도 여기에 없다.,is,is / are / were,neither of ~ 는 단수 취급
+317,2,"Open the window, please.",창문을 열어 주세요.,the,the / a / an,서로 알고 있는 특정한 것에는 the
+318,2,Tom hurt himself.,톰은 자기 자신을 다쳤다.,himself,himself / him / his,주어와 목적어가 같은 사람이면 재귀대명사(himself)를 써요.
+319,1,Tom loves his room.,톰은 자신의 방을 사랑한다.,his,his / he / him,소유격: 명사 앞에는 소유격(his)을 써요.
+320,2,Tom taught himself.,톰은 자기 자신을 가르쳤다.,himself,himself / him / his,주어와 목적어가 같은 사람이면 재귀대명사(himself)를 써요.
+321,1,My uncle loves his book.,삼촌은 자신의 책을 사랑한다.,his,his / he / him,소유격: 명사 앞에는 소유격(his)을 써요.
+322,1,The boys are my friends. They are very kind.,소년들은 내 친구이다. 그들은 매우 친절하다.,They,They / Them / Their,문장의 주어 자리에는 주격(They)을 써요.
+323,1,Tom loves his mother.,톰은 자신의 어머니를 사랑한다.,his,his / he / him,소유격: 명사 앞에는 소유격(his)을 써요.
+324,1,There is a university in the room.,방에 대학교이 있다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+325,2,My uncle hurt himself.,삼촌은 자기 자신을 다쳤다.,himself,himself / him / his,주어와 목적어가 같은 사람이면 재귀대명사(himself)를 써요.
+326,1,There is a book in the room.,방에 책이 있다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+327,1,I have a one-way ticket.,나는 편도 표를 가지고 있다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+328,1,There is an honest boy on the table.,탁자 위에 정직한 소년이 있다.,an,an / a / the,모음 소리로 시작하는 단어 앞에는 an을 써요.
+329,1,There is a European city in the room.,방에 유럽 도시이 있다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+330,1,My uncle loves his friend.,삼촌은 자신의 친구를 사랑한다.,his,his / he / him,소유격: 명사 앞에는 소유격(his)을 써요.
+331,1,I have a cat.,나는 고양이를 가지고 있다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+332,1,My brother loves his book.,내 남동생은 자신의 책을 사랑한다.,his,his / he / him,소유격: 명사 앞에는 소유격(his)을 써요.
+333,1,My parents love their house.,부모님은 자신의 집을 사랑한다.,their,their / they / them,소유격: 명사 앞에는 소유격(their)을 써요.
+334,1,The students love their mother.,학생들은 자신의 어머니를 사랑한다.,their,their / they / them,소유격: 명사 앞에는 소유격(their)을 써요.
+335,2,The boys introduced themselves.,소년들은 자기 자신을 소개했다.,themselves,themselves / them / their,주어와 목적어가 같은 사람이면 재귀대명사(themselves)를 써요.
+336,1,My friends love their friend.,내 친구들은 자신의 친구를 사랑한다.,their,their / they / them,소유격: 명사 앞에는 소유격(their)을 써요.
+337,1,Look at my friends. I know them very well.,내 친구들을 봐. 나는 그들을 잘 안다.,them,them / they / their,동사의 목적어 자리에는 목적격(them)을 써요.
+338,1,He bought a cat.,그는 고양이를 샀다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+339,1,The students love their dog.,학생들은 자신의 개를 사랑한다.,their,their / they / them,소유격: 명사 앞에는 소유격(their)을 써요.
+340,2,Mr. Kim taught himself.,김 선생님은 자기 자신을 가르쳤다.,himself,himself / him / his,주어와 목적어가 같은 사람이면 재귀대명사(himself)를 써요.
+341,2,This bag belongs to the students. It is theirs.,이 가방은 학생들의 것이다. 그것은 그들의 것이다.,theirs,theirs / their / them,소유대명사: theirs (= their + 명사)
+342,2,She is a university student.,그녀는 대학생이다.,a,a / an / the,university는 [유] 소리로 시작 → a
+343,2,The students looked at themselves.,학생들은 자기 자신을 바라보았다.,themselves,themselves / them / their,주어와 목적어가 같은 사람이면 재귀대명사(themselves)를 써요.
+344,1,Look at my parents. I know them very well.,부모님을 봐. 나는 그들을 잘 안다.,them,them / they / their,동사의 목적어 자리에는 목적격(them)을 써요.
+345,1,My parents are my friends. They are very kind.,부모님은 내 친구이다. 그들은 매우 친절하다.,They,They / Them / Their,문장의 주어 자리에는 주격(They)을 써요.
+346,1,Look at my uncle. I know him very well.,삼촌을 봐. 나는 그를 잘 안다.,him,him / he / his,동사의 목적어 자리에는 목적격(him)을 써요.
+347,2,My parents looked at themselves.,부모님은 자기 자신을 바라보았다.,themselves,themselves / them / their,주어와 목적어가 같은 사람이면 재귀대명사(themselves)를 써요.
+348,1,My friends love their bike.,내 친구들은 자신의 자전거를 사랑한다.,their,their / they / them,소유격: 명사 앞에는 소유격(their)을 써요.
+349,2,We waited for an hour.,우리는 한 시간을 기다렸다.,an,an / a / the,hour의 h는 묵음 → an
+350,1,The students love their bike.,학생들은 자신의 자전거를 사랑한다.,their,their / they / them,소유격: 명사 앞에는 소유격(their)을 써요.
+351,2,Tom introduced himself.,톰은 자기 자신을 소개했다.,himself,himself / him / his,주어와 목적어가 같은 사람이면 재귀대명사(himself)를 써요.
+352,1,There is an hour on the table.,탁자 위에 한 시간이 있다.,an,an / a / the,모음 소리로 시작하는 단어 앞에는 an을 써요.
+353,1,Look at Mr. Kim. I know him very well.,김 선생님을 봐. 나는 그를 잘 안다.,him,him / he / his,동사의 목적어 자리에는 목적격(him)을 써요.
+354,1,The students love their room.,학생들은 자신의 방을 사랑한다.,their,their / they / them,소유격: 명사 앞에는 소유격(their)을 써요.
+355,2,My parents taught themselves.,부모님은 자기 자신을 가르쳤다.,themselves,themselves / them / their,주어와 목적어가 같은 사람이면 재귀대명사(themselves)를 써요.
+356,2,The boys taught themselves.,소년들은 자기 자신을 가르쳤다.,themselves,themselves / them / their,주어와 목적어가 같은 사람이면 재귀대명사(themselves)를 써요.
+357,1,The boys love their book.,소년들은 자신의 책을 사랑한다.,their,their / they / them,소유격: 명사 앞에는 소유격(their)을 써요.
+358,1,There is a one-way ticket in the room.,방에 편도 표이 있다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+359,1,There is an orange on the table.,탁자 위에 오렌지이 있다.,an,an / a / the,모음 소리로 시작하는 단어 앞에는 an을 써요.
+360,1,My brother loves his bike.,내 남동생은 자신의 자전거를 사랑한다.,his,his / he / him,소유격: 명사 앞에는 소유격(his)을 써요.
+361,1,My brother is my friend. He is very kind.,내 남동생은 내 친구이다. 그는 매우 친절하다.,He,He / Him / His,문장의 주어 자리에는 주격(He)을 써요.
+362,2,My friends introduced themselves.,내 친구들은 자기 자신을 소개했다.,themselves,themselves / them / their,주어와 목적어가 같은 사람이면 재귀대명사(themselves)를 써요.
+363,1,He bought a bike.,그는 자전거를 샀다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+364,2,Mr. Kim hurt himself.,김 선생님은 자기 자신을 다쳤다.,himself,himself / him / his,주어와 목적어가 같은 사람이면 재귀대명사(himself)를 써요.
+365,2,She goes to school by bus.,그녀는 버스로 학교에 간다.,by,by / in / on,교통수단: by + 무관사 명사
+366,1,Mr. Kim is my friend. He is very kind.,김 선생님은 내 친구이다. 그는 매우 친절하다.,He,He / Him / His,문장의 주어 자리에는 주격(He)을 써요.
+367,1,He visited a European city.,그는 유럽의 한 도시를 방문했다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+368,1,She ate an egg.,그녀는 달걀을 먹었다.,an,an / a / the,모음 소리로 시작하는 단어 앞에는 an을 써요.
+369,1,I have a pen.,나는 펜을 가지고 있다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+370,1,There is a desk in the room.,방에 책상이 있다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+371,1,The students love their teacher.,학생들은 자신의 선생님을 사랑한다.,their,their / they / them,소유격: 명사 앞에는 소유격(their)을 써요.
+372,2,The students hurt themselves.,학생들은 자기 자신을 다쳤다.,themselves,themselves / them / their,주어와 목적어가 같은 사람이면 재귀대명사(themselves)를 써요.
+373,2,He is the best player in the team.,그는 팀에서 최고의 선수다.,the,the / a / an,최상급 앞에는 the
+374,1,There is a bike in the room.,방에 자전거이 있다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+375,1,She ate an ice cream.,그녀는 아이스크림을 먹었다.,an,an / a / the,모음 소리로 시작하는 단어 앞에는 an을 써요.
+376,1,There is a cat in the room.,방에 고양이이 있다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+377,2,My brother taught himself.,내 남동생은 자기 자신을 가르쳤다.,himself,himself / him / his,주어와 목적어가 같은 사람이면 재귀대명사(himself)를 써요.
+378,2,My uncle introduced himself.,삼촌은 자기 자신을 소개했다.,himself,himself / him / his,주어와 목적어가 같은 사람이면 재귀대명사(himself)를 써요.
+379,2,My brother hurt himself.,내 남동생은 자기 자신을 다쳤다.,himself,himself / him / his,주어와 목적어가 같은 사람이면 재귀대명사(himself)를 써요.
+380,2,My uncle looked at himself.,삼촌은 자기 자신을 바라보았다.,himself,himself / him / his,주어와 목적어가 같은 사람이면 재귀대명사(himself)를 써요.
+381,1,I have an ice cream.,나는 아이스크림을 가지고 있다.,an,an / a / the,모음 소리로 시작하는 단어 앞에는 an을 써요.
+382,1,There is an island on the table.,탁자 위에 섬이 있다.,an,an / a / the,모음 소리로 시작하는 단어 앞에는 an을 써요.
+383,1,The students are my friends. They are very kind.,학생들은 내 친구이다. 그들은 매우 친절하다.,They,They / Them / Their,문장의 주어 자리에는 주격(They)을 써요.
+384,2,This bag belongs to my friends. It is theirs.,이 가방은 내 친구들의 것이다. 그것은 그들의 것이다.,theirs,theirs / their / them,소유대명사: theirs (= their + 명사)
+385,2,My brother introduced himself.,내 남동생은 자기 자신을 소개했다.,himself,himself / him / his,주어와 목적어가 같은 사람이면 재귀대명사(himself)를 써요.
+386,1,Look at the students. I know them very well.,학생들을 봐. 나는 그들을 잘 안다.,them,them / they / their,동사의 목적어 자리에는 목적격(them)을 써요.
+387,1,There is a boy in the room.,방에 소년이 있다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+388,1,The boys love their dog.,소년들은 자신의 개를 사랑한다.,their,their / they / them,소유격: 명사 앞에는 소유격(their)을 써요.
+389,1,He bought a desk.,그는 책상을 샀다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+390,1,He applied to a university.,그는 한 대학교에 지원했다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+391,1,She ate an orange.,그녀는 오렌지를 먹었다.,an,an / a / the,모음 소리로 시작하는 단어 앞에는 an을 써요.
+392,1,Mr. Kim loves his room.,김 선생님은 자신의 방을 사랑한다.,his,his / he / him,소유격: 명사 앞에는 소유격(his)을 써요.
+393,1,There is an ice cream on the table.,탁자 위에 아이스크림이 있다.,an,an / a / the,모음 소리로 시작하는 단어 앞에는 an을 써요.
+394,1,I have a desk.,나는 책상을 가지고 있다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+395,1,Tom loves his teacher.,톰은 자신의 선생님을 사랑한다.,his,his / he / him,소유격: 명사 앞에는 소유격(his)을 써요.
+396,2,My parents hurt themselves.,부모님은 자기 자신을 다쳤다.,themselves,themselves / them / their,주어와 목적어가 같은 사람이면 재귀대명사(themselves)를 써요.
+397,1,He bought a uniform.,그는 교복을 샀다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+398,1,My uncle loves his house.,삼촌은 자신의 집을 사랑한다.,his,his / he / him,소유격: 명사 앞에는 소유격(his)을 써요.
+399,1,She ate an apple.,그녀는 사과를 먹었다.,an,an / a / the,모음 소리로 시작하는 단어 앞에는 an을 써요.
+400,1,Mr. Kim loves his bike.,김 선생님은 자신의 자전거를 사랑한다.,his,his / he / him,소유격: 명사 앞에는 소유격(his)을 써요.
+401,1,Mr. Kim loves his house.,김 선생님은 자신의 집을 사랑한다.,his,his / he / him,소유격: 명사 앞에는 소유격(his)을 써요.
+402,1,Tom is my friend. He is very kind.,톰은 내 친구이다. 그는 매우 친절하다.,He,He / Him / His,문장의 주어 자리에는 주격(He)을 써요.
+403,2,My brother looked at himself.,내 남동생은 자기 자신을 바라보았다.,himself,himself / him / his,주어와 목적어가 같은 사람이면 재귀대명사(himself)를 써요.
+404,1,My uncle loves his room.,삼촌은 자신의 방을 사랑한다.,his,his / he / him,소유격: 명사 앞에는 소유격(his)을 써요.
+405,1,He bought a pen.,그는 펜을 샀다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+406,2,My friends taught themselves.,내 친구들은 자기 자신을 가르쳤다.,themselves,themselves / them / their,주어와 목적어가 같은 사람이면 재귀대명사(themselves)를 써요.
+407,1,Look at my brother. I know him very well.,내 남동생을 봐. 나는 그를 잘 안다.,him,him / he / his,동사의 목적어 자리에는 목적격(him)을 써요.
+408,1,Mr. Kim loves his book.,김 선생님은 자신의 책을 사랑한다.,his,his / he / him,소유격: 명사 앞에는 소유격(his)을 써요.
+409,1,My brother loves his mother.,내 남동생은 자신의 어머니를 사랑한다.,his,his / he / him,소유격: 명사 앞에는 소유격(his)을 써요.
+410,1,Look at the boys. I know them very well.,소년들을 봐. 나는 그들을 잘 안다.,them,them / they / their,동사의 목적어 자리에는 목적격(them)을 써요.
+411,1,I have an island.,나는 섬을 가지고 있다.,an,an / a / the,모음 소리로 시작하는 단어 앞에는 an을 써요.
+412,1,There is an egg on the table.,탁자 위에 달걀이 있다.,an,an / a / the,모음 소리로 시작하는 단어 앞에는 an을 써요.
+413,2,She plays the piano very well.,그녀는 피아노를 매우 잘 친다.,the,the / a / an,악기 이름 앞에는 the
+414,1,My friends love their teacher.,내 친구들은 자신의 선생님을 사랑한다.,their,their / they / them,소유격: 명사 앞에는 소유격(their)을 써요.
+415,1,There is an ant on the table.,탁자 위에 개미이 있다.,an,an / a / the,모음 소리로 시작하는 단어 앞에는 an을 써요.
+416,2,Tom is an honest man.,톰은 정직한 사람이다.,an,an / a / the,honest의 h는 묵음 → 모음 소리 → an
+417,1,There is an idea on the table.,탁자 위에 생각이 있다.,an,an / a / the,모음 소리로 시작하는 단어 앞에는 an을 써요.
+418,1,There is an apple on the table.,탁자 위에 사과이 있다.,an,an / a / the,모음 소리로 시작하는 단어 앞에는 an을 써요.
+419,1,My brother loves his room.,내 남동생은 자신의 방을 사랑한다.,his,his / he / him,소유격: 명사 앞에는 소유격(his)을 써요.
+420,1,I have a bike.,나는 자전거를 가지고 있다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+421,2,Mr. Kim looked at himself.,김 선생님은 자기 자신을 바라보았다.,himself,himself / him / his,주어와 목적어가 같은 사람이면 재귀대명사(himself)를 써요.
+422,2,Tom looked at himself.,톰은 자기 자신을 바라보았다.,himself,himself / him / his,주어와 목적어가 같은 사람이면 재귀대명사(himself)를 써요.
+423,1,There is a uniform in the room.,방에 교복이 있다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+424,1,My parents love their book.,부모님은 자신의 책을 사랑한다.,their,their / they / them,소유격: 명사 앞에는 소유격(their)을 써요.
+425,1,Tom loves his friend.,톰은 자신의 친구를 사랑한다.,his,his / he / him,소유격: 명사 앞에는 소유격(his)을 써요.
+426,1,The boys love their bike.,소년들은 자신의 자전거를 사랑한다.,their,their / they / them,소유격: 명사 앞에는 소유격(their)을 써요.
+427,2,My friends hurt themselves.,내 친구들은 자기 자신을 다쳤다.,themselves,themselves / them / their,주어와 목적어가 같은 사람이면 재귀대명사(themselves)를 써요.
+428,1,I have an ant.,나는 개미를 가지고 있다.,an,an / a / the,모음 소리로 시작하는 단어 앞에는 an을 써요.
+429,1,Look at Tom. I know him very well.,톰을 봐. 나는 그를 잘 안다.,him,him / he / his,동사의 목적어 자리에는 목적격(him)을 써요.
+430,1,The boys love their mother.,소년들은 자신의 어머니를 사랑한다.,their,their / they / them,소유격: 명사 앞에는 소유격(their)을 써요.
+431,1,My friends love their mother.,내 친구들은 자신의 어머니를 사랑한다.,their,their / they / them,소유격: 명사 앞에는 소유격(their)을 써요.
+432,1,My friends love their room.,내 친구들은 자신의 방을 사랑한다.,their,their / they / them,소유격: 명사 앞에는 소유격(their)을 써요.
+433,2,This bag belongs to the boys. It is theirs.,이 가방은 소년들의 것이다. 그것은 그들의 것이다.,theirs,theirs / their / them,소유대명사: theirs (= their + 명사)
+434,1,The boys love their house.,소년들은 자신의 집을 사랑한다.,their,their / they / them,소유격: 명사 앞에는 소유격(their)을 써요.
+435,1,I have an idea.,나는 생각을 가지고 있다.,an,an / a / the,모음 소리로 시작하는 단어 앞에는 an을 써요.
+436,1,He bought a one-way ticket.,그는 편도 표를 샀다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+437,1,My uncle loves his dog.,삼촌은 자신의 개를 사랑한다.,his,his / he / him,소유격: 명사 앞에는 소유격(his)을 써요.
+438,2,This bag belongs to my parents. It is theirs.,이 가방은 부모님의 것이다. 그것은 그들의 것이다.,theirs,theirs / their / them,소유대명사: theirs (= their + 명사)
+439,1,My brother loves his house.,내 남동생은 자신의 집을 사랑한다.,his,his / he / him,소유격: 명사 앞에는 소유격(his)을 써요.
+440,1,My parents love their friend.,부모님은 자신의 친구를 사랑한다.,their,their / they / them,소유격: 명사 앞에는 소유격(their)을 써요.
+441,1,He bought a book.,그는 책을 샀다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+442,1,I saw a boy.,나는 한 소년을 보았다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+443,2,My uncle taught himself.,삼촌은 자기 자신을 가르쳤다.,himself,himself / him / his,주어와 목적어가 같은 사람이면 재귀대명사(himself)를 써요.
+444,2,I saw a dog. The dog was big.,나는 개 한 마리를 봤다. 그 개는 컸다.,The,The / A / An,"처음 언급은 a, 다시 언급할 때는 the"
+445,1,Mr. Kim loves his mother.,김 선생님은 자신의 어머니를 사랑한다.,his,his / he / him,소유격: 명사 앞에는 소유격(his)을 써요.
+446,1,My parents love their mother.,부모님은 자신의 어머니를 사랑한다.,their,their / they / them,소유격: 명사 앞에는 소유격(their)을 써요.
+447,1,Tom loves his house.,톰은 자신의 집을 사랑한다.,his,his / he / him,소유격: 명사 앞에는 소유격(his)을 써요.
+448,2,My parents introduced themselves.,부모님은 자기 자신을 소개했다.,themselves,themselves / them / their,주어와 목적어가 같은 사람이면 재귀대명사(themselves)를 써요.
+449,1,There is a pen in the room.,방에 펜이 있다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+450,1,My parents love their room.,부모님은 자신의 방을 사랑한다.,their,their / they / them,소유격: 명사 앞에는 소유격(their)을 써요.
+451,2,The students taught themselves.,학생들은 자기 자신을 가르쳤다.,themselves,themselves / them / their,주어와 목적어가 같은 사람이면 재귀대명사(themselves)를 써요.
+452,1,She ate an umbrella.,그녀는 우산을 먹었다.,an,an / a / the,모음 소리로 시작하는 단어 앞에는 an을 써요.
+453,2,The boys looked at themselves.,소년들은 자기 자신을 바라보았다.,themselves,themselves / them / their,주어와 목적어가 같은 사람이면 재귀대명사(themselves)를 써요.
+454,2,My friends looked at themselves.,내 친구들은 자기 자신을 바라보았다.,themselves,themselves / them / their,주어와 목적어가 같은 사람이면 재귀대명사(themselves)를 써요.
+455,1,My uncle is my friend. He is very kind.,삼촌은 내 친구이다. 그는 매우 친절하다.,He,He / Him / His,문장의 주어 자리에는 주격(He)을 써요.
+456,1,I visited a European city.,나는 유럽의 한 도시를 방문했다.,a,a / an / the,"자음 소리로 시작하는 단어 앞에는 a를 써요. (university, uniform은 [유] 소리라서 a)"
+457,1,There is an umbrella on the table.,탁자 위에 우산이 있다.,an,an / a / the,모음 소리로 시작하는 단어 앞에는 an을 써요.
+458,2,The boys hurt themselves.,소년들은 자기 자신을 다쳤다.,themselves,themselves / them / their,주어와 목적어가 같은 사람이면 재귀대명사(themselves)를 써요.
+459,2,Mr. Kim introduced himself.,김 선생님은 자기 자신을 소개했다.,himself,himself / him / his,주어와 목적어가 같은 사람이면 재귀대명사(himself)를 써요.
+460,2,The students introduced themselves.,학생들은 자기 자신을 소개했다.,themselves,themselves / them / their,주어와 목적어가 같은 사람이면 재귀대명사(themselves)를 써요.
+461,1,I saw an umbrella yesterday.,나는 어제 우산을 보았다.,an,an / a / ×,umbrella는 모음 소리 [ʌ]로 시작 → an
+462,1,She wants an umbrella.,그녀는 우산을 원한다.,an,an / a / ×,umbrella는 모음 소리 [ʌ]로 시작 → an
+463,1,Look at an umbrella!,우산을 보세요!,an,an / a / ×,umbrella는 모음 소리 [ʌ]로 시작 → an
+464,1,This is an apple.,이것은 사과다.,an,an / a / ×,apple은 모음 소리 [æ]로 시작 → an
+465,1,I saw an apple yesterday.,나는 어제 사과를 보았다.,an,an / a / ×,apple은 모음 소리 [æ]로 시작 → an
+466,1,She wants an apple.,그녀는 사과를 원한다.,an,an / a / ×,apple은 모음 소리 [æ]로 시작 → an
+467,1,Look at an apple!,사과를 보세요!,an,an / a / ×,apple은 모음 소리 [æ]로 시작 → an
+468,1,This is an egg.,이것은 달걀이다.,an,an / a / ×,egg는 모음 소리 [e]로 시작 → an
+469,1,I saw an egg yesterday.,나는 어제 달걀을 보았다.,an,an / a / ×,egg는 모음 소리 [e]로 시작 → an
+470,1,She wants an egg.,그녀는 달걀을 원한다.,an,an / a / ×,egg는 모음 소리 [e]로 시작 → an
+471,1,Look at an egg!,달걀을 보세요!,an,an / a / ×,egg는 모음 소리 [e]로 시작 → an
+472,1,This is an orange.,이것은 오렌지다.,an,an / a / ×,orange는 모음 소리 [ɔ]로 시작 → an
+473,1,I saw an orange yesterday.,나는 어제 오렌지를 보았다.,an,an / a / ×,orange는 모음 소리 [ɔ]로 시작 → an
+474,1,She wants an orange.,그녀는 오렌지를 원한다.,an,an / a / ×,orange는 모음 소리 [ɔ]로 시작 → an
+475,1,Look at an orange!,오렌지를 보세요!,an,an / a / ×,orange는 모음 소리 [ɔ]로 시작 → an
+476,1,This is an ice cream.,이것은 아이스크림이다.,an,an / a / ×,ice cream은 모음 소리 [ai]로 시작 → an
+477,1,I saw an ice cream yesterday.,나는 어제 아이스크림을 보았다.,an,an / a / ×,ice cream은 모음 소리 [ai]로 시작 → an
+478,1,She wants an ice cream.,그녀는 아이스크림을 원한다.,an,an / a / ×,ice cream은 모음 소리 [ai]로 시작 → an
+479,1,Look at an ice cream!,아이스크림을 보세요!,an,an / a / ×,ice cream은 모음 소리 [ai]로 시작 → an
+480,1,This is an elephant.,이것은 코끼리다.,an,an / a / ×,elephant는 모음 소리 [e]로 시작 → an
+481,1,I saw an elephant yesterday.,나는 어제 코끼리를 보았다.,an,an / a / ×,elephant는 모음 소리 [e]로 시작 → an
+482,1,She wants an elephant.,그녀는 코끼리를 원한다.,an,an / a / ×,elephant는 모음 소리 [e]로 시작 → an
+483,1,Look at an elephant!,코끼리를 보세요!,an,an / a / ×,elephant는 모음 소리 [e]로 시작 → an
+484,1,This is an owl.,이것은 올빼미다.,an,an / a / ×,owl은 모음 소리 [au]로 시작 → an
+485,1,I saw an owl yesterday.,나는 어제 올빼미를 보았다.,an,an / a / ×,owl은 모음 소리 [au]로 시작 → an
+486,1,She wants an owl.,그녀는 올빼미를 원한다.,an,an / a / ×,owl은 모음 소리 [au]로 시작 → an
+487,1,Look at an owl!,올빼미를 보세요!,an,an / a / ×,owl은 모음 소리 [au]로 시작 → an
+488,1,This is an envelope.,이것은 봉투다.,an,an / a / ×,envelope은 모음 소리 [e]로 시작 → an
+489,1,I saw an envelope yesterday.,나는 어제 봉투를 보았다.,an,an / a / ×,envelope은 모음 소리 [e]로 시작 → an
+490,1,She wants an envelope.,그녀는 봉투를 원한다.,an,an / a / ×,envelope은 모음 소리 [e]로 시작 → an
+491,1,Look at an envelope!,봉투를 보세요!,an,an / a / ×,envelope은 모음 소리 [e]로 시작 → an
+492,1,This is an eraser.,이것은 지우개다.,an,an / a / ×,eraser는 모음 소리 [i]로 시작 → an
+493,1,I saw an eraser yesterday.,나는 어제 지우개를 보았다.,an,an / a / ×,eraser는 모음 소리 [i]로 시작 → an
+494,1,She wants an eraser.,그녀는 지우개를 원한다.,an,an / a / ×,eraser는 모음 소리 [i]로 시작 → an
+495,1,Look at an eraser!,지우개를 보세요!,an,an / a / ×,eraser는 모음 소리 [i]로 시작 → an
+496,1,This is an airplane.,이것은 비행기다.,an,an / a / ×,airplane은 모음 소리 [e]로 시작 → an
+497,1,I saw an airplane yesterday.,나는 어제 비행기를 보았다.,an,an / a / ×,airplane은 모음 소리 [e]로 시작 → an
+498,1,She wants an airplane.,그녀는 비행기를 원한다.,an,an / a / ×,airplane은 모음 소리 [e]로 시작 → an
+499,1,Look at an airplane!,비행기를 보세요!,an,an / a / ×,airplane은 모음 소리 [e]로 시작 → an
+500,1,This is an old man.,이 사람은 노인이다.,an,an / a / ×,old는 모음 소리 [ou]로 시작 → an
+501,1,I met an old man at the park.,나는 공원에서 노인을 만났다.,an,an / a / ×,old는 모음 소리 [ou]로 시작 → an
+502,1,This is an angry dog.,이것은 화난 개다.,an,an / a / ×,angry는 모음 소리 [æ]로 시작 → an
+503,1,I saw an angry dog yesterday.,나는 어제 화난 개를 보았다.,an,an / a / ×,angry는 모음 소리 [æ]로 시작 → an
+504,1,She wants an angry dog.,그녀는 화난 개를 원한다.,an,an / a / ×,angry는 모음 소리 [æ]로 시작 → an
+505,1,Look at an angry dog!,화난 개를 보세요!,an,an / a / ×,angry는 모음 소리 [æ]로 시작 → an
+506,1,This is an expensive watch.,이것은 비싼 시계다.,an,an / a / ×,expensive는 모음 소리 [i]로 시작 (관사 바로 뒤 단어의 소리로 판단) → an
+507,1,I saw an expensive watch yesterday.,나는 어제 비싼 시계를 보았다.,an,an / a / ×,expensive는 모음 소리 [i]로 시작 (관사 바로 뒤 단어의 소리로 판단) → an
+508,1,She wants an expensive watch.,그녀는 비싼 시계를 원한다.,an,an / a / ×,expensive는 모음 소리 [i]로 시작 (관사 바로 뒤 단어의 소리로 판단) → an
+509,1,Look at an expensive watch!,비싼 시계를 보세요!,an,an / a / ×,expensive는 모음 소리 [i]로 시작 (관사 바로 뒤 단어의 소리로 판단) → an
+510,1,This is an interesting book.,이것은 재미있는 책이다.,an,an / a / ×,interesting은 모음 소리 [i]로 시작 → an
+511,1,I saw an interesting book yesterday.,나는 어제 재미있는 책을 보았다.,an,an / a / ×,interesting은 모음 소리 [i]로 시작 → an
+512,1,She wants an interesting book.,그녀는 재미있는 책을 원한다.,an,an / a / ×,interesting은 모음 소리 [i]로 시작 → an
+513,1,Look at an interesting book!,재미있는 책을 보세요!,an,an / a / ×,interesting은 모음 소리 [i]로 시작 → an
+514,1,This is an easy question.,이것은 쉬운 문제다.,an,an / a / ×,easy는 모음 소리 [i]로 시작 → an
+515,1,I saw an easy question yesterday.,나는 어제 쉬운 문제를 보았다.,an,an / a / ×,easy는 모음 소리 [i]로 시작 → an
+516,1,She wants an easy question.,그녀는 쉬운 문제를 원한다.,an,an / a / ×,easy는 모음 소리 [i]로 시작 → an
+517,1,Look at an easy question!,쉬운 문제를 보세요!,an,an / a / ×,easy는 모음 소리 [i]로 시작 → an
+518,1,This is an open window.,이것은 열린 창문이다.,an,an / a / ×,open은 모음 소리 [ou]로 시작 → an
+519,1,I saw an open window yesterday.,나는 어제 열린 창문을 보았다.,an,an / a / ×,open은 모음 소리 [ou]로 시작 → an
+520,1,She wants an open window.,그녀는 열린 창문을 원한다.,an,an / a / ×,open은 모음 소리 [ou]로 시작 → an
+521,1,Look at an open window!,열린 창문을 보세요!,an,an / a / ×,open은 모음 소리 [ou]로 시작 → an
+522,1,This is an empty box.,이것은 빈 상자다.,an,an / a / ×,empty는 모음 소리 [e]로 시작 → an
+523,1,I saw an empty box yesterday.,나는 어제 빈 상자를 보았다.,an,an / a / ×,empty는 모음 소리 [e]로 시작 → an
+524,1,She wants an empty box.,그녀는 빈 상자를 원한다.,an,an / a / ×,empty는 모음 소리 [e]로 시작 → an
+525,1,Look at an empty box!,빈 상자를 보세요!,an,an / a / ×,empty는 모음 소리 [e]로 시작 → an
+526,1,This is an actor.,이 사람은 배우다.,an,an / a / ×,actor는 모음 소리 [æ]로 시작 → an
+527,1,I met an actor at the park.,나는 공원에서 배우를 만났다.,an,an / a / ×,actor는 모음 소리 [æ]로 시작 → an
+528,1,This is an artist.,이 사람은 화가다.,an,an / a / ×,artist는 모음 소리 [a:]로 시작 → an
+529,1,I met an artist at the park.,나는 공원에서 화가를 만났다.,an,an / a / ×,artist는 모음 소리 [a:]로 시작 → an
+530,1,This is an engineer.,이 사람은 엔지니어다.,an,an / a / ×,engineer는 모음 소리 [e]로 시작 → an
+531,1,I met an engineer at the park.,나는 공원에서 엔지니어를 만났다.,an,an / a / ×,engineer는 모음 소리 [e]로 시작 → an
+532,2,It was an hour.,그것은 한 시간이었다.,an,an / a / ×,hour의 h는 소리가 나지 않아 모음 소리 [au]로 시작 → an
+533,2,That is an hour.,그것은 한 시간이다.,an,an / a / ×,hour의 h는 소리가 나지 않아 모음 소리 [au]로 시작 → an
+534,2,This is an honest boy.,이 사람은 정직한 소년이다.,an,an / a / ×,honest의 h는 묵음 → 모음 소리 [ɔ]로 시작 → an
+535,2,I met an honest boy at the park.,나는 공원에서 정직한 소년을 만났다.,an,an / a / ×,honest의 h는 묵음 → 모음 소리 [ɔ]로 시작 → an
+536,2,It was an honor.,그것은 영광이었다.,an,an / a / ×,honor의 h는 묵음 → 모음 소리 [ɔ]로 시작 → an
+537,2,That is an honor.,그것은 영광이다.,an,an / a / ×,honor의 h는 묵음 → 모음 소리 [ɔ]로 시작 → an
+538,2,This is an MBA student.,이 사람은 경영학 석사 과정 학생이다.,an,an / a / ×,MBA는 [엠비에이]로 읽어 모음 소리 [e]로 시작 → an
+539,2,I met an MBA student at the park.,나는 공원에서 경영학 석사 과정 학생을 만났다.,an,an / a / ×,MBA는 [엠비에이]로 읽어 모음 소리 [e]로 시작 → an
+540,2,It was an X-ray.,그것은 엑스레이였다.,an,an / a / ×,X-ray는 [엑스레이]로 읽어 모음 소리 [e]로 시작 → an
+541,2,That is an X-ray.,그것은 엑스레이다.,an,an / a / ×,X-ray는 [엑스레이]로 읽어 모음 소리 [e]로 시작 → an
+542,2,This is an FBI agent.,이 사람은 FBI 요원이다.,an,an / a / ×,FBI는 [에프비아이]로 읽어 모음 소리 [e]로 시작 → an
+543,2,I met an FBI agent at the park.,나는 공원에서 FBI 요원을 만났다.,an,an / a / ×,FBI는 [에프비아이]로 읽어 모음 소리 [e]로 시작 → an
+544,2,It was an SOS signal.,그것은 SOS 신호였다.,an,an / a / ×,SOS는 [에스오에스]로 읽어 모음 소리 [e]로 시작 → an
+545,2,That is an SOS signal.,그것은 SOS 신호다.,an,an / a / ×,SOS는 [에스오에스]로 읽어 모음 소리 [e]로 시작 → an
+546,2,This is a university.,이것은 대학교다.,a,a / an / ×,university는 철자는 u지만 [유] 소리로 시작 → 자음 소리 → a
+547,2,I saw a university yesterday.,나는 어제 대학교를 보았다.,a,a / an / ×,university는 철자는 u지만 [유] 소리로 시작 → 자음 소리 → a
+548,2,She wants a university.,그녀는 대학교를 원한다.,a,a / an / ×,university는 철자는 u지만 [유] 소리로 시작 → 자음 소리 → a
+549,2,Look at a university!,대학교를 보세요!,a,a / an / ×,university는 철자는 u지만 [유] 소리로 시작 → 자음 소리 → a
+550,2,This is a uniform.,이것은 교복이다.,a,a / an / ×,uniform은 [유] 소리로 시작 → 자음 소리 → a
+551,2,I saw a uniform yesterday.,나는 어제 교복을 보았다.,a,a / an / ×,uniform은 [유] 소리로 시작 → 자음 소리 → a
+552,2,She wants a uniform.,그녀는 교복을 원한다.,a,a / an / ×,uniform은 [유] 소리로 시작 → 자음 소리 → a
+553,2,Look at a uniform!,교복을 보세요!,a,a / an / ×,uniform은 [유] 소리로 시작 → 자음 소리 → a
+554,2,This is a unicorn.,이것은 유니콘이다.,a,a / an / ×,unicorn은 [유] 소리로 시작 → 자음 소리 → a
+555,2,I saw a unicorn yesterday.,나는 어제 유니콘을 보았다.,a,a / an / ×,unicorn은 [유] 소리로 시작 → 자음 소리 → a
+556,2,She wants a unicorn.,그녀는 유니콘을 원한다.,a,a / an / ×,unicorn은 [유] 소리로 시작 → 자음 소리 → a
+557,2,Look at a unicorn!,유니콘을 보세요!,a,a / an / ×,unicorn은 [유] 소리로 시작 → 자음 소리 → a
+558,2,This is a useful tool.,이것은 유용한 도구다.,a,a / an / ×,useful은 [유] 소리로 시작 → 자음 소리 → a
+559,2,I saw a useful tool yesterday.,나는 어제 유용한 도구를 보았다.,a,a / an / ×,useful은 [유] 소리로 시작 → 자음 소리 → a
+560,2,She wants a useful tool.,그녀는 유용한 도구를 원한다.,a,a / an / ×,useful은 [유] 소리로 시작 → 자음 소리 → a
+561,2,Look at a useful tool!,유용한 도구를 보세요!,a,a / an / ×,useful은 [유] 소리로 시작 → 자음 소리 → a
+562,2,This is a European country.,이것은 유럽 국가다.,a,a / an / ×,European은 [유] 소리로 시작 → 자음 소리 → a
+563,2,I saw a European country yesterday.,나는 어제 유럽 국가를 보았다.,a,a / an / ×,European은 [유] 소리로 시작 → 자음 소리 → a
+564,2,She wants a European country.,그녀는 유럽 국가를 원한다.,a,a / an / ×,European은 [유] 소리로 시작 → 자음 소리 → a
+565,2,Look at a European country!,유럽 국가를 보세요!,a,a / an / ×,European은 [유] 소리로 시작 → 자음 소리 → a
+566,2,This is a one-way ticket.,이것은 편도 표다.,a,a / an / ×,one은 [원] 소리로 시작 → 자음 소리 → a
+567,2,I saw a one-way ticket yesterday.,나는 어제 편도 표를 보았다.,a,a / an / ×,one은 [원] 소리로 시작 → 자음 소리 → a
+568,2,She wants a one-way ticket.,그녀는 편도 표를 원한다.,a,a / an / ×,one은 [원] 소리로 시작 → 자음 소리 → a
+569,2,Look at a one-way ticket!,편도 표를 보세요!,a,a / an / ×,one은 [원] 소리로 시작 → 자음 소리 → a
+570,2,It was a unique idea.,그것은 독특한 생각이었다.,a,a / an / ×,unique는 [유] 소리로 시작 → 자음 소리 → a
+571,2,That is a unique idea.,그것은 독특한 생각이다.,a,a / an / ×,unique는 [유] 소리로 시작 → 자음 소리 → a
+572,2,It was a UFO.,그것은 미확인 비행 물체(UFO)였다.,a,a / an / ×,UFO는 [유에프오]로 읽어 [유] 소리로 시작 → 자음 소리 → a
+573,2,That is a UFO.,그것은 미확인 비행 물체(UFO)다.,a,a / an / ×,UFO는 [유에프오]로 읽어 [유] 소리로 시작 → 자음 소리 → a
+574,2,I saw a house yesterday.,나는 어제 집을 보았다.,a,a / an / ×,house의 h는 [h] 자음 소리 → a
+575,2,She wants a house.,그녀는 집을 원한다.,a,a / an / ×,house의 h는 [h] 자음 소리 → a
+576,2,Look at a house!,집을 보세요!,a,a / an / ×,house의 h는 [h] 자음 소리 → a
+577,2,This is a horse.,이것은 말이다.,a,a / an / ×,horse의 h는 [h] 자음 소리 → a
+578,2,I saw a horse yesterday.,나는 어제 말을 보았다.,a,a / an / ×,horse의 h는 [h] 자음 소리 → a
+579,2,She wants a horse.,그녀는 말을 원한다.,a,a / an / ×,horse의 h는 [h] 자음 소리 → a
+580,2,Look at a horse!,말을 보세요!,a,a / an / ×,horse의 h는 [h] 자음 소리 → a
+581,2,This is a hotel.,이것은 호텔이다.,a,a / an / ×,hotel의 h는 [h] 자음 소리 → a
+582,2,I saw a hotel yesterday.,나는 어제 호텔을 보았다.,a,a / an / ×,hotel의 h는 [h] 자음 소리 → a
+583,2,She wants a hotel.,그녀는 호텔을 원한다.,a,a / an / ×,hotel의 h는 [h] 자음 소리 → a
+584,2,Look at a hotel!,호텔을 보세요!,a,a / an / ×,hotel의 h는 [h] 자음 소리 → a
+585,1,This is a yellow bag.,이것은 노란 가방이다.,a,a / an / ×,yellow는 [j] 자음 소리로 시작 → a
+586,1,I saw a yellow bag yesterday.,나는 어제 노란 가방을 보았다.,a,a / an / ×,yellow는 [j] 자음 소리로 시작 → a
+587,1,She wants a yellow bag.,그녀는 노란 가방을 원한다.,a,a / an / ×,yellow는 [j] 자음 소리로 시작 → a
+588,1,Look at a yellow bag!,노란 가방을 보세요!,a,a / an / ×,yellow는 [j] 자음 소리로 시작 → a
+589,2,It was a year.,그것은 1년이었다.,a,a / an / ×,year는 [j] 자음 소리로 시작 → a
+590,2,That is a year.,그것은 1년이다.,a,a / an / ×,year는 [j] 자음 소리로 시작 → a
+591,1,This is a big city.,이것은 큰 도시다.,a,a / an / ×,big은 자음 소리로 시작 → a
+592,1,I saw a big city yesterday.,나는 어제 큰 도시를 보았다.,a,a / an / ×,big은 자음 소리로 시작 → a
+593,1,She wants a big city.,그녀는 큰 도시를 원한다.,a,a / an / ×,big은 자음 소리로 시작 → a
+594,1,Look at a big city!,큰 도시를 보세요!,a,a / an / ×,big은 자음 소리로 시작 → a
+595,1,This is a young woman.,이 사람은 젊은 여성이다.,a,a / an / ×,young은 [j] 자음 소리로 시작 → a
+596,1,I met a young woman at the park.,나는 공원에서 젊은 여성을 만났다.,a,a / an / ×,young은 [j] 자음 소리로 시작 → a
+597,1,This is a new teacher.,이 사람은 새 선생님이다.,a,a / an / ×,new는 자음 소리로 시작 → a
+598,1,I met a new teacher at the park.,나는 공원에서 새 선생님을 만났다.,a,a / an / ×,new는 자음 소리로 시작 → a
+599,2,This is a useful app.,이것은 유용한 앱이다.,a,a / an / ×,useful은 [유] 소리로 시작 → 자음 소리 → a
+600,2,I saw a useful app yesterday.,나는 어제 유용한 앱을 보았다.,a,a / an / ×,useful은 [유] 소리로 시작 → 자음 소리 → a
+601,2,She wants a useful app.,그녀는 유용한 앱을 원한다.,a,a / an / ×,useful은 [유] 소리로 시작 → 자음 소리 → a
+602,2,Look at a useful app!,유용한 앱을 보세요!,a,a / an / ×,useful은 [유] 소리로 시작 → 자음 소리 → a
+603,2,The moon goes around the earth.,달은 지구 주위를 돈다.,The,The / A / An,세상에 하나뿐인 것(moon) 앞에는 the
+604,2,The earth is round.,지구는 둥글다.,The,The / A / An,세상에 하나뿐인 것(earth) 앞에는 the
+605,2,Birds are flying in the sky.,새들이 하늘을 날고 있다.,the,the / a / an,sky는 하나뿐이라서 the
+606,2,He is the best player in the world.,그는 세계 최고의 선수이다.,the,the / a / an,world는 하나뿐이라서 the
+607,2,I looked for the answer on the Internet.,나는 인터넷에서 답을 찾았다.,the,the / a / an,Internet 앞에는 the
+608,2,The ship sailed across the Pacific Ocean.,배는 태평양을 건넜다.,the,the / a / an,대양(Ocean) 이름 앞에는 the
+609,2,We swam in the Han River last summer.,우리는 지난여름 한강에서 수영했다.,the,the / a / an,강(River) 이름 앞에는 the
+610,2,Mt. Everest is higher than the Alps.,에베레스트는 알프스보다 높다.,the,the / a / an,산맥 이름(복수형) 앞에는 the
+611,2,My uncle lives in the United States.,삼촌은 미국에 산다.,the,the / a / an,United States처럼 나라 이름이 복수·연합 형태이면 the
+612,2,She has never been to the Philippines.,그녀는 필리핀에 가 본 적이 없다.,the,the / a / an,Philippines(복수 섬나라) 앞에는 the
+613,2,Our school is on the left side of the road.,우리 학교는 길 왼쪽에 있다.,the,the / a / an,방향(left side)은 하나로 정해져 있어서 the
+614,2,I wake up early in the morning.,나는 아침에 일찍 일어난다.,the,the / a / an,in the morning/afternoon/evening은 the를 붙여요
+615,2,We usually have a snack in the afternoon.,우리는 보통 오후에 간식을 먹는다.,the,the / a / an,in the afternoon
+616,2,He studies in the evening.,그는 저녁에 공부한다.,the,the / a / an,in the evening
+617,2,Please open the door. It is hot.,문 좀 열어 주세요. 덥네요.,the,the / a / an,서로 어떤 문인지 아는 것(상황상 특정) 앞에는 the
+618,2,Could you pass me the salt?,소금 좀 건네주시겠어요?,the,the / a / an,식탁 위의 그 소금처럼 서로 아는 것 → the
+619,2,A thief broke into the shop. The police caught the thief.,도둑이 가게에 침입했다. 경찰은 그 도둑을 잡았다.,the,the / a / an,앞에서 말한 도둑을 다시 가리킬 때는 the
+620,2,The rich should help the poor.,부유한 사람들은 가난한 사람들을 도와야 한다.,the,the / a / an,the + 형용사 = ~한 사람들(복수 취급)
+621,2,The young often use smartphones.,젊은이들은 스마트폰을 자주 쓴다.,The,The / A / An,the + 형용사 = ~한 사람들
+622,1,I have a dog. The dog is cute.,나는 개가 있다. 그 개는 귀엽다.,The,The / A / An,"처음 말한 명사는 a/an, 다시 말할 때는 the를 붙여요"
+623,2,There is a dog in the room. Please look at the dog.,방에 개가 있다. 그 개를 봐라.,the,the / a / an,앞에서 이미 나온 명사를 다시 가리킬 때는 the
+624,1,I have a bag. The bag is heavy.,나는 가방이 있다. 그 가방은 무겁다.,The,The / A / An,"처음 말한 명사는 a/an, 다시 말할 때는 the를 붙여요"
+625,2,There is a bag in the room. Please look at the bag.,방에 가방이 있다. 그 가방을 봐라.,the,the / a / an,앞에서 이미 나온 명사를 다시 가리킬 때는 the
+626,1,I have a cake. The cake is delicious.,나는 케이크가 있다. 그 케이크는 맛있다.,The,The / A / An,"처음 말한 명사는 a/an, 다시 말할 때는 the를 붙여요"
+627,2,There is a cake in the room. Please look at the cake.,방에 케이크가 있다. 그 케이크를 봐라.,the,the / a / an,앞에서 이미 나온 명사를 다시 가리킬 때는 the
+628,1,I have a book. The book is interesting.,나는 책이 있다. 그 책은 재미있다.,The,The / A / An,"처음 말한 명사는 a/an, 다시 말할 때는 the를 붙여요"
+629,2,There is a book in the room. Please look at the book.,방에 책이 있다. 그 책을 봐라.,the,the / a / an,앞에서 이미 나온 명사를 다시 가리킬 때는 the
+630,1,I have a car. The car is fast.,나는 자동차가 있다. 그 자동차는 빠르다.,The,The / A / An,"처음 말한 명사는 a/an, 다시 말할 때는 the를 붙여요"
+631,2,There is a car in the room. Please look at the car.,방에 자동차가 있다. 그 자동차를 봐라.,the,the / a / an,앞에서 이미 나온 명사를 다시 가리킬 때는 the
+632,1,I have a hat. The hat is big.,나는 모자가 있다. 그 모자는 크다.,The,The / A / An,"처음 말한 명사는 a/an, 다시 말할 때는 the를 붙여요"
+633,2,There is a hat in the room. Please look at the hat.,방에 모자가 있다. 그 모자를 봐라.,the,the / a / an,앞에서 이미 나온 명사를 다시 가리킬 때는 the
+634,1,I have a cat. The cat is pretty.,나는 고양이가 있다. 그 고양이는 예쁘다.,The,The / A / An,"처음 말한 명사는 a/an, 다시 말할 때는 the를 붙여요"
+635,2,There is a cat in the room. Please look at the cat.,방에 고양이가 있다. 그 고양이를 봐라.,the,the / a / an,앞에서 이미 나온 명사를 다시 가리킬 때는 the
+636,1,I have a movie. The movie is long.,나는 영화가 있다. 그 영화는 길다.,The,The / A / An,"처음 말한 명사는 a/an, 다시 말할 때는 the를 붙여요"
+637,2,There is a movie in the room. Please look at the movie.,방에 영화가 있다. 그 영화를 봐라.,the,the / a / an,앞에서 이미 나온 명사를 다시 가리킬 때는 the
+638,1,I have a house. The house is old.,나는 집이 있다. 그 집은 오래되었다.,The,The / A / An,"처음 말한 명사는 a/an, 다시 말할 때는 the를 붙여요"
+639,2,There is a house in the room. Please look at the house.,방에 집이 있다. 그 집을 봐라.,the,the / a / an,앞에서 이미 나온 명사를 다시 가리킬 때는 the
+640,1,I have a shirt. The shirt is cheap.,나는 셔츠가 있다. 그 셔츠는 싸다.,The,The / A / An,"처음 말한 명사는 a/an, 다시 말할 때는 the를 붙여요"
+641,2,There is a shirt in the room. Please look at the shirt.,방에 셔츠가 있다. 그 셔츠를 봐라.,the,the / a / an,앞에서 이미 나온 명사를 다시 가리킬 때는 the
+642,1,I have a bike. The bike is new.,나는 자전거가 있다. 그 자전거는 새것이다.,The,The / A / An,"처음 말한 명사는 a/an, 다시 말할 때는 the를 붙여요"
+643,2,There is a bike in the room. Please look at the bike.,방에 자전거가 있다. 그 자전거를 봐라.,the,the / a / an,앞에서 이미 나온 명사를 다시 가리킬 때는 the
+644,1,I met a boy. The boy was tall.,나는 한 소년을 만났다. 그 소년은 키가 컸다.,The,The / A / An,"처음 말한 명사는 a/an, 다시 말할 때는 the를 붙여요"
+645,2,There is a boy in the room. Please look at the boy.,방에 소년이 있다. 그 소년을 봐라.,the,the / a / an,앞에서 이미 나온 명사를 다시 가리킬 때는 the
+646,1,I met a girl. The girl was kind.,나는 한 소녀를 만났다. 그 소녀는 친절했다.,The,The / A / An,"처음 말한 명사는 a/an, 다시 말할 때는 the를 붙여요"
+647,2,There is a girl in the room. Please look at the girl.,방에 소녀가 있다. 그 소녀를 봐라.,the,the / a / an,앞에서 이미 나온 명사를 다시 가리킬 때는 the
+648,1,I have a song. The song is good.,나는 노래가 있다. 그 노래는 좋다.,The,The / A / An,"처음 말한 명사는 a/an, 다시 말할 때는 the를 붙여요"
+649,2,There is a song in the room. Please look at the song.,방에 노래가 있다. 그 노래를 봐라.,the,the / a / an,앞에서 이미 나온 명사를 다시 가리킬 때는 the
+650,1,I have a pen. The pen is red.,나는 펜이 있다. 그 펜은 빨갛다.,The,The / A / An,"처음 말한 명사는 a/an, 다시 말할 때는 the를 붙여요"
+651,2,There is a pen in the room. Please look at the pen.,방에 펜이 있다. 그 펜을 봐라.,the,the / a / an,앞에서 이미 나온 명사를 다시 가리킬 때는 the
+652,1,I have an apple. The apple is sweet.,나는 사과가 있다. 그 사과는 달다.,The,The / A / An,"처음 말한 명사는 a/an, 다시 말할 때는 the를 붙여요"
+653,2,There is an apple in the room. Please look at the apple.,방에 사과가 있다. 그 사과를 봐라.,the,the / a / an,앞에서 이미 나온 명사를 다시 가리킬 때는 the
+654,1,I have a teacher. The teacher is strict.,나는 선생님이 있다. 그 선생님은 엄격하다.,The,The / A / An,"처음 말한 명사는 a/an, 다시 말할 때는 the를 붙여요"
+655,2,There is a teacher in the room. Please look at the teacher.,방에 선생님이 있다. 그 선생님을 봐라.,the,the / a / an,앞에서 이미 나온 명사를 다시 가리킬 때는 the
+656,1,I have a pizza. The pizza is hot.,나는 피자가 있다. 그 피자는 뜨겁다.,The,The / A / An,"처음 말한 명사는 a/an, 다시 말할 때는 the를 붙여요"
+657,2,There is a pizza in the room. Please look at the pizza.,방에 피자가 있다. 그 피자를 봐라.,the,the / a / an,앞에서 이미 나온 명사를 다시 가리킬 때는 the
+658,1,I have a watch. The watch is expensive.,나는 시계가 있다. 그 시계는 비싸다.,The,The / A / An,"처음 말한 명사는 a/an, 다시 말할 때는 the를 붙여요"
+659,2,There is a watch in the room. Please look at the watch.,방에 시계가 있다. 그 시계를 봐라.,the,the / a / an,앞에서 이미 나온 명사를 다시 가리킬 때는 the
+660,1,I have a phone. The phone is light.,나는 휴대폰이 있다. 그 휴대폰은 가볍다.,The,The / A / An,"처음 말한 명사는 a/an, 다시 말할 때는 the를 붙여요"
+661,2,There is a phone in the room. Please look at the phone.,방에 휴대폰이 있다. 그 휴대폰을 봐라.,the,the / a / an,앞에서 이미 나온 명사를 다시 가리킬 때는 the
+662,2,She is the tallest girl in my class.,그녀는 우리 반에서 가장 키가 큰 소녀이다.,the,the / a / an,최상급 앞에는 the
+663,2,This is the most interesting book I have ever read.,이것은 내가 읽은 책 중 가장 재미있는 책이다.,the,the / a / an,최상급 앞에는 the
+664,2,Seoul is the biggest city in Korea.,서울은 한국에서 가장 큰 도시이다.,the,the / a / an,최상급 앞에는 the
+665,2,It was the first time I rode a horse.,그것은 내가 말을 처음 타 본 때였다.,the,the / a / an,"서수(first, second…) 앞에는 the"
+666,2,He lives on the second floor.,그는 2층에 산다.,the,the / a / an,서수(second) 앞에는 the
+667,2,Turn left at the third corner.,세 번째 모퉁이에서 왼쪽으로 도세요.,the,the / a / an,서수(third) 앞에는 the
+668,2,Tom is the only student who passed the test.,톰은 시험에 통과한 유일한 학생이다.,the,the / a / an,only(유일한) 앞에는 the
+669,2,We are in the same class this year.,우리는 올해 같은 반이다.,the,the / a / an,same 앞에는 항상 the
+670,2,I bought the same shoes as my sister.,나는 언니와 같은 신발을 샀다.,the,the / a / an,same 앞에는 항상 the
+671,2,Mina is the youngest of the three sisters.,미나는 세 자매 중 막내이다.,the,the / a / an,최상급 앞에는 the
+672,2,Friday is the last day of the week for school.,금요일은 학교에 가는 한 주의 마지막 날이다.,the,the / a / an,last(마지막의) 앞에는 the
+673,2,I want to learn to play the piano.,나는 피아노를 연주하는 법을 배우고 싶다.,the,the / a / ×,악기 이름 앞에는 the (play the + 악기)
+674,2,She plays the violin very well.,그녀는 바이올린을 아주 잘 연주한다.,the,the / a / ×,악기 이름 앞에는 the (play the + 악기)
+675,2,I want to learn to play the violin.,나는 바이올린을 연주하는 법을 배우고 싶다.,the,the / a / ×,악기 이름 앞에는 the (play the + 악기)
+676,2,She plays the guitar very well.,그녀는 기타를 아주 잘 연주한다.,the,the / a / ×,악기 이름 앞에는 the (play the + 악기)
+677,2,I want to learn to play the guitar.,나는 기타를 연주하는 법을 배우고 싶다.,the,the / a / ×,악기 이름 앞에는 the (play the + 악기)
+678,2,She plays the flute very well.,그녀는 플루트를 아주 잘 연주한다.,the,the / a / ×,악기 이름 앞에는 the (play the + 악기)
+679,2,I want to learn to play the flute.,나는 플루트를 연주하는 법을 배우고 싶다.,the,the / a / ×,악기 이름 앞에는 the (play the + 악기)
+680,2,She plays the drums very well.,그녀는 드럼을 아주 잘 연주한다.,the,the / a / ×,악기 이름 앞에는 the (play the + 악기)
+681,2,I want to learn to play the drums.,나는 드럼을 연주하는 법을 배우고 싶다.,the,the / a / ×,악기 이름 앞에는 the (play the + 악기)
+682,2,She plays the cello very well.,그녀는 첼로를 아주 잘 연주한다.,the,the / a / ×,악기 이름 앞에는 the (play the + 악기)
+683,2,I want to learn to play the cello.,나는 첼로를 연주하는 법을 배우고 싶다.,the,the / a / ×,악기 이름 앞에는 the (play the + 악기)
+684,2,She plays the trumpet very well.,그녀는 트럼펫을 아주 잘 연주한다.,the,the / a / ×,악기 이름 앞에는 the (play the + 악기)
+685,2,I want to learn to play the trumpet.,나는 트럼펫을 연주하는 법을 배우고 싶다.,the,the / a / ×,악기 이름 앞에는 the (play the + 악기)
+686,2,She plays the harp very well.,그녀는 하프를 아주 잘 연주한다.,the,the / a / ×,악기 이름 앞에는 the (play the + 악기)
+687,2,I want to learn to play the harp.,나는 하프를 연주하는 법을 배우고 싶다.,the,the / a / ×,악기 이름 앞에는 the (play the + 악기)
+688,2,She plays the saxophone very well.,그녀는 색소폰을 아주 잘 연주한다.,the,the / a / ×,악기 이름 앞에는 the (play the + 악기)
+689,2,I want to learn to play the saxophone.,나는 색소폰을 연주하는 법을 배우고 싶다.,the,the / a / ×,악기 이름 앞에는 the (play the + 악기)
+690,2,She plays the clarinet very well.,그녀는 클라리넷을 아주 잘 연주한다.,the,the / a / ×,악기 이름 앞에는 the (play the + 악기)
+691,2,I want to learn to play the clarinet.,나는 클라리넷을 연주하는 법을 배우고 싶다.,the,the / a / ×,악기 이름 앞에는 the (play the + 악기)
+692,1,We have breakfast at home.,우리는 집에서 아침 식사를 한다.,×,× / a / the,"식사 이름(breakfast, lunch, dinner) 앞에는 관사를 쓰지 않아요 (×)"
+693,1,What time do you have breakfast?,너는 몇 시에 아침 식사를 하니?,×,× / a / the,식사 이름 앞에는 관사를 쓰지 않아요 (×)
+694,1,They are eating breakfast now.,그들은 지금 아침 식사를 하고 있다.,×,× / a / the,식사 이름 앞에는 관사를 쓰지 않아요 (×)
+695,1,We have lunch at home.,우리는 집에서 점심 식사를 한다.,×,× / a / the,"식사 이름(breakfast, lunch, dinner) 앞에는 관사를 쓰지 않아요 (×)"
+696,1,What time do you have lunch?,너는 몇 시에 점심 식사를 하니?,×,× / a / the,식사 이름 앞에는 관사를 쓰지 않아요 (×)
+697,1,They are eating lunch now.,그들은 지금 점심 식사를 하고 있다.,×,× / a / the,식사 이름 앞에는 관사를 쓰지 않아요 (×)
+698,1,We have dinner at home.,우리는 집에서 저녁 식사를 한다.,×,× / a / the,"식사 이름(breakfast, lunch, dinner) 앞에는 관사를 쓰지 않아요 (×)"
+699,1,What time do you have dinner?,너는 몇 시에 저녁 식사를 하니?,×,× / a / the,식사 이름 앞에는 관사를 쓰지 않아요 (×)
+700,1,They are eating dinner now.,그들은 지금 저녁 식사를 하고 있다.,×,× / a / the,식사 이름 앞에는 관사를 쓰지 않아요 (×)
+701,1,We have supper at home.,우리는 집에서 저녁 식사를 한다.,×,× / a / the,"식사 이름(breakfast, lunch, dinner) 앞에는 관사를 쓰지 않아요 (×)"
+702,1,What time do you have supper?,너는 몇 시에 저녁 식사를 하니?,×,× / a / the,식사 이름 앞에는 관사를 쓰지 않아요 (×)
+703,1,They are eating supper now.,그들은 지금 저녁 식사를 하고 있다.,×,× / a / the,식사 이름 앞에는 관사를 쓰지 않아요 (×)
+704,1,We play soccer after school.,우리는 방과 후에 축구를 한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+705,1,He is good at soccer.,그는 축구를 잘한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+706,1,We play baseball after school.,우리는 방과 후에 야구를 한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+707,1,He is good at baseball.,그는 야구를 잘한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+708,1,We play basketball after school.,우리는 방과 후에 농구를 한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+709,1,He is good at basketball.,그는 농구를 잘한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+710,1,We play tennis after school.,우리는 방과 후에 테니스를 한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+711,1,He is good at tennis.,그는 테니스를 잘한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+712,1,We play badminton after school.,우리는 방과 후에 배드민턴을 한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+713,1,He is good at badminton.,그는 배드민턴을 잘한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+714,1,We play golf after school.,우리는 방과 후에 골프를 한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+715,1,He is good at golf.,그는 골프를 잘한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+716,1,We play volleyball after school.,우리는 방과 후에 배구를 한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+717,1,He is good at volleyball.,그는 배구를 잘한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+718,1,We play table tennis after school.,우리는 방과 후에 탁구를 한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+719,1,He is good at table tennis.,그는 탁구를 잘한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+720,1,We go swimming after school.,우리는 방과 후에 수영을 한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+721,1,He is good at swimming.,그는 수영을 잘한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+722,1,We play chess after school.,우리는 방과 후에 체스를 한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+723,1,He is good at chess.,그는 체스를 잘한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+724,1,We play cards after school.,우리는 방과 후에 카드놀이를 한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+725,1,He is good at cards.,그는 카드놀이를 잘한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+726,1,We play hockey after school.,우리는 방과 후에 하키를 한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+727,1,He is good at hockey.,그는 하키를 잘한다.,×,× / a / the,운동·게임 이름 앞에는 관사를 쓰지 않아요 (×)
+728,1,I study English every day.,나는 매일 영어를 공부한다.,×,× / a / the,학과·과목 이름 앞에는 관사를 쓰지 않아요 (×)
+729,1,I study math every day.,나는 매일 수학을 공부한다.,×,× / a / the,학과·과목 이름 앞에는 관사를 쓰지 않아요 (×)
+730,1,I study history every day.,나는 매일 역사를 공부한다.,×,× / a / the,학과·과목 이름 앞에는 관사를 쓰지 않아요 (×)
+731,1,I study science every day.,나는 매일 과학을 공부한다.,×,× / a / the,학과·과목 이름 앞에는 관사를 쓰지 않아요 (×)
+732,1,I study music every day.,나는 매일 음악을 공부한다.,×,× / a / the,학과·과목 이름 앞에는 관사를 쓰지 않아요 (×)
+733,1,I study art every day.,나는 매일 미술을 공부한다.,×,× / a / the,학과·과목 이름 앞에는 관사를 쓰지 않아요 (×)
+734,1,I study Korean every day.,나는 매일 국어를 공부한다.,×,× / a / the,학과·과목 이름 앞에는 관사를 쓰지 않아요 (×)
+735,1,I study geography every day.,나는 매일 지리를 공부한다.,×,× / a / the,학과·과목 이름 앞에는 관사를 쓰지 않아요 (×)
+736,1,My friend speaks English well.,내 친구는 영어를 잘한다(말한다).,×,× / a / the,언어 이름 앞에는 관사를 쓰지 않아요 (×)
+737,1,My friend speaks Korean well.,내 친구는 한국어를 잘한다(말한다).,×,× / a / the,언어 이름 앞에는 관사를 쓰지 않아요 (×)
+738,1,My friend speaks Chinese well.,내 친구는 중국어를 잘한다(말한다).,×,× / a / the,언어 이름 앞에는 관사를 쓰지 않아요 (×)
+739,1,My friend speaks Japanese well.,내 친구는 일본어를 잘한다(말한다).,×,× / a / the,언어 이름 앞에는 관사를 쓰지 않아요 (×)
+740,1,My friend speaks French well.,내 친구는 프랑스어를 잘한다(말한다).,×,× / a / the,언어 이름 앞에는 관사를 쓰지 않아요 (×)
+741,1,My friend speaks Spanish well.,내 친구는 스페인어를 잘한다(말한다).,×,× / a / the,언어 이름 앞에는 관사를 쓰지 않아요 (×)
+742,1,I go to school by bus.,나는 버스로 학교에 간다.,×,× / a / the,by + 교통수단은 관사 없이 써요 (by bus)
+743,2,They traveled to Busan by bus.,그들은 버스로 부산에 갔다.,×,× / a / the,by + 교통수단은 관사 없이 써요 (by bus)
+744,1,I go to school by train.,나는 기차로 학교에 간다.,×,× / a / the,by + 교통수단은 관사 없이 써요 (by bus)
+745,2,They traveled to Busan by train.,그들은 기차로 부산에 갔다.,×,× / a / the,by + 교통수단은 관사 없이 써요 (by bus)
+746,1,I go to school by subway.,나는 지하철로 학교에 간다.,×,× / a / the,by + 교통수단은 관사 없이 써요 (by bus)
+747,2,They traveled to Busan by subway.,그들은 지하철로 부산에 갔다.,×,× / a / the,by + 교통수단은 관사 없이 써요 (by bus)
+748,1,I go to school by bike.,나는 자전거로 학교에 간다.,×,× / a / the,by + 교통수단은 관사 없이 써요 (by bus)
+749,2,They traveled to Busan by bike.,그들은 자전거로 부산에 갔다.,×,× / a / the,by + 교통수단은 관사 없이 써요 (by bus)
+750,1,I go to school by taxi.,나는 택시로 학교에 간다.,×,× / a / the,by + 교통수단은 관사 없이 써요 (by bus)
+751,2,They traveled to Busan by taxi.,그들은 택시로 부산에 갔다.,×,× / a / the,by + 교통수단은 관사 없이 써요 (by bus)
+752,1,I go to school by car.,나는 자동차로 학교에 간다.,×,× / a / the,by + 교통수단은 관사 없이 써요 (by bus)
+753,2,They traveled to Busan by car.,그들은 자동차로 부산에 갔다.,×,× / a / the,by + 교통수단은 관사 없이 써요 (by bus)
+754,1,I go to school by plane.,나는 비행기로 학교에 간다.,×,× / a / the,by + 교통수단은 관사 없이 써요 (by bus)
+755,2,They traveled to Busan by plane.,그들은 비행기로 부산에 갔다.,×,× / a / the,by + 교통수단은 관사 없이 써요 (by bus)
+756,1,I go to school by ship.,나는 배로 학교에 간다.,×,× / a / the,by + 교통수단은 관사 없이 써요 (by bus)
+757,2,They traveled to Busan by ship.,그들은 배로 부산에 갔다.,×,× / a / the,by + 교통수단은 관사 없이 써요 (by bus)
+758,2,She goes to school at eight.,그녀는 8시에 학교에 간다(등교한다).,×,× / a / the,학교의 본래 목적(공부)으로 갈 때는 관사 없이 (go to school)
+759,2,The baby goes to bed at nine.,아기는 9시에 잔다.,×,× / a / the,go to bed = 자러 가다 (관사 ×)
+760,2,My father goes to work by car.,아버지는 차로 출근하신다.,×,× / a / the,go to work = 출근하다 (관사 ×)
+761,2,We go to church on Sundays.,우리는 일요일마다 교회에 간다(예배 보러).,×,× / a / the,예배 목적의 go to church는 관사 ×
+762,2,"He was sick, so he stayed in bed.",그는 아파서 침대에 누워 있었다.,×,× / a / the,in bed = 누워 있는 상태 (관사 ×)
+763,2,I'll go to the school building to pick up my bag.,나는 가방을 가지러 학교 건물에 갈 것이다.,the,the / a / an,건물 자체를 가리키면 the (the school building)
+764,2,My mother went to the school to meet my teacher.,어머니는 선생님을 만나러 학교에 가셨다.,the,the / a / an,공부 목적이 아니라 건물에 방문하는 경우는 the
+765,2,I stay at home on rainy days.,나는 비 오는 날에는 집에 있는다.,×,× / a / the,at home은 관사 없이
+766,2,Let's meet at night.,밤에 만나자.,×,× / a / the,at night는 관사 없이
+767,2,We walked there on foot.,우리는 거기까지 걸어갔다.,×,× / a / the,on foot은 관사 없이
+768,2,He was sent to prison for five years.,그는 5년간 수감되었다.,×,× / a / the,수감 목적이면 to prison (관사 ×)
+769,2,We talked on the phone for an hour.,우리는 한 시간 동안 통화했다.,the,the / a / an,on the phone = 통화 중 (the 사용)
+770,2,I heard the news on the radio.,나는 라디오에서 그 뉴스를 들었다.,the,the / a / an,on the radio (the 사용)
+771,2,What do you want to watch on TV?,TV에서 뭘 보고 싶니?,×,× / a / the,on TV는 관사 없이 (the TV는 기기 자체)
+772,1,My mother is a doctor.,우리 어머니는 의사이시다.,a,a / an / ×,직업을 말할 때는 a/an을 붙여요 (a doctor)
+773,2,He wants to be a doctor.,그는 의사가 되고 싶어 한다.,a,a / an / ×,직업을 말할 때는 a/an을 붙여요 (a doctor)
+774,1,My mother is a teacher.,우리 어머니는 선생님이시다.,a,a / an / ×,직업을 말할 때는 a/an을 붙여요 (a teacher)
+775,2,He wants to be a teacher.,그는 선생님이 되고 싶어 한다.,a,a / an / ×,직업을 말할 때는 a/an을 붙여요 (a teacher)
+776,1,My mother is a nurse.,우리 어머니는 간호사이시다.,a,a / an / ×,직업을 말할 때는 a/an을 붙여요 (a nurse)
+777,2,He wants to be a nurse.,그는 간호사가 되고 싶어 한다.,a,a / an / ×,직업을 말할 때는 a/an을 붙여요 (a nurse)
+778,1,My mother is a singer.,우리 어머니는 가수이시다.,a,a / an / ×,직업을 말할 때는 a/an을 붙여요 (a singer)
+779,2,He wants to be a singer.,그는 가수가 되고 싶어 한다.,a,a / an / ×,직업을 말할 때는 a/an을 붙여요 (a singer)
+780,1,My mother is a pilot.,우리 어머니는 조종사이시다.,a,a / an / ×,직업을 말할 때는 a/an을 붙여요 (a pilot)
+781,2,He wants to be a pilot.,그는 조종사가 되고 싶어 한다.,a,a / an / ×,직업을 말할 때는 a/an을 붙여요 (a pilot)
+782,1,My mother is a baker.,우리 어머니는 제빵사이시다.,a,a / an / ×,직업을 말할 때는 a/an을 붙여요 (a baker)
+783,2,He wants to be a baker.,그는 제빵사가 되고 싶어 한다.,a,a / an / ×,직업을 말할 때는 a/an을 붙여요 (a baker)
+784,1,My mother is a farmer.,우리 어머니는 농부이시다.,a,a / an / ×,직업을 말할 때는 a/an을 붙여요 (a farmer)
+785,2,He wants to be a farmer.,그는 농부가 되고 싶어 한다.,a,a / an / ×,직업을 말할 때는 a/an을 붙여요 (a farmer)
+786,1,My mother is a dentist.,우리 어머니는 치과 의사이시다.,a,a / an / ×,직업을 말할 때는 a/an을 붙여요 (a dentist)
+787,2,He wants to be a dentist.,그는 치과 의사가 되고 싶어 한다.,a,a / an / ×,직업을 말할 때는 a/an을 붙여요 (a dentist)
+788,1,My mother is an engineer.,우리 어머니는 엔지니어이시다.,an,an / a / ×,직업을 말할 때는 a/an을 붙여요 (an engineer)
+789,2,He wants to be an engineer.,그는 엔지니어가 되고 싶어 한다.,an,an / a / ×,직업을 말할 때는 a/an을 붙여요 (an engineer)
+790,1,My mother is an artist.,우리 어머니는 화가이시다.,an,an / a / ×,직업을 말할 때는 a/an을 붙여요 (an artist)
+791,2,He wants to be an artist.,그는 화가가 되고 싶어 한다.,an,an / a / ×,직업을 말할 때는 a/an을 붙여요 (an artist)
+792,1,My mother is an actor.,우리 어머니는 배우이시다.,an,an / a / ×,직업을 말할 때는 a/an을 붙여요 (an actor)
+793,2,He wants to be an actor.,그는 배우가 되고 싶어 한다.,an,an / a / ×,직업을 말할 때는 a/an을 붙여요 (an actor)
+794,1,My mother is a police officer.,우리 어머니는 경찰관이시다.,a,a / an / ×,직업을 말할 때는 a/an을 붙여요 (a police officer)
+795,2,He wants to be a police officer.,그는 경찰관이 되고 싶어 한다.,a,a / an / ×,직업을 말할 때는 a/an을 붙여요 (a police officer)
+796,2,I go swimming twice a week.,나는 일주일에 두 번 수영하러 간다.,a,a / an / the,~마다(per)를 나타내는 a (twice a week)
+797,2,She visits her grandma once a month.,그녀는 한 달에 한 번 할머니를 찾아뵌다.,a,a / an / the,~마다(per)를 나타내는 a (once a month)
+798,2,This cost five dollars a kilo.,이것은 1킬로에 5달러이다.,a,a / an / the,~당(per)을 나타내는 a
+799,2,I walk for half an hour every day.,나는 매일 30분 걷는다.,an,an / a / the,half an hour = 30분 (hour는 모음 소리)
+800,2,What an interesting story!,정말 재미있는 이야기야!,an,an / a / the,What + a/an + 형용사 + 단수명사! (interesting은 모음 소리)
+801,2,It was such a nice day.,정말 좋은 날이었다.,a,a / an / the,such + a/an + 형용사 + 명사
+802,2,She is such an honest girl.,그녀는 정말 정직한 소녀이다.,an,an / a / the,such + a/an + 형용사 + 명사 (honest의 h는 묵음)
+803,2,"I'd like a cup of coffee, please.",커피 한 잔 주세요.,a,a / an / the,셀 수 없는 명사는 단위(cup)에 a를 붙여요
+804,2,Can I have a glass of water?,물 한 잔 마실 수 있을까요?,a,a / an / the,단위(glass)에 a를 붙여요
+805,2,He drank a bottle of juice.,그는 주스 한 병을 마셨다.,a,a / an / the,단위(bottle)에 a를 붙여요
+806,2,She ate a piece of cake.,그녀는 케이크 한 조각을 먹었다.,a,a / an / the,단위(piece)에 a를 붙여요
+807,2,I have an idea. Let's go to the zoo.,좋은 생각이 있어. 동물원에 가자.,an,an / a / the,idea는 모음 소리로 시작 → an
+808,2,Wait a minute. I'll be right back.,잠깐만요. 곧 돌아올게요.,a,a / an / the,a minute은 '잠깐'이라는 뜻의 정해진 표현
+809,2,Having a pet is a lot of work.,반려동물을 키우는 건 일이 많다.,a,a / an / the,처음 말하는 불특정한 하나 → a
+810,2,There is a bird in the tree.,나무에 새 한 마리가 있다.,a,a / an / the,There is 뒤에는 처음 소개하는 명사 → a/an
+811,2,A dog is an animal.,개는 동물이다.,an,an / a / the,animal은 모음 소리로 시작 → an
+812,2,My sister has an English class today.,여동생은 오늘 영어 수업이 있다.,an,an / a / the,English는 모음 소리로 시작 → an
+813,2,It takes about an hour to get there.,거기까지 한 시간쯤 걸린다.,an,an / a / the,hour의 h는 묵음 → an
+814,2,She teaches at a university in Seoul.,그녀는 서울의 한 대학에서 가르친다.,a,a / an / the,university는 [유] 소리로 시작 → a
+815,3,Mt. Halla is the highest mountain in Korea.,한라산은 한국에서 가장 높은 산이다.,×,× / The / A,"산 하나(Mt. ○○)는 관사 ×, 산맥(the Alps)은 the"
+816,3,Lake Superior is bigger than Lake Michigan.,슈피리어호는 미시간호보다 크다.,×,× / the / a,호수 이름(Lake ○○) 앞에는 관사 ×
+817,3,I live in Korea.,나는 한국에 산다.,×,× / the / a,단수 나라 이름 앞에는 관사 ×
+818,3,Seoul is the capital of Korea.,서울은 한국의 수도이다.,×,× / The / A,도시 이름 앞에는 관사 ×
+819,3,She visited France last year.,그녀는 작년에 프랑스를 방문했다.,×,× / the / a,나라 이름 앞에는 관사 ×
+820,3,He lives near Central Park.,그는 센트럴 파크 근처에 산다.,×,× / the / a,공원 이름(○○ Park) 앞에는 관사 ×
+821,3,We took a boat across the Nile.,우리는 배를 타고 나일강을 건넜다.,the,the / a / ×,강 이름 앞에는 the
+822,3,My cousin lives in the Netherlands.,사촌은 네덜란드에 산다.,the,the / a / ×,Netherlands처럼 복수형 나라 이름 앞에는 the
+823,3,They visited the Great Wall of China.,그들은 만리장성을 방문했다.,the,the / a / ×,of로 이어지는 유명한 건축물·명칭 앞에는 the
+824,3,He reads the New York Times every morning.,그는 매일 아침 뉴욕 타임스를 읽는다.,the,the / a / ×,신문 이름 앞에는 the
+825,3,She swims in the Mediterranean Sea.,그녀는 지중해에서 수영한다.,the,the / a / ×,바다 이름 앞에는 the
+826,3,Mr. Kim teaches us English.,김 선생님이 우리에게 영어를 가르치신다.,×,× / The / A,사람 이름 앞에는 관사 ×
+827,3,Do you know the Kims who live next door?,옆집에 사는 김씨네 가족을 아니?,the,the / a / ×,the + 성(복수) = ~네 가족
+828,3,We are going to Jeju Island this summer.,우리는 이번 여름에 제주도에 간다.,×,× / the / a,"섬 하나(○○ Island)는 관사 ×, 군도(the Hawaiian Islands)는 the"
+829,3,They live on the Hawaiian Islands.,그들은 하와이 제도에 산다.,the,the / a / ×,군도(복수) 앞에는 the

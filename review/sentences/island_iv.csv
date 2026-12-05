@@ -1,0 +1,460 @@
+﻿번호,난이도(1쉬움~3어려움),완성문장(정답 채움),해석,정답,보기,해설
+1,1,I want to be a doctor.,나는 의사가 되고 싶다.,to be,to be / being / be,want는 to부정사를 목적어로 취해요. want to be
+2,1,She enjoys singing pop songs.,그녀는 팝송 부르는 것을 즐긴다.,singing,singing / to sing / sing,enjoy는 동명사(-ing)를 목적어로 취해요.
+3,1,He decided to study English hard.,그는 영어를 열심히 공부하기로 결심했다.,to study,to study / studying / study,decide는 to부정사를 목적어로 취해요.
+4,1,Would you mind opening the window?,창문을 열어 주시겠어요?,opening,opening / to open / open,mind는 동명사를 목적어로 취해요.
+5,1,She is good at taking pictures.,그녀는 사진 찍기를 잘한다.,taking,taking / to take / take,전치사 at 뒤에는 동명사가 와요.
+6,1,I have a lot of homework to do today.,나는 오늘 해야 할 숙제가 많다.,to do,to do / doing / do,명사를 꾸미는 형용사적 용법: homework to do
+7,1,We went to the library to borrow some books.,우리는 책을 빌리려고 도서관에 갔다.,to borrow,to borrow / borrowing / borrow,목적(~하기 위해)을 나타내는 부사적 용법
+8,1,Please stop talking so loudly.,그렇게 크게 떠들지 마세요.,talking,talking / to talk / talk,stop + -ing: ~하는 것을 멈추다
+9,1,I'm planning to visit Jeju-do this summer.,나는 이번 여름에 제주도를 방문할 계획이다.,to visit,to visit / visiting / visit,plan은 to부정사를 목적어로 취해요.
+10,1,It is important to eat breakfast every day.,매일 아침을 먹는 것은 중요하다.,to eat,to eat / eating / eat,가주어 It ~ 진주어 to부정사
+11,1,She finished doing her homework.,그녀는 숙제를 끝냈다.,doing,doing / to do / do,finish는 동명사를 목적어로 취해요.
+12,1,I hope to see you again soon.,곧 다시 만나기를 바랍니다.,to see,to see / seeing / see,hope는 to부정사를 목적어로 취해요.
+13,1,He was too tired to do anything.,그는 너무 피곤해서 아무것도 할 수 없었다.,to do,to do / doing / do,too ~ to V: 너무 ~해서 …할 수 없다
+14,2,"I forgot to lock the door, so someone came in.",나는 문을 잠그는 것을 깜박해서 누군가 들어왔다.,to lock,to lock / locking / lock,forget to V: (앞으로 할 일을) 잊다
+15,2,I remember seeing this movie when I was a child.,나는 어렸을 때 이 영화를 본 것을 기억한다.,seeing,seeing / to see / see,remember -ing: (과거에) ~한 것을 기억하다
+16,2,"She tried to lift the box, but it was too heavy.",그녀는 상자를 들어 올리려고 애썼지만 너무 무거웠다.,to lift,to lift / lifting / lift,try to V: ~하려고 애쓰다
+17,2,Why don't you try eating this sauce? It's delicious.,이 소스를 먹어 봐. 맛있어.,eating,eating / to eat / eat,try -ing: 시험 삼아 ~해 보다
+18,2,He is looking forward to meeting you.,그는 너를 만나기를 고대하고 있다.,meeting,meeting / meet / to meet,look forward to 뒤에는 동명사 (to는 전치사)
+19,2,I'm used to getting up early.,나는 일찍 일어나는 데 익숙하다.,getting,getting / get / got,be used to -ing: ~하는 데 익숙하다
+20,2,She was kind enough to take me home.,그녀는 친절하게도 나를 집까지 데려다 주었다.,to take,to take / taking / take,형용사 + enough to V: ~할 만큼 충분히 …한
+21,2,The boy is old enough to travel alone.,그 소년은 혼자 여행할 만큼 나이가 들었다.,to travel,to travel / traveling / travel,enough to V
+22,2,We have no choice but to change the plan.,우리는 계획을 바꿀 수밖에 없다.,to change,to change / changing / change,have no choice but to V: ~할 수밖에 없다
+23,2,I couldn't help laughing when I heard the joke.,나는 그 농담을 듣고 웃지 않을 수 없었다.,laughing,laughing / to laugh / laugh,cannot help -ing: ~하지 않을 수 없다
+24,2,Do you mind my sitting here?,제가 여기 앉아도 될까요?,sitting,sitting / to sit / sit,동명사의 의미상 주어는 소유격(my) + -ing
+25,2,He avoided answering the question.,그는 그 질문에 답하는 것을 피했다.,answering,answering / to answer / answer,avoid는 동명사를 목적어로 취해요.
+26,2,She refused to accept the offer.,그녀는 그 제안을 받아들이기를 거절했다.,to accept,to accept / accepting / accept,refuse는 to부정사를 목적어로 취해요.
+27,2,I need a pen to write with.,나는 쓸 펜이 필요하다.,to write,to write / writing / write,a pen to write with: 전치사가 뒤에 남아요.
+28,3,It is kind of you to help me.,나를 도와주다니 너는 친절하구나.,of,of / for / to,"사람의 성품을 나타내는 형용사(kind, wise…) 뒤의 의미상 주어는 of + 목적격"
+29,3,It is difficult for me to solve this problem.,내가 이 문제를 푸는 것은 어렵다.,for,for / of / to,"일반 형용사(difficult, easy…) 뒤의 의미상 주어는 for + 목적격"
+30,3,He seems to have been rich when he was young.,그는 젊었을 때 부자였던 것 같다.,to have been,to have been / to be / being,완료부정사(to have p.p.): 주절보다 앞선 시점
+31,3,I regret telling him the truth last year; he is still angry.,작년에 그에게 사실을 말한 것을 후회한다. 그는 아직도 화가 나 있다.,telling,telling / to tell / tell,regret -ing: ~한 것을 후회하다 / regret to V: ~하게 되어 유감이다
+32,3,He is proud of having won the first prize last year.,그는 작년에 1등상을 탄 것을 자랑스러워한다.,having won,having won / to win / win,완료동명사(having p.p.): 문장의 시제보다 앞선 일
+33,3,She insisted on paying the bill herself.,그녀는 계산서를 직접 내겠다고 고집했다.,paying,paying / to pay / pay,전치사 on 뒤에는 동명사
+34,3,This box is too heavy for me to carry.,이 상자는 내가 들기엔 너무 무겁다.,to carry,to carry / carrying / carry,too ~ for A to V: A가 V하기에는 너무 ~한
+35,3,She is said to have been a famous singer in her youth.,그녀는 젊었을 때 유명한 가수였다고 한다.,to have been,to have been / to be / being,be said to have p.p.: ~였다고 한다 (완료부정사)
+36,3,"To tell the truth, I forgot your birthday.","사실대로 말하면, 나는 네 생일을 잊어버렸다.",To tell,To tell / Telling / Tell,독립부정사: to tell the truth (사실대로 말하면)
+37,3,It is no use crying over spilt milk.,엎질러진 우유를 두고 울어 봐야 소용없다.,crying,crying / to cry / cry,It is no use -ing: ~해도 소용없다
+38,3,She is busy preparing for the exam.,그녀는 시험 준비로 바쁘다.,preparing,preparing / to prepare / prepare,be busy (in) -ing: ~하느라 바쁘다
+39,3,This book is worth reading twice.,이 책은 두 번 읽을 가치가 있다.,reading,reading / to read / read,be worth -ing: ~할 가치가 있다
+40,3,He was made to clean the room by his mom.,그는 엄마가 시켜서 방을 청소했다.,to clean,to clean / clean / cleaning,사역동사 make의 수동태에서는 원형부정사가 to부정사로 바뀌어요.
+41,3,She was the first woman to climb the mountain.,그녀는 그 산에 오른 최초의 여성이었다.,to climb,to climb / climbing / climb,the first/the last/only + 명사 + to V (형용사적 용법)
+42,1,She enjoys riding a bike.,그녀는 자전거를 타는 것을 즐긴다.,riding,riding / to ride / ride,enjoy는 동명사(-ing)를 목적어로 취해요. (enjoy riding)
+43,1,She refuses to play soccer.,그녀는 축구를 하는 것을 거절한다.,to play,to play / playing / play,refuse는 to부정사를 목적어로 취해요. (refuse to play)
+44,2,Mina was glad to travel abroad.,해외여행을 하는 것이 기뻤다.,to travel,to travel / traveling / travel,감정의 원인: 형용사 + to V (부사적 용법)
+45,1,He stops learning English.,그는 영어를 배우는 것을 그만둔다.,learning,learning / to learn / learn,stop는 동명사(-ing)를 목적어로 취해요. (stop learning)
+46,1,My father learns to learn English.,아버지는 영어를 배우는 것을 배운다.,to learn,to learn / learning / learn,learn는 to부정사를 목적어로 취해요. (learn to learn)
+47,2,I remember dancing on stage last year.,나는 작년에 무대에서 춤추는 것을 기억한다.,dancing,dancing / to dance / dance,remember -ing: (이미) ~한 것을 기억하다
+48,3,She is used to traveling abroad.,그녀는 해외여행을 하는 것에 익숙하다.,traveling,traveling / to travel / travel,be used to -ing: ~하는 데 익숙하다
+49,3,I regret swimming in the sea yesterday.,나는 어제 바다에서 수영하는 것을 후회한다.,swimming,swimming / to swim / swim,regret -ing: ~한 것을 후회하다
+50,1,Tom avoids playing soccer.,톰은 축구를 하는 것을 피한다.,playing,playing / to play / play,avoid는 동명사(-ing)를 목적어로 취해요. (avoid playing)
+51,2,He was kind enough to learn English.,그는 영어를 배우는 것을 할 만큼 친절했다.,to learn,to learn / learning / learn,형용사 + enough + to V: ~할 만큼 충분히 …한
+52,1,Mina learns to sing songs.,미나는 노래를 부르는 것을 배운다.,to sing,to sing / singing / sing,learn는 to부정사를 목적어로 취해요. (learn to sing)
+53,1,He gives up cleaning the room.,그는 방을 청소하는 것을 포기한다.,cleaning,cleaning / to clean / clean,give up는 동명사(-ing)를 목적어로 취해요. (give up cleaning)
+54,1,Tom gives up dancing on stage.,톰은 무대에서 춤추는 것을 포기한다.,dancing,dancing / to dance / dance,give up는 동명사(-ing)를 목적어로 취해요. (give up dancing)
+55,2,He was kind enough to travel abroad.,그는 해외여행을 하는 것을 할 만큼 친절했다.,to travel,to travel / traveling / travel,형용사 + enough + to V: ~할 만큼 충분히 …한
+56,1,She wishes to play soccer.,그녀는 축구를 하는 것을 바란다.,to play,to play / playing / play,wish는 to부정사를 목적어로 취해요. (wish to play)
+57,3,I'm looking forward to cleaning the room.,나는 방을 청소하는 것을 기대하고 있다.,cleaning,cleaning / to clean / clean,look forward to + 동명사 (to는 전치사)
+58,3,They spent the whole day drawing pictures.,그들은 하루 종일 그림을 그리는 것에 시간을 보냈다.,drawing,drawing / to draw / draw,spend + 시간 + -ing: ~하는 데 시간을 쓰다
+59,3,She is too tired to learn English.,그녀는 너무 피곤해서 영어를 배우는 것을 할 수 없다.,to learn,to learn / learning / learn,too + 형용사 + to V: 너무 ~해서 …할 수 없다
+60,1,Mina suggests swimming in the sea.,미나는 바다에서 수영하는 것을 제안한다.,swimming,swimming / to swim / swim,suggest는 동명사(-ing)를 목적어로 취해요. (suggest swimming)
+61,3,She is too tired to draw pictures.,그녀는 너무 피곤해서 그림을 그리는 것을 할 수 없다.,to draw,to draw / drawing / draw,too + 형용사 + to V: 너무 ~해서 …할 수 없다
+62,2,He stopped swimming in the sea.,그는 바다에서 수영하는 것을 멈췄다.,swimming,swimming / to swim / swim,stop -ing: ~하는 것을 멈추다
+63,3,She is too tired to clean the room.,그녀는 너무 피곤해서 방을 청소하는 것을 할 수 없다.,to clean,to clean / cleaning / clean,too + 형용사 + to V: 너무 ~해서 …할 수 없다
+64,2,He stopped reading books.,그는 책을 읽는 것을 멈췄다.,reading,reading / to read / read,stop -ing: ~하는 것을 멈추다
+65,2,Tom was glad to learn English.,영어를 배우는 것이 기뻤다.,to learn,to learn / learning / learn,감정의 원인: 형용사 + to V (부사적 용법)
+66,2,He was kind enough to dance on stage.,그는 무대에서 춤추는 것을 할 만큼 친절했다.,to dance,to dance / dancing / dance,형용사 + enough + to V: ~할 만큼 충분히 …한
+67,2,Mina was glad to read books.,책을 읽는 것이 기뻤다.,to read,to read / reading / read,감정의 원인: 형용사 + to V (부사적 용법)
+68,1,He expects to sing songs.,그는 노래를 부르는 것을 기대한다.,to sing,to sing / singing / sing,expect는 to부정사를 목적어로 취해요. (expect to sing)
+69,3,She is used to dancing on stage.,그녀는 무대에서 춤추는 것에 익숙하다.,dancing,dancing / to dance / dance,be used to -ing: ~하는 데 익숙하다
+70,1,My father avoids learning English.,아버지는 영어를 배우는 것을 피한다.,learning,learning / to learn / learn,avoid는 동명사(-ing)를 목적어로 취해요. (avoid learning)
+71,1,Mina considers cleaning the room.,미나는 방을 청소하는 것을 고려한다.,cleaning,cleaning / to clean / clean,consider는 동명사(-ing)를 목적어로 취해요. (consider cleaning)
+72,1,My brother finishes cooking dinner.,내 동생은 저녁을 요리하는 것을 끝낸다.,cooking,cooking / to cook / cook,finish는 동명사(-ing)를 목적어로 취해요. (finish cooking)
+73,1,My brother refuses to travel abroad.,내 동생은 해외여행을 하는 것을 거절한다.,to travel,to travel / traveling / travel,refuse는 to부정사를 목적어로 취해요. (refuse to travel)
+74,1,My brother practices writing letters.,내 동생은 편지를 쓰는 것을 연습한다.,writing,writing / to write / write,practice는 동명사(-ing)를 목적어로 취해요. (practice writing)
+75,2,He stopped traveling abroad.,그는 해외여행을 하는 것을 멈췄다.,traveling,traveling / to travel / travel,stop -ing: ~하는 것을 멈추다
+76,1,My father plans to cook dinner.,아버지는 저녁을 요리하는 것을 계획한다.,to cook,to cook / cooking / cook,plan는 to부정사를 목적어로 취해요. (plan to cook)
+77,3,It is no use writing letters now.,지금 편지를 쓰는 것은 소용없다.,writing,writing / to write / write,It is no use -ing: ~해도 소용없다
+78,1,Tom hopes to learn English.,톰은 영어를 배우는 것을 희망한다.,to learn,to learn / learning / learn,hope는 to부정사를 목적어로 취해요. (hope to learn)
+79,3,It is no use cooking dinner now.,지금 저녁을 요리하는 것은 소용없다.,cooking,cooking / to cook / cook,It is no use -ing: ~해도 소용없다
+80,3,I'm looking forward to writing letters.,나는 편지를 쓰는 것을 기대하고 있다.,writing,writing / to write / write,look forward to + 동명사 (to는 전치사)
+81,2,"She forgot to learn English, so it was not done.",그녀는 영어를 배우는 것을 잊어서 하지 못했다.,to learn,to learn / learning / learn,forget to V: ~할 것을 잊다
+82,3,I regret learning English yesterday.,나는 어제 영어를 배우는 것을 후회한다.,learning,learning / to learn / learn,regret -ing: ~한 것을 후회하다
+83,1,Tom plans to dance on stage.,톰은 무대에서 춤추는 것을 계획한다.,to dance,to dance / dancing / dance,plan는 to부정사를 목적어로 취해요. (plan to dance)
+84,1,She suggests drawing pictures.,그녀는 그림을 그리는 것을 제안한다.,drawing,drawing / to draw / draw,suggest는 동명사(-ing)를 목적어로 취해요. (suggest drawing)
+85,1,Tom hopes to sing songs.,톰은 노래를 부르는 것을 희망한다.,to sing,to sing / singing / sing,hope는 to부정사를 목적어로 취해요. (hope to sing)
+86,1,My father plans to travel abroad.,아버지는 해외여행을 하는 것을 계획한다.,to travel,to travel / traveling / travel,plan는 to부정사를 목적어로 취해요. (plan to travel)
+87,1,He practices cooking dinner.,그는 저녁을 요리하는 것을 연습한다.,cooking,cooking / to cook / cook,practice는 동명사(-ing)를 목적어로 취해요. (practice cooking)
+88,3,I regret traveling abroad yesterday.,나는 어제 해외여행을 하는 것을 후회한다.,traveling,traveling / to travel / travel,regret -ing: ~한 것을 후회하다
+89,2,He was glad to draw pictures.,그림을 그리는 것이 기뻤다.,to draw,to draw / drawing / draw,감정의 원인: 형용사 + to V (부사적 용법)
+90,1,Mina went there to cook dinner.,저녁을 요리하는 것을 하기 위해 거기에 갔다.,to cook,to cook / cooking / cook,목적(~하기 위해)을 나타내는 to V
+91,3,It is no use singing songs now.,지금 노래를 부르는 것은 소용없다.,singing,singing / to sing / sing,It is no use -ing: ~해도 소용없다
+92,2,"She forgot to clean the room, so it was not done.",그녀는 방을 청소하는 것을 잊어서 하지 못했다.,to clean,to clean / cleaning / clean,forget to V: ~할 것을 잊다
+93,2,He was kind enough to write letters.,그는 편지를 쓰는 것을 할 만큼 친절했다.,to write,to write / writing / write,형용사 + enough + to V: ~할 만큼 충분히 …한
+94,3,I regret dancing on stage yesterday.,나는 어제 무대에서 춤추는 것을 후회한다.,dancing,dancing / to dance / dance,regret -ing: ~한 것을 후회하다
+95,3,She is too tired to travel abroad.,그녀는 너무 피곤해서 해외여행을 하는 것을 할 수 없다.,to travel,to travel / traveling / travel,too + 형용사 + to V: 너무 ~해서 …할 수 없다
+96,2,He stopped singing songs.,그는 노래를 부르는 것을 멈췄다.,singing,singing / to sing / sing,stop -ing: ~하는 것을 멈추다
+97,1,He wants to dance on stage.,그는 무대에서 춤추는 것을 원한다.,to dance,to dance / dancing / dance,want는 to부정사를 목적어로 취해요. (want to dance)
+98,3,I'm looking forward to playing soccer.,나는 축구를 하는 것을 기대하고 있다.,playing,playing / to play / play,look forward to + 동명사 (to는 전치사)
+99,1,He minds singing songs.,그는 노래를 부르는 것을 꺼린다.,singing,singing / to sing / sing,mind는 동명사(-ing)를 목적어로 취해요. (mind singing)
+100,2,She was glad to dance on stage.,무대에서 춤추는 것이 기뻤다.,to dance,to dance / dancing / dance,감정의 원인: 형용사 + to V (부사적 용법)
+101,2,"She forgot to play soccer, so it was not done.",그녀는 축구를 하는 것을 잊어서 하지 못했다.,to play,to play / playing / play,forget to V: ~할 것을 잊다
+102,1,My father promises to swim in the sea.,아버지는 바다에서 수영하는 것을 약속한다.,to swim,to swim / swimming / swim,promise는 to부정사를 목적어로 취해요. (promise to swim)
+103,1,Mina hopes to swim in the sea.,미나는 바다에서 수영하는 것을 희망한다.,to swim,to swim / swimming / swim,hope는 to부정사를 목적어로 취해요. (hope to swim)
+104,1,Tom refuses to swim in the sea.,톰은 바다에서 수영하는 것을 거절한다.,to swim,to swim / swimming / swim,refuse는 to부정사를 목적어로 취해요. (refuse to swim)
+105,3,She is used to cooking dinner.,그녀는 저녁을 요리하는 것에 익숙하다.,cooking,cooking / to cook / cook,be used to -ing: ~하는 데 익숙하다
+106,2,He was glad to write letters.,편지를 쓰는 것이 기뻤다.,to write,to write / writing / write,감정의 원인: 형용사 + to V (부사적 용법)
+107,1,My brother hopes to swim in the sea.,내 동생은 바다에서 수영하는 것을 희망한다.,to swim,to swim / swimming / swim,hope는 to부정사를 목적어로 취해요. (hope to swim)
+108,2,She was glad to draw pictures.,그림을 그리는 것이 기뻤다.,to draw,to draw / drawing / draw,감정의 원인: 형용사 + to V (부사적 용법)
+109,1,Mina keeps writing letters.,미나는 편지를 쓰는 것을 계속한다.,writing,writing / to write / write,keep는 동명사(-ing)를 목적어로 취해요. (keep writing)
+110,3,They spent the whole day riding a bike.,그들은 하루 종일 자전거를 타는 것에 시간을 보냈다.,riding,riding / to ride / ride,spend + 시간 + -ing: ~하는 데 시간을 쓰다
+111,1,Mina promises to write letters.,미나는 편지를 쓰는 것을 약속한다.,to write,to write / writing / write,promise는 to부정사를 목적어로 취해요. (promise to write)
+112,2,My sister was glad to clean the room.,방을 청소하는 것이 기뻤다.,to clean,to clean / cleaning / clean,감정의 원인: 형용사 + to V (부사적 용법)
+113,1,My father wishes to read books.,아버지는 책을 읽는 것을 바란다.,to read,to read / reading / read,wish는 to부정사를 목적어로 취해요. (wish to read)
+114,1,My brother expects to sing songs.,내 동생은 노래를 부르는 것을 기대한다.,to sing,to sing / singing / sing,expect는 to부정사를 목적어로 취해요. (expect to sing)
+115,3,I'm looking forward to traveling abroad.,나는 해외여행을 하는 것을 기대하고 있다.,traveling,traveling / to travel / travel,look forward to + 동명사 (to는 전치사)
+116,3,I regret drawing pictures yesterday.,나는 어제 그림을 그리는 것을 후회한다.,drawing,drawing / to draw / draw,regret -ing: ~한 것을 후회하다
+117,3,It is no use learning English now.,지금 영어를 배우는 것은 소용없다.,learning,learning / to learn / learn,It is no use -ing: ~해도 소용없다
+118,2,Mina was glad to write letters.,편지를 쓰는 것이 기뻤다.,to write,to write / writing / write,감정의 원인: 형용사 + to V (부사적 용법)
+119,1,She went there to cook dinner.,저녁을 요리하는 것을 하기 위해 거기에 갔다.,to cook,to cook / cooking / cook,목적(~하기 위해)을 나타내는 to V
+120,1,Tom needs to sing songs.,톰은 노래를 부르는 것을 필요로 한다.,to sing,to sing / singing / sing,need는 to부정사를 목적어로 취해요. (need to sing)
+121,2,"She forgot to dance on stage, so it was not done.",그녀는 무대에서 춤추는 것을 잊어서 하지 못했다.,to dance,to dance / dancing / dance,forget to V: ~할 것을 잊다
+122,2,He stopped dancing on stage.,그는 무대에서 춤추는 것을 멈췄다.,dancing,dancing / to dance / dance,stop -ing: ~하는 것을 멈추다
+123,1,Tom expects to travel abroad.,톰은 해외여행을 하는 것을 기대한다.,to travel,to travel / traveling / travel,expect는 to부정사를 목적어로 취해요. (expect to travel)
+124,1,He went there to sing songs.,노래를 부르는 것을 하기 위해 거기에 갔다.,to sing,to sing / singing / sing,목적(~하기 위해)을 나타내는 to V
+125,2,She was glad to learn English.,영어를 배우는 것이 기뻤다.,to learn,to learn / learning / learn,감정의 원인: 형용사 + to V (부사적 용법)
+126,2,He was kind enough to ride a bike.,그는 자전거를 타는 것을 할 만큼 친절했다.,to ride,to ride / riding / ride,형용사 + enough + to V: ~할 만큼 충분히 …한
+127,2,"She forgot to sing songs, so it was not done.",그녀는 노래를 부르는 것을 잊어서 하지 못했다.,to sing,to sing / singing / sing,forget to V: ~할 것을 잊다
+128,1,Mina practices learning English.,미나는 영어를 배우는 것을 연습한다.,learning,learning / to learn / learn,practice는 동명사(-ing)를 목적어로 취해요. (practice learning)
+129,2,He stopped learning English.,그는 영어를 배우는 것을 멈췄다.,learning,learning / to learn / learn,stop -ing: ~하는 것을 멈추다
+130,1,Tom suggests cooking dinner.,톰은 저녁을 요리하는 것을 제안한다.,cooking,cooking / to cook / cook,suggest는 동명사(-ing)를 목적어로 취해요. (suggest cooking)
+131,1,He decides to sing songs.,그는 노래를 부르는 것을 결심한다.,to sing,to sing / singing / sing,decide는 to부정사를 목적어로 취해요. (decide to sing)
+132,1,Tom considers writing letters.,톰은 편지를 쓰는 것을 고려한다.,writing,writing / to write / write,consider는 동명사(-ing)를 목적어로 취해요. (consider writing)
+133,1,Tom enjoys cleaning the room.,톰은 방을 청소하는 것을 즐긴다.,cleaning,cleaning / to clean / clean,enjoy는 동명사(-ing)를 목적어로 취해요. (enjoy cleaning)
+134,2,Remember to ride a bike tomorrow.,내일 자전거를 타는 것을 잊지 마라.,to ride,to ride / riding / ride,remember to V: (앞으로) ~할 것을 기억하다
+135,3,She is used to singing songs.,그녀는 노래를 부르는 것에 익숙하다.,singing,singing / to sing / sing,be used to -ing: ~하는 데 익숙하다
+136,2,She was glad to read books.,책을 읽는 것이 기뻤다.,to read,to read / reading / read,감정의 원인: 형용사 + to V (부사적 용법)
+137,2,"She forgot to read books, so it was not done.",그녀는 책을 읽는 것을 잊어서 하지 못했다.,to read,to read / reading / read,forget to V: ~할 것을 잊다
+138,3,She is used to writing letters.,그녀는 편지를 쓰는 것에 익숙하다.,writing,writing / to write / write,be used to -ing: ~하는 데 익숙하다
+139,1,My brother finishes reading books.,내 동생은 책을 읽는 것을 끝낸다.,reading,reading / to read / read,finish는 동명사(-ing)를 목적어로 취해요. (finish reading)
+140,1,Tom gives up learning English.,톰은 영어를 배우는 것을 포기한다.,learning,learning / to learn / learn,give up는 동명사(-ing)를 목적어로 취해요. (give up learning)
+141,2,My sister was glad to draw pictures.,그림을 그리는 것이 기뻤다.,to draw,to draw / drawing / draw,감정의 원인: 형용사 + to V (부사적 용법)
+142,2,My sister was glad to learn English.,영어를 배우는 것이 기뻤다.,to learn,to learn / learning / learn,감정의 원인: 형용사 + to V (부사적 용법)
+143,2,"She forgot to swim in the sea, so it was not done.",그녀는 바다에서 수영하는 것을 잊어서 하지 못했다.,to swim,to swim / swimming / swim,forget to V: ~할 것을 잊다
+144,1,She went there to draw pictures.,그림을 그리는 것을 하기 위해 거기에 갔다.,to draw,to draw / drawing / draw,목적(~하기 위해)을 나타내는 to V
+145,1,My father considers writing letters.,아버지는 편지를 쓰는 것을 고려한다.,writing,writing / to write / write,consider는 동명사(-ing)를 목적어로 취해요. (consider writing)
+146,1,He practices reading books.,그는 책을 읽는 것을 연습한다.,reading,reading / to read / read,practice는 동명사(-ing)를 목적어로 취해요. (practice reading)
+147,2,She was glad to write letters.,편지를 쓰는 것이 기뻤다.,to write,to write / writing / write,감정의 원인: 형용사 + to V (부사적 용법)
+148,1,My father hopes to ride a bike.,아버지는 자전거를 타는 것을 희망한다.,to ride,to ride / riding / ride,hope는 to부정사를 목적어로 취해요. (hope to ride)
+149,2,I remember riding a bike last year.,나는 작년에 자전거를 타는 것을 기억한다.,riding,riding / to ride / ride,remember -ing: (이미) ~한 것을 기억하다
+150,3,It is no use reading books now.,지금 책을 읽는 것은 소용없다.,reading,reading / to read / read,It is no use -ing: ~해도 소용없다
+151,3,I'm looking forward to swimming in the sea.,나는 바다에서 수영하는 것을 기대하고 있다.,swimming,swimming / to swim / swim,look forward to + 동명사 (to는 전치사)
+152,1,My father promises to dance on stage.,아버지는 무대에서 춤추는 것을 약속한다.,to dance,to dance / dancing / dance,promise는 to부정사를 목적어로 취해요. (promise to dance)
+153,2,He was glad to dance on stage.,무대에서 춤추는 것이 기뻤다.,to dance,to dance / dancing / dance,감정의 원인: 형용사 + to V (부사적 용법)
+154,2,I remember learning English last year.,나는 작년에 영어를 배우는 것을 기억한다.,learning,learning / to learn / learn,remember -ing: (이미) ~한 것을 기억하다
+155,2,Remember to travel abroad tomorrow.,내일 해외여행을 하는 것을 잊지 마라.,to travel,to travel / traveling / travel,remember to V: (앞으로) ~할 것을 기억하다
+156,2,Tom was glad to cook dinner.,저녁을 요리하는 것이 기뻤다.,to cook,to cook / cooking / cook,감정의 원인: 형용사 + to V (부사적 용법)
+157,1,Mina wants to cook dinner.,미나는 저녁을 요리하는 것을 원한다.,to cook,to cook / cooking / cook,want는 to부정사를 목적어로 취해요. (want to cook)
+158,2,She was glad to clean the room.,방을 청소하는 것이 기뻤다.,to clean,to clean / cleaning / clean,감정의 원인: 형용사 + to V (부사적 용법)
+159,1,Tom expects to clean the room.,톰은 방을 청소하는 것을 기대한다.,to clean,to clean / cleaning / clean,expect는 to부정사를 목적어로 취해요. (expect to clean)
+160,1,He stops playing soccer.,그는 축구를 하는 것을 그만둔다.,playing,playing / to play / play,stop는 동명사(-ing)를 목적어로 취해요. (stop playing)
+161,1,Mina learns to draw pictures.,미나는 그림을 그리는 것을 배운다.,to draw,to draw / drawing / draw,learn는 to부정사를 목적어로 취해요. (learn to draw)
+162,2,Tom was glad to swim in the sea.,바다에서 수영하는 것이 기뻤다.,to swim,to swim / swimming / swim,감정의 원인: 형용사 + to V (부사적 용법)
+163,2,It is fun to sing songs.,노래를 부르는 것은 재미있다.,to sing,to sing / singing / sing,가주어 It ~ to V (진주어)
+164,2,She was glad to swim in the sea.,바다에서 수영하는 것이 기뻤다.,to swim,to swim / swimming / swim,감정의 원인: 형용사 + to V (부사적 용법)
+165,1,Mina avoids swimming in the sea.,미나는 바다에서 수영하는 것을 피한다.,swimming,swimming / to swim / swim,avoid는 동명사(-ing)를 목적어로 취해요. (avoid swimming)
+166,2,Tom was glad to read books.,책을 읽는 것이 기뻤다.,to read,to read / reading / read,감정의 원인: 형용사 + to V (부사적 용법)
+167,2,"She forgot to write letters, so it was not done.",그녀는 편지를 쓰는 것을 잊어서 하지 못했다.,to write,to write / writing / write,forget to V: ~할 것을 잊다
+168,1,She minds learning English.,그녀는 영어를 배우는 것을 꺼린다.,learning,learning / to learn / learn,mind는 동명사(-ing)를 목적어로 취해요. (mind learning)
+169,1,Tom refuses to play soccer.,톰은 축구를 하는 것을 거절한다.,to play,to play / playing / play,refuse는 to부정사를 목적어로 취해요. (refuse to play)
+170,2,Remember to sing songs tomorrow.,내일 노래를 부르는 것을 잊지 마라.,to sing,to sing / singing / sing,remember to V: (앞으로) ~할 것을 기억하다
+171,2,He was kind enough to draw pictures.,그는 그림을 그리는 것을 할 만큼 친절했다.,to draw,to draw / drawing / draw,형용사 + enough + to V: ~할 만큼 충분히 …한
+172,1,He went there to learn English.,영어를 배우는 것을 하기 위해 거기에 갔다.,to learn,to learn / learning / learn,목적(~하기 위해)을 나타내는 to V
+173,2,It is fun to swim in the sea.,바다에서 수영하는 것은 재미있다.,to swim,to swim / swimming / swim,가주어 It ~ to V (진주어)
+174,1,Mina went there to clean the room.,방을 청소하는 것을 하기 위해 거기에 갔다.,to clean,to clean / cleaning / clean,목적(~하기 위해)을 나타내는 to V
+175,2,It is fun to write letters.,편지를 쓰는 것은 재미있다.,to write,to write / writing / write,가주어 It ~ to V (진주어)
+176,1,She decides to dance on stage.,그녀는 무대에서 춤추는 것을 결심한다.,to dance,to dance / dancing / dance,decide는 to부정사를 목적어로 취해요. (decide to dance)
+177,1,Tom refuses to cook dinner.,톰은 저녁을 요리하는 것을 거절한다.,to cook,to cook / cooking / cook,refuse는 to부정사를 목적어로 취해요. (refuse to cook)
+178,1,Tom promises to play soccer.,톰은 축구를 하는 것을 약속한다.,to play,to play / playing / play,promise는 to부정사를 목적어로 취해요. (promise to play)
+179,1,My brother refuses to dance on stage.,내 동생은 무대에서 춤추는 것을 거절한다.,to dance,to dance / dancing / dance,refuse는 to부정사를 목적어로 취해요. (refuse to dance)
+180,3,It is no use riding a bike now.,지금 자전거를 타는 것은 소용없다.,riding,riding / to ride / ride,It is no use -ing: ~해도 소용없다
+181,2,Tom was glad to dance on stage.,무대에서 춤추는 것이 기뻤다.,to dance,to dance / dancing / dance,감정의 원인: 형용사 + to V (부사적 용법)
+182,1,He went there to read books.,책을 읽는 것을 하기 위해 거기에 갔다.,to read,to read / reading / read,목적(~하기 위해)을 나타내는 to V
+183,1,He enjoys cleaning the room.,그는 방을 청소하는 것을 즐긴다.,cleaning,cleaning / to clean / clean,enjoy는 동명사(-ing)를 목적어로 취해요. (enjoy cleaning)
+184,1,He enjoys riding a bike.,그는 자전거를 타는 것을 즐긴다.,riding,riding / to ride / ride,enjoy는 동명사(-ing)를 목적어로 취해요. (enjoy riding)
+185,3,I regret riding a bike yesterday.,나는 어제 자전거를 타는 것을 후회한다.,riding,riding / to ride / ride,regret -ing: ~한 것을 후회하다
+186,2,He was kind enough to swim in the sea.,그는 바다에서 수영하는 것을 할 만큼 친절했다.,to swim,to swim / swimming / swim,형용사 + enough + to V: ~할 만큼 충분히 …한
+187,3,I couldn't help cooking dinner.,나는 저녁을 요리하는 것을 하지 않을 수 없었다.,cooking,cooking / to cook / cook,cannot help -ing: ~하지 않을 수 없다
+188,1,My brother considers playing soccer.,내 동생은 축구를 하는 것을 고려한다.,playing,playing / to play / play,consider는 동명사(-ing)를 목적어로 취해요. (consider playing)
+189,1,Tom went there to dance on stage.,무대에서 춤추는 것을 하기 위해 거기에 갔다.,to dance,to dance / dancing / dance,목적(~하기 위해)을 나타내는 to V
+190,2,Remember to draw pictures tomorrow.,내일 그림을 그리는 것을 잊지 마라.,to draw,to draw / drawing / draw,remember to V: (앞으로) ~할 것을 기억하다
+191,1,Mina avoids playing soccer.,미나는 축구를 하는 것을 피한다.,playing,playing / to play / play,avoid는 동명사(-ing)를 목적어로 취해요. (avoid playing)
+192,1,She needs to travel abroad.,그녀는 해외여행을 하는 것을 필요로 한다.,to travel,to travel / traveling / travel,need는 to부정사를 목적어로 취해요. (need to travel)
+193,1,She went there to dance on stage.,무대에서 춤추는 것을 하기 위해 거기에 갔다.,to dance,to dance / dancing / dance,목적(~하기 위해)을 나타내는 to V
+194,3,I regret singing songs yesterday.,나는 어제 노래를 부르는 것을 후회한다.,singing,singing / to sing / sing,regret -ing: ~한 것을 후회하다
+195,1,Tom minds learning English.,톰은 영어를 배우는 것을 꺼린다.,learning,learning / to learn / learn,mind는 동명사(-ing)를 목적어로 취해요. (mind learning)
+196,2,He was kind enough to play soccer.,그는 축구를 하는 것을 할 만큼 친절했다.,to play,to play / playing / play,형용사 + enough + to V: ~할 만큼 충분히 …한
+197,2,He was kind enough to sing songs.,그는 노래를 부르는 것을 할 만큼 친절했다.,to sing,to sing / singing / sing,형용사 + enough + to V: ~할 만큼 충분히 …한
+198,1,My father plans to swim in the sea.,아버지는 바다에서 수영하는 것을 계획한다.,to swim,to swim / swimming / swim,plan는 to부정사를 목적어로 취해요. (plan to swim)
+199,1,Tom wants to travel abroad.,톰은 해외여행을 하는 것을 원한다.,to travel,to travel / traveling / travel,want는 to부정사를 목적어로 취해요. (want to travel)
+200,1,My father considers traveling abroad.,아버지는 해외여행을 하는 것을 고려한다.,traveling,traveling / to travel / travel,consider는 동명사(-ing)를 목적어로 취해요. (consider traveling)
+201,3,They spent the whole day cleaning the room.,그들은 하루 종일 방을 청소하는 것에 시간을 보냈다.,cleaning,cleaning / to clean / clean,spend + 시간 + -ing: ~하는 데 시간을 쓰다
+202,2,She was glad to cook dinner.,저녁을 요리하는 것이 기뻤다.,to cook,to cook / cooking / cook,감정의 원인: 형용사 + to V (부사적 용법)
+203,2,I remember cooking dinner last year.,나는 작년에 저녁을 요리하는 것을 기억한다.,cooking,cooking / to cook / cook,remember -ing: (이미) ~한 것을 기억하다
+204,1,My father needs to swim in the sea.,아버지는 바다에서 수영하는 것을 필요로 한다.,to swim,to swim / swimming / swim,need는 to부정사를 목적어로 취해요. (need to swim)
+205,2,It is fun to ride a bike.,자전거를 타는 것은 재미있다.,to ride,to ride / riding / ride,가주어 It ~ to V (진주어)
+206,3,I'm looking forward to riding a bike.,나는 자전거를 타는 것을 기대하고 있다.,riding,riding / to ride / ride,look forward to + 동명사 (to는 전치사)
+207,1,She stops traveling abroad.,그녀는 해외여행을 하는 것을 그만둔다.,traveling,traveling / to travel / travel,stop는 동명사(-ing)를 목적어로 취해요. (stop traveling)
+208,1,She considers writing letters.,그녀는 편지를 쓰는 것을 고려한다.,writing,writing / to write / write,consider는 동명사(-ing)를 목적어로 취해요. (consider writing)
+209,1,Tom decides to ride a bike.,톰은 자전거를 타는 것을 결심한다.,to ride,to ride / riding / ride,decide는 to부정사를 목적어로 취해요. (decide to ride)
+210,1,She plans to dance on stage.,그녀는 무대에서 춤추는 것을 계획한다.,to dance,to dance / dancing / dance,plan는 to부정사를 목적어로 취해요. (plan to dance)
+211,1,My brother expects to draw pictures.,내 동생은 그림을 그리는 것을 기대한다.,to draw,to draw / drawing / draw,expect는 to부정사를 목적어로 취해요. (expect to draw)
+212,2,He stopped riding a bike.,그는 자전거를 타는 것을 멈췄다.,riding,riding / to ride / ride,stop -ing: ~하는 것을 멈추다
+213,2,We stopped to learn English for a break.,우리는 영어를 배우는 것을 하려고 멈췄다.,to learn,to learn / learning / learn,stop to V: ~하기 위해 멈추다
+214,2,My sister was glad to swim in the sea.,바다에서 수영하는 것이 기뻤다.,to swim,to swim / swimming / swim,감정의 원인: 형용사 + to V (부사적 용법)
+215,1,She practices reading books.,그녀는 책을 읽는 것을 연습한다.,reading,reading / to read / read,practice는 동명사(-ing)를 목적어로 취해요. (practice reading)
+216,2,He stopped cooking dinner.,그는 저녁을 요리하는 것을 멈췄다.,cooking,cooking / to cook / cook,stop -ing: ~하는 것을 멈추다
+217,2,It is fun to play soccer.,축구를 하는 것은 재미있다.,to play,to play / playing / play,가주어 It ~ to V (진주어)
+218,1,Mina refuses to swim in the sea.,미나는 바다에서 수영하는 것을 거절한다.,to swim,to swim / swimming / swim,refuse는 to부정사를 목적어로 취해요. (refuse to swim)
+219,2,My sister was glad to ride a bike.,자전거를 타는 것이 기뻤다.,to ride,to ride / riding / ride,감정의 원인: 형용사 + to V (부사적 용법)
+220,2,Mina was glad to draw pictures.,그림을 그리는 것이 기뻤다.,to draw,to draw / drawing / draw,감정의 원인: 형용사 + to V (부사적 용법)
+221,3,I couldn't help writing letters.,나는 편지를 쓰는 것을 하지 않을 수 없었다.,writing,writing / to write / write,cannot help -ing: ~하지 않을 수 없다
+222,2,Tom was glad to write letters.,편지를 쓰는 것이 기뻤다.,to write,to write / writing / write,감정의 원인: 형용사 + to V (부사적 용법)
+223,1,Mina gives up swimming in the sea.,미나는 바다에서 수영하는 것을 포기한다.,swimming,swimming / to swim / swim,give up는 동명사(-ing)를 목적어로 취해요. (give up swimming)
+224,1,My father practices drawing pictures.,아버지는 그림을 그리는 것을 연습한다.,drawing,drawing / to draw / draw,practice는 동명사(-ing)를 목적어로 취해요. (practice drawing)
+225,1,She went there to write letters.,편지를 쓰는 것을 하기 위해 거기에 갔다.,to write,to write / writing / write,목적(~하기 위해)을 나타내는 to V
+226,1,Mina went there to sing songs.,노래를 부르는 것을 하기 위해 거기에 갔다.,to sing,to sing / singing / sing,목적(~하기 위해)을 나타내는 to V
+227,3,I couldn't help learning English.,나는 영어를 배우는 것을 하지 않을 수 없었다.,learning,learning / to learn / learn,cannot help -ing: ~하지 않을 수 없다
+228,2,My sister was glad to dance on stage.,무대에서 춤추는 것이 기뻤다.,to dance,to dance / dancing / dance,감정의 원인: 형용사 + to V (부사적 용법)
+229,2,Mina was glad to clean the room.,방을 청소하는 것이 기뻤다.,to clean,to clean / cleaning / clean,감정의 원인: 형용사 + to V (부사적 용법)
+230,1,She went there to read books.,책을 읽는 것을 하기 위해 거기에 갔다.,to read,to read / reading / read,목적(~하기 위해)을 나타내는 to V
+231,3,I regret cooking dinner yesterday.,나는 어제 저녁을 요리하는 것을 후회한다.,cooking,cooking / to cook / cook,regret -ing: ~한 것을 후회하다
+232,1,He finishes reading books.,그는 책을 읽는 것을 끝낸다.,reading,reading / to read / read,finish는 동명사(-ing)를 목적어로 취해요. (finish reading)
+233,2,He was kind enough to clean the room.,그는 방을 청소하는 것을 할 만큼 친절했다.,to clean,to clean / cleaning / clean,형용사 + enough + to V: ~할 만큼 충분히 …한
+234,2,Tom was glad to play soccer.,축구를 하는 것이 기뻤다.,to play,to play / playing / play,감정의 원인: 형용사 + to V (부사적 용법)
+235,2,Mina was glad to dance on stage.,무대에서 춤추는 것이 기뻤다.,to dance,to dance / dancing / dance,감정의 원인: 형용사 + to V (부사적 용법)
+236,2,I remember writing letters last year.,나는 작년에 편지를 쓰는 것을 기억한다.,writing,writing / to write / write,remember -ing: (이미) ~한 것을 기억하다
+237,1,My brother enjoys playing soccer.,내 동생은 축구를 하는 것을 즐긴다.,playing,playing / to play / play,enjoy는 동명사(-ing)를 목적어로 취해요. (enjoy playing)
+238,3,I couldn't help drawing pictures.,나는 그림을 그리는 것을 하지 않을 수 없었다.,drawing,drawing / to draw / draw,cannot help -ing: ~하지 않을 수 없다
+239,2,He was glad to swim in the sea.,바다에서 수영하는 것이 기뻤다.,to swim,to swim / swimming / swim,감정의 원인: 형용사 + to V (부사적 용법)
+240,2,Remember to write letters tomorrow.,내일 편지를 쓰는 것을 잊지 마라.,to write,to write / writing / write,remember to V: (앞으로) ~할 것을 기억하다
+241,2,I remember singing songs last year.,나는 작년에 노래를 부르는 것을 기억한다.,singing,singing / to sing / sing,remember -ing: (이미) ~한 것을 기억하다
+242,1,Tom avoids drawing pictures.,톰은 그림을 그리는 것을 피한다.,drawing,drawing / to draw / draw,avoid는 동명사(-ing)를 목적어로 취해요. (avoid drawing)
+243,1,Mina keeps singing songs.,미나는 노래를 부르는 것을 계속한다.,singing,singing / to sing / sing,keep는 동명사(-ing)를 목적어로 취해요. (keep singing)
+244,1,Mina considers cooking dinner.,미나는 저녁을 요리하는 것을 고려한다.,cooking,cooking / to cook / cook,consider는 동명사(-ing)를 목적어로 취해요. (consider cooking)
+245,3,She is too tired to ride a bike.,그녀는 너무 피곤해서 자전거를 타는 것을 할 수 없다.,to ride,to ride / riding / ride,too + 형용사 + to V: 너무 ~해서 …할 수 없다
+246,3,They spent the whole day swimming in the sea.,그들은 하루 종일 바다에서 수영하는 것에 시간을 보냈다.,swimming,swimming / to swim / swim,spend + 시간 + -ing: ~하는 데 시간을 쓰다
+247,3,She is too tired to read books.,그녀는 너무 피곤해서 책을 읽는 것을 할 수 없다.,to read,to read / reading / read,too + 형용사 + to V: 너무 ~해서 …할 수 없다
+248,1,My brother considers singing songs.,내 동생은 노래를 부르는 것을 고려한다.,singing,singing / to sing / sing,consider는 동명사(-ing)를 목적어로 취해요. (consider singing)
+249,3,I couldn't help cleaning the room.,나는 방을 청소하는 것을 하지 않을 수 없었다.,cleaning,cleaning / to clean / clean,cannot help -ing: ~하지 않을 수 없다
+250,2,Tom was glad to draw pictures.,그림을 그리는 것이 기뻤다.,to draw,to draw / drawing / draw,감정의 원인: 형용사 + to V (부사적 용법)
+251,2,It is fun to read books.,책을 읽는 것은 재미있다.,to read,to read / reading / read,가주어 It ~ to V (진주어)
+252,2,"She forgot to travel abroad, so it was not done.",그녀는 해외여행을 하는 것을 잊어서 하지 못했다.,to travel,to travel / traveling / travel,forget to V: ~할 것을 잊다
+253,1,He refuses to cook dinner.,그는 저녁을 요리하는 것을 거절한다.,to cook,to cook / cooking / cook,refuse는 to부정사를 목적어로 취해요. (refuse to cook)
+254,1,Tom keeps reading books.,톰은 책을 읽는 것을 계속한다.,reading,reading / to read / read,keep는 동명사(-ing)를 목적어로 취해요. (keep reading)
+255,3,She is too tired to sing songs.,그녀는 너무 피곤해서 노래를 부르는 것을 할 수 없다.,to sing,to sing / singing / sing,too + 형용사 + to V: 너무 ~해서 …할 수 없다
+256,1,My father learns to cook dinner.,아버지는 저녁을 요리하는 것을 배운다.,to cook,to cook / cooking / cook,learn는 to부정사를 목적어로 취해요. (learn to cook)
+257,1,He wants to travel abroad.,그는 해외여행을 하는 것을 원한다.,to travel,to travel / traveling / travel,want는 to부정사를 목적어로 취해요. (want to travel)
+258,1,Tom keeps riding a bike.,톰은 자전거를 타는 것을 계속한다.,riding,riding / to ride / ride,keep는 동명사(-ing)를 목적어로 취해요. (keep riding)
+259,2,It is fun to travel abroad.,해외여행을 하는 것은 재미있다.,to travel,to travel / traveling / travel,가주어 It ~ to V (진주어)
+260,1,My brother promises to clean the room.,내 동생은 방을 청소하는 것을 약속한다.,to clean,to clean / cleaning / clean,promise는 to부정사를 목적어로 취해요. (promise to clean)
+261,1,She promises to draw pictures.,그녀는 그림을 그리는 것을 약속한다.,to draw,to draw / drawing / draw,promise는 to부정사를 목적어로 취해요. (promise to draw)
+262,3,I couldn't help singing songs.,나는 노래를 부르는 것을 하지 않을 수 없었다.,singing,singing / to sing / sing,cannot help -ing: ~하지 않을 수 없다
+263,3,She is too tired to cook dinner.,그녀는 너무 피곤해서 저녁을 요리하는 것을 할 수 없다.,to cook,to cook / cooking / cook,too + 형용사 + to V: 너무 ~해서 …할 수 없다
+264,1,She avoids drawing pictures.,그녀는 그림을 그리는 것을 피한다.,drawing,drawing / to draw / draw,avoid는 동명사(-ing)를 목적어로 취해요. (avoid drawing)
+265,1,Mina expects to dance on stage.,미나는 무대에서 춤추는 것을 기대한다.,to dance,to dance / dancing / dance,expect는 to부정사를 목적어로 취해요. (expect to dance)
+266,2,Tom was glad to clean the room.,방을 청소하는 것이 기뻤다.,to clean,to clean / cleaning / clean,감정의 원인: 형용사 + to V (부사적 용법)
+267,3,I couldn't help playing soccer.,나는 축구를 하는 것을 하지 않을 수 없었다.,playing,playing / to play / play,cannot help -ing: ~하지 않을 수 없다
+268,1,He went there to draw pictures.,그림을 그리는 것을 하기 위해 거기에 갔다.,to draw,to draw / drawing / draw,목적(~하기 위해)을 나타내는 to V
+269,1,My sister went there to learn English.,영어를 배우는 것을 하기 위해 거기에 갔다.,to learn,to learn / learning / learn,목적(~하기 위해)을 나타내는 to V
+270,1,She finishes learning English.,그녀는 영어를 배우는 것을 끝낸다.,learning,learning / to learn / learn,finish는 동명사(-ing)를 목적어로 취해요. (finish learning)
+271,2,We stopped to ride a bike for a break.,우리는 자전거를 타는 것을 하려고 멈췄다.,to ride,to ride / riding / ride,stop to V: ~하기 위해 멈추다
+272,1,She gives up dancing on stage.,그녀는 무대에서 춤추는 것을 포기한다.,dancing,dancing / to dance / dance,give up는 동명사(-ing)를 목적어로 취해요. (give up dancing)
+273,2,He was glad to sing songs.,노래를 부르는 것이 기뻤다.,to sing,to sing / singing / sing,감정의 원인: 형용사 + to V (부사적 용법)
+274,1,My father suggests singing songs.,아버지는 노래를 부르는 것을 제안한다.,singing,singing / to sing / sing,suggest는 동명사(-ing)를 목적어로 취해요. (suggest singing)
+275,1,He promises to dance on stage.,그는 무대에서 춤추는 것을 약속한다.,to dance,to dance / dancing / dance,promise는 to부정사를 목적어로 취해요. (promise to dance)
+276,1,He stops reading books.,그는 책을 읽는 것을 그만둔다.,reading,reading / to read / read,stop는 동명사(-ing)를 목적어로 취해요. (stop reading)
+277,2,It is fun to cook dinner.,저녁을 요리하는 것은 재미있다.,to cook,to cook / cooking / cook,가주어 It ~ to V (진주어)
+278,2,Remember to clean the room tomorrow.,내일 방을 청소하는 것을 잊지 마라.,to clean,to clean / cleaning / clean,remember to V: (앞으로) ~할 것을 기억하다
+279,2,He was glad to travel abroad.,해외여행을 하는 것이 기뻤다.,to travel,to travel / traveling / travel,감정의 원인: 형용사 + to V (부사적 용법)
+280,1,Mina went there to read books.,책을 읽는 것을 하기 위해 거기에 갔다.,to read,to read / reading / read,목적(~하기 위해)을 나타내는 to V
+281,1,Mina plans to swim in the sea.,미나는 바다에서 수영하는 것을 계획한다.,to swim,to swim / swimming / swim,plan는 to부정사를 목적어로 취해요. (plan to swim)
+282,1,He considers learning English.,그는 영어를 배우는 것을 고려한다.,learning,learning / to learn / learn,consider는 동명사(-ing)를 목적어로 취해요. (consider learning)
+283,3,She is too tired to dance on stage.,그녀는 너무 피곤해서 무대에서 춤추는 것을 할 수 없다.,to dance,to dance / dancing / dance,too + 형용사 + to V: 너무 ~해서 …할 수 없다
+284,1,She considers swimming in the sea.,그녀는 바다에서 수영하는 것을 고려한다.,swimming,swimming / to swim / swim,consider는 동명사(-ing)를 목적어로 취해요. (consider swimming)
+285,1,Mina needs to play soccer.,미나는 축구를 하는 것을 필요로 한다.,to play,to play / playing / play,need는 to부정사를 목적어로 취해요. (need to play)
+286,1,My father minds riding a bike.,아버지는 자전거를 타는 것을 꺼린다.,riding,riding / to ride / ride,mind는 동명사(-ing)를 목적어로 취해요. (mind riding)
+287,1,Mina decides to read books.,미나는 책을 읽는 것을 결심한다.,to read,to read / reading / read,decide는 to부정사를 목적어로 취해요. (decide to read)
+288,3,She is used to reading books.,그녀는 책을 읽는 것에 익숙하다.,reading,reading / to read / read,be used to -ing: ~하는 데 익숙하다
+289,1,Mina finishes singing songs.,미나는 노래를 부르는 것을 끝낸다.,singing,singing / to sing / sing,finish는 동명사(-ing)를 목적어로 취해요. (finish singing)
+290,1,She wishes to draw pictures.,그녀는 그림을 그리는 것을 바란다.,to draw,to draw / drawing / draw,wish는 to부정사를 목적어로 취해요. (wish to draw)
+291,2,Remember to cook dinner tomorrow.,내일 저녁을 요리하는 것을 잊지 마라.,to cook,to cook / cooking / cook,remember to V: (앞으로) ~할 것을 기억하다
+292,2,We stopped to draw pictures for a break.,우리는 그림을 그리는 것을 하려고 멈췄다.,to draw,to draw / drawing / draw,stop to V: ~하기 위해 멈추다
+293,3,I couldn't help riding a bike.,나는 자전거를 타는 것을 하지 않을 수 없었다.,riding,riding / to ride / ride,cannot help -ing: ~하지 않을 수 없다
+294,1,She wants to swim in the sea.,그녀는 바다에서 수영하는 것을 원한다.,to swim,to swim / swimming / swim,want는 to부정사를 목적어로 취해요. (want to swim)
+295,1,He keeps writing letters.,그는 편지를 쓰는 것을 계속한다.,writing,writing / to write / write,keep는 동명사(-ing)를 목적어로 취해요. (keep writing)
+296,3,They spent the whole day traveling abroad.,그들은 하루 종일 해외여행을 하는 것에 시간을 보냈다.,traveling,traveling / to travel / travel,spend + 시간 + -ing: ~하는 데 시간을 쓰다
+297,3,It is no use dancing on stage now.,지금 무대에서 춤추는 것은 소용없다.,dancing,dancing / to dance / dance,It is no use -ing: ~해도 소용없다
+298,1,My brother enjoys learning English.,내 동생은 영어를 배우는 것을 즐긴다.,learning,learning / to learn / learn,enjoy는 동명사(-ing)를 목적어로 취해요. (enjoy learning)
+299,1,Tom needs to dance on stage.,톰은 무대에서 춤추는 것을 필요로 한다.,to dance,to dance / dancing / dance,need는 to부정사를 목적어로 취해요. (need to dance)
+300,2,He was glad to ride a bike.,자전거를 타는 것이 기뻤다.,to ride,to ride / riding / ride,감정의 원인: 형용사 + to V (부사적 용법)
+301,1,Tom decides to clean the room.,톰은 방을 청소하는 것을 결심한다.,to clean,to clean / cleaning / clean,decide는 to부정사를 목적어로 취해요. (decide to clean)
+302,1,My brother wants to ride a bike.,내 동생은 자전거를 타는 것을 원한다.,to ride,to ride / riding / ride,want는 to부정사를 목적어로 취해요. (want to ride)
+303,2,He was glad to clean the room.,방을 청소하는 것이 기뻤다.,to clean,to clean / cleaning / clean,감정의 원인: 형용사 + to V (부사적 용법)
+304,1,She minds reading books.,그녀는 책을 읽는 것을 꺼린다.,reading,reading / to read / read,mind는 동명사(-ing)를 목적어로 취해요. (mind reading)
+305,2,Tom was glad to ride a bike.,자전거를 타는 것이 기뻤다.,to ride,to ride / riding / ride,감정의 원인: 형용사 + to V (부사적 용법)
+306,2,He stopped writing letters.,그는 편지를 쓰는 것을 멈췄다.,writing,writing / to write / write,stop -ing: ~하는 것을 멈추다
+307,1,Mina minds riding a bike.,미나는 자전거를 타는 것을 꺼린다.,riding,riding / to ride / ride,mind는 동명사(-ing)를 목적어로 취해요. (mind riding)
+308,3,She is used to cleaning the room.,그녀는 방을 청소하는 것에 익숙하다.,cleaning,cleaning / to clean / clean,be used to -ing: ~하는 데 익숙하다
+309,1,Tom suggests cleaning the room.,톰은 방을 청소하는 것을 제안한다.,cleaning,cleaning / to clean / clean,suggest는 동명사(-ing)를 목적어로 취해요. (suggest cleaning)
+310,2,We stopped to dance on stage for a break.,우리는 무대에서 춤추는 것을 하려고 멈췄다.,to dance,to dance / dancing / dance,stop to V: ~하기 위해 멈추다
+311,1,My sister went there to swim in the sea.,바다에서 수영하는 것을 하기 위해 거기에 갔다.,to swim,to swim / swimming / swim,목적(~하기 위해)을 나타내는 to V
+312,1,My father expects to travel abroad.,아버지는 해외여행을 하는 것을 기대한다.,to travel,to travel / traveling / travel,expect는 to부정사를 목적어로 취해요. (expect to travel)
+313,1,He expects to swim in the sea.,그는 바다에서 수영하는 것을 기대한다.,to swim,to swim / swimming / swim,expect는 to부정사를 목적어로 취해요. (expect to swim)
+314,1,He hopes to learn English.,그는 영어를 배우는 것을 희망한다.,to learn,to learn / learning / learn,hope는 to부정사를 목적어로 취해요. (hope to learn)
+315,1,She wants to learn English.,그녀는 영어를 배우는 것을 원한다.,to learn,to learn / learning / learn,want는 to부정사를 목적어로 취해요. (want to learn)
+316,3,I regret playing soccer yesterday.,나는 어제 축구를 하는 것을 후회한다.,playing,playing / to play / play,regret -ing: ~한 것을 후회하다
+317,3,I couldn't help dancing on stage.,나는 무대에서 춤추는 것을 하지 않을 수 없었다.,dancing,dancing / to dance / dance,cannot help -ing: ~하지 않을 수 없다
+318,1,Tom wants to sing songs.,톰은 노래를 부르는 것을 원한다.,to sing,to sing / singing / sing,want는 to부정사를 목적어로 취해요. (want to sing)
+319,1,My father enjoys reading books.,아버지는 책을 읽는 것을 즐긴다.,reading,reading / to read / read,enjoy는 동명사(-ing)를 목적어로 취해요. (enjoy reading)
+320,1,Tom learns to travel abroad.,톰은 해외여행을 하는 것을 배운다.,to travel,to travel / traveling / travel,learn는 to부정사를 목적어로 취해요. (learn to travel)
+321,1,My father suggests traveling abroad.,아버지는 해외여행을 하는 것을 제안한다.,traveling,traveling / to travel / travel,suggest는 동명사(-ing)를 목적어로 취해요. (suggest traveling)
+322,2,It is fun to dance on stage.,무대에서 춤추는 것은 재미있다.,to dance,to dance / dancing / dance,가주어 It ~ to V (진주어)
+323,1,Tom finishes writing letters.,톰은 편지를 쓰는 것을 끝낸다.,writing,writing / to write / write,finish는 동명사(-ing)를 목적어로 취해요. (finish writing)
+324,1,My brother wishes to cook dinner.,내 동생은 저녁을 요리하는 것을 바란다.,to cook,to cook / cooking / cook,wish는 to부정사를 목적어로 취해요. (wish to cook)
+325,2,We stopped to sing songs for a break.,우리는 노래를 부르는 것을 하려고 멈췄다.,to sing,to sing / singing / sing,stop to V: ~하기 위해 멈추다
+326,2,Tom was glad to travel abroad.,해외여행을 하는 것이 기뻤다.,to travel,to travel / traveling / travel,감정의 원인: 형용사 + to V (부사적 용법)
+327,1,My father avoids cleaning the room.,아버지는 방을 청소하는 것을 피한다.,cleaning,cleaning / to clean / clean,avoid는 동명사(-ing)를 목적어로 취해요. (avoid cleaning)
+328,1,She plans to read books.,그녀는 책을 읽는 것을 계획한다.,to read,to read / reading / read,plan는 to부정사를 목적어로 취해요. (plan to read)
+329,2,I remember playing soccer last year.,나는 작년에 축구를 하는 것을 기억한다.,playing,playing / to play / play,remember -ing: (이미) ~한 것을 기억하다
+330,2,We stopped to play soccer for a break.,우리는 축구를 하는 것을 하려고 멈췄다.,to play,to play / playing / play,stop to V: ~하기 위해 멈추다
+331,1,My father promises to clean the room.,아버지는 방을 청소하는 것을 약속한다.,to clean,to clean / cleaning / clean,promise는 to부정사를 목적어로 취해요. (promise to clean)
+332,1,My father refuses to draw pictures.,아버지는 그림을 그리는 것을 거절한다.,to draw,to draw / drawing / draw,refuse는 to부정사를 목적어로 취해요. (refuse to draw)
+333,3,They spent the whole day cooking dinner.,그들은 하루 종일 저녁을 요리하는 것에 시간을 보냈다.,cooking,cooking / to cook / cook,spend + 시간 + -ing: ~하는 데 시간을 쓰다
+334,1,Mina needs to travel abroad.,미나는 해외여행을 하는 것을 필요로 한다.,to travel,to travel / traveling / travel,need는 to부정사를 목적어로 취해요. (need to travel)
+335,1,My sister went there to cook dinner.,저녁을 요리하는 것을 하기 위해 거기에 갔다.,to cook,to cook / cooking / cook,목적(~하기 위해)을 나타내는 to V
+336,2,"She forgot to cook dinner, so it was not done.",그녀는 저녁을 요리하는 것을 잊어서 하지 못했다.,to cook,to cook / cooking / cook,forget to V: ~할 것을 잊다
+337,3,She is used to riding a bike.,그녀는 자전거를 타는 것에 익숙하다.,riding,riding / to ride / ride,be used to -ing: ~하는 데 익숙하다
+338,3,I'm looking forward to singing songs.,나는 노래를 부르는 것을 기대하고 있다.,singing,singing / to sing / sing,look forward to + 동명사 (to는 전치사)
+339,2,Mina was glad to swim in the sea.,바다에서 수영하는 것이 기뻤다.,to swim,to swim / swimming / swim,감정의 원인: 형용사 + to V (부사적 용법)
+340,1,Tom considers dancing on stage.,톰은 무대에서 춤추는 것을 고려한다.,dancing,dancing / to dance / dance,consider는 동명사(-ing)를 목적어로 취해요. (consider dancing)
+341,3,I couldn't help reading books.,나는 책을 읽는 것을 하지 않을 수 없었다.,reading,reading / to read / read,cannot help -ing: ~하지 않을 수 없다
+342,1,My father gives up swimming in the sea.,아버지는 바다에서 수영하는 것을 포기한다.,swimming,swimming / to swim / swim,give up는 동명사(-ing)를 목적어로 취해요. (give up swimming)
+343,2,I remember swimming in the sea last year.,나는 작년에 바다에서 수영하는 것을 기억한다.,swimming,swimming / to swim / swim,remember -ing: (이미) ~한 것을 기억하다
+344,2,We stopped to clean the room for a break.,우리는 방을 청소하는 것을 하려고 멈췄다.,to clean,to clean / cleaning / clean,stop to V: ~하기 위해 멈추다
+345,1,Tom suggests singing songs.,톰은 노래를 부르는 것을 제안한다.,singing,singing / to sing / sing,suggest는 동명사(-ing)를 목적어로 취해요. (suggest singing)
+346,1,She gives up swimming in the sea.,그녀는 바다에서 수영하는 것을 포기한다.,swimming,swimming / to swim / swim,give up는 동명사(-ing)를 목적어로 취해요. (give up swimming)
+347,2,He was glad to cook dinner.,저녁을 요리하는 것이 기뻤다.,to cook,to cook / cooking / cook,감정의 원인: 형용사 + to V (부사적 용법)
+348,2,She was glad to travel abroad.,해외여행을 하는 것이 기뻤다.,to travel,to travel / traveling / travel,감정의 원인: 형용사 + to V (부사적 용법)
+349,1,He finishes writing letters.,그는 편지를 쓰는 것을 끝낸다.,writing,writing / to write / write,finish는 동명사(-ing)를 목적어로 취해요. (finish writing)
+350,2,He was glad to play soccer.,축구를 하는 것이 기뻤다.,to play,to play / playing / play,감정의 원인: 형용사 + to V (부사적 용법)
+351,3,I couldn't help traveling abroad.,나는 해외여행을 하는 것을 하지 않을 수 없었다.,traveling,traveling / to travel / travel,cannot help -ing: ~하지 않을 수 없다
+352,1,Tom stops singing songs.,톰은 노래를 부르는 것을 그만둔다.,singing,singing / to sing / sing,stop는 동명사(-ing)를 목적어로 취해요. (stop singing)
+353,3,She is too tired to write letters.,그녀는 너무 피곤해서 편지를 쓰는 것을 할 수 없다.,to write,to write / writing / write,too + 형용사 + to V: 너무 ~해서 …할 수 없다
+354,3,They spent the whole day playing soccer.,그들은 하루 종일 축구를 하는 것에 시간을 보냈다.,playing,playing / to play / play,spend + 시간 + -ing: ~하는 데 시간을 쓰다
+355,2,We stopped to cook dinner for a break.,우리는 저녁을 요리하는 것을 하려고 멈췄다.,to cook,to cook / cooking / cook,stop to V: ~하기 위해 멈추다
+356,2,We stopped to read books for a break.,우리는 책을 읽는 것을 하려고 멈췄다.,to read,to read / reading / read,stop to V: ~하기 위해 멈추다
+357,3,I regret cleaning the room yesterday.,나는 어제 방을 청소하는 것을 후회한다.,cleaning,cleaning / to clean / clean,regret -ing: ~한 것을 후회하다
+358,1,My brother keeps cooking dinner.,내 동생은 저녁을 요리하는 것을 계속한다.,cooking,cooking / to cook / cook,keep는 동명사(-ing)를 목적어로 취해요. (keep cooking)
+359,2,Mina was glad to ride a bike.,자전거를 타는 것이 기뻤다.,to ride,to ride / riding / ride,감정의 원인: 형용사 + to V (부사적 용법)
+360,1,Tom wishes to cook dinner.,톰은 저녁을 요리하는 것을 바란다.,to cook,to cook / cooking / cook,wish는 to부정사를 목적어로 취해요. (wish to cook)
+361,3,She is too tired to swim in the sea.,그녀는 너무 피곤해서 바다에서 수영하는 것을 할 수 없다.,to swim,to swim / swimming / swim,too + 형용사 + to V: 너무 ~해서 …할 수 없다
+362,3,They spent the whole day singing songs.,그들은 하루 종일 노래를 부르는 것에 시간을 보냈다.,singing,singing / to sing / sing,spend + 시간 + -ing: ~하는 데 시간을 쓰다
+363,2,It is fun to learn English.,영어를 배우는 것은 재미있다.,to learn,to learn / learning / learn,가주어 It ~ to V (진주어)
+364,3,They spent the whole day writing letters.,그들은 하루 종일 편지를 쓰는 것에 시간을 보냈다.,writing,writing / to write / write,spend + 시간 + -ing: ~하는 데 시간을 쓰다
+365,1,My father expects to read books.,아버지는 책을 읽는 것을 기대한다.,to read,to read / reading / read,expect는 to부정사를 목적어로 취해요. (expect to read)
+366,1,My father refuses to play soccer.,아버지는 축구를 하는 것을 거절한다.,to play,to play / playing / play,refuse는 to부정사를 목적어로 취해요. (refuse to play)
+367,1,My brother practices singing songs.,내 동생은 노래를 부르는 것을 연습한다.,singing,singing / to sing / sing,practice는 동명사(-ing)를 목적어로 취해요. (practice singing)
+368,2,Tom was glad to sing songs.,노래를 부르는 것이 기뻤다.,to sing,to sing / singing / sing,감정의 원인: 형용사 + to V (부사적 용법)
+369,3,They spent the whole day dancing on stage.,그들은 하루 종일 무대에서 춤추는 것에 시간을 보냈다.,dancing,dancing / to dance / dance,spend + 시간 + -ing: ~하는 데 시간을 쓰다
+370,1,Tom hopes to read books.,톰은 책을 읽는 것을 희망한다.,to read,to read / reading / read,hope는 to부정사를 목적어로 취해요. (hope to read)
+371,2,She was glad to ride a bike.,자전거를 타는 것이 기뻤다.,to ride,to ride / riding / ride,감정의 원인: 형용사 + to V (부사적 용법)
+372,2,She was glad to sing songs.,노래를 부르는 것이 기뻤다.,to sing,to sing / singing / sing,감정의 원인: 형용사 + to V (부사적 용법)
+373,2,He was glad to read books.,책을 읽는 것이 기뻤다.,to read,to read / reading / read,감정의 원인: 형용사 + to V (부사적 용법)
+374,2,He was kind enough to read books.,그는 책을 읽는 것을 할 만큼 친절했다.,to read,to read / reading / read,형용사 + enough + to V: ~할 만큼 충분히 …한
+375,1,Tom finishes swimming in the sea.,톰은 바다에서 수영하는 것을 끝낸다.,swimming,swimming / to swim / swim,finish는 동명사(-ing)를 목적어로 취해요. (finish swimming)
+376,1,She avoids playing soccer.,그녀는 축구를 하는 것을 피한다.,playing,playing / to play / play,avoid는 동명사(-ing)를 목적어로 취해요. (avoid playing)
+377,2,He was kind enough to cook dinner.,그는 저녁을 요리하는 것을 할 만큼 친절했다.,to cook,to cook / cooking / cook,형용사 + enough + to V: ~할 만큼 충분히 …한
+378,1,She learns to ride a bike.,그녀는 자전거를 타는 것을 배운다.,to ride,to ride / riding / ride,learn는 to부정사를 목적어로 취해요. (learn to ride)
+379,2,We stopped to swim in the sea for a break.,우리는 바다에서 수영하는 것을 하려고 멈췄다.,to swim,to swim / swimming / swim,stop to V: ~하기 위해 멈추다
+380,2,We stopped to write letters for a break.,우리는 편지를 쓰는 것을 하려고 멈췄다.,to write,to write / writing / write,stop to V: ~하기 위해 멈추다
+381,1,She hopes to cook dinner.,그녀는 저녁을 요리하는 것을 희망한다.,to cook,to cook / cooking / cook,hope는 to부정사를 목적어로 취해요. (hope to cook)
+382,2,My sister was glad to play soccer.,축구를 하는 것이 기뻤다.,to play,to play / playing / play,감정의 원인: 형용사 + to V (부사적 용법)
+383,1,My father suggests cleaning the room.,아버지는 방을 청소하는 것을 제안한다.,cleaning,cleaning / to clean / clean,suggest는 동명사(-ing)를 목적어로 취해요. (suggest cleaning)
+384,2,Remember to learn English tomorrow.,내일 영어를 배우는 것을 잊지 마라.,to learn,to learn / learning / learn,remember to V: (앞으로) ~할 것을 기억하다
+385,1,Tom plans to travel abroad.,톰은 해외여행을 하는 것을 계획한다.,to travel,to travel / traveling / travel,plan는 to부정사를 목적어로 취해요. (plan to travel)
+386,2,He stopped cleaning the room.,그는 방을 청소하는 것을 멈췄다.,cleaning,cleaning / to clean / clean,stop -ing: ~하는 것을 멈추다
+387,3,I'm looking forward to dancing on stage.,나는 무대에서 춤추는 것을 기대하고 있다.,dancing,dancing / to dance / dance,look forward to + 동명사 (to는 전치사)
+388,1,She finishes reading books.,그녀는 책을 읽는 것을 끝낸다.,reading,reading / to read / read,finish는 동명사(-ing)를 목적어로 취해요. (finish reading)
+389,1,Tom stops drawing pictures.,톰은 그림을 그리는 것을 그만둔다.,drawing,drawing / to draw / draw,stop는 동명사(-ing)를 목적어로 취해요. (stop drawing)
+390,3,I'm looking forward to cooking dinner.,나는 저녁을 요리하는 것을 기대하고 있다.,cooking,cooking / to cook / cook,look forward to + 동명사 (to는 전치사)
+391,1,My brother needs to dance on stage.,내 동생은 무대에서 춤추는 것을 필요로 한다.,to dance,to dance / dancing / dance,need는 to부정사를 목적어로 취해요. (need to dance)
+392,1,He practices writing letters.,그는 편지를 쓰는 것을 연습한다.,writing,writing / to write / write,practice는 동명사(-ing)를 목적어로 취해요. (practice writing)
+393,3,She is too tired to play soccer.,그녀는 너무 피곤해서 축구를 하는 것을 할 수 없다.,to play,to play / playing / play,too + 형용사 + to V: 너무 ~해서 …할 수 없다
+394,2,I remember drawing pictures last year.,나는 작년에 그림을 그리는 것을 기억한다.,drawing,drawing / to draw / draw,remember -ing: (이미) ~한 것을 기억하다
+395,2,Mina was glad to learn English.,영어를 배우는 것이 기뻤다.,to learn,to learn / learning / learn,감정의 원인: 형용사 + to V (부사적 용법)
+396,1,My father enjoys cleaning the room.,아버지는 방을 청소하는 것을 즐긴다.,cleaning,cleaning / to clean / clean,enjoy는 동명사(-ing)를 목적어로 취해요. (enjoy cleaning)
+397,3,I couldn't help swimming in the sea.,나는 바다에서 수영하는 것을 하지 않을 수 없었다.,swimming,swimming / to swim / swim,cannot help -ing: ~하지 않을 수 없다
+398,1,Mina refuses to travel abroad.,미나는 해외여행을 하는 것을 거절한다.,to travel,to travel / traveling / travel,refuse는 to부정사를 목적어로 취해요. (refuse to travel)
+399,3,I'm looking forward to reading books.,나는 책을 읽는 것을 기대하고 있다.,reading,reading / to read / read,look forward to + 동명사 (to는 전치사)
+400,2,He stopped playing soccer.,그는 축구를 하는 것을 멈췄다.,playing,playing / to play / play,stop -ing: ~하는 것을 멈추다
+401,3,I regret reading books yesterday.,나는 어제 책을 읽는 것을 후회한다.,reading,reading / to read / read,regret -ing: ~한 것을 후회하다
+402,3,She is used to drawing pictures.,그녀는 그림을 그리는 것에 익숙하다.,drawing,drawing / to draw / draw,be used to -ing: ~하는 데 익숙하다
+403,3,They spent the whole day reading books.,그들은 하루 종일 책을 읽는 것에 시간을 보냈다.,reading,reading / to read / read,spend + 시간 + -ing: ~하는 데 시간을 쓰다
+404,1,Tom minds cooking dinner.,톰은 저녁을 요리하는 것을 꺼린다.,cooking,cooking / to cook / cook,mind는 동명사(-ing)를 목적어로 취해요. (mind cooking)
+405,1,My brother avoids reading books.,내 동생은 책을 읽는 것을 피한다.,reading,reading / to read / read,avoid는 동명사(-ing)를 목적어로 취해요. (avoid reading)
+406,1,He wishes to write letters.,그는 편지를 쓰는 것을 바란다.,to write,to write / writing / write,wish는 to부정사를 목적어로 취해요. (wish to write)
+407,3,She is used to playing soccer.,그녀는 축구를 하는 것에 익숙하다.,playing,playing / to play / play,be used to -ing: ~하는 데 익숙하다
+408,3,It is no use cleaning the room now.,지금 방을 청소하는 것은 소용없다.,cleaning,cleaning / to clean / clean,It is no use -ing: ~해도 소용없다
+409,2,Mina was glad to play soccer.,축구를 하는 것이 기뻤다.,to play,to play / playing / play,감정의 원인: 형용사 + to V (부사적 용법)
+410,3,They spent the whole day learning English.,그들은 하루 종일 영어를 배우는 것에 시간을 보냈다.,learning,learning / to learn / learn,spend + 시간 + -ing: ~하는 데 시간을 쓰다
+411,3,She is used to learning English.,그녀는 영어를 배우는 것에 익숙하다.,learning,learning / to learn / learn,be used to -ing: ~하는 데 익숙하다
+412,3,I'm looking forward to drawing pictures.,나는 그림을 그리는 것을 기대하고 있다.,drawing,drawing / to draw / draw,look forward to + 동명사 (to는 전치사)
+413,1,She wants to clean the room.,그녀는 방을 청소하는 것을 원한다.,to clean,to clean / cleaning / clean,want는 to부정사를 목적어로 취해요. (want to clean)
+414,2,My sister was glad to travel abroad.,해외여행을 하는 것이 기뻤다.,to travel,to travel / traveling / travel,감정의 원인: 형용사 + to V (부사적 용법)
+415,1,My sister went there to clean the room.,방을 청소하는 것을 하기 위해 거기에 갔다.,to clean,to clean / cleaning / clean,목적(~하기 위해)을 나타내는 to V
+416,2,We stopped to travel abroad for a break.,우리는 해외여행을 하는 것을 하려고 멈췄다.,to travel,to travel / traveling / travel,stop to V: ~하기 위해 멈추다
+417,1,My brother decides to travel abroad.,내 동생은 해외여행을 하는 것을 결심한다.,to travel,to travel / traveling / travel,decide는 to부정사를 목적어로 취해요. (decide to travel)
+418,2,Mina was glad to sing songs.,노래를 부르는 것이 기뻤다.,to sing,to sing / singing / sing,감정의 원인: 형용사 + to V (부사적 용법)
+419,2,My sister was glad to sing songs.,노래를 부르는 것이 기뻤다.,to sing,to sing / singing / sing,감정의 원인: 형용사 + to V (부사적 용법)
+420,2,He was glad to learn English.,영어를 배우는 것이 기뻤다.,to learn,to learn / learning / learn,감정의 원인: 형용사 + to V (부사적 용법)
+421,2,Mina was glad to cook dinner.,저녁을 요리하는 것이 기뻤다.,to cook,to cook / cooking / cook,감정의 원인: 형용사 + to V (부사적 용법)
+422,2,"She forgot to ride a bike, so it was not done.",그녀는 자전거를 타는 것을 잊어서 하지 못했다.,to ride,to ride / riding / ride,forget to V: ~할 것을 잊다
+423,1,He needs to read books.,그는 책을 읽는 것을 필요로 한다.,to read,to read / reading / read,need는 to부정사를 목적어로 취해요. (need to read)
+424,2,"She forgot to draw pictures, so it was not done.",그녀는 그림을 그리는 것을 잊어서 하지 못했다.,to draw,to draw / drawing / draw,forget to V: ~할 것을 잊다
+425,1,My brother hopes to sing songs.,내 동생은 노래를 부르는 것을 희망한다.,to sing,to sing / singing / sing,hope는 to부정사를 목적어로 취해요. (hope to sing)
+426,1,My father gives up cleaning the room.,아버지는 방을 청소하는 것을 포기한다.,cleaning,cleaning / to clean / clean,give up는 동명사(-ing)를 목적어로 취해요. (give up cleaning)
+427,1,He gives up cooking dinner.,그는 저녁을 요리하는 것을 포기한다.,cooking,cooking / to cook / cook,give up는 동명사(-ing)를 목적어로 취해요. (give up cooking)
+428,2,Remember to play soccer tomorrow.,내일 축구를 하는 것을 잊지 마라.,to play,to play / playing / play,remember to V: (앞으로) ~할 것을 기억하다
+429,2,I remember traveling abroad last year.,나는 작년에 해외여행을 하는 것을 기억한다.,traveling,traveling / to travel / travel,remember -ing: (이미) ~한 것을 기억하다
+430,2,My sister was glad to cook dinner.,저녁을 요리하는 것이 기뻤다.,to cook,to cook / cooking / cook,감정의 원인: 형용사 + to V (부사적 용법)
+431,3,It is no use swimming in the sea now.,지금 바다에서 수영하는 것은 소용없다.,swimming,swimming / to swim / swim,It is no use -ing: ~해도 소용없다
+432,1,Mina plans to read books.,미나는 책을 읽는 것을 계획한다.,to read,to read / reading / read,plan는 to부정사를 목적어로 취해요. (plan to read)
+433,2,Remember to dance on stage tomorrow.,내일 무대에서 춤추는 것을 잊지 마라.,to dance,to dance / dancing / dance,remember to V: (앞으로) ~할 것을 기억하다
+434,1,My father keeps singing songs.,아버지는 노래를 부르는 것을 계속한다.,singing,singing / to sing / sing,keep는 동명사(-ing)를 목적어로 취해요. (keep singing)
+435,1,Tom needs to cook dinner.,톰은 저녁을 요리하는 것을 필요로 한다.,to cook,to cook / cooking / cook,need는 to부정사를 목적어로 취해요. (need to cook)
+436,2,My sister was glad to read books.,책을 읽는 것이 기뻤다.,to read,to read / reading / read,감정의 원인: 형용사 + to V (부사적 용법)
+437,3,I regret writing letters yesterday.,나는 어제 편지를 쓰는 것을 후회한다.,writing,writing / to write / write,regret -ing: ~한 것을 후회하다
+438,2,It is fun to draw pictures.,그림을 그리는 것은 재미있다.,to draw,to draw / drawing / draw,가주어 It ~ to V (진주어)
+439,2,She was glad to play soccer.,축구를 하는 것이 기뻤다.,to play,to play / playing / play,감정의 원인: 형용사 + to V (부사적 용법)
+440,3,It is no use playing soccer now.,지금 축구를 하는 것은 소용없다.,playing,playing / to play / play,It is no use -ing: ~해도 소용없다
+441,1,Mina went there to swim in the sea.,바다에서 수영하는 것을 하기 위해 거기에 갔다.,to swim,to swim / swimming / swim,목적(~하기 위해)을 나타내는 to V
+442,3,I'm looking forward to learning English.,나는 영어를 배우는 것을 기대하고 있다.,learning,learning / to learn / learn,look forward to + 동명사 (to는 전치사)
+443,1,She keeps reading books.,그녀는 책을 읽는 것을 계속한다.,reading,reading / to read / read,keep는 동명사(-ing)를 목적어로 취해요. (keep reading)
+444,2,It is fun to clean the room.,방을 청소하는 것은 재미있다.,to clean,to clean / cleaning / clean,가주어 It ~ to V (진주어)
+445,1,He went there to clean the room.,방을 청소하는 것을 하기 위해 거기에 갔다.,to clean,to clean / cleaning / clean,목적(~하기 위해)을 나타내는 to V
+446,2,My sister was glad to write letters.,편지를 쓰는 것이 기뻤다.,to write,to write / writing / write,감정의 원인: 형용사 + to V (부사적 용법)
+447,1,She promises to dance on stage.,그녀는 무대에서 춤추는 것을 약속한다.,to dance,to dance / dancing / dance,promise는 to부정사를 목적어로 취해요. (promise to dance)
+448,2,I remember reading books last year.,나는 작년에 책을 읽는 것을 기억한다.,reading,reading / to read / read,remember -ing: (이미) ~한 것을 기억하다
+449,3,She is used to swimming in the sea.,그녀는 바다에서 수영하는 것에 익숙하다.,swimming,swimming / to swim / swim,be used to -ing: ~하는 데 익숙하다
+450,1,My brother plans to cook dinner.,내 동생은 저녁을 요리하는 것을 계획한다.,to cook,to cook / cooking / cook,plan는 to부정사를 목적어로 취해요. (plan to cook)
+451,2,Remember to swim in the sea tomorrow.,내일 바다에서 수영하는 것을 잊지 마라.,to swim,to swim / swimming / swim,remember to V: (앞으로) ~할 것을 기억하다
+452,3,It is no use traveling abroad now.,지금 해외여행을 하는 것은 소용없다.,traveling,traveling / to travel / travel,It is no use -ing: ~해도 소용없다
+453,1,He finishes traveling abroad.,그는 해외여행을 하는 것을 끝낸다.,traveling,traveling / to travel / travel,finish는 동명사(-ing)를 목적어로 취해요. (finish traveling)
+454,2,I remember cleaning the room last year.,나는 작년에 방을 청소하는 것을 기억한다.,cleaning,cleaning / to clean / clean,remember -ing: (이미) ~한 것을 기억하다
+455,2,He stopped drawing pictures.,그는 그림을 그리는 것을 멈췄다.,drawing,drawing / to draw / draw,stop -ing: ~하는 것을 멈추다
+456,2,Remember to read books tomorrow.,내일 책을 읽는 것을 잊지 마라.,to read,to read / reading / read,remember to V: (앞으로) ~할 것을 기억하다
+457,1,My brother gives up cooking dinner.,내 동생은 저녁을 요리하는 것을 포기한다.,cooking,cooking / to cook / cook,give up는 동명사(-ing)를 목적어로 취해요. (give up cooking)
+458,1,He gives up dancing on stage.,그는 무대에서 춤추는 것을 포기한다.,dancing,dancing / to dance / dance,give up는 동명사(-ing)를 목적어로 취해요. (give up dancing)
+459,3,It is no use drawing pictures now.,지금 그림을 그리는 것은 소용없다.,drawing,drawing / to draw / draw,It is no use -ing: ~해도 소용없다

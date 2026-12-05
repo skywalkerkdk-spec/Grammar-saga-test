@@ -1,0 +1,601 @@
+﻿난이도,유형,문장,성분 표시[S=주어 O=목적어 C=보어 D=동사 M=수식어 등],해석,해설
+beginner,B,She became a doctor,She[S] became[V] a doctor[C],그녀는 의사가 되었다.,
+beginner,B,The leaves turned red in autumn,The leaves[S] turned[V] red[C] in autumn[M],가을에 나뭇잎이 빨갛게 변했다.,
+beginner,B,My dream is to become a teacher,My dream[S] is[V] to become a teacher[C],내 꿈은 선생님이 되는 것이다.,
+beginner,B,The cave looks dark and scary,The cave[S] looks[V] dark and scary[C],동굴은 어둡고 무서워 보인다.,
+beginner,B,This cake tastes sweet,This cake[S] tastes[V] sweet[C],이 케이크는 달콤하다.,
+beginner,B,He stayed calm during the test,He[S] stayed[V] calm[C] during the test[M],그는 시험 동안 침착했다.,
+beginner,B,The students grew tired after lunch,The students[S] grew[V] tired[C] after lunch[M],학생들은 점심 후에 피곤해졌다.,
+beginner,B,Your idea sounds great,Your idea[S] sounds[V] great[C],네 생각은 훌륭하게 들린다.,
+beginner,B,My brother is a soldier,My brother[S] is[V] a soldier[C],내 형은 군인이다.,
+beginner,B,The sky became dark,The sky[S] became[V] dark[C],하늘이 어두워졌다.,
+beginner,B,This flower smells sweet,This flower[S] smells[V] sweet[C],이 꽃은 달콤한 향기가 난다.,
+beginner,B,The baby looks sleepy,The baby[S] looks[V] sleepy[C],아기는 졸려 보인다.,
+beginner,B,The test was easy,The test[S] was[V] easy[C],시험은 쉬웠다.,
+beginner,B,He became a famous actor,He[S] became[V] a famous actor[C],그는 유명한 배우가 되었다.,
+beginner,B,The water feels cold,The water[S] feels[V] cold[C],물이 차갑게 느껴진다.,
+beginner,B,My mom looked worried,My mom[S] looked[V] worried[C],엄마는 걱정스러워 보이셨다.,
+beginner,B,The story sounds strange,The story[S] sounds[V] strange[C],그 이야기는 이상하게 들린다.,
+beginner,B,The road got wet,The road[S] got[V] wet[C],길이 젖었다.,
+beginner,B,I felt happy at the party,I[S] felt[V] happy[C] at the party[M],나는 파티에서 행복했다.,
+beginner,B,Her voice sounds beautiful,Her voice[S] sounds[V] beautiful[C],그녀의 목소리는 아름답게 들린다.,
+beginner,B,The room was quiet,The room[S] was[V] quiet[C],방은 조용했다.,
+beginner,B,The dog seems friendly,The dog[S] seems[V] friendly[C],그 개는 친절해 보인다.,
+beginner,B,She remained silent,She[S] remained[V] silent[C],그녀는 계속 침묵했다.,
+beginner,B,The apples turned brown,The apples[S] turned[V] brown[C],사과들이 갈색으로 변했다.,
+beginner,B,My father is a firefighter,My father[S] is[V] a firefighter[C],아버지는 소방관이시다.,
+beginner,B,The weather became warm in April,The weather[S] became[V] warm[C] in April[M],4월에 날씨가 따뜻해졌다.,
+beginner,B,The movie was boring,The movie[S] was[V] boring[C],그 영화는 지루했다.,
+beginner,B,You look great today,You[S] look[V] great[C] today[M],너 오늘 멋져 보여.,
+beginner,B,The bread smells delicious,The bread[S] smells[V] delicious[C],빵에서 맛있는 냄새가 난다.,
+beginner,B,He fell asleep on the sofa,He[S] fell[V] asleep[C] on the sofa[M],그는 소파 위에서 잠들었다.,
+beginner,B,The cookies taste salty,The cookies[S] taste[V] salty[C],쿠키들이 짜다.,
+beginner,B,The princess became a queen,The princess[S] became[V] a queen[C],공주는 여왕이 되었다.,
+beginner,B,The streets were empty,The streets[S] were[V] empty[C],거리들이 텅 비어 있었다.,
+beginner,B,The kids got hungry,The kids[S] got[V] hungry[C],아이들이 배고파졌다.,
+beginner,B,The music sounds loud,The music[S] sounds[V] loud[C],그 음악은 시끄럽게 들린다.,
+beginner,B,This chair feels comfortable,This chair[S] feels[V] comfortable[C],이 의자는 편안하다.,
+beginner,B,My dog grew old,My dog[S] grew[V] old[C],우리 개는 늙었다.,
+beginner,B,The answer seems correct,The answer[S] seems[V] correct[C],그 답은 맞는 것 같다.,
+beginner,B,She is my best friend,She[S] is[V] my best friend[C],그녀는 내 가장 친한 친구이다.,
+beginner,B,The sea looks calm this morning,The sea[S] looks[V] calm[C] this morning[M],오늘 아침 바다는 잔잔해 보인다.,
+beginner,B,The village stayed peaceful,The village[S] stayed[V] peaceful[C],마을은 평화로웠다.,
+beginner,B,The players looked nervous,The players[S] looked[V] nervous[C],선수들은 긴장해 보였다.,
+beginner,B,His plan sounds perfect,His plan[S] sounds[V] perfect[C],그의 계획은 완벽하게 들린다.,
+beginner,B,The tea went cold,The tea[S] went[V] cold[C],차가 식었다.,
+beginner,B,The garden looks lovely in spring,The garden[S] looks[V] lovely[C] in spring[M],봄에 정원은 사랑스러워 보인다.,
+beginner,B,My grandmother is a good cook,My grandmother[S] is[V] a good cook[C],우리 할머니는 요리를 잘하신다.,
+beginner,B,The night became cold,The night[S] became[V] cold[C],밤이 추워졌다.,
+beginner,B,His face turned pale,His face[S] turned[V] pale[C],그의 얼굴이 창백해졌다.,
+beginner,B,The pizza tastes great,The pizza[S] tastes[V] great[C],피자가 정말 맛있다.,
+beginner,B,The museum was crowded on Sunday,The museum[S] was[V] crowded[C] on Sunday[M],일요일에 박물관은 붐볐다.,
+beginner,B,The cat looks hungry,The cat[S] looks[V] hungry[C],고양이는 배고파 보인다.,
+beginner,B,My hands felt cold,My hands[S] felt[V] cold[C],내 손이 차갑게 느껴졌다.,
+beginner,B,The library is quiet,The library[S] is[V] quiet[C],도서관은 조용하다.,
+beginner,B,The sky turned orange at sunset,The sky[S] turned[V] orange[C] at sunset[M],해 질 녘에 하늘이 주황빛으로 변했다.,
+beginner,B,The boy became a great scientist,The boy[S] became[V] a great scientist[C],그 소년은 훌륭한 과학자가 되었다.,
+beginner,J,The soup smells good,The soup[S] smells[V] good[C],그 수프는 좋은 냄새가 난다.,
+beginner,J,The milk went bad,The milk[S] went[V] bad[C],우유가 상했다.,"<i>go</i>가 ""(어떤 상태가) 되다""로 쓰이면 서브탱커를 불러요."
+beginner,J,He is a famous singer,He[S] is[V] a famous singer[C],그는 유명한 가수이다.,
+beginner,J,The weather turned cold,The weather[S] turned[V] cold[C],날씨가 추워졌다.,
+beginner,J,The music sounds beautiful,The music[S] sounds[V] beautiful[C],그 음악은 아름답게 들린다.,
+beginner,J,She looks tired,She[S] looks[V] tired[C],그녀는 피곤해 보인다.,
+beginner,J,This blanket feels soft,This blanket[S] feels[V] soft[C],이 담요는 부드럽다.,
+beginner,J,My uncle became a pilot,My uncle[S] became[V] a pilot[C],우리 삼촌은 조종사가 되셨다.,
+beginner,J,The room got dark,The room[S] got[V] dark[C],방이 어두워졌다.,
+beginner,J,The lemon tastes sour,The lemon[S] tastes[V] sour[C],레몬은 시다.,
+beginner,J,They are my classmates,They[S] are[V] my classmates[C],그들은 내 반 친구들이다.,
+beginner,J,The students kept quiet,The students[S] kept[V] quiet[C],학생들은 조용히 있었다.,
+beginner,J,The puppy seems happy,The puppy[S] seems[V] happy[C],강아지는 행복해 보인다.,
+beginner,J,The plan sounds interesting,The plan[S] sounds[V] interesting[C],그 계획은 흥미롭게 들린다.,
+beginner,J,The leaves turned yellow,The leaves[S] turned[V] yellow[C],잎들이 노랗게 변했다.,
+beginner,J,He got angry,He[S] got[V] angry[C],그는 화가 났다.,
+beginner,J,The flowers smell wonderful,The flowers[S] smell[V] wonderful[C],꽃들의 향기가 훌륭하다.,
+beginner,J,My shoes got dirty,My shoes[S] got[V] dirty[C],내 신발이 더러워졌다.,
+beginner,J,The question seems difficult,The question[S] seems[V] difficult[C],그 질문은 어려워 보인다.,
+beginner,J,She became a lawyer,She[S] became[V] a lawyer[C],그녀는 변호사가 되었다.,
+beginner,J,The coffee smells strong,The coffee[S] smells[V] strong[C],커피 향이 진하다.,
+beginner,J,The boy grew tall,The boy[S] grew[V] tall[C],그 소년은 키가 커졌다.,
+beginner,J,The city is beautiful,The city[S] is[V] beautiful[C],그 도시는 아름답다.,
+beginner,J,The fruit went bad,The fruit[S] went[V] bad[C],그 과일은 상했다.,
+beginner,J,My mom looked surprised,My mom[S] looked[V] surprised[C],엄마는 놀란 것처럼 보이셨다.,
+beginner,J,His words sound true,His words[S] sound[V] true[C],그의 말은 사실처럼 들린다.,
+beginner,J,The bath feels warm,The bath[S] feels[V] warm[C],목욕물이 따뜻하다.,
+beginner,J,The children fell silent,The children[S] fell[V] silent[C],아이들은 조용해졌다.,
+beginner,J,The sky looks clear today,The sky[S] looks[V] clear[C] today[M],오늘 하늘은 맑아 보인다.,
+beginner,J,The tomatoes turned red,The tomatoes[S] turned[V] red[C],토마토들이 빨갛게 익었다.,
+beginner,J,He turned the key,He[S] turned[V] the key[O],그는 열쇠를 돌렸다.,같은 <i>turn</i>이라도 He ≠ the key라서 목표를 노리는 딜러가 필요해요.
+beginner,J,She gave me a book,She[S] gave[V] me[IO] a book[DO],그녀는 나에게 책을 주었다.,
+beginner,J,I enjoy music,I[S] enjoy[V] music[O],나는 음악을 즐긴다.,
+beginner,J,They elected him captain,They[S] elected[V] him[O] captain[OC],그들은 그를 주장으로 뽑았다.,
+beginner,J,My mom bought me new shoes,My mom[S] bought[V] me[IO] new shoes[DO],엄마가 나에게 새 신발을 사 주셨다.,
+beginner,J,He smelled the flower,He[S] smelled[V] the flower[O],그는 꽃 냄새를 맡았다.,"이번 <i>smell</i>은 ""냄새를 맡다""! 대상(목적어)이 필요해요."
+beginner,J,She tasted the soup,She[S] tasted[V] the soup[O],그녀는 수프를 맛보았다.,"이번 <i>taste</i>는 ""맛보다""! 맛볼 대상(목적어)이 필요해요."
+beginner,J,I felt the wind,I[S] felt[V] the wind[O],나는 바람을 느꼈다.,이번 <i>feel</i>은 대상을 느끼는 동사! 목적어가 필요해요.
+beginner,J,We kept the secret,We[S] kept[V] the secret[O],우리는 비밀을 지켰다.,
+beginner,J,He grew tomatoes,He[S] grew[V] tomatoes[O],그는 토마토를 길렀다.,"이번 <i>grow</i>는 ""기르다""! 기를 대상이 필요해요."
+beginner,J,The news made us sad,The news[S] made[V] us[O] sad[OC],그 소식은 우리를 슬프게 했다.,
+beginner,J,She kept the door open,She[S] kept[V] the door[O] open[OC],그녀는 문을 열어 두었다.,
+beginner,J,He told me the truth,He[S] told[V] me[IO] the truth[DO],그는 나에게 진실을 말해 주었다.,
+beginner,J,I got a letter,I[S] got[V] a letter[O],나는 편지를 받았다.,"이번 <i>get</i>은 ""받다""! 받을 대상이 필요해요."
+beginner,J,They turned the page,They[S] turned[V] the page[O],그들은 페이지를 넘겼다.,
+beginner,J,My aunt sent me a gift,My aunt[S] sent[V] me[IO] a gift[DO],이모는 나에게 선물을 보내 주셨다.,
+beginner,J,We call our dog Max,We[S] call[V] our dog[O] Max[OC],우리는 우리 개를 맥스라고 부른다.,
+beginner,J,He found his wallet,He[S] found[V] his wallet[O],그는 지갑을 찾았다.,
+beginner,J,I made a cake,I[S] made[V] a cake[O],나는 케이크를 만들었다.,
+beginner,J,The teacher asked me a question,The teacher[S] asked[V] me[IO] a question[DO],선생님은 나에게 질문을 하셨다.,
+beginner,C,This soup tastes good,This soup[S] tastes[V] good[C],이 수프는 맛이 좋다.,"감각동사(<i>taste, smell, look, sound, feel</i>) 뒤 서브탱커 자리에는 <b>형용사</b>! 부사는 서브탱커가 될 수 없어요."
+beginner,C,You look happy today,You[S] look[V] happy[C] today[M],너 오늘 행복해 보여.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The plan sounds great,The plan[S] sounds[V] great[C],그 계획은 훌륭하게 들린다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The room kept quiet all night,The room[S] kept[V] quiet[C] all night[M],그 방은 밤새 조용했다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,This blanket feels soft,This blanket[S] feels[V] soft[C],이 담요는 부드럽다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,He seems nervous before the exam,He[S] seems[V] nervous[C] before the exam[M],그는 시험 전에 긴장한 것처럼 보인다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The flowers smell sweet,The flowers[S] smell[V] sweet[C],꽃들에서 달콤한 향기가 난다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,She became famous,She[S] became[V] famous[C],그녀는 유명해졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The children got hungry,The children[S] got[V] hungry[C],아이들은 배고파졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The milk went sour,The milk[S] went[V] sour[C],우유가 시큼해졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,Your voice sounds strange,Your voice[S] sounds[V] strange[C],네 목소리가 이상하게 들린다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The weather turned cold,The weather[S] turned[V] cold[C],날씨가 추워졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The old man looked sad,The old man[S] looked[V] sad[C],그 노인은 슬퍼 보였다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The silk feels smooth,The silk[S] feels[V] smooth[C],그 비단은 매끄럽다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The bread smells delicious,The bread[S] smells[V] delicious[C],빵에서 맛있는 냄새가 난다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,He became angry after the game,He[S] became[V] angry[C] after the game[M],그는 경기 후에 화가 났다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The test was easy,The test[S] was[V] easy[C],시험은 쉬웠다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The music sounds loud,The music[S] sounds[V] loud[C],음악이 시끄럽게 들린다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,She stayed calm during the storm,She[S] stayed[V] calm[C] during the storm[M],그녀는 폭풍 동안 침착했다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The lemonade tastes sour,The lemonade[S] tastes[V] sour[C],레모네이드는 시다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,My hands felt cold,My hands[S] felt[V] cold[C],내 손이 차갑게 느껴졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The dog looks friendly,The dog[S] looks[V] friendly[C],그 개는 친절해 보인다.,<i>friendly</i>는 -ly로 끝나지만 <b>형용사</b>예요!
+beginner,C,The baby fell asleep,The baby[S] fell[V] asleep[C],아기가 잠들었다.,<i>fall asleep</i>(잠들다): <i>asleep</i>은 주어 상태를 설명하는 형용사!
+beginner,C,The water became warm,The water[S] became[V] warm[C],물이 따뜻해졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,Her story sounds true,Her story[S] sounds[V] true[C],그녀의 이야기는 사실처럼 들린다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The streets became quiet,The streets[S] became[V] quiet[C],거리들이 조용해졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The cake smells good,The cake[S] smells[V] good[C],케이크에서 좋은 냄새가 난다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The road got icy,The road[S] got[V] icy[C],길이 얼어붙었다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The house looks empty,The house[S] looks[V] empty[C],그 집은 비어 있는 것 같다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,He remained silent,He[S] remained[V] silent[C],그는 계속 침묵했다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The answer seems correct,The answer[S] seems[V] correct[C],그 답은 맞는 것 같다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,She grew tired,She[S] grew[V] tired[C],그녀는 피곤해졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,This pillow feels comfortable,This pillow[S] feels[V] comfortable[C],이 베개는 편안하다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The idea sounds wonderful,The idea[S] sounds[V] wonderful[C],그 아이디어는 멋지게 들린다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The students looked bored in class,The students[S] looked[V] bored[C] in class[M],학생들은 수업 중에 지루해 보였다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The tea went cold,The tea[S] went[V] cold[C],차가 식었다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The puppy seems hungry,The puppy[S] seems[V] hungry[C],강아지는 배고파 보인다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,My mom looked worried,My mom[S] looked[V] worried[C],엄마는 걱정스러워 보이셨다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,The night became dark,The night[S] became[V] dark[C],밤이 어두워졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,C,Everything seems fine now,Everything[S] seems[V] fine[C] now[M],이제 모든 게 괜찮아 보인다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,P,The room stayed quiet during the test,The room[S] stayed[V] quiet[C] during the test[M],그 방은 시험 동안 조용했다.,<i>quiet</i>는 수식어가 아니라 서브탱커! 빼면 <i>The room stayed.</i>가 되어 뜻이 이상해져요.
+beginner,P,The baby looks happy in the photo,The baby[S] looks[V] happy[C] in the photo[M],사진 속 아기는 행복해 보인다.,<i>happy</i>는 서브탱커라 떼면 안 돼요.
+beginner,P,My father became a pilot at the age of 30,My father[S] became[V] a pilot[C] at the age of 30[M],우리 아버지는 서른 살에 조종사가 되셨다.,<i>a pilot</i>은 서브탱커!
+beginner,P,The roads got icy last night,The roads[S] got[V] icy[C] last night[M],어젯밤에 도로가 얼어붙었다.,<i>icy</i>는 서브탱커!
+beginner,P,The sky turned gray in the afternoon,The sky[S] turned[V] gray[C] in the afternoon[M],오후에 하늘이 회색으로 변했다.,
+beginner,P,She looked beautiful at the party,She[S] looked[V] beautiful[C] at the party[M],그녀는 파티에서 아름다워 보였다.,
+beginner,P,The students became quiet suddenly,The students[S] became[V] quiet[C] suddenly[M],학생들이 갑자기 조용해졌다.,
+beginner,P,The food tasted great at the restaurant,The food[S] tasted[V] great[C] at the restaurant[M],식당에서 먹은 음식은 맛있었다.,
+beginner,P,My grandfather was a teacher for 40 years,My grandfather[S] was[V] a teacher[C] for 40 years[M],할아버지는 40년 동안 선생님이셨다.,
+beginner,P,The streets became busy in the evening,The streets[S] became[V] busy[C] in the evening[M],저녁에 거리가 붐볐다.,
+beginner,P,He felt sick this morning,He[S] felt[V] sick[C] this morning[M],그는 오늘 아침에 몸이 아팠다.,
+beginner,P,The lake looks calm at dawn,The lake[S] looks[V] calm[C] at dawn[M],새벽에 호수는 잔잔해 보인다.,
+beginner,P,The leaves turn red in October,The leaves[S] turn[V] red[C] in October[M],10월에 나뭇잎들이 빨갛게 변한다.,
+beginner,P,My sister became a nurse last year,My sister[S] became[V] a nurse[C] last year[M],내 언니는 작년에 간호사가 되었다.,
+beginner,P,The soup went cold on the table,The soup[S] went[V] cold[C] on the table[M],수프가 식탁 위에서 식었다.,
+beginner,P,The children seemed excited before the trip,The children[S] seemed[V] excited[C] before the trip[M],아이들은 여행 전에 신나 보였다.,
+beginner,P,The city looks bright at night,The city[S] looks[V] bright[C] at night[M],그 도시는 밤에 밝아 보인다.,
+beginner,P,The bread smells fresh in the morning,The bread[S] smells[V] fresh[C] in the morning[M],아침에는 빵 냄새가 신선하다.,
+beginner,P,Mike is the captain of our team,Mike[S] is[V] the captain[C] of our team[M],마이크는 우리 팀의 주장이다.,
+beginner,P,The water felt cold in the morning,The water[S] felt[V] cold[C] in the morning[M],아침에 물이 차갑게 느껴졌다.,
+beginner,P,The class stayed calm during the fire drill,The class[S] stayed[V] calm[C] during the fire drill[M],반은 소방 훈련 중에 차분했다.,
+beginner,P,The weather becomes hot in July,The weather[S] becomes[V] hot[C] in July[M],7월에는 날씨가 더워진다.,
+beginner,P,His story sounded funny to me,His story[S] sounded[V] funny[C] to me[M],그의 이야기는 나에게 재미있게 들렸다.,
+beginner,P,The kitten fell asleep in my arms,The kitten[S] fell[V] asleep[C] in my arms[M],새끼 고양이는 내 품에서 잠들었다.,
+beginner,P,The park was crowded on Sunday,The park[S] was[V] crowded[C] on Sunday[M],일요일에 공원은 붐볐다.,
+beginner,P,The players looked tired after the game,The players[S] looked[V] tired[C] after the game[M],선수들은 경기 후에 지쳐 보였다.,
+beginner,P,The fruit tastes sweet in summer,The fruit[S] tastes[V] sweet[C] in summer[M],여름에는 과일이 달다.,
+beginner,P,The boy grew strong over the years,The boy[S] grew[V] strong[C] over the years[M],그 소년은 세월이 흐르며 튼튼해졌다.,
+beginner,P,My room is warm in winter,My room[S] is[V] warm[C] in winter[M],내 방은 겨울에 따뜻하다.,
+beginner,P,Everyone remained silent for a moment,Everyone[S] remained[V] silent[C] for a moment[M],모두가 잠시 동안 조용히 있었다.,
+beginner,BB,The slime king looks very angry,The slime king[S] looks[V] very angry[C],슬라임 킹은 매우 화나 보인다.,
+beginner,BB,The slime king became furious,The slime king[S] became[V] furious[C],슬라임 킹이 격노했다.,
+beginner,BB,The cave grew silent suddenly,The cave[S] grew[V] silent[C] suddenly[M],동굴이 갑자기 조용해졌다.,
+beginner,BB,The slime king is the ruler of the cave,The slime king[S] is[V] the ruler[C] of the cave[M],슬라임 킹은 동굴의 지배자이다.,
+beginner,BB,His body turned bright red,His body[S] turned[V] bright red[C],그의 몸이 새빨갛게 변했다.,
+beginner,BB,The air felt heavy,The air[S] felt[V] heavy[C],공기가 무겁게 느껴졌다.,
+beginner,BB,The slime king seems strong,The slime king[S] seems[V] strong[C],슬라임 킹은 강해 보인다.,
+beginner,BB,The ground became sticky,The ground[S] became[V] sticky[C],땅이 끈적해졌다.,
+beginner,BB,The warrior stayed brave,The warrior[S] stayed[V] brave[C],전사는 용감함을 잃지 않았다.,
+beginner,BB,The slime king grew bigger,The slime king[S] grew[V] bigger[C],슬라임 킹이 더 커졌다.,
+beginner,BB,The cave smells terrible,The cave[S] smells[V] terrible[C],동굴에서 끔찍한 냄새가 난다.,
+beginner,BB,The party remained calm,The party[S] remained[V] calm[C],파티는 침착함을 유지했다.,
+beginner,BC,Finally the slime king fell asleep,Finally[M] the slime king[S] fell[V] asleep[C],마침내 슬라임 킹이 잠들었다.,<i>fall asleep</i>(잠들다): <i>asleep</i>이 주어 상태를 설명하는 형용사 서브탱커!
+beginner,BC,At last the slime king became quiet,At last[M] the slime king[S] became[V] quiet[C],마침내 슬라임 킹이 조용해졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,BC,The slime king looked weak,The slime king[S] looked[V] weak[C],슬라임 킹은 약해 보였다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,BC,The slime king grew tired,The slime king[S] grew[V] tired[C],슬라임 킹이 지쳤다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,BC,His voice sounded sad,His voice[S] sounded[V] sad[C],그의 목소리가 슬프게 들렸다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,BC,The cave became bright,The cave[S] became[V] bright[C],동굴이 밝아졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,BC,The slime king seemed nervous,The slime king[S] seemed[V] nervous[C],슬라임 킹은 초조해 보였다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,BC,The air felt fresh again,The air[S] felt[V] fresh[C] again[M],공기가 다시 상쾌해졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,BC,The slime king went silent,The slime king[S] went[V] silent[C],슬라임 킹이 조용해졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,BC,Everything became peaceful,Everything[S] became[V] peaceful[C],모든 것이 평화로워졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,BC,The party felt proud,The party[S] felt[V] proud[C],파티는 자랑스러웠다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,BC,The slime king's crown looked dull,The slime king's crown[S] looked[V] dull[C],슬라임 킹의 왕관은 빛바래 보였다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+beginner,BC,The cave stayed calm after the battle,The cave[S] stayed[V] calm[C] after the battle[M],전투 후 동굴은 고요했다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,B,The boy who sits behind me is my cousin,The boy[S] who sits behind me[M] is[V] my cousin[C],내 뒤에 앉는 소년은 내 사촌이다.,<i>who sits behind me</i>는 boy를 꾸미는 펫! 서브탱커는 <i>my cousin</i>.
+intermediate,B,My goal is to pass the exam,My goal[S] is[V] to pass the exam[C],내 목표는 시험에 합격하는 것이다.,to부정사 덩어리가 주어를 설명하는 서브탱커!
+intermediate,B,The problem is that we have no time,The problem[S] is[V] that we have no time[C],문제는 우리에게 시간이 없다는 것이다.,명사절 <i>that ~</i> 덩어리 전체가 서브탱커!
+intermediate,B,The soup my dad made tasted salty,The soup[S] my dad made[M] tasted[V] salty[C],아빠가 만든 수프는 짠맛이 났다.,
+intermediate,B,He was elected captain,He[S] was elected[V] captain[C],그는 주장으로 선출되었다.,5형식 <i>They elected him captain</i>의 수동태 → 남은 <i>captain</i>은 서브탱커 → 2형식!
+intermediate,B,Her hobby is collecting stamps,Her hobby[S] is[V] collecting stamps[C],그녀의 취미는 우표를 모으는 것이다.,동명사 덩어리 서브탱커!
+intermediate,B,The movie we saw yesterday was boring,The movie[S] we saw yesterday[M] was[V] boring[C],우리가 어제 본 영화는 지루했다.,
+intermediate,B,The question is whether he will come,The question[S] is[V] whether he will come[C],문제는 그가 올지 안 올지이다.,<i>whether ~</i>(~인지 아닌지) 명사절 서브탱커!
+intermediate,B,The leaves turned red in autumn,The leaves[S] turned[V] red[C] in autumn[M],가을에 나뭇잎들이 빨갛게 물들었다.,
+intermediate,B,The girl with short hair looks shy,The girl[S] with short hair[M] looks[V] shy[C],짧은 머리의 소녀는 수줍어 보인다.,
+intermediate,B,The door was painted blue,The door[S] was painted[V] blue[C],문이 파란색으로 칠해졌다.,5형식 수동태 → 남은 <i>blue</i>는 서브탱커 → 2형식!
+intermediate,B,My wish is to travel around the world,My wish[S] is[V] to travel around the world[C],내 소원은 세계 여행을 하는 것이다.,
+intermediate,B,The man who teaches us math seems strict,The man[S] who teaches us math[M] seems[V] strict[C],우리에게 수학을 가르치는 남자는 엄격해 보인다.,관계사절 안의 <i>us math</i>는 펫 속 단어예요!
+intermediate,B,The truth is that I forgot your birthday,The truth[S] is[V] that I forgot your birthday[C],사실은 내가 네 생일을 잊었다는 것이다.,
+intermediate,B,Everyone in the room became quiet,Everyone[S] in the room[M] became[V] quiet[C],방 안의 모든 사람이 조용해졌다.,
+intermediate,B,The room was kept clean,The room[S] was kept[V] clean[C],방은 깨끗하게 유지되었다.,5형식 수동태 → 2형식!
+intermediate,B,His job is taking care of animals,His job[S] is[V] taking care of animals[C],그의 일은 동물을 돌보는 것이다.,
+intermediate,B,The flowers she bought smell sweet,The flowers[S] she bought[M] smell[V] sweet[C],그녀가 산 꽃들은 달콤한 향기가 난다.,
+intermediate,B,The plan is to leave early,The plan[S] is[V] to leave early[C],계획은 일찍 떠나는 것이다.,
+intermediate,B,The story he told us sounded strange,The story[S] he told us[M] sounded[V] strange[C],그가 우리에게 해 준 이야기는 이상하게 들렸다.,
+intermediate,B,She was called a genius,She[S] was called[V] a genius[C],그녀는 천재라고 불렸다.,<i>People called her a genius</i>의 수동태 → 2형식!
+intermediate,B,The reason is that he was sick,The reason[S] is[V] that he was sick[C],이유는 그가 아팠다는 것이다.,
+intermediate,B,The weather got colder at night,The weather[S] got[V] colder[C] at night[M],밤에 날씨가 더 추워졌다.,
+intermediate,B,The students who were chosen felt proud,The students[S] who were chosen[M] felt[V] proud[C],선발된 학생들은 자랑스러워했다.,
+intermediate,B,My favorite activity is reading comics,My favorite activity[S] is[V] reading comics[C],내가 가장 좋아하는 활동은 만화 읽기이다.,
+intermediate,B,The milk in the fridge went bad,The milk[S] in the fridge[M] went[V] bad[C],냉장고 안의 우유가 상했다.,
+intermediate,B,The baby was named Hana,The baby[S] was named[V] Hana[C],아기는 하나라고 이름 지어졌다.,5형식 수동태 → 2형식!
+intermediate,B,The important thing is to do your best,The important thing[S] is[V] to do your best[C],중요한 것은 최선을 다하는 것이다.,
+intermediate,B,The man who lives next door is a firefighter,The man[S] who lives next door[M] is[V] a firefighter[C],옆집 남자는 소방관이다.,
+intermediate,B,My plan is to read ten books this summer,My plan[S] is[V] to read ten books this summer[C],내 계획은 이번 여름에 책 열 권을 읽는 것이다.,
+intermediate,B,The truth is that I was scared,The truth[S] is[V] that I was scared[C],사실 나는 무서웠다.,
+intermediate,B,The pizza we ordered was cold,The pizza[S] we ordered[M] was[V] cold[C],우리가 주문한 피자는 식어 있었다.,
+intermediate,B,Her job is designing clothes,Her job[S] is[V] designing clothes[C],그녀의 일은 옷을 디자인하는 것이다.,
+intermediate,B,The house was painted white,The house[S] was painted[V] white[C],집은 하얗게 칠해졌다.,5형식 수동태 → 2형식
+intermediate,B,The children playing outside look happy,The children[S] playing outside[M] look[V] happy[C],밖에서 노는 아이들은 행복해 보인다.,
+intermediate,B,The question is whether we have enough time,The question[S] is[V] whether we have enough time[C],문제는 우리에게 시간이 충분한지이다.,
+intermediate,B,He became famous after the movie,He[S] became[V] famous[C] after the movie[M],그는 그 영화 이후 유명해졌다.,
+intermediate,B,The girl with glasses is the class president,The girl[S] with glasses[M] is[V] the class president[C],안경을 쓴 소녀가 반장이다.,
+intermediate,B,The room was kept warm,The room[S] was kept[V] warm[C],방은 따뜻하게 유지되었다.,
+intermediate,B,His dream is to play in the World Cup,His dream[S] is[V] to play in the World Cup[C],그의 꿈은 월드컵에서 뛰는 것이다.,
+intermediate,B,The soup tastes too salty,The soup[S] tastes[V] too salty[C],수프가 너무 짜다.,
+intermediate,B,The reason is that I missed the bus,The reason[S] is[V] that I missed the bus[C],이유는 내가 버스를 놓쳤기 때문이다.,
+intermediate,B,The movie I watched last night was exciting,The movie[S] I watched last night[M] was[V] exciting[C],어젯밤 본 영화는 흥미진진했다.,
+intermediate,B,The weather turned cold suddenly,The weather[S] turned[V] cold[C] suddenly[M],날씨가 갑자기 추워졌다.,
+intermediate,B,She was named Grace,She[S] was named[V] Grace[C],그녀는 그레이스라고 이름 지어졌다.,
+intermediate,B,My hobby is taking pictures,My hobby[S] is[V] taking pictures[C],내 취미는 사진 찍기다.,
+intermediate,B,The boy who fell down seemed okay,The boy[S] who fell down[M] seemed[V] okay[C],넘어진 소년은 괜찮아 보였다.,
+intermediate,B,The milk smells strange,The milk[S] smells[V] strange[C],우유에서 이상한 냄새가 난다.,
+intermediate,B,The problem is that the store is closed,The problem[S] is[V] that the store is closed[C],문제는 가게가 문을 닫았다는 것이다.,
+intermediate,B,The leaves on the ground are wet,The leaves[S] on the ground[M] are[V] wet[C],땅 위의 나뭇잎들은 젖어 있다.,
+intermediate,B,He was elected mayor,He[S] was elected[V] mayor[C],그는 시장으로 선출되었다.,
+intermediate,B,My wish is to see my grandma again,My wish[S] is[V] to see my grandma again[C],내 소원은 할머니를 다시 뵙는 것이다.,
+intermediate,B,The students became quiet during the test,The students[S] became[V] quiet[C] during the test[M],학생들은 시험 중에 조용해졌다.,
+intermediate,B,The cake my sister made looks delicious,The cake[S] my sister made[M] looks[V] delicious[C],언니가 만든 케이크는 맛있어 보인다.,
+intermediate,B,The important thing is to stay calm,The important thing[S] is[V] to stay calm[C],중요한 것은 침착함을 유지하는 것이다.,
+intermediate,B,The water in the pool feels cold,The water[S] in the pool[M] feels[V] cold[C],수영장 물이 차갑다.,
+intermediate,J,The girl who won the prize is my sister,The girl[S] who won the prize[M] is[V] my sister[C],상을 탄 소녀는 내 여동생이다.,<i>the prize</i>는 펫(관계사절) 속 단어! 문장은 2형식.
+intermediate,J,My dream is to be a chef,My dream[S] is[V] to be a chef[C],내 꿈은 요리사가 되는 것이다.,
+intermediate,J,The problem is that nobody knows the answer,The problem[S] is[V] that nobody knows the answer[C],문제는 아무도 답을 모른다는 것이다.,명사절 안의 <i>the answer</i>는 덩어리 속 단어예요!
+intermediate,J,He was made the leader,He[S] was made[V] the leader[C],그는 리더가 되었다.,5형식 수동태 → 2형식!
+intermediate,J,The cake you baked looks delicious,The cake[S] you baked[M] looks[V] delicious[C],네가 구운 케이크는 맛있어 보인다.,
+intermediate,J,The walls were painted white,The walls[S] were painted[V] white[C],벽들은 하얗게 칠해졌다.,
+intermediate,J,Her job is helping sick people,Her job[S] is[V] helping sick people[C],그녀의 일은 아픈 사람들을 돕는 것이다.,
+intermediate,J,The man standing at the door seems nervous,The man[S] standing at the door[M] seems[V] nervous[C],문 앞에 서 있는 남자는 긴장한 듯 보인다.,
+intermediate,J,The question is whether we can win,The question[S] is[V] whether we can win[C],문제는 우리가 이길 수 있는지이다.,
+intermediate,J,The town where I grew up remains peaceful,The town[S] where I grew up[M] remains[V] peaceful[C],내가 자란 마을은 여전히 평화롭다.,
+intermediate,J,The children fell asleep quickly,The children[S] fell[V] asleep[C] quickly[M],아이들은 빨리 잠들었다.,
+intermediate,J,The answer he gave was wrong,The answer[S] he gave[M] was[V] wrong[C],그가 한 답은 틀렸다.,
+intermediate,J,She was considered the best player,She[S] was considered[V] the best player[C],그녀는 최고의 선수로 여겨졌다.,
+intermediate,J,The food at the party tasted amazing,The food[S] at the party[M] tasted[V] amazing[C],파티 음식은 놀라운 맛이었다.,
+intermediate,J,The fact is that she lied,The fact[S] is[V] that she lied[C],사실은 그녀가 거짓말을 했다는 것이다.,
+intermediate,J,I believe that you can do it,I[S] believe[V] that you can do it[O],나는 네가 할 수 있다고 믿는다.,명사절 덩어리 목적어 → 3형식! 딜러가 필요해요.
+intermediate,J,She wants to become a singer,She[S] wants[V] to become a singer[O],그녀는 가수가 되고 싶어 한다.,to부정사 목적어 → 3형식
+intermediate,J,The boy who lives next door broke my window,The boy[S] who lives next door[M] broke[V] my window[O],옆집에 사는 소년이 내 창문을 깼다.,
+intermediate,J,I don't know whether he is at home,I[S] don't know[V] whether he is at home[O],나는 그가 집에 있는지 모른다.,
+intermediate,J,My uncle bought me a book,My uncle[S] bought[V] me[IO] a book[DO],삼촌은 나에게 책을 사 주셨다.,
+intermediate,J,They made him the captain,They[S] made[V] him[O] the captain[OC],그들은 그를 주장으로 만들었다.,목적격보어가 있는 5형식 → 이 던전 파티로는 부족!
+intermediate,J,We enjoyed watching the game,We[S] enjoyed[V] watching the game[O],우리는 경기 보는 것을 즐겼다.,
+intermediate,J,He was given a second chance,He[S] was given[V] a second chance[O],그는 두 번째 기회를 받았다.,4형식 수동태 → 남은 <i>a second chance</i>는 목적어 → 3형식
+intermediate,J,The teacher asked us to be quiet,The teacher[S] asked[V] us[O] to be quiet[OC],선생님은 우리에게 조용히 하라고 하셨다.,
+intermediate,J,I found that the door was locked,I[S] found[V] that the door was locked[O],나는 문이 잠겨 있다는 것을 알게 되었다.,
+intermediate,J,The woman who called you was my aunt,The woman[S] who called you[M] was[V] my aunt[C],너에게 전화한 여자는 우리 이모였다.,펫 속 <i>you</i>는 딜러가 아니에요! 2형식.
+intermediate,J,My goal is to win the contest,My goal[S] is[V] to win the contest[C],내 목표는 대회에서 우승하는 것이다.,
+intermediate,J,The fact is that he lied to us,The fact[S] is[V] that he lied to us[C],사실은 그가 우리에게 거짓말했다는 것이다.,
+intermediate,J,The car was painted red,The car[S] was painted[V] red[C],차는 빨갛게 칠해졌다.,
+intermediate,J,The man sitting by the window looks tired,The man[S] sitting by the window[M] looks[V] tired[C],창가에 앉은 남자는 피곤해 보인다.,
+intermediate,J,Her hobby is baking bread,Her hobby[S] is[V] baking bread[C],그녀의 취미는 빵 굽기다.,
+intermediate,J,The sky grew dark,The sky[S] grew[V] dark[C],하늘이 어두워졌다.,
+intermediate,J,The question is whether he will agree,The question[S] is[V] whether he will agree[C],문제는 그가 동의할지이다.,
+intermediate,J,The soup we made tasted terrible,The soup[S] we made[M] tasted[V] terrible[C],우리가 만든 수프는 맛이 끔찍했다.,
+intermediate,J,She was called the queen of pop,She[S] was called[V] the queen of pop[C],그녀는 팝의 여왕이라고 불렸다.,
+intermediate,J,The kids got bored,The kids[S] got[V] bored[C],아이들은 지루해졌다.,
+intermediate,J,The town where he lives is very small,The town[S] where he lives[M] is[V] very small[C],그가 사는 마을은 아주 작다.,
+intermediate,J,The flowers smell sweet,The flowers[S] smell[V] sweet[C],꽃들에서 달콤한 향기가 난다.,
+intermediate,J,The reason is that she was sick,The reason[S] is[V] that she was sick[C],이유는 그녀가 아팠기 때문이다.,
+intermediate,J,The plan seems perfect,The plan[S] seems[V] perfect[C],그 계획은 완벽해 보인다.,
+intermediate,J,I think that she is smart,I[S] think[V] that she is smart[O],나는 그녀가 똑똑하다고 생각한다.,명사절 목적어 → 3형식! 후퇴.
+intermediate,J,They decided to move to Jeju,They[S] decided[V] to move to Jeju[O],그들은 제주로 이사하기로 결정했다.,
+intermediate,J,The girl who sings well won the prize,The girl[S] who sings well[M] won[V] the prize[O],노래를 잘하는 소녀가 상을 탔다.,
+intermediate,J,He enjoys playing chess,He[S] enjoys[V] playing chess[O],그는 체스 두는 것을 즐긴다.,
+intermediate,J,My aunt sent me a sweater,My aunt[S] sent[V] me[IO] a sweater[DO],이모가 나에게 스웨터를 보내 주셨다.,
+intermediate,J,The teacher made us happy,The teacher[S] made[V] us[O] happy[OC],선생님은 우리를 행복하게 하셨다.,
+intermediate,J,I was given a gift,I[S] was given[V] a gift[O],나는 선물을 받았다.,4형식 수동태 → 3형식
+intermediate,J,We don't know whether she will come,We[S] don't know[V] whether she will come[O],우리는 그녀가 올지 모른다.,
+intermediate,J,She asked me to help her,She[S] asked[V] me[O] to help her[OC],그녀는 나에게 도와 달라고 부탁했다.,
+intermediate,J,They named the dog Max,They[S] named[V] the dog[O] Max[OC],그들은 개 이름을 맥스라고 지었다.,
+intermediate,C,The problem is that we don't have enough money,The problem[S] is[V] that we don't have enough money[C],문제는 우리가 돈이 충분하지 않다는 것이다.,"뒤에 완전한 문장이 오고 ""~라는 것""이면 명사절 <b>that</b>! 덩어리 전체가 서브탱커예요."
+intermediate,C,My plan is to study abroad next year,My plan[S] is[V] to study abroad[C] next year[M],내 계획은 내년에 유학 가는 것이다.,be동사 뒤 서브탱커 자리에 동사를 쓰려면 <b>to부정사</b>나 <b>동명사</b>로 바꿔야 해요.
+intermediate,C,The man who called you sounded angry,The man[S] who called you[M] sounded[V] angry[C],너에게 전화한 남자는 화난 목소리였다.,펫(관계사절)을 걷어 내면 <i>The man sounded ____.</i> → 서브탱커 자리에는 형용사!
+intermediate,C,The question is whether she will accept the offer,The question[S] is[V] whether she will accept the offer[C],문제는 그녀가 그 제안을 받아들일지이다.,"""~인지 아닌지""는 <b>whether</b>! 명사절 서브탱커예요."
+intermediate,C,The flowers my mom grows smell wonderful,The flowers[S] my mom grows[M] smell[V] wonderful[C],엄마가 기르는 꽃들은 향기가 훌륭하다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,His hobby is collecting old coins,His hobby[S] is[V] collecting old coins[C],그의 취미는 옛날 동전을 모으는 것이다.,be동사 뒤 서브탱커 자리에 동사원형은 못 와요. <b>동명사</b>로!
+intermediate,C,The window was left open,The window[S] was left[V] open[C],창문은 열린 채로 있었다.,5형식 수동태 뒤 남은 보어는 형용사! 부사는 서브탱커가 될 수 없어요.
+intermediate,C,The girl who sits by the window looks lonely,The girl[S] who sits by the window[M] looks[V] lonely[C],창가에 앉는 소녀는 외로워 보인다.,<i>lonely</i>는 -ly로 끝나지만 <b>형용사</b>예요!
+intermediate,C,The truth is that he didn't do his homework,The truth[S] is[V] that he didn't do his homework[C],사실은 그가 숙제를 하지 않았다는 것이다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,The house was painted yellow,The house[S] was painted[V] yellow[C],그 집은 노란색으로 칠해졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,The students who heard the news became excited,The students[S] who heard the news[M] became[V] excited[C],그 소식을 들은 학생들은 신이 났다.,"사람이 ""신이 난"" 감정 상태 → 과거분사 <b>excited</b>!"
+intermediate,C,The movie was boring,The movie[S] was[V] boring[C],영화는 지루했다.,"영화가 지루함을 ""주는"" 쪽 → 현재분사 <b>boring</b>!"
+intermediate,C,Her dream is to become a famous designer,Her dream[S] is[V] to become a famous designer[C],그녀의 꿈은 유명한 디자이너가 되는 것이다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,The soup you made tastes strange,The soup[S] you made[M] tastes[V] strange[C],네가 만든 수프는 맛이 이상하다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,He was named player of the year,He[S] was named[V] player of the year[C],그는 올해의 선수로 선정되었다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,The reason is that the bus was late,The reason[S] is[V] that the bus was late[C],이유는 버스가 늦었다는 것이다.,<i>because of</i> 뒤에는 명사만 와요. 문장이 오는 서브탱커 자리엔 <b>that</b>!
+intermediate,C,The kids playing in the park seem happy,The kids[S] playing in the park[M] seem[V] happy[C],공원에서 노는 아이들은 행복해 보인다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,The news was surprising,The news[S] was[V] surprising[C],그 소식은 놀라웠다.,"소식이 놀라움을 ""주는"" 쪽 → <b>surprising</b>!"
+intermediate,C,I am interested in science,I[S] am[V] interested[C] in science[M],나는 과학에 관심이 있다.,"내가 관심을 ""받는"" 상태 → <b>interested</b>!"
+intermediate,C,The milk left on the table turned sour,The milk[S] left on the table[M] turned[V] sour[C],탁자 위에 남겨진 우유가 시큼해졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,My dream is to become a vet,My dream[S] is[V] to become a vet[C],내 꿈은 수의사가 되는 것이다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,The fact is that I don't like him,The fact[S] is[V] that I don't like him[C],사실 나는 그를 좋아하지 않는다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,The girl who helped me looked kind,The girl[S] who helped me[M] looked[V] kind[C],나를 도와준 소녀는 친절해 보였다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,The room was painted green,The room[S] was painted[V] green[C],방은 초록색으로 칠해졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,Her job is teaching children,Her job[S] is[V] teaching children[C],그녀의 일은 아이들을 가르치는 것이다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,The question is whether he can swim,The question[S] is[V] whether he can swim[C],문제는 그가 수영할 수 있는지이다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,The game was really exciting,The game[S] was[V] really exciting[C],그 경기는 정말 흥미진진했다.,"경기가 흥미를 ""주는"" 쪽 → <b>exciting</b>"
+intermediate,C,We were shocked at the news,We[S] were[V] shocked[C] at the news[M],우리는 그 소식에 충격받았다.,"사람이 ""받은"" 감정 → <b>shocked</b>"
+intermediate,C,The bread my mom bakes smells good,The bread[S] my mom bakes[M] smells[V] good[C],엄마가 구우시는 빵은 냄새가 좋다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,The plan is to start early,The plan[S] is[V] to start early[C],계획은 일찍 시작하는 것이다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,He was elected captain,He[S] was elected[V] captain[C],그는 주장으로 선출되었다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,The kids became sleepy after lunch,The kids[S] became[V] sleepy[C] after lunch[M],아이들은 점심 후 졸려졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,The reason is that it was raining,The reason[S] is[V] that it was raining[C],이유는 비가 오고 있었기 때문이다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,The old man who lives alone seems lonely,The old man[S] who lives alone[M] seems[V] lonely[C],혼자 사는 노인은 외로워 보인다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,The story was interesting,The story[S] was[V] interesting[C],그 이야기는 흥미로웠다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,I am excited about the trip,I[S] am[V] excited[C] about the trip[M],나는 여행 때문에 신난다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,The door was left unlocked,The door[S] was left[V] unlocked[C],문이 잠기지 않은 채로 있었다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,His job is fixing cars,His job[S] is[V] fixing cars[C],그의 일은 차를 고치는 것이다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,The cookies on the plate look tasty,The cookies[S] on the plate[M] look[V] tasty[C],접시 위의 쿠키는 맛있어 보인다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,C,The truth is that nobody knows the answer,The truth[S] is[V] that nobody knows the answer[C],사실은 아무도 답을 모른다는 것이다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,P,The boy who is wearing glasses is my best friend,The boy[S] who is wearing glasses[M] is[V] my best friend[C],안경을 쓴 소년은 내 가장 친한 친구이다.,관계사절을 떼면 <i>The boy is my best friend.</i> 뼈대만 남아요.
+intermediate,P,The cookies in the jar smell sweet,The cookies[S] in the jar[M] smell[V] sweet[C],병 속의 쿠키들은 달콤한 냄새가 난다.,
+intermediate,P,My brother became a doctor after ten years,My brother[S] became[V] a doctor[C] after ten years[M],형은 10년 뒤에 의사가 되었다.,
+intermediate,P,The woman I met at the party seemed friendly,The woman[S] I met at the party[M] seemed[V] friendly[C],내가 파티에서 만난 여자는 친절해 보였다.,
+intermediate,P,The sky turned dark suddenly,The sky[S] turned[V] dark[C] suddenly[M],하늘이 갑자기 어두워졌다.,
+intermediate,P,The students sitting in the back looked sleepy,The students[S] sitting in the back[M] looked[V] sleepy[C],뒤에 앉은 학생들은 졸려 보였다.,
+intermediate,P,The library is quiet during exams,The library[S] is[V] quiet[C] during exams[M],도서관은 시험 기간 동안 조용하다.,
+intermediate,P,The door was painted green last week,The door[S] was painted[V] green[C] last week[M],문은 지난주에 초록색으로 칠해졌다.,
+intermediate,P,The dog that lives next door looks scary at night,The dog[S] that lives next door[M] looks[V] scary[C] at night[M],옆집에 사는 개는 밤에 무서워 보인다.,
+intermediate,P,Her voice sounded calm on the phone,Her voice[S] sounded[V] calm[C] on the phone[M],전화로 들은 그녀의 목소리는 차분했다.,
+intermediate,P,The old man with a cane is my neighbor,The old man[S] with a cane[M] is[V] my neighbor[C],지팡이를 짚은 노인은 내 이웃이다.,
+intermediate,P,The team that we supported became the champion in the end,The team[S] that we supported[M] became[V] the champion[C] in the end[M],우리가 응원한 팀이 결국 챔피언이 되었다.,
+intermediate,P,The water in this lake stays cold all year,The water[S] in this lake[M] stays[V] cold[C] all year[M],이 호수의 물은 일 년 내내 차갑다.,
+intermediate,P,He was elected mayor in 2020,He[S] was elected[V] mayor[C] in 2020[M],그는 2020년에 시장으로 선출되었다.,
+intermediate,P,The bread my grandma bakes always tastes great,The bread[S] my grandma bakes[M] always tastes[V] great[C],할머니가 구우시는 빵은 언제나 맛이 훌륭하다.,
+intermediate,P,The girl who sits by the window is my best friend since childhood,The girl[S] who sits by the window[M] is[V] my best friend[C] since childhood[M],창가에 앉는 소녀는 어릴 때부터 내 가장 친한 친구다.,
+intermediate,P,The sky became clear after the storm,The sky[S] became[V] clear[C] after the storm[M],폭풍 후 하늘이 맑아졌다.,
+intermediate,P,The food at this restaurant is always fresh,The food[S] at this restaurant[M] is[V] always[M] fresh[C],이 식당 음식은 항상 신선하다.,
+intermediate,P,My brother who studies hard became a teacher,My brother[S] who studies hard[M] became[V] a teacher[C],열심히 공부한 형은 선생님이 되었다.,
+intermediate,P,The kids in the park looked cold in the wind,The kids[S] in the park[M] looked[V] cold[C] in the wind[M],공원의 아이들은 바람 속에서 추워 보였다.,
+intermediate,P,The house was painted yellow by my dad,The house[S] was painted[V] yellow[C] by my dad[M],집은 아빠가 노란색으로 칠하셨다.,
+intermediate,P,Her voice sounds beautiful on the radio,Her voice[S] sounds[V] beautiful[C] on the radio[M],라디오에서 그녀의 목소리는 아름답게 들린다.,
+intermediate,P,The test was easy for most students,The test[S] was[V] easy[C] for most students[M],시험은 대부분의 학생들에게 쉬웠다.,
+intermediate,P,The man standing at the gate is my uncle,The man[S] standing at the gate[M] is[V] my uncle[C],문 앞에 서 있는 남자는 우리 삼촌이다.,
+intermediate,P,The leaves turn yellow in fall,The leaves[S] turn[V] yellow[C] in fall[M],가을에 나뭇잎들이 노랗게 물든다.,
+intermediate,P,The baby fell asleep in my arms,The baby[S] fell[V] asleep[C] in my arms[M],아기는 내 품에서 잠들었다.,
+intermediate,P,My favorite subject is science because of my teacher,My favorite subject[S] is[V] science[C] because of my teacher[M],선생님 덕분에 내가 가장 좋아하는 과목은 과학이다.,
+intermediate,P,The cookies she baked tasted sweet and soft,The cookies[S] she baked[M] tasted[V] sweet[C] and soft[M],그녀가 구운 쿠키는 달콤하고 부드러웠다.,"<i>and soft</i>는 사실 보어의 일부지만, 여기서는 떼어 내는 연습용이에요."
+intermediate,P,He was named the best player of the season,He[S] was named[V] the best player[C] of the season[M],그는 시즌 최우수 선수로 선정되었다.,
+intermediate,P,The streets remain busy until midnight,The streets[S] remain[V] busy[C] until midnight[M],거리는 자정까지 붐빈다.,
+intermediate,BB,The slime king that rules the cave looks furious,The slime king[S] that rules the cave[M] looks[V] furious[C],동굴을 지배하는 슬라임 킹이 격노한 듯 보인다.,
+intermediate,BB,The slimes surrounding us became bigger,The slimes[S] surrounding us[M] became[V] bigger[C],우리를 둘러싼 슬라임들이 더 커졌다.,
+intermediate,BB,The cave was turned green,The cave[S] was turned[V] green[C],동굴이 초록빛으로 물들었다.,
+intermediate,BB,The king's goal is to swallow the heroes,The king's goal[S] is[V] to swallow the heroes[C],킹의 목표는 영웅들을 삼키는 것이다.,
+intermediate,BB,The floor covered with slime felt slippery,The floor[S] covered with slime[M] felt[V] slippery[C],점액으로 덮인 바닥은 미끄러웠다.,
+intermediate,BB,The problem is that the slimes keep coming,The problem[S] is[V] that the slimes keep coming[C],문제는 슬라임들이 계속 몰려온다는 것이다.,
+intermediate,BB,The slime king who ruled the cave became angry,The slime king[S] who ruled the cave[M] became[V] angry[C],동굴을 다스리던 슬라임 킹이 화가 났다.,
+intermediate,BB,Its body was as big as a house,Its body[S] was[V] as big as a house[C],그것의 몸은 집채만 했다.,
+intermediate,BB,The goal of the slimes was to trap the heroes,The goal[S] of the slimes[M] was[V] to trap the heroes[C],슬라임들의 목표는 영웅들을 가두는 것이었다.,
+intermediate,BB,The paladin stayed calm,The paladin[S] stayed[V] calm[C],성기사는 침착함을 유지했다.,
+intermediate,BB,The cave was turned sticky,The cave[S] was turned[V] sticky[C],동굴은 끈적끈적해졌다.,
+intermediate,BB,The problem was that the king kept growing,The problem[S] was[V] that the king kept growing[C],문제는 킹이 계속 커진다는 것이었다.,
+intermediate,BC,The slime king became still at last,The slime king[S] became[V] still[C] at last[M],마침내 슬라임 킹이 잠잠해졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,BC,The cave was made bright again,The cave[S] was made[V] bright[C] again[M],동굴은 다시 밝아졌다.,5형식 수동태 → 2형식! 보어 자리엔 형용사.
+intermediate,BC,The truth was that the king was just lonely,The truth[S] was[V] that the king was just lonely[C],사실 킹은 그저 외로웠던 것이다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,BC,The heroes who fought bravely felt proud,The heroes[S] who fought bravely[M] felt[V] proud[C],용감하게 싸운 영웅들은 자랑스러웠다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,BC,The defeated slimes grew small,The defeated slimes[S] grew[V] small[C],패배한 슬라임들은 작아졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,BC,Our next goal is to defeat the golem,Our next goal[S] is[V] to defeat the golem[C],우리의 다음 목표는 골렘을 쓰러뜨리는 것이다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,BC,The slime king finally became small,The slime king[S] finally became[V] small[C],슬라임 킹이 마침내 작아졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,BC,The truth was that the slimes were hungry,The truth[S] was[V] that the slimes were hungry[C],사실 슬라임들은 배가 고팠던 것이다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,BC,The heroes who fought hard looked tired,The heroes[S] who fought hard[M] looked[V] tired[C],열심히 싸운 영웅들은 지쳐 보였다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,BC,The cave was left clean,The cave[S] was left[V] clean[C],사람들이 떠난 뒤에도 동굴은 깨끗했다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,BC,Our next goal is to cross the canyon,Our next goal[S] is[V] to cross the canyon[C],다음 목표는 협곡을 건너는 것이다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+intermediate,BC,The slimes seemed happy at last,The slimes[S] seemed[V] happy[C] at last[M],마침내 슬라임들이 행복해 보였다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,B,This is what I have always wanted,This[S] is[V] what I have always wanted[C],이것이 내가 늘 원해 왔던 것이다.,<i>what</i>절(~하는 것) 덩어리 서브탱커!
+expert,B,It is clear that he made a mistake,It[S] is[V] clear[C] that he made a mistake[S],그가 실수했다는 것은 분명하다.,"가주어 <i>It</i>, 진주어 <i>that ~</i>! 서브탱커는 <i>clear</i>."
+expert,B,The reason why she left remains unknown,The reason[S] why she left[M] remains[V] unknown[C],그녀가 떠난 이유는 여전히 알려지지 않았다.,관계부사절 <i>why she left</i>는 펫! <i>remain</i> + 형용사 서브탱커.
+expert,B,The question is how we can solve this problem,The question[S] is[V] how we can solve this problem[C],문제는 우리가 이 문제를 어떻게 풀 수 있느냐이다.,간접의문문 덩어리 서브탱커!
+expert,B,What matters most is your health,What matters most[S] is[V] your health[C],가장 중요한 것은 너의 건강이다.,명사절 주어 <i>What matters most</i>!
+expert,B,He turned out to be a spy,He[S] turned out[V] to be a spy[C],그는 스파이인 것으로 밝혀졌다.,
+expert,B,The girl whose painting won the contest seemed embarrassed,The girl[S] whose painting won the contest[M] seemed[V] embarrassed[C],그림으로 대회에서 우승한 소녀는 당황한 듯 보였다.,
+expert,B,It is dangerous to swim in this river,It[S] is[V] dangerous[C] to swim in this river[S],이 강에서 수영하는 것은 위험하다.,가주어-진주어 구문!
+expert,B,The house has been painted bright orange,The house[S] has been painted[V] bright orange[C],그 집은 밝은 주황색으로 칠해졌다.,5형식 완료 수동태 → 2형식
+expert,B,My biggest concern is whether we will arrive on time,My biggest concern[S] is[V] whether we will arrive on time[C],나의 가장 큰 걱정은 우리가 제시간에 도착할지이다.,
+expert,B,The food served at the wedding tasted surprisingly good,The food[S] served at the wedding[M] tasted[V] surprisingly good[C],결혼식에서 나온 음식은 놀랍게도 맛있었다.,"<i>surprisingly</i>는 good을 꾸미고, 덩어리 전체가 서브탱커!"
+expert,B,She was appointed head of the department,She[S] was appointed[V] head of the department[C],그녀는 부서장으로 임명되었다.,
+expert,B,That he is a genius is obvious,That he is a genius[S] is[V] obvious[C],그가 천재라는 것은 명백하다.,<i>that</i>절이 직접 주어로! 보통은 가주어 <i>It</i>을 써요.
+expert,B,The streets remained empty long after midnight,The streets[S] remained[V] empty[C] long after midnight[M],자정이 한참 지나도록 거리는 텅 비어 있었다.,
+expert,B,The point is that we should work together,The point[S] is[V] that we should work together[C],요점은 우리가 함께 일해야 한다는 것이다.,
+expert,B,The man sitting in the corner appears to be sleeping,The man[S] sitting in the corner[M] appears[V] to be sleeping[C],구석에 앉아 있는 남자는 자고 있는 것처럼 보인다.,
+expert,B,Whether he will agree is another question,Whether he will agree[S] is[V] another question[C],그가 동의할지는 또 다른 문제다.,
+expert,B,The rumors proved false,The rumors[S] proved[V] false[C],그 소문들은 거짓으로 판명되었다.,
+expert,B,It seems strange that nobody noticed,It[S] seems[V] strange[C] that nobody noticed[S],아무도 알아채지 못한 것이 이상해 보인다.,
+expert,B,Her explanation sounded more convincing than his,Her explanation[S] sounded[V] more convincing[C] than his[M],그녀의 설명이 그의 것보다 더 설득력 있게 들렸다.,
+expert,B,The students were kept busy with projects,The students[S] were kept[V] busy[C] with projects[M],학생들은 과제로 바쁘게 지냈다.,5형식 수동태 → 2형식
+expert,B,What I need is a long vacation,What I need[S] is[V] a long vacation[C],내가 필요한 것은 긴 휴가다.,
+expert,B,The movie that everyone recommended was disappointing,The movie[S] that everyone recommended[M] was[V] disappointing[C],모두가 추천한 영화는 실망스러웠다.,"영화가 실망을 ""주는"" 쪽 → -ing!"
+expert,B,His story might be true,His story[S] might be[V] true[C],그의 이야기는 사실일지도 모른다.,
+expert,B,The only problem is that the tickets are too expensive,The only problem[S] is[V] that the tickets are too expensive[C],유일한 문제는 표가 너무 비싸다는 것이다.,
+expert,B,The leaves falling from the trees looked like snow,The leaves[S] falling from the trees[M] looked[V] like snow[C],나무에서 떨어지는 나뭇잎들이 눈처럼 보였다.,<i>like snow</i>는 주어의 모습을 설명하는 서브탱커!
+expert,B,It is not easy to learn a new language,It[S] is[V] not easy[C] to learn a new language[S],새 언어를 배우는 것은 쉽지 않다.,
+expert,B,The baby was found alive under the ruins,The baby[S] was found[V] alive[C] under the ruins[M],아기는 잔해 아래에서 살아 있는 채로 발견되었다.,5형식 수동태! <i>alive</i>는 서브탱커.
+expert,B,This is exactly what I was looking for,This[S] is[V] exactly what I was looking for[C],이게 바로 내가 찾던 거야.,
+expert,B,It is unclear whether the plan will work,It[S] is[V] unclear[C] whether the plan will work[S],그 계획이 통할지는 불분명하다.,
+expert,B,The reason why he quit remains a mystery,The reason[S] why he quit[M] remains[V] a mystery[C],그가 그만둔 이유는 여전히 미스터리다.,
+expert,B,The real question is who will lead the team,The real question[S] is[V] who will lead the team[C],진짜 문제는 누가 팀을 이끌 것인가이다.,
+expert,B,What surprised everyone was her calm attitude,What surprised everyone[S] was[V] her calm attitude[C],모두를 놀라게 한 것은 그녀의 침착한 태도였다.,
+expert,B,She turned out to be the author,She[S] turned out[V] to be the author[C],그녀가 그 작가로 밝혀졌다.,
+expert,B,The village where I spent my childhood has become a tourist spot,The village[S] where I spent my childhood[M] has become[V] a tourist spot[C],내가 어린 시절을 보낸 마을은 관광지가 되었다.,
+expert,B,It is essential to drink enough water,It[S] is[V] essential[C] to drink enough water[S],물을 충분히 마시는 것은 필수적이다.,
+expert,B,The walls have been painted light blue,The walls[S] have been painted[V] light blue[C],벽은 하늘색으로 칠해졌다.,
+expert,B,My main concern is how much it will cost,My main concern[S] is[V] how much it will cost[C],나의 주된 걱정은 비용이 얼마나 들지이다.,
+expert,B,The dish served at the party smelled absolutely wonderful,The dish[S] served at the party[M] smelled[V] absolutely wonderful[C],파티에서 나온 요리는 냄새가 정말 훌륭했다.,
+expert,B,He was declared the winner,He[S] was declared[V] the winner[C],그는 승자로 선언되었다.,
+expert,B,That the earth is round is a fact,That the earth is round[S] is[V] a fact[C],지구가 둥글다는 것은 사실이다.,
+expert,B,The shops stayed closed during the holiday,The shops[S] stayed[V] closed[C] during the holiday[M],연휴 동안 가게들은 문을 닫았다.,
+expert,B,The goal of this project is to reduce waste,The goal[S] of this project[M] is[V] to reduce waste[C],이 프로젝트의 목표는 쓰레기를 줄이는 것이다.,
+expert,B,The woman talking on the phone appears to be upset,The woman[S] talking on the phone[M] appears[V] to be upset[C],통화 중인 여자는 화가 난 것처럼 보인다.,
+expert,B,Whether we go is up to you,Whether we go[S] is[V] up to you[C],우리가 갈지는 너에게 달렸다.,
+expert,B,The theory proved correct,The theory[S] proved[V] correct[C],그 이론은 옳은 것으로 판명되었다.,
+expert,B,It seems likely that it will rain,It[S] seems[V] likely[C] that it will rain[S],비가 올 것 같다.,
+expert,B,His excuse sounded less convincing than before,His excuse[S] sounded[V] less convincing[C] than before[M],그의 변명은 전보다 설득력이 떨어졌다.,
+expert,B,The children were kept quiet during the ceremony,The children[S] were kept[V] quiet[C] during the ceremony[M],아이들은 식 동안 조용히 있었다.,
+expert,B,What I want is a chance to explain,What I want[S] is[V] a chance to explain[C],내가 원하는 건 설명할 기회다.,
+expert,B,The book that I borrowed was surprisingly interesting,The book[S] that I borrowed[M] was[V] surprisingly interesting[C],내가 빌린 책은 놀랍게도 재미있었다.,
+expert,B,The weather may be stormy tomorrow,The weather[S] may be[V] stormy[C] tomorrow[M],내일은 폭풍우가 칠지도 모른다.,
+expert,B,The key is that we never give up,The key[S] is[V] that we never give up[C],핵심은 절대 포기하지 않는 것이다.,
+expert,B,The trees in the park looked like giants,The trees[S] in the park[M] looked[V] like giants[C],공원의 나무들은 거인처럼 보였다.,
+expert,B,It is kind of you to help me,It[S] is[V] kind[C] of you[M] to help me[S],저를 도와주시다니 친절하시네요.,<i>of you</i>는 의미상 주어! 여기선 펫으로 처리했어요.
+expert,B,The patient was found alive,The patient[S] was found[V] alive[C],환자는 살아 있는 채로 발견되었다.,
+expert,J,This is what she said,This[S] is[V] what she said[C],이것이 그녀가 말한 것이다.,<i>what she said</i> 안의 <i>said</i>는 덩어리 속 동사! 문장은 2형식.
+expert,J,It is important that you tell the truth,It[S] is[V] important[C] that you tell the truth[S],네가 진실을 말하는 것이 중요하다.,진주어 안의 <i>the truth</i>는 덩어리 속 단어예요!
+expert,J,The man who sold us the car turned out to be a liar,The man[S] who sold us the car[M] turned out[V] to be a liar[C],우리에게 차를 판 남자는 거짓말쟁이로 판명되었다.,펫 속 <i>us the car</i>에 속지 마세요! → 2형식
+expert,J,The question is who will pay for it,The question[S] is[V] who will pay for it[C],문제는 누가 그 비용을 낼 것인가이다.,
+expert,J,He was elected president twice,He[S] was elected[V] president[C] twice[M],그는 두 번 대통령으로 선출되었다.,
+expert,J,What she cooked smelled wonderful,What she cooked[S] smelled[V] wonderful[C],그녀가 요리한 음식은 냄새가 훌륭했다.,
+expert,J,The village seemed to have been abandoned,The village[S] seemed[V] to have been abandoned[C],그 마을은 버려진 것처럼 보였다.,
+expert,J,Her dream is to open a bakery where people can relax,Her dream[S] is[V] to open a bakery[C] where people can relax[M],그녀의 꿈은 사람들이 쉴 수 있는 빵집을 여는 것이다.,
+expert,J,It was a surprise that she quit her job,It[S] was[V] a surprise[C] that she quit her job[S],그녀가 일을 그만둔 것은 놀라운 일이었다.,
+expert,J,The door was found unlocked,The door[S] was found[V] unlocked[C],문은 잠기지 않은 채로 발견되었다.,
+expert,J,My opinion is that we should wait,My opinion[S] is[V] that we should wait[C],내 생각은 우리가 기다려야 한다는 것이다.,
+expert,J,The children who heard the story became frightened,The children[S] who heard the story[M] became[V] frightened[C],그 이야기를 들은 아이들은 겁을 먹었다.,
+expert,J,The plan sounds too good to be true,The plan[S] sounds[V] too good[C] to be true[M],그 계획은 사실이라기엔 너무 좋게 들린다.,
+expert,J,This is where the accident happened,This[S] is[V] where the accident happened[C],여기가 사고가 일어난 곳이다.,관계부사절이 선행사 없이 서브탱커 덩어리로!
+expert,J,The water remained clear even after the storm,The water[S] remained[V] clear[C] even after the storm[M],폭풍 후에도 물은 맑았다.,
+expert,J,I wonder what he is doing now,I[S] wonder[V] what he is doing now[O],그가 지금 뭘 하는지 궁금하다.,간접의문문 목적어 → 3형식!
+expert,J,She showed me what she had drawn,She[S] showed[V] me[IO] what she had drawn[DO],그녀는 나에게 자기가 그린 것을 보여 주었다.,<i>what</i>절 직접목적어 → 4형식
+expert,J,We found it difficult to finish on time,We[S] found[V] it[O] difficult[OC] to finish on time[O],우리는 제시간에 끝내는 것이 어렵다는 것을 알게 되었다.,가목적어 <i>it</i> + 목적격보어 → 5형식!
+expert,J,He was given what he had asked for,He[S] was given[V] what he had asked for[O],그는 자신이 요청했던 것을 받았다.,4형식 수동태 → 3형식
+expert,J,They kept the room that we used clean,They[S] kept[V] the room[O] that we used[M] clean[OC],그들은 우리가 쓴 방을 깨끗하게 유지했다.,
+expert,J,I can't decide which one to buy,I[S] can't decide[V] which one to buy[O],나는 어느 것을 살지 결정을 못 하겠다.,<i>which one to buy</i>(의문사+to부정사) 목적어 → 3형식
+expert,J,The teacher told us where we should meet,The teacher[S] told[V] us[IO] where we should meet[DO],선생님은 우리에게 어디서 만나야 하는지 말씀하셨다.,
+expert,J,Nobody expected that he would win,Nobody[S] expected[V] that he would win[O],아무도 그가 이길 거라고 예상하지 못했다.,
+expert,J,The coach made the players run ten laps,The coach[S] made[V] the players[O] run ten laps[OC],코치는 선수들에게 열 바퀴를 뛰게 했다.,사역동사 + 원형 목적격보어 → 5형식
+expert,J,She was asked why she was late,She[S] was asked[V] why she was late[O],그녀는 왜 늦었는지 질문을 받았다.,4형식 수동태 → 3형식
+expert,J,This is how we solved the problem,This[S] is[V] how we solved the problem[C],이것이 우리가 문제를 해결한 방법이다.,<i>how</i>절 서브탱커 → 2형식! 공격.
+expert,J,It is obvious that she likes him,It[S] is[V] obvious[C] that she likes him[S],그녀가 그를 좋아하는 건 뻔하다.,진주어 속 <i>him</i>은 덩어리 속 단어!
+expert,J,The man who gave me directions seemed friendly,The man[S] who gave me directions[M] seemed[V] friendly[C],길을 알려 준 남자는 친절해 보였다.,
+expert,J,The question is where we should stay,The question[S] is[V] where we should stay[C],문제는 어디서 묵느냐이다.,
+expert,J,She was appointed ambassador,She[S] was appointed[V] ambassador[C],그녀는 대사로 임명되었다.,
+expert,J,What he said sounded strange,What he said[S] sounded[V] strange[C],그가 한 말은 이상하게 들렸다.,
+expert,J,The streets became empty after midnight,The streets[S] became[V] empty[C] after midnight[M],자정 이후 거리는 텅 비었다.,
+expert,J,My hope is to see you succeed,My hope[S] is[V] to see you succeed[C],내 바람은 네가 성공하는 걸 보는 것이다.,덩어리 속 <i>you succeed</i>에 속지 마세요!
+expert,J,It was a pity that you couldn't come,It[S] was[V] a pity[C] that you couldn't come[S],네가 못 와서 아쉬웠어.,
+expert,J,The fence was painted white,The fence[S] was painted[V] white[C],울타리는 하얗게 칠해졌다.,
+expert,J,The truth is what matters,The truth[S] is[V] what matters[C],진실이 중요한 것이다.,
+expert,J,He appears to have forgotten,He[S] appears[V] to have forgotten[C],그는 잊어버린 것 같다.,
+expert,J,The girls who won the game were thrilled,The girls[S] who won the game[M] were[V] thrilled[C],경기에서 이긴 소녀들은 무척 기뻐했다.,
+expert,J,The room was left dark,The room[S] was left[V] dark[C],방은 어두운 채로 남겨졌다.,
+expert,J,That is why I was late,That[S] is[V] why I was late[C],그래서 내가 늦은 거야.,
+expert,J,I wonder who sent this letter,I[S] wonder[V] who sent this letter[O],누가 이 편지를 보냈는지 궁금하다.,간접의문문 목적어 → 3형식! 후퇴.
+expert,J,She told us what she had heard,She[S] told[V] us[IO] what she had heard[DO],그녀는 들은 것을 우리에게 말했다.,
+expert,J,They found it easy to learn Korean,They[S] found[V] it[O] easy[OC] to learn Korean[O],그들은 한국어 배우기가 쉽다는 것을 알았다.,
+expert,J,We were shown the way,We[S] were shown[V] the way[O],우리는 길을 안내받았다.,4형식 수동태 → 3형식
+expert,J,The boss had him rewrite the letter,The boss[S] had[V] him[O] rewrite the letter[OC],사장은 그에게 편지를 다시 쓰게 했다.,
+expert,J,I can't remember where I parked,I[S] can't remember[V] where I parked[O],어디 주차했는지 기억이 안 나.,
+expert,J,He gave me a reason to smile,He[S] gave[V] me[IO] a reason[DO] to smile[M],그는 나에게 웃을 이유를 주었다.,
+expert,J,We elected her class president,We[S] elected[V] her[O] class president[OC],우리는 그녀를 반장으로 뽑았다.,
+expert,J,Nobody expected that she would win,Nobody[S] expected[V] that she would win[O],아무도 그녀가 이길 줄 몰랐다.,
+expert,J,She asked me which color I liked,She[S] asked[V] me[IO] which color I liked[DO],그녀는 내가 어떤 색을 좋아하는지 물었다.,
+expert,C,This is what I wanted to say,This[S] is[V] what I wanted to say[C],이것이 내가 말하고 싶었던 것이다.,"선행사가 없고 ""~하는 것""이면 <b>what</b>! <i>that/which</i>는 앞에 꾸밀 명사가 필요해요."
+expert,C,The problem is that nobody wants to help,The problem[S] is[V] that nobody wants to help[C],문제는 아무도 돕고 싶어 하지 않는다는 것이다.,"뒤가 완전한 문장이면 <b>that</b>, 불완전하면 <b>what</b>!"
+expert,C,It is necessary to get enough sleep,It[S] is[V] necessary[C] to get enough sleep[S],충분히 자는 것은 필요하다.,진주어 자리 → <b>to부정사</b>!
+expert,C,The students who heard the results looked disappointed,The students[S] who heard the results[M] looked[V] disappointed[C],결과를 들은 학생들은 실망한 듯 보였다.,"사람이 실망을 ""느끼는"" 쪽 → <b>disappointed</b>!"
+expert,C,The lecture was so boring that I fell asleep,The lecture[S] was[V] so boring[C] that I fell asleep[M],강의가 너무 지루해서 나는 잠들었다.,<i>so ~ that</i>의 <i>that</i>절은 결과를 나타내는 펫!
+expert,C,The question is whether he will accept our offer,The question[S] is[V] whether he will accept our offer[C],문제는 그가 우리 제안을 받아들일지이다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,He turned out to be the thief,He[S] turned out[V] to be the thief[C],그는 도둑으로 판명되었다.,<i>turn out</i> 뒤 서브탱커 자리엔 <b>to be</b>!
+expert,C,This is where we first met,This[S] is[V] where we first met[C],여기가 우리가 처음 만난 곳이다.,장소 + 뒤가 완전한 문장 → <b>where</b>!
+expert,C,The baby was found asleep in the box,The baby[S] was found[V] asleep[C] in the box[M],아기는 상자 안에서 잠든 채로 발견되었다.,5형식 수동태 뒤 보어는 형용사!
+expert,C,What surprised me most was how calm he was,What surprised me most[S] was[V] how calm he was[C],나를 가장 놀라게 한 것은 그가 얼마나 침착했는지였다.,"""얼마나 ~한지"" → <b>how</b> + 형용사!"
+expert,C,It is strange that she forgot the meeting,It[S] is[V] strange[C] that she forgot the meeting[S],그녀가 회의를 잊은 것은 이상하다.,가주어 뒤 서브탱커 자리 → 형용사!
+expert,C,The news sounded too good to believe,The news[S] sounded[V] too good[C] to believe[M],그 소식은 믿기에는 너무 좋게 들렸다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,The house remained empty for years,The house[S] remained[V] empty[C] for years[M],그 집은 수년 동안 비어 있었다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,My hope is that everyone will be safe,My hope[S] is[V] that everyone will be safe[C],내 바람은 모두가 안전한 것이다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,She seems to have lost a lot of weight,She[S] seems[V] to have lost a lot of weight[C],그녀는 살이 많이 빠진 것 같다.,보이는 시점보다 이전 일 → 완료부정사 <b>to have p.p.</b>!
+expert,C,The result was what we had expected,The result[S] was[V] what we had expected[C],결과는 우리가 예상했던 대로였다.,<i>expected</i>의 목적어가 빠진 불완전한 문장 → <b>what</b>!
+expert,C,It is amazing that he passed the exam,It[S] is[V] amazing[C] that he passed the exam[S],그가 시험에 합격한 것은 놀랍다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,The man who was injured in the accident is now stable,The man[S] who was injured in the accident[M] is[V] now[M] stable[C],사고로 다친 남자는 지금 안정된 상태다.,펫을 걷어 내면 <i>The man is now ____.</i> → 형용사!
+expert,C,The best thing about the job is that I can work from home,The best thing[S] about the job[M] is[V] that I can work from home[C],그 일의 가장 좋은 점은 집에서 일할 수 있다는 것이다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,The door was left unlocked all night,The door[S] was left[V] unlocked[C] all night[M],문이 밤새 잠기지 않은 채였다.,"문이 ""잠기지 않은"" 상태 → 과거분사!"
+expert,C,This is where she lives,This[S] is[V] where she lives[C],여기가 그녀가 사는 곳이다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,What he said was not true,What he said[S] was[V] not true[C],그가 한 말은 사실이 아니었다.,주어 자리 + 뒤가 불완전 → <b>What</b>!
+expert,C,It is important to arrive on time,It[S] is[V] important[C] to arrive on time[S],제시간에 도착하는 것이 중요하다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,The problem is how we will get the money,The problem[S] is[V] how we will get the money[C],문제는 돈을 어떻게 구하느냐이다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,The players looked exhausted after the long game,The players[S] looked[V] exhausted[C] after the long game[M],긴 경기 후 선수들은 녹초가 되어 보였다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,The results were disappointing,The results[S] were[V] disappointing[C],결과는 실망스러웠다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,He seems to have lost his wallet,He[S] seems[V] to have lost his wallet[C],그는 지갑을 잃어버린 것 같다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,The truth is that I forgot,The truth[S] is[V] that I forgot[C],사실 나는 잊어버렸어.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,This is what I need,This[S] is[V] what I need[C],이게 내가 필요한 거야.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,The house remained unsold for a year,The house[S] remained[V] unsold[C] for a year[M],그 집은 1년 동안 팔리지 않았다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,It is strange that he didn't call,It[S] is[V] strange[C] that he didn't call[S],그가 전화하지 않은 게 이상하다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,The question is whether she will come,The question[S] is[V] whether she will come[C],문제는 그녀가 올지이다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,That is why he left early,That[S] is[V] why he left early[C],그래서 그가 일찍 떠난 거야.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,She was surprised to hear the news,She[S] was[V] surprised[C] to hear the news[M],그녀는 그 소식을 듣고 놀랐다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,The window was found broken,The window[S] was found[V] broken[C],창문은 깨진 채 발견되었다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,My dream is to write a book someday,My dream[S] is[V] to write a book[C] someday[M],내 꿈은 언젠가 책을 쓰는 것이다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,The teacher seemed pleased with our work,The teacher[S] seemed[V] pleased[C] with our work[M],선생님은 우리 작품에 만족한 듯했다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,It is not easy to form a new habit,It[S] is[V] not easy[C] to form a new habit[S],새 습관을 들이는 것은 쉽지 않다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,The rumor turned out to be false,The rumor[S] turned out[V] to be false[C],그 소문은 거짓으로 판명되었다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,C,Her explanation sounded reasonable,Her explanation[S] sounded[V] reasonable[C],그녀의 설명은 타당하게 들렸다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,P,The girl whose voice we heard on the radio turned out to be my classmate,The girl[S] whose voice we heard on the radio[M] turned out[V] to be my classmate[C],라디오에서 목소리를 들은 그 소녀는 내 반 친구로 밝혀졌다.,
+expert,P,The city where the Olympics were held became famous around the world,The city[S] where the Olympics were held[M] became[V] famous[C] around the world[M],올림픽이 열린 그 도시는 전 세계에 유명해졌다.,
+expert,P,The soldiers who had fought for days looked exhausted,The soldiers[S] who had fought for days[M] looked[V] exhausted[C],며칠간 싸운 군인들은 지쳐 보였다.,
+expert,P,The present that my uncle sent was exactly what I wanted,The present[S] that my uncle sent[M] was[V] exactly what I wanted[C],삼촌이 보낸 선물은 정확히 내가 원했던 것이었다.,관계사절 펫을 떼면 <i>The present was exactly what I wanted.</i>
+expert,P,The hotel we stayed at was surprisingly cheap for its location,The hotel[S] we stayed at[M] was[V] surprisingly cheap[C] for its location[M],우리가 묵은 호텔은 위치에 비해 놀랍게도 쌌다.,
+expert,P,The answer seemed obvious to everyone except me,The answer[S] seemed[V] obvious[C] to everyone[M] except me[M],그 답은 나만 빼고 모두에게 명백해 보였다.,
+expert,P,The trees planted by my grandfather have grown tall over the years,The trees[S] planted by my grandfather[M] have grown[V] tall[C] over the years[M],할아버지가 심으신 나무들이 세월이 흐르며 크게 자랐다.,
+expert,P,He was named the most valuable player after the final game,He[S] was named[V] the most valuable player[C] after the final game[M],그는 결승전 후 최우수 선수로 선정되었다.,
+expert,P,The weather stayed warm until late November,The weather[S] stayed[V] warm[C] until late November[M],11월 말까지 날씨가 따뜻했다.,
+expert,P,The woman who lives across the street is a famous writer whose books sell well,The woman[S] who lives across the street[M] is[V] a famous writer[C] whose books sell well[M],길 건너편에 사는 여자는 책이 잘 팔리는 유명한 작가다.,"펫이 두 마리! 하나는 woman, 하나는 writer를 꾸며요."
+expert,P,The kids fell silent when the teacher walked in,The kids[S] fell[V] silent[C] when the teacher walked in[M],선생님이 들어오시자 아이들이 조용해졌다.,
+expert,P,The project that took us a year was a great success in the end,The project[S] that took us a year[M] was[V] a great success[C] in the end[M],1년이 걸린 그 프로젝트는 결국 대성공이었다.,
+expert,P,It is dangerous to drive fast on icy roads,It[S] is[V] dangerous[C] to drive fast[S] on icy roads[M],빙판길에서 빠르게 운전하는 것은 위험하다.,<i>on icy roads</i>는 진주어 뒤에 붙은 펫이라 떼어 낼 수 있어요.
+expert,P,The old castle on the hill looks mysterious at night,The old castle[S] on the hill[M] looks[V] mysterious[C] at night[M],언덕 위의 오래된 성은 밤에 신비로워 보인다.,
+expert,P,The singer became popular after her song was used in a movie,The singer[S] became[V] popular[C] after her song was used in a movie[M],그녀의 노래가 영화에 쓰인 후 그 가수는 인기를 얻었다.,
+expert,P,The old house where we used to live looks empty now,The old house[S] where we used to live[M] looks[V] empty[C] now[M],우리가 살던 오래된 집은 지금 비어 보인다.,
+expert,P,It is difficult to sleep in this heat,It[S] is[V] difficult[C] to sleep[S] in this heat[M],이 더위에 잠들기는 어렵다.,
+expert,P,The team that won the cup became famous overnight,The team[S] that won the cup[M] became[V] famous[C] overnight[M],컵을 차지한 팀은 하룻밤 사이에 유명해졌다.,
+expert,P,Her face turned pale when she heard the news,Her face[S] turned[V] pale[C] when she heard the news[M],소식을 듣자 그녀의 얼굴이 창백해졌다.,
+expert,P,The result was better than we expected,The result[S] was[V] better[C] than we expected[M],결과는 기대보다 좋았다.,
+expert,P,The students sitting in the front row seemed interested in the lecture,The students[S] sitting in the front row[M] seemed[V] interested[C] in the lecture[M],앞줄 학생들은 강의에 관심 있어 보였다.,
+expert,P,My grandmother stayed healthy until ninety,My grandmother[S] stayed[V] healthy[C] until ninety[M],할머니는 아흔까지 건강하셨다.,
+expert,P,This is the restaurant where we first met,This[S] is[V] the restaurant[C] where we first met[M],여기가 우리가 처음 만난 식당이다.,
+expert,P,The movie based on a true story was very moving,The movie[S] based on a true story[M] was[V] very moving[C],실화를 바탕으로 한 영화는 매우 감동적이었다.,
+expert,P,The sky over the city became orange at sunset,The sky[S] over the city[M] became[V] orange[C] at sunset[M],해 질 녘 도시 위 하늘이 주황빛이 되었다.,
+expert,P,He was elected president by a large majority,He[S] was elected[V] president[C] by a large majority[M],그는 압도적 다수로 회장에 선출되었다.,
+expert,P,The answer to this question is simple,The answer[S] to this question[M] is[V] simple[C],이 질문의 답은 간단하다.,
+expert,P,The singer looked nervous before the concert,The singer[S] looked[V] nervous[C] before the concert[M],콘서트 전 가수는 긴장한 듯 보였다.,
+expert,P,What I liked most was the view from the top,What I liked most[S] was[V] the view[C] from the top[M],가장 좋았던 건 꼭대기에서 본 경치였다.,
+expert,P,The museum remains closed for repairs,The museum[S] remains[V] closed[C] for repairs[M],박물관은 수리를 위해 문을 닫은 상태다.,
+expert,BB,The slime king whose body had grown huge looked unstoppable,The slime king[S] whose body had grown huge[M] looked[V] unstoppable[C],몸이 거대해진 슬라임 킹은 막을 수 없을 것처럼 보였다.,
+expert,BB,It seemed impossible to escape the cave,It[S] seemed[V] impossible[C] to escape the cave[S],동굴에서 탈출하는 것은 불가능해 보였다.,
+expert,BB,What frightened us most was its endless hunger,What frightened us most[S] was[V] its endless hunger[C],우리를 가장 겁먹게 한 것은 그것의 끝없는 식욕이었다.,
+expert,BB,The walls of the cave were turned sticky by the slime,The walls[S] of the cave[M] were turned[V] sticky[C] by the slime[M],동굴 벽은 점액으로 끈적해졌다.,
+expert,BB,The question was how long we could hold out,The question[S] was[V] how long we could hold out[C],문제는 우리가 얼마나 오래 버틸 수 있느냐였다.,
+expert,BB,The paladin remained calm despite the danger,The paladin[S] remained[V] calm[C] despite the danger[M],성기사는 위험에도 불구하고 침착했다.,
+expert,BB,The slime king whose eyes glowed red seemed stronger than ever,The slime king[S] whose eyes glowed red[M] seemed[V] stronger than ever[C],눈이 붉게 빛나는 슬라임 킹은 그 어느 때보다 강해 보였다.,
+expert,BB,It was clear that we needed a plan,It[S] was[V] clear[C] that we needed a plan[S],우리에게 계획이 필요하다는 건 분명했다.,
+expert,BB,What worried the paladin was the slimes' speed,What worried the paladin[S] was[V] the slimes' speed[C],성기사를 걱정시킨 것은 슬라임들의 속도였다.,
+expert,BB,The cave grew darker and colder,The cave[S] grew[V] darker and colder[C],동굴은 더 어둡고 추워졌다.,
+expert,BB,The paladin's shield was covered with slime,The paladin's shield[S] was[V] covered with slime[C],성기사의 방패는 점액으로 뒤덮여 있었다.,
+expert,BB,The warrior remained standing,The warrior[S] remained[V] standing[C],전사는 끝까지 서 있었다.,
+expert,BC,At last the slime king grew weak,At last[M] the slime king[S] grew[V] weak[C],마침내 슬라임 킹이 약해졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,BC,It became clear that the king was afraid of light,It[S] became[V] clear[C] that the king was afraid of light[S],킹이 빛을 두려워한다는 것이 분명해졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,BC,What we learned was that teamwork wins,What we learned[S] was[V] that teamwork wins[C],우리가 배운 것은 협동이 승리한다는 것이었다.,주어 자리 + 뒤가 불완전(<i>learned</i>의 목적어 없음) → <b>What</b>!
+expert,BC,The cave was finally made safe,The cave[S] was finally made[V] safe[C],동굴은 마침내 안전해졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,BC,The slimes that survived seemed harmless,The slimes[S] that survived[M] seemed[V] harmless[C],살아남은 슬라임들은 해가 없어 보였다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,BC,The heroes appeared tired but happy,The heroes[S] appeared[V] tired but happy[C],영웅들은 지쳤지만 행복해 보였다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,BC,The slime king finally fell silent,The slime king[S] finally fell[V] silent[C],슬라임 킹이 마침내 조용해졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,BC,What saved us was the paladin's shield,What saved us[S] was[V] the paladin's shield[C],우리를 구한 것은 성기사의 방패였다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,BC,It became clear that the king was afraid of fire,It[S] became[V] clear[C] that the king was afraid of fire[S],킹이 불을 무서워한다는 것이 분명해졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,BC,The heroes seemed to have won the battle,The heroes[S] seemed[V] to have won the battle[C],영웅들이 전투에서 이긴 것 같았다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,BC,The cave was left safe and quiet,The cave[S] was left[V] safe and quiet[C],동굴은 안전하고 조용해졌다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!
+expert,BC,This is where the slime king fell,This[S] is[V] where the slime king fell[C],여기가 슬라임 킹이 쓰러진 곳이다.,빈칸은 주어를 설명하는 <b>서브탱커(주격보어)</b> 자리 → <b>형용사</b>가 와요. 부사(-ly)는 서브탱커가 될 수 없어요!

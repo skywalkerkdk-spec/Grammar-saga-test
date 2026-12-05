@@ -1,0 +1,2182 @@
+{
+  "version": "1.0-draft",
+  "cases": [
+    {
+      "id": "regional_1",
+      "required_towns": [
+        "g1",
+        "g2",
+        "tn"
+      ],
+      "replaces": "generic regional route and dialogue only",
+      "steps": [
+        {
+          "id": "visit_1",
+          "npc": "g1_extra_6",
+          "en": "My flour has gone to Queston, and I have received a box of vegetables.",
+          "ko": "제 밀가루는 퀘스턴으로 갔고 저는 채소 상자를 받았어요.",
+          "requires": [],
+          "direct_chunks": [
+            {
+              "en": "My flour",
+              "ko": "제 밀가루는"
+            },
+            {
+              "en": "has gone to Queston,",
+              "ko": "퀘스턴으로 갔고,"
+            },
+            {
+              "en": "and I have received",
+              "ko": "저는 받았어요"
+            },
+            {
+              "en": "a box of vegetables.",
+              "ko": "채소 한 상자를."
+            }
+          ]
+        },
+        {
+          "id": "visit_2",
+          "npc": "g1_extra_9",
+          "en": "Both labels came loose in the rain. I remember the red ribbon on the flour box.",
+          "ko": "비에 배송표가 둘 다 떨어졌어요. 밀가루 상자의 빨간 리본은 기억해요.",
+          "requires": [
+            "visit_1"
+          ],
+          "direct_chunks": [
+            {
+              "en": "Both labels",
+              "ko": "배송표 두 장이"
+            },
+            {
+              "en": "came loose",
+              "ko": "떨어졌어요"
+            },
+            {
+              "en": "in the rain.",
+              "ko": "빗속에서."
+            },
+            {
+              "en": "I",
+              "ko": "저는"
+            },
+            {
+              "en": "remember",
+              "ko": "기억해요"
+            },
+            {
+              "en": "the red ribbon",
+              "ko": "빨간 리본을."
+            },
+            {
+              "en": "on the flour box.",
+              "ko": "밀가루 상자에 달린."
+            }
+          ]
+        },
+        {
+          "id": "visit_3",
+          "npc": "g2_extra_5",
+          "en": "We opened the red box. It contains flour, not vegetables.",
+          "ko": "빨간 상자를 열었어요. 채소가 아니라 밀가루가 들어 있어요.",
+          "requires": [
+            "visit_2"
+          ],
+          "direct_chunks": [
+            {
+              "en": "We opened",
+              "ko": "우리는 열었어요"
+            },
+            {
+              "en": "the red box.",
+              "ko": "빨간 상자를."
+            },
+            {
+              "en": "It contains flour,",
+              "ko": "그 안에는 밀가루가 들어 있어요"
+            },
+            {
+              "en": "not vegetables.",
+              "ko": "채소가 아니라."
+            }
+          ]
+        },
+        {
+          "id": "visit_4",
+          "npc": "g2_extra_7",
+          "en": "Please take the flour to Belle. Our vegetables can wait until tomorrow.",
+          "ko": "밀가루를 벨에게 가져다주세요. 우리 채소는 내일까지 기다려도 돼요.",
+          "requires": [
+            "visit_3"
+          ],
+          "direct_chunks": [
+            {
+              "en": "Please take",
+              "ko": "가져다주세요"
+            },
+            {
+              "en": "the flour",
+              "ko": "밀가루를."
+            },
+            {
+              "en": "to Belle.",
+              "ko": "벨에게."
+            },
+            {
+              "en": "Our vegetables",
+              "ko": "우리 채소는"
+            },
+            {
+              "en": "can wait",
+              "ko": "기다려도 돼요."
+            },
+            {
+              "en": "until tomorrow.",
+              "ko": "내일까지."
+            }
+          ]
+        },
+        {
+          "id": "visit_5",
+          "npc": "tn_extra_7",
+          "en": "The birthday cake order is for Belle, not for our kitchen.",
+          "ko": "생일 케이크 주문은 우리 주방이 아니라 벨에게 한 거예요.",
+          "requires": [
+            "visit_4"
+          ],
+          "task": {
+            "question_en": "Which box contains flour?",
+            "options": [
+              "The red box",
+              "The vegetable box",
+              "Neither box"
+            ],
+            "correct_index": 0,
+            "retry_ko": "앞서 확인한 대화를 다시 읽어 보세요.",
+            "question_chunks": [
+              {
+                "en": "Which box",
+                "ko": "어떤 상자에"
+              },
+              {
+                "en": "contains",
+                "ko": "들어 있는가"
+              },
+              {
+                "en": "flour?",
+                "ko": "밀가루가?"
+              }
+            ]
+          },
+          "direct_chunks": [
+            {
+              "en": "The birthday cake",
+              "ko": "생일 케이크"
+            },
+            {
+              "en": "order",
+              "ko": "주문은."
+            },
+            {
+              "en": "is for Belle,",
+              "ko": "벨한테 한 거예요"
+            },
+            {
+              "en": "not for our kitchen.",
+              "ko": "저희 주방에 한 게 아니라."
+            }
+          ]
+        },
+        {
+          "id": "visit_6",
+          "npc": "g1_extra_6",
+          "en": "Now I can bake the cake. Please invite Ash to the party.",
+          "ko": "이제 케이크를 구울 수 있어요. 애쉬도 파티에 초대해 주세요.",
+          "requires": [
+            "visit_5"
+          ],
+          "direct_chunks": [
+            {
+              "en": "Now",
+              "ko": "이제"
+            },
+            {
+              "en": "I can bake",
+              "ko": "나는 구울 수 있어요"
+            },
+            {
+              "en": "the cake.",
+              "ko": "케이크를."
+            },
+            {
+              "en": "Please invite",
+              "ko": "초대해 주세요"
+            },
+            {
+              "en": "Ash",
+              "ko": "애쉬를"
+            },
+            {
+              "en": "to the party.",
+              "ko": "파티에."
+            }
+          ]
+        },
+        {
+          "id": "visit_7",
+          "npc": "g1_extra_9",
+          "en": "I thought everyone would be angry with me. Thank you for helping.",
+          "ko": "모두 저에게 화낼 줄 알았어요. 도와주셔서 고마워요.",
+          "requires": [
+            "visit_6"
+          ],
+          "direct_chunks": [
+            {
+              "en": "I thought",
+              "ko": "저는 생각했어요"
+            },
+            {
+              "en": "everyone",
+              "ko": "모두가"
+            },
+            {
+              "en": "would be angry",
+              "ko": "화낼 거라고"
+            },
+            {
+              "en": "with me.",
+              "ko": "저에게."
+            },
+            {
+              "en": "Thank you",
+              "ko": "고마워요"
+            },
+            {
+              "en": "for helping.",
+              "ko": "도와주셔서."
+            }
+          ]
+        }
+      ],
+      "completion_flag": "regional_1_complete",
+      "aftermath": {
+        "npc": "g1_extra_6",
+        "en": "Ash and I now check the labels together.",
+        "ko": "이제 애쉬와 함께 배송표를 확인해요.",
+        "direct_chunks": [
+          {
+            "en": "Ash and I",
+            "ko": "애쉬와 저는"
+          },
+          {
+            "en": "now check",
+            "ko": "이제 확인해요"
+          },
+          {
+            "en": "the labels",
+            "ko": "배송표를"
+          },
+          {
+            "en": "together.",
+            "ko": "함께."
+          }
+        ]
+      },
+      "reward": "story_flag_only"
+    },
+    {
+      "id": "regional_2",
+      "required_towns": [
+        "md",
+        "rp",
+        "ps"
+      ],
+      "replaces": "generic regional route and dialogue only",
+      "steps": [
+        {
+          "id": "visit_1",
+          "npc": "md_extra_7",
+          "en": "Our spare boards disappeared from the bridge store.",
+          "ko": "다리 창고에서 여분의 널빤지가 사라졌어요.",
+          "requires": [],
+          "direct_chunks": [
+            {
+              "en": "Our spare boards",
+              "ko": "우리의 여분 널빤지가"
+            },
+            {
+              "en": "disappeared",
+              "ko": "사라졌어요"
+            },
+            {
+              "en": "from the bridge store.",
+              "ko": "다리 창고에서."
+            }
+          ]
+        },
+        {
+          "id": "visit_2",
+          "npc": "md_extra_5",
+          "en": "Axel took them with permission before the bridge broke.",
+          "ko": "액셀이 다리가 부서지기 전에 허락을 받고 가져갔어요.",
+          "requires": [
+            "visit_1"
+          ],
+          "direct_chunks": [
+            {
+              "en": "Axel",
+              "ko": "액셀이"
+            },
+            {
+              "en": "took them",
+              "ko": "그것들을 가져갔어요"
+            },
+            {
+              "en": "with permission",
+              "ko": "허락을 받고"
+            },
+            {
+              "en": "before the bridge broke.",
+              "ko": "다리가 부서지기 전에."
+            }
+          ]
+        },
+        {
+          "id": "visit_3",
+          "npc": "rp_extra_5",
+          "en": "I used some boards to repair a shelter for a lost child.",
+          "ko": "길 잃은 아이를 위한 쉼터를 고치는 데 널빤지 일부를 썼어요.",
+          "requires": [
+            "visit_2"
+          ],
+          "direct_chunks": [
+            {
+              "en": "I",
+              "ko": "저는"
+            },
+            {
+              "en": "used",
+              "ko": "썼어요"
+            },
+            {
+              "en": "some boards",
+              "ko": "널빤지 일부를"
+            },
+            {
+              "en": "to repair",
+              "ko": "고치는 데"
+            },
+            {
+              "en": "a shelter",
+              "ko": "쉼터를"
+            },
+            {
+              "en": "for a lost child.",
+              "ko": "길 잃은 아이를 위한."
+            }
+          ]
+        },
+        {
+          "id": "visit_4",
+          "npc": "rp_extra_6",
+          "en": "The child has already gone home. The remaining boards went to the lake.",
+          "ko": "아이는 이미 집에 돌아갔어요. 남은 널빤지는 호수로 갔어요.",
+          "requires": [
+            "visit_3"
+          ],
+          "direct_chunks": [
+            {
+              "en": "The child",
+              "ko": "아이는"
+            },
+            {
+              "en": "has already gone",
+              "ko": "이미 갔어요"
+            },
+            {
+              "en": "home.",
+              "ko": "집에."
+            },
+            {
+              "en": "The remaining boards",
+              "ko": "남은 널빤지는"
+            },
+            {
+              "en": "went",
+              "ko": "갔어요"
+            },
+            {
+              "en": "to the lake.",
+              "ko": "호수로."
+            }
+          ]
+        },
+        {
+          "id": "visit_5",
+          "npc": "ps_extra_7",
+          "en": "The boards are beside the dock. I kept them dry for Axel.",
+          "ko": "널빤지는 부두 옆에 있어요. 액셀을 위해 젖지 않게 보관했어요.",
+          "requires": [
+            "visit_4"
+          ],
+          "task": {
+            "question_en": "Where are the remaining boards?",
+            "options": [
+              "At the shelter",
+              "Beside the dock",
+              "Under the bridge"
+            ],
+            "correct_index": 1,
+            "retry_ko": "앞서 확인한 대화를 다시 읽어 보세요.",
+            "question_chunks": [
+              {
+                "en": "Where",
+                "ko": "어디에"
+              },
+              {
+                "en": "are",
+                "ko": "있는가"
+              },
+              {
+                "en": "the remaining boards?",
+                "ko": "남은 널빤지들은?"
+              }
+            ]
+          },
+          "direct_chunks": [
+            {
+              "en": "The boards",
+              "ko": "널빤지는"
+            },
+            {
+              "en": "are",
+              "ko": "있어요"
+            },
+            {
+              "en": "beside the dock.",
+              "ko": "부두 옆에."
+            },
+            {
+              "en": "I",
+              "ko": "저는"
+            },
+            {
+              "en": "kept",
+              "ko": "보관했어요"
+            },
+            {
+              "en": "them",
+              "ko": "그것들을"
+            },
+            {
+              "en": "dry",
+              "ko": "젖지 않게."
+            },
+            {
+              "en": "for Axel.",
+              "ko": "액셀을 위해."
+            }
+          ]
+        },
+        {
+          "id": "visit_6",
+          "npc": "md_extra_7",
+          "en": "Then nothing was stolen. We only lost track of the supplies.",
+          "ko": "그렇다면 도난당한 게 아니군요. 물자의 행방만 놓친 거예요.",
+          "requires": [
+            "visit_5"
+          ],
+          "direct_chunks": [
+            {
+              "en": "Then",
+              "ko": "그렇다면"
+            },
+            {
+              "en": "nothing",
+              "ko": "아무것도"
+            },
+            {
+              "en": "was stolen.",
+              "ko": "도난당하지 않았군요."
+            },
+            {
+              "en": "We",
+              "ko": "우리는"
+            },
+            {
+              "en": "only lost track",
+              "ko": "행방만 놓친 거예요."
+            },
+            {
+              "en": "of the supplies.",
+              "ko": "물자의."
+            }
+          ]
+        },
+        {
+          "id": "visit_7",
+          "npc": "rp_extra_5",
+          "en": "Next time I will send a note when I move supplies.",
+          "ko": "다음에는 물자를 옮길 때 쪽지를 보내겠어요.",
+          "requires": [
+            "visit_6"
+          ],
+          "direct_chunks": [
+            {
+              "en": "Next time",
+              "ko": "다음에는"
+            },
+            {
+              "en": "I will send",
+              "ko": "제가 보내겠어요"
+            },
+            {
+              "en": "a note",
+              "ko": "쪽지를"
+            },
+            {
+              "en": "when I move supplies.",
+              "ko": "제가 물자를 옮길 때."
+            }
+          ]
+        }
+      ],
+      "completion_flag": "regional_2_complete",
+      "aftermath": {
+        "npc": "md_extra_7",
+        "en": "Axel is helping us keep a shared supply record.",
+        "ko": "액셀이 공동 물자 기록을 관리하도록 도와주고 있어요.",
+        "direct_chunks": [
+          {
+            "en": "Axel",
+            "ko": "액셀이"
+          },
+          {
+            "en": "is helping us",
+            "ko": "우리를 도와주고 있어요"
+          },
+          {
+            "en": "keep",
+            "ko": "관리하도록"
+          },
+          {
+            "en": "a shared supply record.",
+            "ko": "공동 물자 기록을."
+          }
+        ]
+      },
+      "reward": "story_flag_only"
+    },
+    {
+      "id": "regional_3",
+      "required_towns": [
+        "ps",
+        "pf",
+        "rv"
+      ],
+      "replaces": "generic regional route and dialogue only",
+      "steps": [
+        {
+          "id": "visit_1",
+          "npc": "ps_extra_6",
+          "en": "I found a letter in a donated book. The address is missing.",
+          "ko": "기증받은 책에서 편지를 찾았어요. 주소가 없어요.",
+          "requires": [],
+          "direct_chunks": [
+            {
+              "en": "I found",
+              "ko": "저는 찾았어요"
+            },
+            {
+              "en": "a letter",
+              "ko": "편지를"
+            },
+            {
+              "en": "in a donated book.",
+              "ko": "기증받은 책에서."
+            },
+            {
+              "en": "The address",
+              "ko": "주소가"
+            },
+            {
+              "en": "is missing.",
+              "ko": "없어요."
+            }
+          ]
+        },
+        {
+          "id": "visit_2",
+          "npc": "pf_extra_5",
+          "en": "The writer is Palm. I recognize her handwriting.",
+          "ko": "쓴 사람은 팜이에요. 글씨체를 알아보겠어요.",
+          "requires": [
+            "visit_1"
+          ],
+          "direct_chunks": [
+            {
+              "en": "The writer",
+              "ko": "쓴 사람은"
+            },
+            {
+              "en": "is Palm.",
+              "ko": "팜이에요."
+            },
+            {
+              "en": "I recognize",
+              "ko": "저는 알아보겠어요"
+            },
+            {
+              "en": "her handwriting.",
+              "ko": "그녀의 글씨체를."
+            }
+          ]
+        },
+        {
+          "id": "visit_3",
+          "npc": "pf_extra_3",
+          "en": "I wrote to my friend Bay before she moved away.",
+          "ko": "친구 베이가 이사하기 전에 편지를 썼어요.",
+          "requires": [
+            "visit_2"
+          ],
+          "direct_chunks": [
+            {
+              "en": "I",
+              "ko": "저는"
+            },
+            {
+              "en": "wrote",
+              "ko": "편지를 썼어요"
+            },
+            {
+              "en": "to my friend Bay",
+              "ko": "친구 베이에게"
+            },
+            {
+              "en": "before",
+              "ko": "~하기 전에"
+            },
+            {
+              "en": "she",
+              "ko": "그녀가"
+            },
+            {
+              "en": "moved away.",
+              "ko": "이사하기."
+            }
+          ]
+        },
+        {
+          "id": "visit_4",
+          "npc": "rv_extra_5",
+          "en": "Bay once lived near the park, but she runs the inn now.",
+          "ko": "베이는 예전에 공원 근처에 살았지만 지금은 여관을 운영해요.",
+          "requires": [
+            "visit_3"
+          ],
+          "direct_chunks": [
+            {
+              "en": "Bay once lived",
+              "ko": "베이는 한때 살았지만"
+            },
+            {
+              "en": "near the park,",
+              "ko": "공원 근처에"
+            },
+            {
+              "en": "but she runs",
+              "ko": "그녀는 운영해요"
+            },
+            {
+              "en": "the inn",
+              "ko": "여관을"
+            },
+            {
+              "en": "now.",
+              "ko": "지금은."
+            }
+          ]
+        },
+        {
+          "id": "visit_5",
+          "npc": "rv_extra_3",
+          "en": "That is the letter Palm sent me! I thought she had forgotten me.",
+          "ko": "팜이 제게 보낸 편지예요! 저를 잊은 줄 알았어요.",
+          "requires": [
+            "visit_4"
+          ],
+          "task": {
+            "question_en": "Who wrote the letter?",
+            "options": [
+              "Bay",
+              "Atlas",
+              "Palm"
+            ],
+            "correct_index": 2,
+            "retry_ko": "앞서 확인한 대화를 다시 읽어 보세요.",
+            "question_chunks": [
+              {
+                "en": "Who",
+                "ko": "누가"
+              },
+              {
+                "en": "wrote",
+                "ko": "썼는가"
+              },
+              {
+                "en": "the letter?",
+                "ko": "편지를?"
+              }
+            ]
+          },
+          "direct_chunks": [
+            {
+              "en": "That is",
+              "ko": "그건"
+            },
+            {
+              "en": "the letter",
+              "ko": "편지예요"
+            },
+            {
+              "en": "Palm sent me!",
+              "ko": "팜이 제게 보낸!"
+            },
+            {
+              "en": "I thought",
+              "ko": "저는 생각했어요"
+            },
+            {
+              "en": "she had forgotten",
+              "ko": "그녀가 잊었다고"
+            },
+            {
+              "en": "me.",
+              "ko": "저를."
+            }
+          ]
+        },
+        {
+          "id": "visit_6",
+          "npc": "pf_extra_3",
+          "en": "I never forgot her. Please tell her she is welcome here.",
+          "ko": "잊은 적 없어요. 언제든 환영한다고 전해 주세요.",
+          "requires": [
+            "visit_5"
+          ],
+          "direct_chunks": [
+            {
+              "en": "I never forgot",
+              "ko": "저는 잊은 적 없어요"
+            },
+            {
+              "en": "her.",
+              "ko": "그녀를."
+            },
+            {
+              "en": "Please tell her",
+              "ko": "그녀에게 전해 주세요"
+            },
+            {
+              "en": "she is welcome",
+              "ko": "환영한다고"
+            },
+            {
+              "en": "here.",
+              "ko": "여기서."
+            }
+          ]
+        },
+        {
+          "id": "visit_7",
+          "npc": "rv_extra_3",
+          "en": "I will visit Palm when my inn is quiet.",
+          "ko": "여관이 한가해지면 팜을 찾아갈게요.",
+          "requires": [
+            "visit_6"
+          ],
+          "direct_chunks": [
+            {
+              "en": "I",
+              "ko": "저는"
+            },
+            {
+              "en": "will visit",
+              "ko": "찾아갈게요"
+            },
+            {
+              "en": "Palm",
+              "ko": "팜을"
+            },
+            {
+              "en": "when",
+              "ko": "~하면"
+            },
+            {
+              "en": "my inn",
+              "ko": "여관이"
+            },
+            {
+              "en": "is quiet.",
+              "ko": "한가해지."
+            }
+          ]
+        }
+      ],
+      "completion_flag": "regional_3_complete",
+      "aftermath": {
+        "npc": "pf_extra_3",
+        "en": "Bay and I write to each other again.",
+        "ko": "베이와 다시 편지를 주고받아요.",
+        "direct_chunks": [
+          {
+            "en": "Bay and I",
+            "ko": "베이와 저는"
+          },
+          {
+            "en": "write",
+            "ko": "편지를 써요"
+          },
+          {
+            "en": "to each other",
+            "ko": "서로에게"
+          },
+          {
+            "en": "again.",
+            "ko": "다시."
+          }
+        ]
+      },
+      "reward": "story_flag_only"
+    },
+    {
+      "id": "regional_4",
+      "required_towns": [
+        "rv",
+        "pc",
+        "sj"
+      ],
+      "replaces": "generic regional route and dialogue only",
+      "steps": [
+        {
+          "id": "visit_1",
+          "npc": "rv_extra_5",
+          "en": "A drawing in the old house shows a bird above a broken circle.",
+          "ko": "옛집의 그림에는 끊어진 원 위에 새가 있어요.",
+          "requires": [],
+          "direct_chunks": [
+            {
+              "en": "A drawing",
+              "ko": "그림에는"
+            },
+            {
+              "en": "in the old house",
+              "ko": "옛집의"
+            },
+            {
+              "en": "shows",
+              "ko": "보여요"
+            },
+            {
+              "en": "a bird",
+              "ko": "새가"
+            },
+            {
+              "en": "above a broken circle.",
+              "ko": "끊어진 원 위에."
+            }
+          ]
+        },
+        {
+          "id": "visit_2",
+          "npc": "pc_extra_5",
+          "en": "The same symbol appears on a tablet about an old travelers' guild.",
+          "ko": "같은 문양이 옛 여행자 길드에 관한 돌판에 있어요.",
+          "requires": [
+            "visit_1"
+          ],
+          "direct_chunks": [
+            {
+              "en": "The same symbol",
+              "ko": "같은 문양이"
+            },
+            {
+              "en": "appears",
+              "ko": "나타나요"
+            },
+            {
+              "en": "on a tablet",
+              "ko": "돌판에"
+            },
+            {
+              "en": "about",
+              "ko": "관한"
+            },
+            {
+              "en": "an old travelers' guild.",
+              "ko": "옛 여행자 길드에."
+            }
+          ]
+        },
+        {
+          "id": "visit_3",
+          "npc": "pc_extra_6",
+          "en": "The guild offered shelter to travelers. It was not a royal army.",
+          "ko": "길드는 여행자들에게 쉼터를 제공했어요. 왕의 군대가 아니었어요.",
+          "requires": [
+            "visit_2"
+          ],
+          "direct_chunks": [
+            {
+              "en": "The guild",
+              "ko": "길드는"
+            },
+            {
+              "en": "offered",
+              "ko": "제공했어요"
+            },
+            {
+              "en": "shelter",
+              "ko": "쉼터를"
+            },
+            {
+              "en": "to travelers.",
+              "ko": "여행자들에게."
+            },
+            {
+              "en": "It",
+              "ko": "그것은"
+            },
+            {
+              "en": "was not",
+              "ko": "아니었어요"
+            },
+            {
+              "en": "a royal army.",
+              "ko": "왕의 군대가."
+            }
+          ]
+        },
+        {
+          "id": "visit_4",
+          "npc": "sj_extra_5",
+          "en": "My bird cage carries the guild's mark. My grandmother made it.",
+          "ko": "제 새장에는 길드 문양이 있어요. 할머니가 만드셨어요.",
+          "requires": [
+            "visit_3"
+          ],
+          "direct_chunks": [
+            {
+              "en": "My bird cage",
+              "ko": "제 새장에는"
+            },
+            {
+              "en": "carries",
+              "ko": "있어요"
+            },
+            {
+              "en": "the guild's mark.",
+              "ko": "길드의 문양이."
+            },
+            {
+              "en": "My grandmother",
+              "ko": "제 할머니가"
+            },
+            {
+              "en": "made",
+              "ko": "만드셨어요"
+            },
+            {
+              "en": "it.",
+              "ko": "그것을."
+            }
+          ]
+        },
+        {
+          "id": "visit_5",
+          "npc": "sj_extra_6",
+          "en": "Her letter says that the mark means a safe place to rest.",
+          "ko": "할머니의 편지에는 그 문양이 안전한 쉼터를 뜻한다고 적혀 있어요.",
+          "requires": [
+            "visit_4"
+          ],
+          "task": {
+            "question_en": "What did the guild offer?",
+            "options": [
+              "Shelter",
+              "Weapons",
+              "Royal titles"
+            ],
+            "correct_index": 0,
+            "retry_ko": "앞서 확인한 대화를 다시 읽어 보세요.",
+            "question_chunks": [
+              {
+                "en": "What",
+                "ko": "무엇을"
+              },
+              {
+                "en": "did the guild offer?",
+                "ko": "길드는 제안했는가?"
+              }
+            ]
+          },
+          "direct_chunks": [
+            {
+              "en": "Her letter",
+              "ko": "그녀의 편지는"
+            },
+            {
+              "en": "says",
+              "ko": "말해요"
+            },
+            {
+              "en": "that the mark means",
+              "ko": "그 문양이 뜻한다고"
+            },
+            {
+              "en": "a safe",
+              "ko": "안전한"
+            },
+            {
+              "en": "place",
+              "ko": "쉼터를"
+            },
+            {
+              "en": "to rest.",
+              "ko": "쉴."
+            }
+          ]
+        },
+        {
+          "id": "visit_6",
+          "npc": "pc_extra_5",
+          "en": "The letter confirms the tablet's meaning. We can correct our catalog.",
+          "ko": "편지가 돌판의 의미를 확인해 주네요. 목록을 바로잡을 수 있어요.",
+          "requires": [
+            "visit_5"
+          ],
+          "direct_chunks": [
+            {
+              "en": "The letter",
+              "ko": "편지가"
+            },
+            {
+              "en": "confirms",
+              "ko": "확인해 줘요"
+            },
+            {
+              "en": "the tablet's meaning.",
+              "ko": "돌판의 의미를."
+            },
+            {
+              "en": "We can correct",
+              "ko": "우리는 바로잡을 수 있어요"
+            },
+            {
+              "en": "our catalog.",
+              "ko": "우리 목록을."
+            }
+          ]
+        },
+        {
+          "id": "visit_7",
+          "npc": "rv_extra_5",
+          "en": "I will add the old shelters to our historical map.",
+          "ko": "옛 쉼터들을 역사 지도에 추가할게요.",
+          "requires": [
+            "visit_6"
+          ],
+          "direct_chunks": [
+            {
+              "en": "I",
+              "ko": "저는"
+            },
+            {
+              "en": "will add",
+              "ko": "추가할게요"
+            },
+            {
+              "en": "the old shelters",
+              "ko": "옛 쉼터들을"
+            },
+            {
+              "en": "to our historical map.",
+              "ko": "역사 지도에."
+            }
+          ]
+        }
+      ],
+      "completion_flag": "regional_4_complete",
+      "aftermath": {
+        "npc": "sj_extra_5",
+        "en": "Visitors often ask me about my grandmother's cage now.",
+        "ko": "이제 방문객들이 할머니의 새장에 관해 자주 물어요.",
+        "direct_chunks": [
+          {
+            "en": "Visitors",
+            "ko": "방문객들이"
+          },
+          {
+            "en": "often ask me",
+            "ko": "자주 저에게 물어요"
+          },
+          {
+            "en": "about my grandmother's cage",
+            "ko": "제 할머니의 새장에 관해"
+          },
+          {
+            "en": "now.",
+            "ko": "이제."
+          }
+        ]
+      },
+      "reward": "story_flag_only"
+    },
+    {
+      "id": "regional_5",
+      "required_towns": [
+        "sj",
+        "cp",
+        "pn"
+      ],
+      "replaces": "generic regional route and dialogue only",
+      "steps": [
+        {
+          "id": "visit_1",
+          "npc": "sj_extra_5",
+          "en": "The bird race medal has not arrived.",
+          "ko": "새 경주 메달이 도착하지 않았어요.",
+          "requires": [],
+          "direct_chunks": [
+            {
+              "en": "The bird race",
+              "ko": "새 경주"
+            },
+            {
+              "en": "medal",
+              "ko": "메달이."
+            },
+            {
+              "en": "has not arrived.",
+              "ko": "도착하지 않았어요."
+            }
+          ]
+        },
+        {
+          "id": "visit_2",
+          "npc": "cp_extra_7",
+          "en": "I made two medals. The bird medal has a feather on it.",
+          "ko": "메달 두 개를 만들었어요. 새 경주 메달에는 깃털이 있어요.",
+          "requires": [
+            "visit_1"
+          ],
+          "direct_chunks": [
+            {
+              "en": "I made",
+              "ko": "저는 만들었어요"
+            },
+            {
+              "en": "two medals.",
+              "ko": "메달 두 개를."
+            },
+            {
+              "en": "The bird medal",
+              "ko": "새 경주 메달에는"
+            },
+            {
+              "en": "has",
+              "ko": "있어요"
+            },
+            {
+              "en": "a feather",
+              "ko": "깃털이"
+            },
+            {
+              "en": "on it.",
+              "ko": "그 위에."
+            }
+          ]
+        },
+        {
+          "id": "visit_3",
+          "npc": "cp_extra_9",
+          "en": "I delivered the feather medal to Pronovia by mistake.",
+          "ko": "실수로 깃털 메달을 프로노비아에 배달했어요.",
+          "requires": [
+            "visit_2"
+          ],
+          "direct_chunks": [
+            {
+              "en": "I",
+              "ko": "저는"
+            },
+            {
+              "en": "delivered",
+              "ko": "배달했어요"
+            },
+            {
+              "en": "the feather medal",
+              "ko": "깃털 메달을"
+            },
+            {
+              "en": "to Pronovia",
+              "ko": "프로노비아에"
+            },
+            {
+              "en": "by mistake.",
+              "ko": "실수로."
+            }
+          ]
+        },
+        {
+          "id": "visit_4",
+          "npc": "pn_extra_5",
+          "en": "Here are two parcels. One contains a medal with a feather.",
+          "ko": "소포 두 개가 있어요. 하나에는 깃털이 있는 메달이 들어 있어요.",
+          "requires": [
+            "visit_3"
+          ],
+          "direct_chunks": [
+            {
+              "en": "Here are",
+              "ko": "여기 있어요"
+            },
+            {
+              "en": "two parcels.",
+              "ko": "소포 두 개가."
+            },
+            {
+              "en": "One",
+              "ko": "하나에는"
+            },
+            {
+              "en": "contains",
+              "ko": "들어 있어요"
+            },
+            {
+              "en": "a medal",
+              "ko": "메달이"
+            },
+            {
+              "en": "with a feather.",
+              "ko": "깃털이 있는."
+            }
+          ]
+        },
+        {
+          "id": "visit_5",
+          "npc": "pn_extra_8",
+          "en": "I found the parcel outside our shop and brought it here.",
+          "ko": "가게 밖에서 소포를 발견해 여기로 가져왔어요.",
+          "requires": [
+            "visit_4"
+          ],
+          "task": {
+            "question_en": "Which medal belongs to the bird race?",
+            "options": [
+              "The medal with a star",
+              "The medal with a feather",
+              "Both medals"
+            ],
+            "correct_index": 1,
+            "retry_ko": "앞서 확인한 대화를 다시 읽어 보세요.",
+            "question_chunks": [
+              {
+                "en": "Which medal",
+                "ko": "어떤 메달이"
+              },
+              {
+                "en": "belongs",
+                "ko": "속하는가"
+              },
+              {
+                "en": "to the bird race?",
+                "ko": "새 경주에?"
+              }
+            ]
+          },
+          "direct_chunks": [
+            {
+              "en": "I",
+              "ko": "저는"
+            },
+            {
+              "en": "found",
+              "ko": "발견해"
+            },
+            {
+              "en": "the parcel",
+              "ko": "소포를"
+            },
+            {
+              "en": "outside our shop",
+              "ko": "가게 밖에서"
+            },
+            {
+              "en": "and brought it",
+              "ko": "가져왔어요"
+            },
+            {
+              "en": "here.",
+              "ko": "여기로."
+            }
+          ]
+        },
+        {
+          "id": "visit_6",
+          "npc": "sj_extra_5",
+          "en": "This is the right medal. Thank Penny for keeping it safe.",
+          "ko": "맞는 메달이에요. 안전하게 보관해 준 페니에게 감사하다고 전해 주세요.",
+          "requires": [
+            "visit_5"
+          ],
+          "direct_chunks": [
+            {
+              "en": "This is",
+              "ko": "이것이"
+            },
+            {
+              "en": "the right medal.",
+              "ko": "맞는 메달이에요."
+            },
+            {
+              "en": "Thank Penny",
+              "ko": "페니에게 감사하다고 전해 주세요"
+            },
+            {
+              "en": "for keeping it safe.",
+              "ko": "안전하게 보관해 준 것에."
+            }
+          ]
+        },
+        {
+          "id": "visit_7",
+          "npc": "pn_extra_8",
+          "en": "I would love to watch the next bird race.",
+          "ko": "다음 새 경주를 꼭 보고 싶어요.",
+          "requires": [
+            "visit_6"
+          ],
+          "direct_chunks": [
+            {
+              "en": "I",
+              "ko": "저는"
+            },
+            {
+              "en": "would love",
+              "ko": "꼭 하고 싶어요"
+            },
+            {
+              "en": "to watch",
+              "ko": "보기를"
+            },
+            {
+              "en": "the next bird race.",
+              "ko": "다음 새 경주를."
+            }
+          ]
+        }
+      ],
+      "completion_flag": "regional_5_complete",
+      "aftermath": {
+        "npc": "sj_extra_5",
+        "en": "Penny has a seat at our next race.",
+        "ko": "다음 경주에는 페니의 자리가 마련돼 있어요.",
+        "direct_chunks": [
+          {
+            "en": "Penny",
+            "ko": "페니는"
+          },
+          {
+            "en": "has a seat",
+            "ko": "자리가 있어요"
+          },
+          {
+            "en": "at our next race.",
+            "ko": "우리 다음 경주에."
+          }
+        ]
+      },
+      "reward": "story_flag_only"
+    },
+    {
+      "id": "regional_6",
+      "required_towns": [
+        "pn",
+        "ot",
+        "iv"
+      ],
+      "replaces": "generic regional route and dialogue only",
+      "steps": [
+        {
+          "id": "visit_1",
+          "npc": "pn_extra_5",
+          "en": "Someone left a blue bag at the inn.",
+          "ko": "누군가 여관에 파란 가방을 두고 갔어요.",
+          "requires": [],
+          "direct_chunks": [
+            {
+              "en": "Someone",
+              "ko": "누군가"
+            },
+            {
+              "en": "left",
+              "ko": "두고 갔어요"
+            },
+            {
+              "en": "a blue bag",
+              "ko": "파란 가방을"
+            },
+            {
+              "en": "at the inn.",
+              "ko": "여관에."
+            }
+          ]
+        },
+        {
+          "id": "visit_2",
+          "npc": "pn_extra_3",
+          "en": "The owner asked about a ferry to Verbal Heights.",
+          "ko": "주인은 버벌 하이츠로 가는 배를 물어봤어요.",
+          "requires": [
+            "visit_1"
+          ],
+          "direct_chunks": [
+            {
+              "en": "The owner",
+              "ko": "주인은"
+            },
+            {
+              "en": "asked",
+              "ko": "물어봤어요"
+            },
+            {
+              "en": "about a ferry",
+              "ko": "배에 대해"
+            },
+            {
+              "en": "to Verbal Heights.",
+              "ko": "버벌 하이츠로 가는."
+            }
+          ]
+        },
+        {
+          "id": "visit_3",
+          "npc": "ot_extra_5",
+          "en": "Journey borrowed my map. It has a small drawing of a lighthouse.",
+          "ko": "저니가 제 지도를 빌렸어요. 지도에는 작은 등대 그림이 있어요.",
+          "requires": [
+            "visit_2"
+          ],
+          "direct_chunks": [
+            {
+              "en": "Journey",
+              "ko": "저니가"
+            },
+            {
+              "en": "borrowed",
+              "ko": "빌렸어요"
+            },
+            {
+              "en": "my map.",
+              "ko": "제 지도를."
+            },
+            {
+              "en": "It has",
+              "ko": "지도에는 있어요"
+            },
+            {
+              "en": "a small drawing",
+              "ko": "작은 그림이"
+            },
+            {
+              "en": "of a lighthouse.",
+              "ko": "등대의."
+            }
+          ]
+        },
+        {
+          "id": "visit_4",
+          "npc": "iv_extra_5",
+          "en": "My blue bag has that map and a notebook with my name.",
+          "ko": "제 파란 가방에는 그 지도와 제 이름이 적힌 공책이 있어요.",
+          "requires": [
+            "visit_3"
+          ],
+          "direct_chunks": [
+            {
+              "en": "My blue bag",
+              "ko": "제 파란 가방에는"
+            },
+            {
+              "en": "has",
+              "ko": "있어요"
+            },
+            {
+              "en": "that map",
+              "ko": "그 지도와"
+            },
+            {
+              "en": "and a notebook",
+              "ko": "공책이"
+            },
+            {
+              "en": "with my name.",
+              "ko": "제 이름이 적힌."
+            }
+          ]
+        },
+        {
+          "id": "visit_5",
+          "npc": "pn_extra_5",
+          "en": "The notebook says Journey, and the map matches North's description.",
+          "ko": "공책에는 저니라고 적혀 있고 지도는 노스의 설명과 일치해요.",
+          "requires": [
+            "visit_4"
+          ],
+          "task": {
+            "question_en": "Who owns the blue bag?",
+            "options": [
+              "North",
+              "Tag",
+              "Journey"
+            ],
+            "correct_index": 2,
+            "retry_ko": "앞서 확인한 대화를 다시 읽어 보세요.",
+            "question_chunks": [
+              {
+                "en": "Who",
+                "ko": "누가"
+              },
+              {
+                "en": "owns",
+                "ko": "가지고 있는가"
+              },
+              {
+                "en": "the blue bag?",
+                "ko": "파란 가방을?"
+              }
+            ]
+          },
+          "direct_chunks": [
+            {
+              "en": "The notebook",
+              "ko": "공책에는"
+            },
+            {
+              "en": "says Journey,",
+              "ko": "저니라고 적혀 있고"
+            },
+            {
+              "en": "and the map",
+              "ko": "지도는"
+            },
+            {
+              "en": "matches North's description.",
+              "ko": "노스의 설명과 일치해요."
+            }
+          ]
+        },
+        {
+          "id": "visit_6",
+          "npc": "iv_extra_5",
+          "en": "Thank you. I can plan the return trip now.",
+          "ko": "고마워요. 이제 돌아가는 여행을 계획할 수 있어요.",
+          "requires": [
+            "visit_5"
+          ],
+          "direct_chunks": [
+            {
+              "en": "Thank you.",
+              "ko": "고마워요."
+            },
+            {
+              "en": "I can plan",
+              "ko": "저는 계획할 수 있어요"
+            },
+            {
+              "en": "the return trip",
+              "ko": "돌아가는 여행을"
+            },
+            {
+              "en": "now.",
+              "ko": "이제."
+            }
+          ]
+        },
+        {
+          "id": "visit_7",
+          "npc": "ot_extra_5",
+          "en": "Please remind Journey to return my map after the trip.",
+          "ko": "여행이 끝나면 제 지도를 돌려달라고 저니에게 전해 주세요.",
+          "requires": [
+            "visit_6"
+          ],
+          "direct_chunks": [
+            {
+              "en": "Please remind Journey",
+              "ko": "저니에게 전해 주세요"
+            },
+            {
+              "en": "to return my map",
+              "ko": "제 지도를 돌려달라고"
+            },
+            {
+              "en": "after the trip.",
+              "ko": "여행이 끝나면."
+            }
+          ]
+        }
+      ],
+      "completion_flag": "regional_6_complete",
+      "aftermath": {
+        "npc": "iv_extra_5",
+        "en": "I now keep my name on every travel bag.",
+        "ko": "이제 모든 여행 가방에 제 이름을 붙여요.",
+        "direct_chunks": [
+          {
+            "en": "I",
+            "ko": "저는"
+          },
+          {
+            "en": "now",
+            "ko": "이제"
+          },
+          {
+            "en": "keep",
+            "ko": "붙여요"
+          },
+          {
+            "en": "my name",
+            "ko": "제 이름을"
+          },
+          {
+            "en": "on every travel bag.",
+            "ko": "모든 여행 가방에."
+          }
+        ]
+      },
+      "reward": "story_flag_only"
+    },
+    {
+      "id": "regional_7",
+      "required_towns": [
+        "iv",
+        "pe",
+        "ng"
+      ],
+      "replaces": "generic regional route and dialogue only",
+      "steps": [
+        {
+          "id": "visit_1",
+          "npc": "iv_extra_5",
+          "en": "A traveler reported a frightening sound near the forest road.",
+          "ko": "여행자가 숲길 근처에서 무서운 소리를 들었다고 했어요.",
+          "requires": [],
+          "direct_chunks": [
+            {
+              "en": "A traveler",
+              "ko": "여행자가"
+            },
+            {
+              "en": "reported",
+              "ko": "전했어요"
+            },
+            {
+              "en": "a frightening sound",
+              "ko": "무서운 소리를"
+            },
+            {
+              "en": "near the forest road.",
+              "ko": "숲길 근처에서."
+            }
+          ]
+        },
+        {
+          "id": "visit_2",
+          "npc": "pe_extra_5",
+          "en": "A loose bell rang in the wind and frightened the horses.",
+          "ko": "헐거워진 종이 바람에 울려 말들이 놀랐어요.",
+          "requires": [
+            "visit_1"
+          ],
+          "direct_chunks": [
+            {
+              "en": "A loose bell",
+              "ko": "헐거워진 종이"
+            },
+            {
+              "en": "rang",
+              "ko": "울렸어요"
+            },
+            {
+              "en": "in the wind",
+              "ko": "바람에"
+            },
+            {
+              "en": "and frightened the horses.",
+              "ko": "그래서 말들이 놀랐어요."
+            }
+          ]
+        },
+        {
+          "id": "visit_3",
+          "npc": "pe_extra_7",
+          "en": "I have repaired the bell, but a fallen tree still blocks the road.",
+          "ko": "종은 수리했지만 쓰러진 나무가 아직 길을 막고 있어요.",
+          "requires": [
+            "visit_2"
+          ],
+          "direct_chunks": [
+            {
+              "en": "I",
+              "ko": "저는"
+            },
+            {
+              "en": "have repaired",
+              "ko": "수리했지만"
+            },
+            {
+              "en": "the bell,",
+              "ko": "종은"
+            },
+            {
+              "en": "but",
+              "ko": "하지만"
+            },
+            {
+              "en": "a fallen tree",
+              "ko": "쓰러진 나무가"
+            },
+            {
+              "en": "still blocks",
+              "ko": "아직 막고 있어요"
+            },
+            {
+              "en": "the road.",
+              "ko": "길을."
+            }
+          ]
+        },
+        {
+          "id": "visit_4",
+          "npc": "ng_extra_5",
+          "en": "Our musicians are coming along that road this afternoon.",
+          "ko": "우리 음악가들이 오늘 오후 그 길로 와요.",
+          "requires": [
+            "visit_3"
+          ],
+          "direct_chunks": [
+            {
+              "en": "Our musicians",
+              "ko": "우리 음악가들이"
+            },
+            {
+              "en": "are coming",
+              "ko": "오고 있어요"
+            },
+            {
+              "en": "along that road",
+              "ko": "그 길로"
+            },
+            {
+              "en": "this afternoon.",
+              "ko": "오늘 오후에."
+            }
+          ]
+        },
+        {
+          "id": "visit_5",
+          "npc": "pe_extra_5",
+          "en": "The riverside path is open. I checked it this morning.",
+          "ko": "강변 길은 열려 있어요. 오늘 아침 확인했어요.",
+          "requires": [
+            "visit_4"
+          ],
+          "task": {
+            "question_en": "Which route is open?",
+            "options": [
+              "The riverside path",
+              "The blocked forest road",
+              "Neither route"
+            ],
+            "correct_index": 0,
+            "retry_ko": "앞서 확인한 대화를 다시 읽어 보세요.",
+            "question_chunks": [
+              {
+                "en": "Which route",
+                "ko": "어떤 경로가"
+              },
+              {
+                "en": "is open?",
+                "ko": "열려 있는가?"
+              }
+            ]
+          },
+          "direct_chunks": [
+            {
+              "en": "The riverside path",
+              "ko": "강변 길은"
+            },
+            {
+              "en": "is open.",
+              "ko": "열려 있어요."
+            },
+            {
+              "en": "I checked",
+              "ko": "저는 확인했어요"
+            },
+            {
+              "en": "it",
+              "ko": "그것을"
+            },
+            {
+              "en": "this morning.",
+              "ko": "오늘 아침."
+            }
+          ]
+        },
+        {
+          "id": "visit_6",
+          "npc": "ng_extra_5",
+          "en": "I will send the musicians the new route.",
+          "ko": "음악가들에게 새 경로를 알려 줄게요.",
+          "requires": [
+            "visit_5"
+          ],
+          "direct_chunks": [
+            {
+              "en": "I",
+              "ko": "저는"
+            },
+            {
+              "en": "will send",
+              "ko": "알려 줄게요"
+            },
+            {
+              "en": "the musicians",
+              "ko": "음악가들에게"
+            },
+            {
+              "en": "the new route.",
+              "ko": "새 경로를."
+            }
+          ]
+        },
+        {
+          "id": "visit_7",
+          "npc": "iv_extra_5",
+          "en": "The warning was useful, but it needed more detail.",
+          "ko": "경고는 유용했지만 더 자세한 정보가 필요했어요.",
+          "requires": [
+            "visit_6"
+          ],
+          "direct_chunks": [
+            {
+              "en": "The warning",
+              "ko": "경고는"
+            },
+            {
+              "en": "was useful,",
+              "ko": "유용했지만"
+            },
+            {
+              "en": "but it needed",
+              "ko": "필요했어요"
+            },
+            {
+              "en": "more detail.",
+              "ko": "더 자세한 정보가."
+            }
+          ]
+        }
+      ],
+      "completion_flag": "regional_7_complete",
+      "aftermath": {
+        "npc": "ng_extra_5",
+        "en": "The musicians arrived safely and the concert went ahead.",
+        "ko": "음악가들이 안전하게 도착했고 공연은 예정대로 열렸어요.",
+        "direct_chunks": [
+          {
+            "en": "The musicians",
+            "ko": "음악가들이"
+          },
+          {
+            "en": "arrived safely",
+            "ko": "안전하게 도착했고"
+          },
+          {
+            "en": "and the concert",
+            "ko": "공연은"
+          },
+          {
+            "en": "went ahead.",
+            "ko": "예정대로 열렸어요."
+          }
+        ]
+      },
+      "reward": "story_flag_only"
+    },
+    {
+      "id": "regional_8",
+      "required_towns": [
+        "ng",
+        "rs",
+        "sx"
+      ],
+      "replaces": "generic regional route and dialogue only",
+      "steps": [
+        {
+          "id": "visit_1",
+          "npc": "ng_extra_5",
+          "en": "We received two invitations to the castle with different dates.",
+          "ko": "성에서 날짜가 서로 다른 초대장 두 장을 받았어요.",
+          "requires": [],
+          "direct_chunks": [
+            {
+              "en": "We received",
+              "ko": "우리는 받았어요"
+            },
+            {
+              "en": "two invitations",
+              "ko": "초대장 두 장을"
+            },
+            {
+              "en": "to the castle",
+              "ko": "성에서"
+            },
+            {
+              "en": "with different dates.",
+              "ko": "날짜가 서로 다른."
+            }
+          ]
+        },
+        {
+          "id": "visit_2",
+          "npc": "rs_extra_6",
+          "en": "I delivered the invitation for Friday. I did not deliver the other one.",
+          "ko": "금요일 초대장을 전달했어요. 다른 것은 전달하지 않았어요.",
+          "requires": [
+            "visit_1"
+          ],
+          "direct_chunks": [
+            {
+              "en": "I delivered",
+              "ko": "저는 전달했어요"
+            },
+            {
+              "en": "the invitation",
+              "ko": "초대장을"
+            },
+            {
+              "en": "for Friday.",
+              "ko": "금요일 것."
+            },
+            {
+              "en": "I",
+              "ko": "저는"
+            },
+            {
+              "en": "did not deliver",
+              "ko": "전달하지 않았어요."
+            },
+            {
+              "en": "the other one.",
+              "ko": "다른 것은."
+            }
+          ]
+        },
+        {
+          "id": "visit_3",
+          "npc": "rs_extra_5",
+          "en": "The Friday invitation has the seal registered for this event.",
+          "ko": "금요일 초대장에는 이번 행사에 등록된 인장이 있어요.",
+          "requires": [
+            "visit_2"
+          ],
+          "direct_chunks": [
+            {
+              "en": "The Friday invitation",
+              "ko": "금요일 초대장에는"
+            },
+            {
+              "en": "has the seal",
+              "ko": "인장이 있어요"
+            },
+            {
+              "en": "registered for this event.",
+              "ko": "이번 행사에 등록된."
+            }
+          ]
+        },
+        {
+          "id": "visit_4",
+          "npc": "sx_extra_6",
+          "en": "The castle archive confirms the Friday date.",
+          "ko": "성의 기록실에서 금요일 날짜를 확인해 줘요.",
+          "requires": [
+            "visit_3"
+          ],
+          "direct_chunks": [
+            {
+              "en": "The castle archive",
+              "ko": "성의 기록실이"
+            },
+            {
+              "en": "confirms",
+              "ko": "확인해 줘요"
+            },
+            {
+              "en": "the Friday date.",
+              "ko": "금요일 날짜를."
+            }
+          ]
+        },
+        {
+          "id": "visit_5",
+          "npc": "sx_extra_1",
+          "en": "The other invitation was an old draft. It was sent by mistake.",
+          "ko": "다른 초대장은 오래된 초안이었어요. 실수로 발송됐어요.",
+          "requires": [
+            "visit_4"
+          ],
+          "task": {
+            "question_en": "When is the castle event?",
+            "options": [
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "correct_index": 1,
+            "retry_ko": "앞서 확인한 대화를 다시 읽어 보세요.",
+            "question_chunks": [
+              {
+                "en": "When",
+                "ko": "언제"
+              },
+              {
+                "en": "is",
+                "ko": "인가"
+              },
+              {
+                "en": "the castle event?",
+                "ko": "성 행사는?"
+              }
+            ]
+          },
+          "direct_chunks": [
+            {
+              "en": "The other invitation",
+              "ko": "다른 초대장은"
+            },
+            {
+              "en": "was",
+              "ko": "이었어요"
+            },
+            {
+              "en": "an old draft.",
+              "ko": "오래된 초안."
+            },
+            {
+              "en": "It",
+              "ko": "그것은"
+            },
+            {
+              "en": "was sent",
+              "ko": "발송됐어요"
+            },
+            {
+              "en": "by mistake.",
+              "ko": "실수로."
+            }
+          ]
+        },
+        {
+          "id": "visit_6",
+          "npc": "ng_extra_5",
+          "en": "Then we will prepare the performance for Friday.",
+          "ko": "그럼 금요일 공연을 준비할게요.",
+          "requires": [
+            "visit_5"
+          ],
+          "direct_chunks": [
+            {
+              "en": "Then",
+              "ko": "그럼"
+            },
+            {
+              "en": "we will prepare",
+              "ko": "우리가 준비할게요"
+            },
+            {
+              "en": "the performance",
+              "ko": "공연을"
+            },
+            {
+              "en": "for Friday.",
+              "ko": "금요일을 위해."
+            }
+          ]
+        },
+        {
+          "id": "visit_7",
+          "npc": "rs_extra_6",
+          "en": "I will mark old drafts clearly before sending any letters.",
+          "ko": "편지를 보내기 전에 오래된 초안에는 확실히 표시할게요.",
+          "requires": [
+            "visit_6"
+          ],
+          "direct_chunks": [
+            {
+              "en": "I",
+              "ko": "저는"
+            },
+            {
+              "en": "will mark",
+              "ko": "표시할게요"
+            },
+            {
+              "en": "old drafts",
+              "ko": "오래된 초안에는"
+            },
+            {
+              "en": "clearly",
+              "ko": "확실히"
+            },
+            {
+              "en": "before sending",
+              "ko": "보내기 전에"
+            },
+            {
+              "en": "any letters.",
+              "ko": "편지를."
+            }
+          ]
+        }
+      ],
+      "completion_flag": "regional_8_complete",
+      "aftermath": {
+        "npc": "sx_extra_1",
+        "en": "The festival musicians are welcome at the castle.",
+        "ko": "축제 음악가들을 성에서 환영합니다.",
+        "direct_chunks": [
+          {
+            "en": "The festival musicians",
+            "ko": "축제 음악가들을"
+          },
+          {
+            "en": "are welcome",
+            "ko": "환영합니다"
+          },
+          {
+            "en": "at the castle.",
+            "ko": "성에서."
+          }
+        ]
+      },
+      "reward": "story_flag_only"
+    }
+  ],
+  "policy": "Replace generic regional_1..8 routes, not add duplicates. Start after relevant local recovery and prerequisite story context, no mandatory travel gate. All dialogue is natural Korean draft, chunks pending. Keep existing completion flags if different; migrate in-progress stages safely. No inventory or map mechanics implied. Regional 8 is an ordinary mistaken invitation, separate from deliberate Echo forgery. Regional 4 guild mark is distinct from demon army seal."
+}

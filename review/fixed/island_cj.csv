@@ -1,0 +1,538 @@
+﻿번호,난이도(1쉬움~3어려움),완성문장(정답 채움),해석,정답,보기,해설
+1,1,"I was tired, so I went to bed early.",나는 피곤해서 일찍 잤다.,so,so / because / but,결과 → so
+2,1,I stayed home because it was raining.,비가 와서 나는 집에 있었다.,because,because / so / but,이유 → because
+3,2,I think that he is honest.,나는 그가 정직하다고 생각한다.,that,that / what / which,목적어절을 이끄는 접속사 that
+4,2,Do you know where she lives?,너는 그녀가 어디 사는지 아니?,where,where / where does / that,간접의문문은 의문사 + 주어 + 동사 순서
+5,3,What he said surprised everyone.,그가 말한 것은 모두를 놀라게 했다.,What,What / That what / Which,명사절을 이끄는 관계대명사 What (~하는 것)
+6,1,I stayed home because it rained.,비가 와서 나는 집에 있었다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+7,1,"It rained, so I stayed home.",비가 와서 나는 집에 있었다.,so,so / because / but,so + 결과: 그래서 ~했다
+8,2,"Because it rained, I stayed home.",비가 와서 나는 집에 있었다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+9,1,I went to bed early because I was tired.,피곤해서 나는 일찍 잤다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+11,2,"Because I was tired, I went to bed early.",피곤해서 나는 일찍 잤다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+12,1,He passed the test because he studied hard.,그는 열심히 공부해서 시험에 합격했다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+13,1,"He studied hard, so he passed the test.",그는 열심히 공부해서 시험에 합격했다.,so,so / because / but,so + 결과: 그래서 ~했다
+14,2,"Because he studied hard, he passed the test.",그는 열심히 공부해서 시험에 합격했다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+15,1,We couldn't talk because the music was loud.,음악 소리가 커서 우리는 이야기할 수 없었다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+16,1,"The music was loud, so we couldn't talk.",음악 소리가 커서 우리는 이야기할 수 없었다.,so,so / because / but,so + 결과: 그래서 ~했다
+17,2,"Because the music was loud, we couldn't talk.",음악 소리가 커서 우리는 이야기할 수 없었다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+18,1,She was late for school because she missed the bus.,그녀는 버스를 놓쳐서 학교에 지각했다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+19,1,"She missed the bus, so she was late for school.",그녀는 버스를 놓쳐서 학교에 지각했다.,so,so / because / but,so + 결과: 그래서 ~했다
+20,2,"Because she missed the bus, she was late for school.",그녀는 버스를 놓쳐서 학교에 지각했다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+21,1,I ate three sandwiches because I was hungry.,배가 고파서 나는 샌드위치를 세 개 먹었다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+22,1,"I was hungry, so I ate three sandwiches.",배가 고파서 나는 샌드위치를 세 개 먹었다.,so,so / because / but,so + 결과: 그래서 ~했다
+23,2,"Because I was hungry, I ate three sandwiches.",배가 고파서 나는 샌드위치를 세 개 먹었다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+24,1,The cars moved slowly because the road was icy.,길이 얼어서 차들이 천천히 움직였다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+25,1,"The road was icy, so the cars moved slowly.",길이 얼어서 차들이 천천히 움직였다.,so,so / because / but,so + 결과: 그래서 ~했다
+26,2,"Because the road was icy, the cars moved slowly.",길이 얼어서 차들이 천천히 움직였다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+27,1,He got wet because he forgot his umbrella.,그는 우산을 잊어버려서 그는 흠뻑 젖었다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+28,1,"He forgot his umbrella, so he got wet.",그는 우산을 잊어버려서 그는 흠뻑 젖었다.,so,so / because / but,so + 결과: 그래서 ~했다
+29,2,"Because he forgot his umbrella, he got wet.",그는 우산을 잊어버려서 그는 흠뻑 젖었다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+30,1,We wore thick coats because it was cold.,날씨가 추워서 우리는 두꺼운 코트를 입었다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+31,1,"It was cold, so we wore thick coats.",날씨가 추워서 우리는 두꺼운 코트를 입었다.,so,so / because / but,so + 결과: 그래서 ~했다
+32,2,"Because it was cold, we wore thick coats.",날씨가 추워서 우리는 두꺼운 코트를 입었다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+33,1,She didn't go to work because she was sick.,그녀는 아파서 출근하지 못했다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+34,1,"She was sick, so she didn't go to work.",그녀는 아파서 출근하지 못했다.,so,so / because / but,so + 결과: 그래서 ~했다
+35,2,"Because she was sick, she didn't go to work.",그녀는 아파서 출근하지 못했다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+36,1,I couldn't open the door because I lost my key.,열쇠를 잃어버려서 나는 문을 열 수 없었다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+37,1,"I lost my key, so I couldn't open the door.",열쇠를 잃어버려서 나는 문을 열 수 없었다.,so,so / because / but,so + 결과: 그래서 ~했다
+38,2,"Because I lost my key, I couldn't open the door.",열쇠를 잃어버려서 나는 문을 열 수 없었다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+39,1,We left early because the movie was boring.,영화가 지루해서 우리는 일찍 나왔다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+40,1,"The movie was boring, so we left early.",영화가 지루해서 우리는 일찍 나왔다.,so,so / because / but,so + 결과: 그래서 ~했다
+41,2,"Because the movie was boring, we left early.",영화가 지루해서 우리는 일찍 나왔다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+42,1,He became a good player because he practiced every day.,그는 매일 연습해서 훌륭한 선수가 되었다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+43,1,"He practiced every day, so he became a good player.",그는 매일 연습해서 훌륭한 선수가 되었다.,so,so / because / but,so + 결과: 그래서 ~했다
+44,2,"Because he practiced every day, he became a good player.",그는 매일 연습해서 훌륭한 선수가 되었다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+45,1,We went home because the shop was closed.,가게가 닫혀 있어서 우리는 집에 갔다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+46,1,"The shop was closed, so we went home.",가게가 닫혀 있어서 우리는 집에 갔다.,so,so / because / but,so + 결과: 그래서 ~했다
+47,2,"Because the shop was closed, we went home.",가게가 닫혀 있어서 우리는 집에 갔다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+48,1,I couldn't call you because my phone died.,휴대폰이 꺼져서 너에게 전화할 수 없었다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+49,1,"My phone died, so I couldn't call you.",휴대폰이 꺼져서 너에게 전화할 수 없었다.,so,so / because / but,so + 결과: 그래서 ~했다
+50,2,"Because my phone died, I couldn't call you.",휴대폰이 꺼져서 너에게 전화할 수 없었다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+51,1,The school was closed because it snowed a lot.,눈이 많이 와서 학교가 휴교했다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+52,1,"It snowed a lot, so the school was closed.",눈이 많이 와서 학교가 휴교했다.,so,so / because / but,so + 결과: 그래서 ~했다
+53,2,"Because it snowed a lot, the school was closed.",눈이 많이 와서 학교가 휴교했다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+54,1,I forgot my speech because I was nervous.,긴장해서 나는 연설 내용을 잊어버렸다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+55,1,"I was nervous, so I forgot my speech.",긴장해서 나는 연설 내용을 잊어버렸다.,so,so / because / but,so + 결과: 그래서 ~했다
+56,2,"Because I was nervous, I forgot my speech.",긴장해서 나는 연설 내용을 잊어버렸다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+57,1,Her mother woke up because the baby cried.,아기가 울어서 엄마가 잠에서 깼다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+58,1,"The baby cried, so her mother woke up.",아기가 울어서 엄마가 잠에서 깼다.,so,so / because / but,so + 결과: 그래서 ~했다
+59,2,"Because the baby cried, her mother woke up.",아기가 울어서 엄마가 잠에서 깼다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+60,1,He caught the train because he ran fast.,그는 빨리 달려서 기차를 탔다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+61,1,"He ran fast, so he caught the train.",그는 빨리 달려서 기차를 탔다.,so,so / because / but,so + 결과: 그래서 ~했다
+62,2,"Because he ran fast, he caught the train.",그는 빨리 달려서 기차를 탔다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+63,1,We bought a new car because we saved money.,우리는 돈을 모아서 새 차를 샀다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+64,1,"We saved money, so we bought a new car.",우리는 돈을 모아서 새 차를 샀다.,so,so / because / but,so + 결과: 그래서 ~했다
+65,2,"Because we saved money, we bought a new car.",우리는 돈을 모아서 새 차를 샀다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+66,1,I couldn't eat it because the soup was too hot.,수프가 너무 뜨거워서 나는 먹을 수 없었다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+67,1,"The soup was too hot, so I couldn't eat it.",수프가 너무 뜨거워서 나는 먹을 수 없었다.,so,so / because / but,so + 결과: 그래서 ~했다
+68,2,"Because the soup was too hot, I couldn't eat it.",수프가 너무 뜨거워서 나는 먹을 수 없었다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+69,1,Everyone felt happy because she smiled.,그녀가 웃어서 모두가 행복해졌다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+70,1,"She smiled, so everyone felt happy.",그녀가 웃어서 모두가 행복해졌다.,so,so / because / but,so + 결과: 그래서 ~했다
+71,2,"Because she smiled, everyone felt happy.",그녀가 웃어서 모두가 행복해졌다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+72,1,I skipped breakfast because I woke up late.,늦게 일어나서 나는 아침을 걸렀다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+73,1,"I woke up late, so I skipped breakfast.",늦게 일어나서 나는 아침을 걸렀다.,so,so / because / but,so + 결과: 그래서 ~했다
+74,2,"Because I woke up late, I skipped breakfast.",늦게 일어나서 나는 아침을 걸렀다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+75,1,Everyone got good scores because the test was easy.,시험이 쉬워서 모두 좋은 점수를 받았다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+76,1,"The test was easy, so everyone got good scores.",시험이 쉬워서 모두 좋은 점수를 받았다.,so,so / because / but,so + 결과: 그래서 ~했다
+77,2,"Because the test was easy, everyone got good scores.",시험이 쉬워서 모두 좋은 점수를 받았다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+78,1,He looked tired because he worked all night.,그는 밤새 일해서 피곤해 보였다.,because,because / but / so,because + 원인: ~하기 때문에 (이유)
+79,1,"He worked all night, so he looked tired.",그는 밤새 일해서 피곤해 보였다.,so,so / because / but,so + 결과: 그래서 ~했다
+80,2,"Because he worked all night, he looked tired.",그는 밤새 일해서 피곤해 보였다.,Because,Because / Although / So,"문장 앞 Because + 원인절, 주절"
+81,1,"It rained, but we played outside.",비가 왔지만 우리는 밖에서 놀았다.,but,but / because / so,but: 앞과 반대되는 내용을 연결
+82,2,"Although it rained, we played outside.",비가 왔지만 우리는 밖에서 놀았다.,Although,Although / Because / If,Although + 절: 비록 ~이지만 (but과 함께 쓰지 않음)
+83,2,We played outside although it rained.,비가 왔지만 우리는 밖에서 놀았다.,although,although / because / unless,although/though/even though: ~이지만
+84,1,"He was tired, but he kept working.",그는 피곤했지만 계속 일했다.,but,but / because / so,but: 앞과 반대되는 내용을 연결
+85,2,"Although he was tired, he kept working.",그는 피곤했지만 계속 일했다.,Although,Although / Because / If,Although + 절: 비록 ~이지만 (but과 함께 쓰지 않음)
+86,2,He kept working although he was tired.,그는 피곤했지만 계속 일했다.,although,although / because / unless,although/though/even though: ~이지만
+87,1,"She was poor, but she was happy.",그녀는 가난했지만 행복했다.,but,but / because / so,but: 앞과 반대되는 내용을 연결
+88,2,"Although she was poor, she was happy.",그녀는 가난했지만 행복했다.,Although,Although / Because / If,Although + 절: 비록 ~이지만 (but과 함께 쓰지 않음)
+89,2,She was happy although she was poor.,그녀는 가난했지만 행복했다.,although,although / because / unless,although/though/even though: ~이지만
+90,1,"The test was hard, but I did well.",시험이 어려웠지만 나는 잘 봤다.,but,but / because / so,but: 앞과 반대되는 내용을 연결
+91,2,"Although the test was hard, I did well.",시험이 어려웠지만 나는 잘 봤다.,Although,Although / Because / If,Although + 절: 비록 ~이지만 (but과 함께 쓰지 않음)
+92,2,I did well although the test was hard.,시험이 어려웠지만 나는 잘 봤다.,although,although / because / unless,although/though/even though: ~이지만
+93,1,"He is rich, but he lives simply.",그는 부자이지만 소박하게 산다.,but,but / because / so,but: 앞과 반대되는 내용을 연결
+94,2,"Although he is rich, he lives simply.",그는 부자이지만 소박하게 산다.,Although,Although / Because / If,Although + 절: 비록 ~이지만 (but과 함께 쓰지 않음)
+95,2,He lives simply although he is rich.,그는 부자이지만 소박하게 산다.,although,although / because / unless,although/though/even though: ~이지만
+96,1,"It was cold, but we went hiking.",날씨가 추웠지만 우리는 등산을 갔다.,but,but / because / so,but: 앞과 반대되는 내용을 연결
+97,2,"Although it was cold, we went hiking.",날씨가 추웠지만 우리는 등산을 갔다.,Although,Although / Because / If,Although + 절: 비록 ~이지만 (but과 함께 쓰지 않음)
+98,2,We went hiking although it was cold.,날씨가 추웠지만 우리는 등산을 갔다.,although,although / because / unless,although/though/even though: ~이지만
+99,1,"I studied a lot, but I failed the exam.",나는 공부를 많이 했지만 시험에 떨어졌다.,but,but / because / so,but: 앞과 반대되는 내용을 연결
+100,2,"Although I studied a lot, I failed the exam.",나는 공부를 많이 했지만 시험에 떨어졌다.,Although,Although / Because / If,Although + 절: 비록 ~이지만 (but과 함께 쓰지 않음)
+101,2,I failed the exam although I studied a lot.,나는 공부를 많이 했지만 시험에 떨어졌다.,although,although / because / unless,although/though/even though: ~이지만
+102,1,"She is young, but she is very wise.",그녀는 어리지만 매우 현명하다.,but,but / because / so,but: 앞과 반대되는 내용을 연결
+103,2,"Although she is young, she is very wise.",그녀는 어리지만 매우 현명하다.,Although,Although / Because / If,Although + 절: 비록 ~이지만 (but과 함께 쓰지 않음)
+104,2,She is very wise although she is young.,그녀는 어리지만 매우 현명하다.,although,although / because / unless,although/though/even though: ~이지만
+105,1,"The car was old, but it ran well.",그 차는 오래되었지만 잘 달렸다.,but,but / because / so,but: 앞과 반대되는 내용을 연결
+106,2,"Although the car was old, it ran well.",그 차는 오래되었지만 잘 달렸다.,Although,Although / Because / If,Although + 절: 비록 ~이지만 (but과 함께 쓰지 않음)
+107,2,It ran well although the car was old.,그 차는 오래되었지만 잘 달렸다.,although,although / because / unless,although/though/even though: ~이지만
+108,1,"He was sick, but he went to school.",그는 아팠지만 학교에 갔다.,but,but / because / so,but: 앞과 반대되는 내용을 연결
+109,2,"Although he was sick, he went to school.",그는 아팠지만 학교에 갔다.,Although,Although / Because / If,Although + 절: 비록 ~이지만 (but과 함께 쓰지 않음)
+110,2,He went to school although he was sick.,그는 아팠지만 학교에 갔다.,although,although / because / unless,although/though/even though: ~이지만
+111,1,"We left early, but we were late.",우리는 일찍 떠났지만 늦었다.,but,but / because / so,but: 앞과 반대되는 내용을 연결
+112,2,"Although we left early, we were late.",우리는 일찍 떠났지만 늦었다.,Although,Although / Because / If,Although + 절: 비록 ~이지만 (but과 함께 쓰지 않음)
+113,2,We were late although we left early.,우리는 일찍 떠났지만 늦었다.,although,although / because / unless,although/though/even though: ~이지만
+114,1,"The food was cheap, but it was delicious.",음식이 쌌지만 맛있었다.,but,but / because / so,but: 앞과 반대되는 내용을 연결
+115,2,"Although the food was cheap, it was delicious.",음식이 쌌지만 맛있었다.,Although,Although / Because / If,Although + 절: 비록 ~이지만 (but과 함께 쓰지 않음)
+116,2,It was delicious although the food was cheap.,음식이 쌌지만 맛있었다.,although,although / because / unless,although/though/even though: ~이지만
+117,1,"I called him, but he didn't answer.",내가 그에게 전화했지만 그는 받지 않았다.,but,but / because / so,but: 앞과 반대되는 내용을 연결
+118,2,"Although I called him, he didn't answer.",내가 그에게 전화했지만 그는 받지 않았다.,Although,Although / Because / If,Although + 절: 비록 ~이지만 (but과 함께 쓰지 않음)
+119,2,He didn't answer although I called him.,내가 그에게 전화했지만 그는 받지 않았다.,although,although / because / unless,although/though/even though: ~이지만
+120,1,"She tried hard, but she lost the game.",그녀는 열심히 노력했지만 경기에서 졌다.,but,but / because / so,but: 앞과 반대되는 내용을 연결
+121,2,"Although she tried hard, she lost the game.",그녀는 열심히 노력했지만 경기에서 졌다.,Although,Although / Because / If,Although + 절: 비록 ~이지만 (but과 함께 쓰지 않음)
+122,2,She lost the game although she tried hard.,그녀는 열심히 노력했지만 경기에서 졌다.,although,although / because / unless,although/though/even though: ~이지만
+123,1,"The room was small, but it was comfortable.",방은 작았지만 편안했다.,but,but / because / so,but: 앞과 반대되는 내용을 연결
+124,2,"Although the room was small, it was comfortable.",방은 작았지만 편안했다.,Although,Although / Because / If,Although + 절: 비록 ~이지만 (but과 함께 쓰지 않음)
+125,2,It was comfortable although the room was small.,방은 작았지만 편안했다.,although,although / because / unless,although/though/even though: ~이지만
+126,1,"He has a car, but he walks to work.",그는 차가 있지만 걸어서 출근한다.,but,but / because / so,but: 앞과 반대되는 내용을 연결
+127,2,"Although he has a car, he walks to work.",그는 차가 있지만 걸어서 출근한다.,Although,Although / Because / If,Although + 절: 비록 ~이지만 (but과 함께 쓰지 않음)
+128,2,He walks to work although he has a car.,그는 차가 있지만 걸어서 출근한다.,although,although / because / unless,although/though/even though: ~이지만
+129,1,"It was late, but they didn't go home.",시간이 늦었지만 그들은 집에 가지 않았다.,but,but / because / so,but: 앞과 반대되는 내용을 연결
+130,2,"Although it was late, they didn't go home.",시간이 늦었지만 그들은 집에 가지 않았다.,Although,Although / Because / If,Although + 절: 비록 ~이지만 (but과 함께 쓰지 않음)
+131,2,They didn't go home although it was late.,시간이 늦었지만 그들은 집에 가지 않았다.,although,although / because / unless,although/though/even though: ~이지만
+132,1,"I was afraid, but I opened the door.",나는 무서웠지만 문을 열었다.,but,but / because / so,but: 앞과 반대되는 내용을 연결
+133,2,"Although I was afraid, I opened the door.",나는 무서웠지만 문을 열었다.,Although,Although / Because / If,Although + 절: 비록 ~이지만 (but과 함께 쓰지 않음)
+134,2,I opened the door although I was afraid.,나는 무서웠지만 문을 열었다.,although,although / because / unless,although/though/even though: ~이지만
+135,1,"The bag was heavy, but she carried it alone.",가방이 무거웠지만 그녀는 혼자 들었다.,but,but / because / so,but: 앞과 반대되는 내용을 연결
+136,2,"Although the bag was heavy, she carried it alone.",가방이 무거웠지만 그녀는 혼자 들었다.,Although,Although / Because / If,Although + 절: 비록 ~이지만 (but과 함께 쓰지 않음)
+137,2,She carried it alone although the bag was heavy.,가방이 무거웠지만 그녀는 혼자 들었다.,although,although / because / unless,although/though/even though: ~이지만
+138,1,"He is old, but he plays soccer well.",그는 나이가 많지만 축구를 잘한다.,but,but / because / so,but: 앞과 반대되는 내용을 연결
+139,2,"Although he is old, he plays soccer well.",그는 나이가 많지만 축구를 잘한다.,Although,Although / Because / If,Although + 절: 비록 ~이지만 (but과 함께 쓰지 않음)
+140,2,He plays soccer well although he is old.,그는 나이가 많지만 축구를 잘한다.,although,although / because / unless,although/though/even though: ~이지만
+141,1,"After I finished my homework, I watched TV.",숙제를 끝낸 후에 TV를 봤다.,After,After / Before / Until,After: ~한 후에 (먼저 한 일 + After)
+142,1,"Before I watched TV, I finished my homework.",TV를 보기 전에 숙제를 끝냈다.,Before,Before / After / Until,Before: ~하기 전에
+143,2,I watched TV after I finished my homework.,숙제를 끝낸 후에 TV를 봤다.,after,after / before / until,after + 먼저 일어난 일
+144,2,I finished my homework before I watched TV.,TV를 보기 전에 숙제를 끝냈다.,before,before / after / until,before + 나중에 일어난 일
+145,1,"After he washed his hands, he ate lunch.",손을 씻은 후에 점심을 먹었다.,After,After / Before / Until,After: ~한 후에 (먼저 한 일 + After)
+146,1,"Before he ate lunch, he washed his hands.",점심을 먹기 전에 손을 씻었다.,Before,Before / After / Until,Before: ~하기 전에
+147,2,He ate lunch after he washed his hands.,손을 씻은 후에 점심을 먹었다.,after,after / before / until,after + 먼저 일어난 일
+148,2,He washed his hands before he ate lunch.,점심을 먹기 전에 손을 씻었다.,before,before / after / until,before + 나중에 일어난 일
+149,1,"After she brushed her teeth, she went to bed.",이를 닦은 후에 잠자리에 들었다.,After,After / Before / Until,After: ~한 후에 (먼저 한 일 + After)
+150,1,"Before she went to bed, she brushed her teeth.",잠자리에 들기 전에 이를 닦았다.,Before,Before / After / Until,Before: ~하기 전에
+151,2,She went to bed after she brushed her teeth.,이를 닦은 후에 잠자리에 들었다.,after,after / before / until,after + 먼저 일어난 일
+152,2,She brushed her teeth before she went to bed.,잠자리에 들기 전에 이를 닦았다.,before,before / after / until,before + 나중에 일어난 일
+153,1,"After we arrived at the station, the train left.",역에 도착한 후에 기차가 떠났다.,After,After / Before / Until,After: ~한 후에 (먼저 한 일 + After)
+154,1,"Before the train left, we arrived at the station.",기차가 떠나기 전에 역에 도착했다.,Before,Before / After / Until,Before: ~하기 전에
+155,2,The train left after we arrived at the station.,역에 도착한 후에 기차가 떠났다.,after,after / before / until,after + 먼저 일어난 일
+156,2,We arrived at the station before the train left.,기차가 떠나기 전에 역에 도착했다.,before,before / after / until,before + 나중에 일어난 일
+157,1,"After I took a shower, I put on my pajamas.",샤워를 한 후에 잠옷을 입었다.,After,After / Before / Until,After: ~한 후에 (먼저 한 일 + After)
+158,1,"Before I put on my pajamas, I took a shower.",잠옷을 입기 전에 샤워를 했다.,Before,Before / After / Until,Before: ~하기 전에
+159,2,I put on my pajamas after I took a shower.,샤워를 한 후에 잠옷을 입었다.,after,after / before / until,after + 먼저 일어난 일
+160,2,I took a shower before I put on my pajamas.,잠옷을 입기 전에 샤워를 했다.,before,before / after / until,before + 나중에 일어난 일
+161,1,"After he locked the door, he left the house.",문을 잠근 후에 집을 나섰다.,After,After / Before / Until,After: ~한 후에 (먼저 한 일 + After)
+162,1,"Before he left the house, he locked the door.",집을 나서기 전에 문을 잠갔다.,Before,Before / After / Until,Before: ~하기 전에
+163,2,He left the house after he locked the door.,문을 잠근 후에 집을 나섰다.,after,after / before / until,after + 먼저 일어난 일
+164,2,He locked the door before he left the house.,집을 나서기 전에 문을 잠갔다.,before,before / after / until,before + 나중에 일어난 일
+165,1,"After they finished dinner, they took a walk.",저녁 식사를 마친 후에 산책을 했다.,After,After / Before / Until,After: ~한 후에 (먼저 한 일 + After)
+166,1,"Before they took a walk, they finished dinner.",산책을 하기 전에 저녁 식사를 마쳤다.,Before,Before / After / Until,Before: ~하기 전에
+167,2,They took a walk after they finished dinner.,저녁 식사를 마친 후에 산책을 했다.,after,after / before / until,after + 먼저 일어난 일
+168,2,They finished dinner before they took a walk.,산책을 하기 전에 저녁 식사를 마쳤다.,before,before / after / until,before + 나중에 일어난 일
+169,1,"After she read the book, she wrote a report.",그 책을 읽은 후에 보고서를 썼다.,After,After / Before / Until,After: ~한 후에 (먼저 한 일 + After)
+170,1,"Before she wrote a report, she read the book.",보고서를 쓰기 전에 그 책을 읽었다.,Before,Before / After / Until,Before: ~하기 전에
+171,2,She wrote a report after she read the book.,그 책을 읽은 후에 보고서를 썼다.,after,after / before / until,after + 먼저 일어난 일
+172,2,She read the book before she wrote a report.,보고서를 쓰기 전에 그 책을 읽었다.,before,before / after / until,before + 나중에 일어난 일
+173,1,"After I called my mother, I made dinner.",엄마에게 전화한 후에 저녁을 만들었다.,After,After / Before / Until,After: ~한 후에 (먼저 한 일 + After)
+174,1,"Before I made dinner, I called my mother.",저녁을 만들기 전에 엄마에게 전화했다.,Before,Before / After / Until,Before: ~하기 전에
+175,2,I made dinner after I called my mother.,엄마에게 전화한 후에 저녁을 만들었다.,after,after / before / until,after + 먼저 일어난 일
+176,2,I called my mother before I made dinner.,저녁을 만들기 전에 엄마에게 전화했다.,before,before / after / until,before + 나중에 일어난 일
+177,1,"After he turned off the light, he fell asleep.",불을 끈 후에 잠이 들었다.,After,After / Before / Until,After: ~한 후에 (먼저 한 일 + After)
+178,1,"Before he fell asleep, he turned off the light.",잠이 들기 전에 불을 껐다.,Before,Before / After / Until,Before: ~하기 전에
+179,2,He fell asleep after he turned off the light.,불을 끈 후에 잠이 들었다.,after,after / before / until,after + 먼저 일어난 일
+180,2,He turned off the light before he fell asleep.,잠이 들기 전에 불을 껐다.,before,before / after / until,before + 나중에 일어난 일
+181,1,"After we cleaned the room, we invited our friends.",방을 청소한 후에 친구들을 초대했다.,After,After / Before / Until,After: ~한 후에 (먼저 한 일 + After)
+182,1,"Before we invited our friends, we cleaned the room.",친구들을 초대하기 전에 방을 청소했다.,Before,Before / After / Until,Before: ~하기 전에
+183,2,We invited our friends after we cleaned the room.,방을 청소한 후에 친구들을 초대했다.,after,after / before / until,after + 먼저 일어난 일
+184,2,We cleaned the room before we invited our friends.,친구들을 초대하기 전에 방을 청소했다.,before,before / after / until,before + 나중에 일어난 일
+185,1,"After the teacher came in, the students sat down.",선생님이 들어온 후에 학생들이 자리에 앉았다.,After,After / Before / Until,After: ~한 후에 (먼저 한 일 + After)
+186,1,"Before the students sat down, the teacher came in.",학생들이 자리에 앉기 전에 선생님이 들어오셨다.,Before,Before / After / Until,Before: ~하기 전에
+187,2,The students sat down after the teacher came in.,선생님이 들어온 후에 학생들이 자리에 앉았다.,after,after / before / until,after + 먼저 일어난 일
+188,2,The teacher came in before the students sat down.,학생들이 자리에 앉기 전에 선생님이 들어오셨다.,before,before / after / until,before + 나중에 일어난 일
+189,1,"After I got home, it started to rain.",집에 도착한 후에 비가 오기 시작했다.,After,After / Before / Until,After: ~한 후에 (먼저 한 일 + After)
+190,1,"Before it started to rain, I got home.",비가 오기 시작하기 전에 집에 도착했다.,Before,Before / After / Until,Before: ~하기 전에
+191,2,It started to rain after I got home.,집에 도착한 후에 비가 오기 시작했다.,after,after / before / until,after + 먼저 일어난 일
+192,2,I got home before it started to rain.,비가 오기 시작하기 전에 집에 도착했다.,before,before / after / until,before + 나중에 일어난 일
+193,1,"After she heard the news, she began to cry.",그 소식을 들은 후에 울기 시작했다.,After,After / Before / Until,After: ~한 후에 (먼저 한 일 + After)
+194,1,"Before she began to cry, she heard the news.",울기 시작하기 전에 그 소식을 들었다.,Before,Before / After / Until,Before: ~하기 전에
+195,2,She began to cry after she heard the news.,그 소식을 들은 후에 울기 시작했다.,after,after / before / until,after + 먼저 일어난 일
+196,2,She heard the news before she began to cry.,울기 시작하기 전에 그 소식을 들었다.,before,before / after / until,before + 나중에 일어난 일
+197,1,"After he saw the dog, he ran away.",그 개를 본 후에 도망갔다.,After,After / Before / Until,After: ~한 후에 (먼저 한 일 + After)
+198,1,"Before he ran away, he saw the dog.",도망가기 전에 그 개를 봤다.,Before,Before / After / Until,Before: ~하기 전에
+199,2,He ran away after he saw the dog.,그 개를 본 후에 도망갔다.,after,after / before / until,after + 먼저 일어난 일
+200,2,He saw the dog before he ran away.,도망가기 전에 그 개를 봤다.,before,before / after / until,before + 나중에 일어난 일
+201,1,I think that she is kind.,나는 그녀가 친절하다고 생각한다.,that,that / what / whether,접속사 that: ~라는 것 (명사절)
+202,1,I believe that she is kind.,나는 그녀가 친절하다고 믿는다.,that,that / what / whether,접속사 that: ~라는 것 (명사절)
+203,1,I hope that she is kind.,나는 그녀가 친절하다고 바란다.,that,that / what / whether,접속사 that: ~라는 것 (명사절)
+204,1,I say that she is kind.,나는 그녀가 친절하다고 말한다.,that,that / what / whether,접속사 that: ~라는 것 (명사절)
+205,1,I know that she is kind.,나는 그녀가 친절하다고 안다.,that,that / what / which,접속사 that: ~라는 것 (명사절)
+206,2,It is true that she is kind.,그녀가 친절하다는 것은 사실이다.,that,that / what / whether,It is true that + 절 (진주어 that절)
+207,2,I wonder whether she is kind.,그녀가 친절하다는지 궁금하다.,whether,whether / that / what,wonder + whether/if: ~인지 아닌지
+208,2,It is true that he will come.,그가 올 것이라는 것은 사실이다.,that,that / what / whether,It is true that + 절 (진주어 that절)
+209,2,I wonder whether he will come.,그가 올 것이라는지 궁금하다.,whether,whether / that / what,wonder + whether/if: ~인지 아닌지
+210,2,It is true that they are brothers.,그들이 형제라는 것은 사실이다.,that,that / what / whether,It is true that + 절 (진주어 that절)
+211,2,I wonder whether they are brothers.,그들이 형제라는지 궁금하다.,whether,whether / that / what,wonder + whether/if: ~인지 아닌지
+212,2,It is true that the story is true.,그 이야기가 사실이라는 것은 사실이다.,that,that / what / whether,It is true that + 절 (진주어 that절)
+213,2,I wonder whether the story is true.,그 이야기가 사실이라는지 궁금하다.,whether,whether / that / what,wonder + whether/if: ~인지 아닌지
+214,2,It is true that we can win.,우리가 이길 수 있다는 것은 사실이다.,that,that / what / whether,It is true that + 절 (진주어 that절)
+215,2,I wonder whether we can win.,우리가 이길 수 있다는지 궁금하다.,whether,whether / that / what,wonder + whether/if: ~인지 아닌지
+216,2,It is true that you are right.,네가 옳다는 것은 사실이다.,that,that / what / whether,It is true that + 절 (진주어 that절)
+217,2,I wonder whether you are right.,네가 옳다는지 궁금하다.,whether,whether / that / what,wonder + whether/if: ~인지 아닌지
+218,2,It is true that he is honest.,그가 정직하다는 것은 사실이다.,that,that / what / whether,It is true that + 절 (진주어 that절)
+219,2,I wonder whether he is honest.,그가 정직하다는지 궁금하다.,whether,whether / that / what,wonder + whether/if: ~인지 아닌지
+220,2,It is true that the test is easy.,시험이 쉽다는 것은 사실이다.,that,that / what / whether,It is true that + 절 (진주어 that절)
+221,3,Tom is new here. Do you know where he lives?,톰은 여기 처음이야. 그가 어디에 사는지 아니?,he lives,he lives / does he live / lives he,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+222,3,Tom is new here. Do you know when he leaves?,톰은 여기 처음이야. 그가 언제 떠나는지 아니?,he leaves,he leaves / does he leave / leaves he,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+223,3,Tom is new here. Do you know why he cries?,톰은 여기 처음이야. 그가 왜 우는지 아니?,he cries,he cries / does he cry / cries he,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+224,3,Mina is new here. Do you know where she lives?,미나는 여기 처음이야. 그녀가 어디에 사는지 아니?,she lives,she lives / does she live / lives she,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+225,3,Mina is new here. Do you know when she leaves?,미나는 여기 처음이야. 그녀가 언제 떠나는지 아니?,she leaves,she leaves / does she leave / leaves she,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+226,3,Mina is new here. Do you know why she cries?,미나는 여기 처음이야. 그녀가 왜 우는지 아니?,she cries,she cries / does she cry / cries she,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+227,3,The twins are new here. Do you know where they live?,쌍둥이는 여기 처음이야. 그들이 어디에 사는지 아니?,they live,they live / do they live / live they,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+228,3,The twins are new here. Do you know when they leave?,쌍둥이는 여기 처음이야. 그들이 언제 떠나는지 아니?,they leave,they leave / do they leave / leave they,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+229,3,The twins are new here. Do you know why they cry?,쌍둥이는 여기 처음이야. 그들이 왜 우는지 아니?,they cry,they cry / do they cry / cry they,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+230,3,The teacher is new here. Do you know where he lives?,선생님은 여기 처음이야. 선생님이 어디에 사는지 아니?,he lives,he lives / does he live / lives he,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+231,3,The teacher is new here. Do you know when he leaves?,선생님은 여기 처음이야. 선생님이 언제 떠나는지 아니?,he leaves,he leaves / does he leave / leaves he,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+232,3,The teacher is new here. Do you know why he cries?,선생님은 여기 처음이야. 선생님이 왜 우는지 아니?,he cries,he cries / does he cry / cries he,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+233,3,My aunt is new here. Do you know where she lives?,이모는 여기 처음이야. 이모가 어디에 사는지 아니?,she lives,she lives / does she live / lives she,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+234,3,My aunt is new here. Do you know when she leaves?,이모는 여기 처음이야. 이모가 언제 떠나는지 아니?,she leaves,she leaves / does she leave / leaves she,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+235,3,My aunt is new here. Do you know why she cries?,이모는 여기 처음이야. 이모가 왜 우는지 아니?,she cries,she cries / does she cry / cries she,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+236,3,Jack is new here. Do you know where he lives?,잭은 여기 처음이야. 그가 어디에 사는지 아니?,he lives,he lives / does he live / lives he,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+237,3,Jack is new here. Do you know when he leaves?,잭은 여기 처음이야. 그가 언제 떠나는지 아니?,he leaves,he leaves / does he leave / leaves he,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+238,3,Jack is new here. Do you know why he cries?,잭은 여기 처음이야. 그가 왜 우는지 아니?,he cries,he cries / does he cry / cries he,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+239,3,Amy is new here. Do you know where she lives?,에이미는 여기 처음이야. 그녀가 어디에 사는지 아니?,she lives,she lives / does she live / lives she,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+240,3,Amy is new here. Do you know when she leaves?,에이미는 여기 처음이야. 그녀가 언제 떠나는지 아니?,she leaves,she leaves / does she leave / leaves she,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+241,3,Amy is new here. Do you know why she cries?,에이미는 여기 처음이야. 그녀가 왜 우는지 아니?,she cries,she cries / does she cry / cries she,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+242,3,Our neighbors are new here. Do you know where they live?,우리 이웃은 여기 처음이야. 이웃이 어디에 사는지 아니?,they live,they live / do they live / live they,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+243,3,Our neighbors are new here. Do you know when they leave?,우리 이웃은 여기 처음이야. 이웃이 언제 떠나는지 아니?,they leave,they leave / do they leave / leave they,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+244,3,Our neighbors are new here. Do you know why they cry?,우리 이웃은 여기 처음이야. 이웃이 왜 우는지 아니?,they cry,they cry / do they cry / cry they,간접의문문 어순: 의문사 + 주어 + 동사 (do/does 도치 ✕)
+245,3,Not only Tom but also Mina came to the party.,톰뿐만 아니라 미나도 파티에 왔다.,but,but / and / or,not only A but also B
+246,3,Both Tom and Mina like pizza.,톰과 미나 둘 다 피자를 좋아한다.,and,and / or / nor,both A and B (복수 취급)
+247,3,Either you or I have to go.,너나 나 둘 중 하나가 가야 한다.,or,or / and / nor,either A or B
+248,3,Neither Tom nor Mina was at home.,톰도 미나도 집에 없었다.,nor,nor / or / and,neither A nor B
+249,3,Either Tom or his friends are coming.,톰이나 그의 친구들 중 하나가 온다.,are,are / is / be,either A or B → B에 동사 일치
+250,3,Not only the students but also the teacher was tired.,학생들뿐 아니라 선생님도 피곤했다.,was,was / were / are,not only A but also B → B에 일치
+251,3,Both of them are students.,그들 둘 다 학생이다.,are,are / is / was,both → 복수 동사
+252,3,She was so tired that she fell asleep at once.,그녀는 너무 피곤해서 곧바로 잠들었다.,that,that / which / what,so + 형용사 + that ~ (너무 …해서 ~하다)
+253,3,It was such a good movie that I saw it twice.,정말 좋은 영화여서 두 번 봤다.,that,that / which / what,such + a + 형용사 + 명사 + that ~
+254,3,He studied hard so that he could pass the test.,그는 시험에 합격할 수 있도록 열심히 공부했다.,so that,so that / so / such that,so that + 주어 + can/could: ~하도록 (목적)
+255,3,"Hurry up, or you will miss the bus.","서둘러, 안 그러면 버스를 놓칠 거야.",or,or / and / but,"명령문, or ~ (안 그러면)"
+256,3,"Hurry up, and you will catch the bus.","서둘러, 그러면 버스를 탈 수 있을 거야.",and,and / or / but,"명령문, and ~ (그러면)"
+257,3,"Unless you study hard, you will fail.",열심히 공부하지 않으면 실패할 것이다.,Unless,Unless / If / Although,unless는 ‘~하지 않으면’이라는 뜻입니다. 보기에서 문법 형태와 함께 제시된 한국어 의미를 확인하세요.
+258,3,I will stay home if it rains tomorrow.,내일 비가 오면 집에 있을 것이다.,rains,rains / will rain / rained,시간·조건 부사절에서는 현재형이 미래를 대신
+259,3,I will call you when I get home.,집에 도착하면 전화할게.,get,get / will get / got,시간 부사절 → 현재형
+260,3,Call me as soon as you arrive there.,거기 도착하자마자 전화해.,arrive,arrive / will arrive / arrived,시간 부사절 → 현재형
+261,3,Wait here until he comes back.,그가 돌아올 때까지 여기서 기다려.,comes,comes / will come / came,until 절 → 현재형
+262,3,I don't know if he will come tomorrow.,그가 내일 올지 모르겠다.,will come,will come / comes / came,명사절 if(~인지)는 미래 시제 그대로
+263,3,Please tell me what you want.,네가 원하는 것을 말해 줘.,what,what / that / which,what = ~하는 것 (선행사 포함)
+264,3,What he said surprised everyone.,그가 한 말은 모두를 놀라게 했다.,What,What / That / Which,What절: ~하는 것 (주어 역할)
+265,3,That he is honest is clear.,그가 정직하다는 것은 분명하다.,That,That / What / If,That절 주어: ~라는 것
+266,3,The fact that he lied made me angry.,그가 거짓말했다는 사실이 나를 화나게 했다.,that,that / what / which,동격의 that: ~라는 사실
+267,3,I'm sure that he will succeed.,나는 그가 성공할 거라고 확신한다.,that,that / what / whether,be sure that ~
+268,3,The question is whether we can trust him.,문제는 우리가 그를 믿을 수 있느냐이다.,whether,whether / that / what,보어절 whether: ~인지 아닌지
+269,3,Whether he will come or not is not important.,그가 올지 안 올지는 중요하지 않다.,Whether,Whether / That / What,Whether ~ or not (주어절)
+270,3,I was walking when I met an old friend.,걸어가다가 오랜 친구를 만났다.,when,when / because / until,when: ~할 때
+271,3,He read a book while she was cooking.,그녀가 요리하는 동안 그는 책을 읽었다.,while,while / during / because,while + 절 (during + 명사)
+272,3,He read a book during dinner.,그는 저녁 식사 동안 책을 읽었다.,during,during / while / when,during + 명사(구)
+273,3,"Despite the rain, we played soccer.",비가 왔는데도 우리는 축구를 했다.,Despite,Despite / Although / Because,despite + 명사 (although + 절)
+274,3,We went out despite the rain.,우리는 비에도 불구하고 나갔다.,despite,despite / although / because,despite/in spite of + 명사
+275,3,We stayed home because of the rain.,우리는 비 때문에 집에 있었다.,because of,because of / because / although,because of + 명사(구)
+276,3,We stayed home because it rained.,우리는 비가 왔기 때문에 집에 있었다.,because,because / because of / despite,because + 절
+277,3,I have lived here since I was born.,나는 태어난 이후로 여기 살았다.,since,since / for / during,since + 절: ~이후로
+278,3,Wash your hands before you eat.,먹기 전에 손을 씻어라.,before,before / after / until,before: ~하기 전에
+279,3,She didn't leave until the rain stopped.,그녀는 비가 그칠 때까지 떠나지 않았다.,until,until / while / during,not ~ until: ~할 때까지 …하지 않다
+280,3,It was not until he left that I knew the truth.,그가 떠나고 나서야 나는 진실을 알았다.,that,that / when / which,It is not until ~ that …
+281,3,"When I was young, I lived in Daegu.",어렸을 때 나는 대구에 살았다.,When,When / Unless / Because,when: ~할 때
+282,3,"Though he is poor, he is happy.",그는 가난하지만 행복하다.,Though,Though / Because / Unless,though = although
+283,3,She works hard so that she may succeed.,그녀는 성공할 수 있도록 열심히 일한다.,so that,so that / so / because,so that: ~하도록 (목적)
+284,3,He speaks as if he were a native speaker.,그는 마치 원어민인 것처럼 말한다.,as if,as if / even if / as long,as if ~: 마치 ~인 것처럼
+285,3,"As long as you try, you can do it.",노력하기만 하면 넌 해낼 수 있다.,As,As / So / Such,as long as: ~하기만 하면
+286,3,You can borrow it as long as you return it.,돌려주기만 한다면 빌려가도 좋다.,as long as,as long as / even if / unless,as long as = ~하는 한
+287,3,"Even if it rains, we will go.",비가 오더라도 우리는 갈 것이다.,if,if / though / because,even if: 설령 ~하더라도 (가정)
+288,3,I can't tell whether she is a teacher or a nurse.,그녀가 선생님인지 간호사인지 알 수 없다.,whether,whether / that / what,whether A or B: A인지 B인지
+289,3,He asked me if I liked Korean food.,그는 내가 한식을 좋아하는지 물었다.,if,if / that / what,ask + if/whether (~인지)
+290,3,She told me that she would be late.,그녀는 자기가 늦을 거라고 말했다.,that,that / if / what,tell + 목적어 + that절
+291,3,What matters is that you do your best.,중요한 것은 네가 최선을 다하는 것이다.,that,that / what / whether,보어절 that
+292,3,I'm afraid that I can't help you.,안타깝지만 널 도울 수 없을 것 같다.,that,that / what / which,I'm afraid (that) ~
+293,3,Tell me what you saw yesterday.,어제 네가 본 것을 말해 줘.,what,what / that / which,what = the thing which
+294,3,This is what I wanted to say.,이것이 내가 하고 싶었던 말이다.,what,what / that / which,관계대명사 what
+295,3,Do you know when the party starts?,파티가 언제 시작하는지 아니?,when,when / what / that,의문사 when절
+296,3,I can't decide whether to buy the red one or the blue one.,빨간 것을 살지 파란 것을 살지 정할 수 없다.,whether,whether / that / what,whether + to부정사
+297,3,He is not only smart but also kind.,그는 똑똑할 뿐만 아니라 친절하다.,but,but / and / so,not only A but also B
+298,3,"Not only does he sing, but he also dances well.",그는 노래할 뿐 아니라 춤도 잘 춘다.,does,does / do / is,Not only 문두 → 도치(does he sing)
+299,3,Neither he nor I know the answer.,그도 나도 답을 모른다.,know,know / knows / is knowing,neither A nor B → B에 일치 (I → know)
+300,3,Either she or you are responsible.,그녀든 너든 둘 중 하나가 책임이 있다.,are,are / is / am,either A or B → B(you)에 일치
+301,3,Both the boys and the girl are happy.,소년들과 소녀 모두 행복하다.,are,are / is / was being,both A and B → 복수
+302,3,The movie was so boring that I fell asleep.,영화가 너무 지루해서 나는 잠들었다.,that,that / which / as,so ~ that ... (결과)
+303,3,It was so cold that we stayed inside.,너무 추워서 우리는 안에 있었다.,that,that / which / what,so ~ that ...
+304,3,He is such a kind man that everyone likes him.,그는 아주 친절해서 모두가 그를 좋아한다.,that,that / which / what,such ~ that ...
+305,3,Speak clearly so that everyone can hear you.,모두가 들을 수 있도록 또렷이 말해라.,so that,so that / so / such,so that ~: ~하도록
+306,3,"Unless you leave now, you will miss the train.",지금 떠나지 않으면 기차를 놓칠 것이다.,will,will / won't / didn't,unless 자체가 부정 의미 → 주절은 긍정
+307,3,"If I were rich, I would travel the world.",내가 부자라면 세계를 여행할 텐데.,were,were / am / will be,가정법 과거
+308,3,I will go there even though it is far.,멀지만 나는 거기에 갈 것이다.,even though,even though / so that / as if,even though: 사실에 대한 양보
+309,3,She was late although she left home early.,그녀는 일찍 집을 나섰지만 늦었다.,although,although / because / so,although: 양보
+310,3,We should leave now or we will miss the show.,"지금 떠나야 해, 그렇지 않으면 쇼를 놓칠 거야.",or,or / and / but,"~, or … (그렇지 않으면)"
+311,2,"Tom is small, but he is a good player.",톰은 키가 작지만 훌륭한 선수이다.,but,but / so / because,but: 앞뒤 내용이 대조될 때
+312,3,"Unless we leave now, we will miss the train.",지금 떠나지 않으면 우리는 기차를 놓칠 것이다.,Unless,Unless / If / Because,unless는 ‘~하지 않으면’이라는 뜻입니다. 보기에서 문법 형태와 함께 제시된 한국어 의미를 확인하세요.
+313,2,Neither Jisu nor Tom knows the answer.,지수도 톰도 답을 모른다.,nor,nor / or / and,상관접속사·접속사 구문은 짝을 이루는 표현으로 외워요.
+314,2,"Because she got up late, she missed the bus.",늦게 일어나서 그녀는 버스를 놓쳤다.,Because,Because / Although / Unless,"Because + 이유절, 결과절"
+315,2,You will pass the exam if you study hard.,네가 열심히 공부하면 시험에 합격할 것이다.,if,if / because / although,if: 조건 (조건절은 현재형으로 미래를 나타내요)
+316,2,"She was sick, but she came to school.",그녀는 아팠지만 학교에 왔다.,but,but / so / because,but: 앞뒤 내용이 대조될 때
+317,1,She took an umbrella because it was cloudy.,날이 흐려서 그녀는 우산을 챙겼다.,because,because / although / unless,because + 이유: ~때문에
+318,2,"Because he studied hard, Tom passed the test.",열심히 공부해서 톰은 시험에 합격했다.,Because,Because / Although / Unless,"Because + 이유절, 결과절"
+319,3,"Unless you tell her the truth, she will be angry.",네가 사실을 말하지 않으면 그녀는 화낼 것이다.,Unless,Unless / If / Because,unless는 ‘~하지 않으면’이라는 뜻입니다. 보기에서 문법 형태와 함께 제시된 한국어 의미를 확인하세요.
+320,3,She will be angry unless you tell her the truth.,네가 사실을 말하지 않으면 그녀는 화낼 것이다.,unless,unless / if / because,unless는 ‘~하지 않으면’이라는 뜻입니다. 보기에서 문법 형태와 함께 제시된 한국어 의미를 확인하세요.
+321,1,"Although Tom is small, he is a good player.",톰은 키가 작지만 훌륭한 선수이다.,Although,Although / Because / Unless,Although + 양보절: ~이지만(대조)
+322,1,"If he asks me, I will help him.",그가 내게 부탁하면 나는 그를 도와줄 것이다.,If,If / Because / Although,If + 조건: ~한다면
+323,1,The farmer was glad because the rain came.,비가 와서 농부는 기뻐했다.,because,because / although / unless,because + 이유: ~때문에
+324,2,Mina got a good score although the test was difficult.,시험이 어려웠지만 미나는 좋은 점수를 받았다.,although,although / because / unless,although: ~이지만 (뒤의 내용과 대조)
+325,2,He is very wise although he is young.,그는 어리지만 매우 현명하다.,although,although / because / unless,although: ~이지만 (뒤의 내용과 대조)
+326,1,She missed the bus because she got up late.,늦게 일어나서 그녀는 버스를 놓쳤다.,because,because / although / unless,because + 이유: ~때문에
+327,2,Either you or I will clean the room.,너 아니면 내가 방을 청소할 것이다.,or,or / and / nor,상관접속사·접속사 구문은 짝을 이루는 표현으로 외워요.
+328,2,He finished the homework although he was tired.,그는 피곤했지만 숙제를 끝냈다.,although,although / because / unless,although: ~이지만 (뒤의 내용과 대조)
+329,2,"Because he was very tired, he went to bed early.",아주 피곤해서 그는 일찍 잤다.,Because,Because / Although / Unless,"Because + 이유절, 결과절"
+330,2,She is not only smart but also kind.,그녀는 똑똑할 뿐만 아니라 친절하기도 하다.,also,also / and / too,상관접속사·접속사 구문은 짝을 이루는 표현으로 외워요.
+331,1,"If you study hard, you will pass the exam.",네가 열심히 공부하면 시험에 합격할 것이다.,If,If / Because / Although,If + 조건: ~한다면
+332,1,We cancelled the picnic because it was too hot.,너무 더워서 우리는 소풍을 취소했다.,because,because / although / unless,because + 이유: ~때문에
+333,1,"Although she was sick, she came to school.",그녀는 아팠지만 학교에 왔다.,Although,Although / Because / Unless,Although + 양보절: ~이지만(대조)
+334,2,We will go hiking if the weather is nice.,날씨가 좋으면 우리는 하이킹을 갈 것이다.,if,if / because / although,if: 조건 (조건절은 현재형으로 미래를 나타내요)
+335,3,You will be late unless you hurry up.,서두르지 않으면 너는 늦을 것이다.,unless,unless / if / because,unless는 ‘~하지 않으면’이라는 뜻입니다. 보기에서 문법 형태와 함께 제시된 한국어 의미를 확인하세요.
+336,1,"The music was loud, so I couldn't sleep.",음악이 시끄러웠다. 그래서 나는 잠을 잘 수 없었다.,so,so / because / although,"이유, so + 결과: 그래서"
+337,2,Both my mother and my father like hiking.,어머니와 아버지는 두 분 다 하이킹을 좋아하신다.,and,and / or / but,상관접속사·접속사 구문은 짝을 이루는 표현으로 외워요.
+338,2,I will wait until you come back.,네가 돌아올 때까지 기다릴게.,until,until / while / because,"시간 접속사(when, while, before, after, until, since, as soon as)의 뜻을 구별해요."
+339,1,The baby cried because he was hungry.,아기가 배가 고파서 아기가 울었다.,because,because / although / unless,because + 이유: ~때문에
+340,2,"He was tired, but he finished the homework.",그는 피곤했지만 숙제를 끝냈다.,but,but / so / because,but: 앞뒤 내용이 대조될 때
+341,3,"Unless you water them, the plants will die.",네가 물을 주지 않으면 식물들이 죽을 것이다.,Unless,Unless / If / Because,unless는 ‘~하지 않으면’이라는 뜻입니다. 보기에서 문법 형태와 함께 제시된 한국어 의미를 확인하세요.
+342,2,Brush your teeth after you eat.,먹은 뒤에 이를 닦아라.,after,after / before / unless,"시간 접속사(when, while, before, after, until, since, as soon as)의 뜻을 구별해요."
+343,1,He went to bed early because he was very tired.,아주 피곤해서 그는 일찍 잤다.,because,because / although / unless,because + 이유: ~때문에
+344,1,"The traffic was heavy, so we were late.",교통이 혼잡했다. 그래서 우리는 늦었다.,so,so / because / although,"이유, so + 결과: 그래서"
+345,1,We were late because the traffic was heavy.,교통이 혼잡해서 우리는 늦었다.,because,because / although / unless,because + 이유: ~때문에
+346,2,Call me as soon as you arrive.,도착하는 대로 전화해.,as soon as,as soon as / unless / although,"시간 접속사(when, while, before, after, until, since, as soon as)의 뜻을 구별해요."
+347,1,"Although the test was difficult, Mina got a good score.",시험이 어려웠지만 미나는 좋은 점수를 받았다.,Although,Although / Because / Unless,Although + 양보절: ~이지만(대조)
+348,2,She came to school although she was sick.,그녀는 아팠지만 학교에 왔다.,although,although / because / unless,although: ~이지만 (뒤의 내용과 대조)
+349,2,I don't know whether he will come or not.,나는 그가 올지 안 올지 모른다.,or,or / and / nor,상관접속사·접속사 구문은 짝을 이루는 표현으로 외워요.
+350,1,"Although it rained hard, we went out.",비가 많이 왔지만 우리는 외출했다.,Although,Although / Because / Unless,Although + 양보절: ~이지만(대조)
+351,2,You will get better if you practice every day.,네가 매일 연습하면 실력이 늘 것이다.,if,if / because / although,if: 조건 (조건절은 현재형으로 미래를 나타내요)
+352,1,"If you practice every day, you will get better.",네가 매일 연습하면 실력이 늘 것이다.,If,If / Because / Although,If + 조건: ~한다면
+353,2,"The shoes were expensive, but I bought them.",신발이 비쌌지만 나는 그것을 샀다.,but,but / so / because,but: 앞뒤 내용이 대조될 때
+354,3,I will not go out unless it stops raining.,비가 그치지 않으면 나는 외출하지 않을 것이다.,unless,unless / if / because,unless는 ‘~하지 않으면’이라는 뜻입니다. 보기에서 문법 형태와 함께 제시된 한국어 의미를 확인하세요.
+355,1,"If you drink milk, you will grow taller.",네가 우유를 마시면 키가 더 클 것이다.,If,If / Because / Although,If + 조건: ~한다면
+356,1,"The rain came, so the farmer was glad.",비가 왔다. 그래서 농부는 기뻐했다.,so,so / because / although,"이유, so + 결과: 그래서"
+357,2,"Because it was too hot, we cancelled the picnic.",너무 더워서 우리는 소풍을 취소했다.,Because,Because / Although / Unless,"Because + 이유절, 결과절"
+358,2,You will catch the bus if you hurry.,네가 서두르면 버스를 탈 수 있을 것이다.,if,if / because / although,if: 조건 (조건절은 현재형으로 미래를 나타내요)
+359,1,"Although he was tired, he finished the homework.",그는 피곤했지만 숙제를 끝냈다.,Although,Although / Because / Unless,Although + 양보절: ~이지만(대조)
+360,1,"Although he is young, he is very wise.",그는 어리지만 매우 현명하다.,Although,Although / Because / Unless,Although + 양보절: ~이지만(대조)
+361,1,"Although the shoes were expensive, I bought them.",신발이 비쌌지만 나는 그것을 샀다.,Although,Although / Because / Unless,Although + 양보절: ~이지만(대조)
+362,2,We went out although it rained hard.,비가 많이 왔지만 우리는 외출했다.,although,although / because / unless,although: ~이지만 (뒤의 내용과 대조)
+363,2,"Because it was cloudy, she took an umbrella.",날이 흐려서 그녀는 우산을 챙겼다.,Because,Because / Although / Unless,"Because + 이유절, 결과절"
+364,2,"Because the music was loud, I couldn't sleep.",음악이 시끄러워서 나는 잠을 잘 수 없었다.,Because,Because / Although / Unless,"Because + 이유절, 결과절"
+365,1,"Although it was cold, they played outside.",날씨가 추웠지만 그들은 밖에서 놀았다.,Although,Although / Because / Unless,Although + 양보절: ~이지만(대조)
+366,1,I bought a new coat because it was cold.,날씨가 추워서 나는 새 코트를 샀다.,because,because / although / unless,because + 이유: ~때문에
+367,3,You can't get in unless you have a ticket.,표가 없으면 너는 들어갈 수 없다.,unless,unless / if / because,unless는 ‘~하지 않으면’이라는 뜻입니다. 보기에서 문법 형태와 함께 제시된 한국어 의미를 확인하세요.
+368,2,I will tell her the news if she calls me.,그녀가 내게 전화하면 나는 그녀에게 소식을 전할 것이다.,if,if / because / although,if: 조건 (조건절은 현재형으로 미래를 나타내요)
+369,3,"Unless you have a ticket, you can't get in.",표가 없으면 너는 들어갈 수 없다.,Unless,Unless / If / Because,unless는 ‘~하지 않으면’이라는 뜻입니다. 보기에서 문법 형태와 함께 제시된 한국어 의미를 확인하세요.
+370,2,"It rained hard, but we went out.",비가 많이 왔지만 우리는 외출했다.,but,but / so / because,but: 앞뒤 내용이 대조될 때
+371,1,"If she calls me, I will tell her the news.",그녀가 내게 전화하면 나는 그녀에게 소식을 전할 것이다.,If,If / Because / Although,If + 조건: ~한다면
+372,2,You can have either tea or coffee.,차나 커피 중 하나를 드실 수 있어요.,or,or / and / nor,상관접속사·접속사 구문은 짝을 이루는 표현으로 외워요.
+373,1,"It was cloudy, so she took an umbrella.",날이 흐렸다. 그래서 그녀는 우산을 챙겼다.,so,so / because / although,"이유, so + 결과: 그래서"
+374,2,"He is young, but he is very wise.",그는 어리지만 매우 현명하다.,but,but / so / because,but: 앞뒤 내용이 대조될 때
+375,2,"Because the traffic was heavy, we were late.",교통이 혼잡해서 우리는 늦었다.,Because,Because / Although / Unless,"Because + 이유절, 결과절"
+376,3,"Unless you hurry up, you will be late.",서두르지 않으면 너는 늦을 것이다.,Unless,Unless / If / Because,unless는 ‘~하지 않으면’이라는 뜻입니다. 보기에서 문법 형태와 함께 제시된 한국어 의미를 확인하세요.
+377,1,Tom passed the test because he studied hard.,열심히 공부해서 톰은 시험에 합격했다.,because,because / although / unless,because + 이유: ~때문에
+378,1,"It was too hot, so we cancelled the picnic.",너무 더웠다. 그래서 우리는 소풍을 취소했다.,so,so / because / although,"이유, so + 결과: 그래서"
+379,2,He was so tired that he fell asleep.,그는 너무 피곤해서 잠들었다.,that,that / because / so,상관접속사·접속사 구문은 짝을 이루는 표현으로 외워요.
+380,1,"It was cold, so I bought a new coat.",날씨가 추웠다. 그래서 나는 새 코트를 샀다.,so,so / because / although,"이유, so + 결과: 그래서"
+381,2,I bought them although the shoes were expensive.,신발이 비쌌지만 나는 그것을 샀다.,although,although / because / unless,although: ~이지만 (뒤의 내용과 대조)
+382,3,"Unless it stops raining, I will not go out.",비가 그치지 않으면 나는 외출하지 않을 것이다.,Unless,Unless / If / Because,unless는 ‘~하지 않으면’이라는 뜻입니다. 보기에서 문법 형태와 함께 제시된 한국어 의미를 확인하세요.
+383,2,She speaks not only English but also Chinese.,그녀는 영어뿐만 아니라 중국어도 한다.,but,but / and / or,상관접속사·접속사 구문은 짝을 이루는 표현으로 외워요.
+384,1,"If you hurry, you will catch the bus.",네가 서두르면 버스를 탈 수 있을 것이다.,If,If / Because / Although,If + 조건: ~한다면
+385,1,"If the weather is nice, we will go hiking.",날씨가 좋으면 우리는 하이킹을 갈 것이다.,If,If / Because / Although,If + 조건: ~한다면
+386,2,"The test was difficult, but Mina got a good score.",시험이 어려웠지만 미나는 좋은 점수를 받았다.,but,but / so / because,but: 앞뒤 내용이 대조될 때
+387,2,He was sleeping while I was cooking.,내가 요리하는 동안 그는 자고 있었다.,while,while / because / unless,"시간 접속사(when, while, before, after, until, since, as soon as)의 뜻을 구별해요."
+388,2,"It was cold, but they played outside.",날씨가 추웠지만 그들은 밖에서 놀았다.,but,but / so / because,but: 앞뒤 내용이 대조될 때
+389,2,"When I was a child, I lived in Daegu.",어렸을 때 나는 대구에서 살았다.,When,When / Unless / Although,"시간 접속사(when, while, before, after, until, since, as soon as)의 뜻을 구별해요."
+390,2,"Because the rain came, the farmer was glad.",비가 와서 농부는 기뻐했다.,Because,Because / Although / Unless,"Because + 이유절, 결과절"
+391,2,Both Tom and Mina are in my class.,톰과 미나는 둘 다 우리 반이다.,and,and / or / but,상관접속사·접속사 구문은 짝을 이루는 표현으로 외워요.
+392,2,I will help him if he asks me.,그가 내게 부탁하면 나는 그를 도와줄 것이다.,if,if / because / although,if: 조건 (조건절은 현재형으로 미래를 나타내요)
+393,1,"If it snows tomorrow, we will make a snowman.",내일 눈이 오면 우리는 눈사람을 만들 것이다.,If,If / Because / Although,If + 조건: ~한다면
+394,2,"Because he was hungry, the baby cried.",아기가 배가 고파서 아기가 울었다.,Because,Because / Although / Unless,"Because + 이유절, 결과절"
+395,3,We will miss the train unless we leave now.,지금 떠나지 않으면 우리는 기차를 놓칠 것이다.,unless,unless / if / because,unless는 ‘~하지 않으면’이라는 뜻입니다. 보기에서 문법 형태와 함께 제시된 한국어 의미를 확인하세요.
+396,2,You will grow taller if you drink milk.,네가 우유를 마시면 키가 더 클 것이다.,if,if / because / although,if: 조건 (조건절은 현재형으로 미래를 나타내요)
+397,2,They played outside although it was cold.,날씨가 추웠지만 그들은 밖에서 놀았다.,although,although / because / unless,although: ~이지만 (뒤의 내용과 대조)
+398,2,He is a good player although Tom is small.,톰은 키가 작지만 훌륭한 선수이다.,although,although / because / unless,although: ~이지만 (뒤의 내용과 대조)
+399,3,The plants will die unless you water them.,네가 물을 주지 않으면 식물들이 죽을 것이다.,unless,unless / if / because,unless는 ‘~하지 않으면’이라는 뜻입니다. 보기에서 문법 형태와 함께 제시된 한국어 의미를 확인하세요.
+400,2,We will make a snowman if it snows tomorrow.,내일 눈이 오면 우리는 눈사람을 만들 것이다.,if,if / because / although,if: 조건 (조건절은 현재형으로 미래를 나타내요)
+401,1,I couldn't sleep because the music was loud.,음악이 시끄러워서 나는 잠을 잘 수 없었다.,because,because / although / unless,because + 이유: ~때문에
+402,2,"Because it was cold, I bought a new coat.",날씨가 추워서 나는 새 코트를 샀다.,Because,Because / Although / Unless,"Because + 이유절, 결과절"
+403,1,"I like pizza. However, my sister doesn't.",나는 피자를 좋아한다. 하지만 내 여동생은 좋아하지 않는다.,However,However / Therefore / For example,앞과 반대 내용 → However (그러나)
+404,1,"The test was hard. However, I got a good score.",시험은 어려웠다. 그러나 나는 좋은 점수를 받았다.,However,However / Therefore / Moreover,대조 → However
+405,1,"He studied hard. However, he failed the exam.",그는 열심히 공부했다. 그런데도 시험에 떨어졌다.,However,However / Therefore / In addition,기대와 반대 결과 → However
+406,2,"It was raining. Nevertheless, we went out to play.",비가 왔다. 그럼에도 우리는 놀러 나갔다.,Nevertheless,Nevertheless / As a result / For instance,양보(그럼에도 불구하고) → Nevertheless
+407,2,"The bag is expensive; nevertheless, I will buy it.",그 가방은 비싸다. 그래도 나는 그것을 살 것이다.,nevertheless,nevertheless / therefore / moreover,"세미콜론 뒤 접속부사: ; nevertheless,"
+408,2,"She was very tired. Nonetheless, she kept working.",그녀는 매우 피곤했다. 그래도 계속 일했다.,Nonetheless,Nonetheless / Consequently / Similarly,Nonetheless = Nevertheless (그럼에도)
+409,3,"The plan seemed perfect. Nonetheless, it failed.",그 계획은 완벽해 보였다. 그럼에도 실패했다.,Nonetheless,Nonetheless / Thus / Furthermore,양보·대조 → Nonetheless
+410,2,"Tom likes sports. In contrast, his brother prefers reading.",톰은 운동을 좋아한다. 반면 그의 형은 독서를 더 좋아한다.,In contrast,In contrast / As a result / In addition,두 대상을 대비 → In contrast
+411,2,"Some students like group work. On the other hand, others prefer to study alone.",어떤 학생은 모둠 활동을 좋아한다. 반면 다른 학생은 혼자 공부하는 것을 선호한다.,On the other hand,On the other hand / Therefore / For example,"한편으로는~, 다른 한편으로는 → On the other hand"
+412,3,"Cars are fast and convenient. On the other hand, they cause air pollution.",자동차는 빠르고 편리하다. 반면 대기 오염을 일으킨다.,On the other hand,On the other hand / Accordingly / Likewise,장단점 대비 → On the other hand
+413,3,"Many people think he is shy. On the contrary, he is very outgoing.",많은 사람들이 그가 수줍음이 많다고 생각한다. 그러나 사실은 매우 외향적이다.,On the contrary,On the contrary / Likewise / Hence,앞 내용을 정면으로 부정 → On the contrary
+414,3,"The city is not quiet. On the contrary, it is always full of noise.",그 도시는 조용하지 않다. 오히려 항상 소음으로 가득하다.,On the contrary,On the contrary / Likewise / Consequently,앞 내용을 부정하고 반대 사실 제시 → On the contrary
+415,3,"In the north it is cold all year. By contrast, the south is warm and sunny.",북쪽은 일 년 내내 춥다. 그에 반해 남쪽은 따뜻하고 화창하다.,By contrast,By contrast / Besides / As a result,두 지역을 대비 → By contrast
+416,2,"I wanted to help him. Yet, I didn't know how.",나는 그를 돕고 싶었다. 그러나 방법을 몰랐다.,Yet,Yet / Hence / Besides,Yet = 그러나(문장 맨 앞 접속부사 용법)
+417,2,"The food was cheap. Also, it tasted great.",음식은 쌌다. 게다가 맛도 훌륭했다.,Also,Also / However / Instead,추가 → Also
+418,3,"He has little money. Still, he is always generous.",그는 돈이 거의 없다. 그래도 그는 늘 너그럽다.,Still,Still / Thus / Besides,Still = 그래도/그럼에도
+419,1,"I am small, but I am strong.",나는 작지만 힘이 세다.,but,but / however / therefore,문장 중간에서 두 절을 잇는 것은 접속사 but (however는 접속부사)
+420,2,"He was tired, yet he kept working.",그는 피곤했지만 계속 일했다.,yet,yet / however / nevertheless,"콤마 하나로 두 절을 잇는 접속사 → yet (however는 ; however, 형태로)"
+421,2,"The movie was long; however, nobody left early.",영화는 길었다. 하지만 아무도 일찍 나가지 않았다.,however,however / but / so,세미콜론(;) 뒤에는 접속부사 however + 콤마
+422,3,"She was nervous, but she spoke clearly.",그녀는 긴장했지만 또렷하게 말했다.,but,but / however / moreover,콤마로 이어지는 절 사이에는 접속사 but (however는 접속부사)
+423,1,"It was raining. Therefore, we stayed at home.",비가 왔다. 그래서 우리는 집에 있었다.,Therefore,Therefore / However / For example,결과 → Therefore (그러므로)
+424,1,"I missed the bus. As a result, I was late for school.",나는 버스를 놓쳤다. 그 결과 학교에 늦었다.,As a result,As a result / On the other hand / In contrast,결과 → As a result
+425,1,"He didn't study. So, he failed the test.",그는 공부하지 않았다. 그래서 시험에 떨어졌다.,So,So / But / Though,결과 → So
+426,2,"She exercises every day. Therefore, she is very healthy.",그녀는 매일 운동한다. 그래서 매우 건강하다.,Therefore,Therefore / Nevertheless / In contrast,원인 → 결과 : Therefore
+427,2,"The road was icy. Consequently, many accidents happened.",도로가 얼어 있었다. 그 결과 사고가 많이 일어났다.,Consequently,Consequently / Meanwhile / For example,Consequently = 결과적으로
+428,3,"The company lost money for years. Consequently, it closed last month.",그 회사는 수년간 적자였다. 그 결과 지난달 문을 닫았다.,Consequently,Consequently / Nonetheless / Namely,"Consequently = 그 결과, 그러므로"
+429,3,"Prices have risen sharply; thus, fewer people are buying cars.",가격이 크게 올랐다. 따라서 자동차를 사는 사람이 줄고 있다.,thus,thus / however / besides,"; thus, = 따라서(결과)"
+430,3,"The battery is dead; hence, the phone won't turn on.",배터리가 다 되었다. 그래서 전화기가 켜지지 않는다.,hence,hence / nevertheless / in contrast,hence = 그러므로(결과)
+431,3,"You did not follow the rules. Accordingly, you will be disqualified.",당신은 규칙을 따르지 않았다. 그에 따라 실격 처리됩니다.,Accordingly,Accordingly / Instead / In fact,Accordingly = 그에 따라
+432,2,"He was ill. For this reason, he didn't come to school.",그는 아팠다. 이런 이유로 학교에 오지 않았다.,For this,For this / On the other / In the same,For this reason = 이런 이유로
+433,2,"The ice melted. As a result, the river flooded.",얼음이 녹았다. 그 결과 강이 범람했다.,As,As / In / For,as a result = 그 결과
+434,2,"He broke the window. As a result of this, he had to pay for it.",그는 창문을 깨뜨렸다. 그 결과 변상해야 했다.,As a result,As a result / In spite / Instead,As a result of + 명사 = ~의 결과로
+435,1,"I was hungry, so I ate a sandwich.",나는 배가 고파서 샌드위치를 먹었다.,so,so / however / therefore,문장 중간에서 결과를 잇는 접속사 → so
+436,1,"She is smart. Also, she is kind.",그녀는 똑똑하다. 게다가 친절하다.,Also,Also / However / Instead,추가 → Also
+437,1,"I like apples. Also, I like bananas.",나는 사과를 좋아한다. 또한 바나나도 좋아한다.,Also,Also / Therefore / In contrast,추가 → Also
+438,2,"The hotel is cheap. Moreover, it is close to the beach.",그 호텔은 싸다. 게다가 해변과 가깝다.,Moreover,Moreover / However / Otherwise,추가 → Moreover
+439,2,"He is a great teacher. In addition, he is a good friend.",그는 훌륭한 선생님이다. 게다가 좋은 친구이기도 하다.,In addition,In addition / In contrast / As a result,추가 → In addition
+440,2,"I don't want to go out. It's cold. Besides, I'm tired.","나가고 싶지 않다. 춥고, 게다가 피곤하다.",Besides,Besides / Instead / For example,Besides = 게다가(또 다른 이유를 덧붙임)
+441,3,"The software is easy to use. Furthermore, it is free.",그 소프트웨어는 사용하기 쉽다. 더욱이 무료이다.,Furthermore,Furthermore / Nevertheless / Hence,Furthermore = 더욱이
+442,3,"The new phone has a great camera. What's more, its battery lasts two days.",새 휴대폰은 카메라가 훌륭하다. 게다가 배터리가 이틀 간다.,What's more,What's more / On the contrary / Otherwise,What's more = 게다가
+443,3,"The plan will save money. Additionally, it will protect the environment.",그 계획은 돈을 절약해 줄 것이다. 게다가 환경도 보호할 것이다.,Additionally,Additionally / Nonetheless / Consequently,Additionally = 게다가
+444,3,"He is rich and famous. On top of that, he is very handsome.",그는 부자이고 유명하다. 게다가 매우 잘생겼다.,On top of,On top of / In spite of / Instead of,On top of that = 그뿐 아니라
+445,2,"She speaks English. In addition , she speaks Chinese and Spanish.",그녀는 영어를 한다. 게다가 중국어와 스페인어도 한다.,In addition,In addition / However / Therefore,추가 → In addition
+446,2,"Reading is fun. Moreover , it helps you learn new words.",독서는 재미있다. 게다가 새 단어를 배우는 데 도움이 된다.,Moreover,Moreover / Instead / In contrast,추가 → Moreover
+447,1,He can sing. He can also dance.,그는 노래할 수 있다. 춤도 출 수 있다.,also,also / however / therefore,"also는 일반동사 앞, be/조동사 뒤에 쓰는 부사"
+448,1,"I like fruit. For example, I love apples.",나는 과일을 좋아한다. 예를 들어 사과를 매우 좋아한다.,For example,For example / However / Therefore,예시 → For example
+449,1,"Some animals live in water. For example, fish and whales.",어떤 동물은 물에 산다. 예를 들면 물고기와 고래가 있다.,For example,For example / In contrast / As a result,예시 → For example
+450,2,"Many countries are in Asia, such as Korea, Japan and China.","아시아에는 한국, 일본, 중국 같은 많은 나라가 있다.",such as,such as / however / therefore,명사를 나열하며 예시: such as + 명사 (for example은 문장 앞에)
+451,2,"Some sports are dangerous. For instance, skiing can cause serious injuries.",어떤 운동은 위험하다. 예를 들어 스키는 큰 부상을 일으킬 수 있다.,For instance,For instance / Hence / Besides,예시 → For instance
+452,3,"Two students were absent: namely, Jisu and Minho.",두 학생이 결석했다. 즉 지수와 민호이다.,namely,namely / moreover / however,"namely = 즉, 다시 말해(구체적으로 지정)"
+453,3,"He loves all kinds of music, in particular jazz.","그는 모든 종류의 음악을 좋아하는데, 특히 재즈를 좋아한다.",in particular,in particular / as a result / on the contrary,in particular = 특히
+454,3,"The park is crowded on weekends, especially on Sundays.","그 공원은 주말에, 특히 일요일에 붐빈다.",especially,especially / therefore / instead,especially = 특히
+455,2,"Eating well is important. Specifically, you should eat vegetables every day.","잘 먹는 것은 중요하다. 구체적으로, 매일 채소를 먹어야 한다.",Specifically,Specifically / Otherwise / Nevertheless,Specifically = 구체적으로 말하면
+456,1,"First, wash your hands. Next, open the box.",먼저 손을 씻어라. 다음으로 상자를 열어라.,First,First / Finally / However,순서의 시작 → First
+457,1,"First, wash the rice. Then, put it in the pot.",먼저 쌀을 씻어라. 그다음에 냄비에 넣어라.,Then,Then / However / In contrast,순서 → Then
+458,1,"First, I woke up. Next, I brushed my teeth.",먼저 나는 일어났다. 다음에 이를 닦았다.,Next,Next / Instead / For example,순서 → Next
+459,1,"We walked for an hour. Finally, we reached the top.",우리는 한 시간 걸었다. 마침내 정상에 도착했다.,Finally,Finally / In contrast / Besides,마지막/드디어 → Finally
+460,2,"First, mix the flour and eggs. Second, add milk. Lastly, bake it for 20 minutes.",먼저 밀가루와 달걀을 섞는다. 두 번째로 우유를 넣는다. 마지막으로 20분간 굽는다.,Lastly,Lastly / However / For instance,나열의 마지막 → Lastly
+461,2,"First of all, I'd like to thank everyone for coming.",무엇보다 먼저 와 주신 모든 분께 감사드립니다.,First,First / Above / Last,"First of all = 우선, 무엇보다 먼저"
+462,2,"To begin with, we need a plan. Then, we need money.",우선 계획이 필요하다. 그다음 돈이 필요하다.,begin,begin / start up / finish,"To begin with = 우선, 처음으로"
+463,2,"He looked everywhere. At last, he found his keys under the sofa.",그는 사방을 찾았다. 마침내 소파 밑에서 열쇠를 찾았다.,At last,At last / On the contrary / For example,At last = 마침내
+464,3,"We lost the first game. Subsequently, we won the next three.",우리는 첫 경기를 졌다. 그 후 다음 세 경기를 이겼다.,Subsequently,Subsequently / Namely / Alternatively,Subsequently = 그 후에
+465,2,"I finished my homework. Afterward, I watched TV.",나는 숙제를 끝냈다. 그 후에 TV를 보았다.,Afterward,Afterward / Beforehand / On the contrary,시간 순서 → Afterward(s)
+466,2,"She started as a waiter. Eventually, she became the manager.",그녀는 종업원으로 시작했다. 결국 매니저가 되었다.,Eventually,Eventually / Nevertheless / Namely,"Eventually = 결국, 마침내"
+467,2,I will call you as soon as I arrive.,도착하자마자 전화할게.,as soon as,as soon as / as long as / as if,시간 접속사 as soon as = ~하자마자
+468,2,"Mom is cooking dinner. Meanwhile, Dad is cleaning the house.",엄마는 저녁을 요리하고 있다. 한편 아빠는 집을 청소하고 있다.,Meanwhile,Meanwhile / Therefore / Otherwise,동시에 일어나는 일 → Meanwhile
+469,2,"The bus will come in ten minutes. In the meantime, let's have some coffee.",버스는 10분 뒤에 온다. 그동안 커피나 마시자.,In the meantime,In the meantime / As a result / In conclusion,In the meantime = 그동안에
+470,3,"He is a doctor. At the same time, he is a writer.",그는 의사이다. 동시에 작가이기도 하다.,At the same time,At the same time / As a result / On the contrary,At the same time = 동시에 / 한편으로는
+471,2,"At first, I didn't like the city, but now I love it.",처음에는 그 도시가 싫었지만 지금은 아주 좋다.,first,first / last / all,at first = 처음에는 (cf. at last = 마침내)
+472,2,"He lived in Seoul. Later, he moved to Busan.",그는 서울에 살았다. 나중에 부산으로 이사했다.,Later,Later / Besides / However,시간 순서 → Later
+473,3,"She is a famous actress. Previously, she worked as a nurse.",그녀는 유명한 배우이다. 이전에는 간호사로 일했다.,Previously,Previously / Subsequently / Furthermore,Previously = 이전에
+474,2,The doctor will see you soon. Please wait.,의사 선생님이 곧 진료하실 겁니다. 기다려 주세요.,soon,soon / yet / still,soon = 곧
+475,1,"In conclusion, I think exercise is good for everyone.",결론적으로 나는 운동이 모든 사람에게 좋다고 생각한다.,In conclusion,In conclusion / For example / In contrast,마무리 → In conclusion
+476,2,"We had good food, nice weather and great friends. All in all, it was a perfect trip.","좋은 음식, 좋은 날씨, 좋은 친구들. 대체로 완벽한 여행이었다.",All in all,All in all / On the contrary / For instance,"All in all = 대체로, 전반적으로"
+477,2,"The room is small, dark and noisy. In short, I don't like it.",방은 작고 어둡고 시끄럽다. 한마디로 나는 그 방이 싫다.,In short,In short / Moreover / Nevertheless,In short = 간단히 말해
+478,2,"To sum up, the plan has three steps.",요약하자면 그 계획은 세 단계이다.,sum,sum / add / put,to sum up = 요약하면
+479,3,"Overall, the project was a success, though there were some problems.",전반적으로 그 프로젝트는 문제가 조금 있었지만 성공이었다.,Overall,Overall / Instead / Namely,Overall = 전반적으로
+480,3,"In summary, the results show that sleep affects memory.",요약하면 결과는 수면이 기억에 영향을 준다는 것을 보여 준다.,In summary,In summary / On the contrary / Likewise,In summary = 요약하자면
+481,3,"The story is long. In brief, a boy finds a magic stone and saves his town.",이야기는 길다. 간단히 말해 한 소년이 마법의 돌을 찾아 마을을 구한다.,In brief,In brief / In contrast / Alternatively,In brief = 간략히 말해서
+482,1,"I like her. In fact, I love her.",나는 그녀를 좋아한다. 사실은 사랑한다.,In fact,In fact / However / Therefore,정도를 강조해 덧붙임 → In fact
+483,2,"He is not poor. In fact, he is one of the richest men in the town.",그는 가난하지 않다. 사실 그 마을에서 가장 부유한 사람 중 하나이다.,In fact,In fact / Instead / Otherwise,사실은 → In fact
+484,2,"Many people think English is easy. Actually, it takes years to master.",많은 사람들이 영어가 쉽다고 생각한다. 사실 숙달하는 데는 몇 년이 걸린다.,Actually,Actually / Similarly / Besides,Actually = 사실은(예상과 다름)
+485,3,"It was cold. Indeed, it was freezing.","추웠다. 아니, 정말로 얼어붙을 만큼 추웠다.",Indeed,Indeed / However / Otherwise,"Indeed = 실제로, 정말(강조)"
+486,2,"He is a polyglot. In other words, he can speak many languages.",그는 다중 언어 구사자이다. 다시 말해 여러 언어를 말할 수 있다.,In other words,In other words / Nevertheless / On the contrary,In other words = 다시 말해
+487,3,"She is an only child; that is, she has no brothers or sisters.",그녀는 외동이다. 즉 형제자매가 없다.,that is,that is / however / moreover,that is (to say) = 즉
+488,2,"We must save water. Above all, we must not waste it while brushing our teeth.",우리는 물을 아껴야 한다. 무엇보다 양치할 때 물을 낭비해서는 안 된다.,Above all,Above all / Alternatively / In contrast,Above all = 무엇보다도
+489,3,"He didn't answer. As a matter of fact, he didn't even look at me.",그는 대답하지 않았다. 사실 나를 쳐다보지도 않았다.,As a matter of fact,As a matter of fact / By contrast / Therefore,As a matter of fact = 사실은
+490,2,Do you like spicy food? Of course! I eat it every day.,매운 음식 좋아해? 물론이지! 매일 먹어.,Of course,Of course / Otherwise / Instead,Of course = 물론
+491,2,"Hurry up. Otherwise, you will miss the train.",서둘러. 그렇지 않으면 기차를 놓칠 거야.,Otherwise,Otherwise / Moreover / For example,Otherwise = 그렇지 않으면
+492,2,"Take an umbrella. Otherwise, you'll get wet.",우산을 가져가. 그렇지 않으면 젖을 거야.,Otherwise,Otherwise / Therefore / Similarly,Otherwise = 그렇지 않으면 (조건의 부정)
+493,2,"I didn't go to the party. Instead, I stayed home and read.",나는 파티에 가지 않았다. 대신 집에서 책을 읽었다.,Instead,Instead / Moreover / Consequently,Instead = 대신에
+494,2,He didn't buy a car. He bought a bike instead.,그는 차를 사지 않았다. 대신 자전거를 샀다.,instead,instead / otherwise / moreover,문장 끝의 instead = 대신에
+495,3,"You can take the bus. Alternatively, you can walk.",버스를 탈 수도 있다. 아니면 걸어가도 된다.,Alternatively,Alternatively / Consequently / In fact,"Alternatively = 그 대신에, 아니면(다른 선택지)"
+496,3,"We can't go to the beach today. Alternatively, we can visit the museum.",오늘은 해변에 갈 수 없다. 대신 박물관에 갈 수 있다.,Alternatively,Alternatively / Thus / Namely,다른 대안 제시 → Alternatively
+497,3,"It might rain tomorrow. In any case, we will go hiking.",내일 비가 올지도 모른다. 어쨌든 우리는 등산을 갈 것이다.,In any case,In any case / Namely / Likewise,in any case = 어쨌든
+498,3,"I didn't win. At least, I did my best.",나는 이기지 못했다. 적어도 최선을 다했다.,At least,At least / Likewise / Therefore,at least = 적어도
+499,3,"The weather is bad, but anyway, let's go.",날씨가 나쁘지만 어쨌든 가자.,anyway,anyway / therefore / namely,anyway = 어쨌든
+500,3,"He didn't scold me. Rather, he smiled.",그는 나를 꾸짖지 않았다. 오히려 미소를 지었다.,Rather,Rather / Hence / Moreover,Rather = 오히려(앞 내용을 바로잡음)
+501,2,"Dogs need exercise. Similarly, cats need to play every day.",개는 운동이 필요하다. 마찬가지로 고양이도 매일 놀아 주어야 한다.,Similarly,Similarly / However / Otherwise,비슷한 내용 → Similarly
+502,2,"He greeted everyone politely. Likewise, she smiled at every guest.",그는 모두에게 공손히 인사했다. 마찬가지로 그녀도 모든 손님에게 미소를 지었다.,Likewise,Likewise / Instead / In contrast,Likewise = 마찬가지로
+503,3,"You should respect your teachers. In the same way, you should respect your friends.",선생님을 존경해야 한다. 같은 방식으로 친구도 존중해야 한다.,same,same / other / different,in the same way = 같은 방식으로
+504,3,"Plants need light to grow. Similarly, children need love.",식물이 자라려면 빛이 필요하다. 마찬가지로 아이들에게는 사랑이 필요하다.,Similarly,Similarly / On the contrary / Therefore,비슷한 내용을 덧붙임 → Similarly
+505,3,"I might be late. In that case, please start without me.",내가 늦을지도 몰라. 그렇다면 나 없이 시작해.,In that case,In that case / In contrast / As a result,In that case = 그런 경우에는
+506,3,"Are you hungry? If so, I'll make some noodles.",배고프니? 그렇다면 국수를 만들어 줄게.,If so,If so / Thus / Although,if so = 만약 그렇다면
+507,3,"Do you finish by five? If so, we can still watch the movie.",다섯 시에 끝나니? 그렇다면 영화를 볼 수 있어.,If so,If so / Instead / Moreover,if so = 그렇다면
+508,2,The game was canceled because of the heavy rain.,폭우 때문에 경기가 취소되었다.,because of,because of / because / although,because of + 명사(구)
+509,2,The game was canceled because it rained heavily.,비가 많이 와서 경기가 취소되었다.,because,because / because of / despite,because + 절(주어+동사)
+510,3,The flight was delayed due to bad weather.,악천후 때문에 비행이 지연되었다.,due to,due to / since / as if,due to + 명사(구) = ~ 때문에
+511,3,"Since you are here, you should help me.",네가 여기 있으니 나를 도와야 해.,Since,Since / Despite / During,Since + 절 = ~이므로(이유)
+512,2,"Although it was cold, we went swimming.",추웠지만 우리는 수영하러 갔다.,Although,Although / Despite / However,Although + 절 (However는 접속부사)
+513,2,"Despite the cold weather, we went swimming.",추운 날씨에도 우리는 수영하러 갔다.,Despite,Despite / Although / However,Despite + 명사(구)
+514,3,"We went swimming. However, it was cold.",우리는 수영하러 갔다. 하지만 추웠다.,However,However / Although / Despite,문장 사이 접속부사 → However
+515,3,"In spite of the rain, the match continued.",비에도 불구하고 경기는 계속되었다.,In spite,In spite / Despite of / Although,in spite of / despite (of 없음)
+516,3,He passed the exam even though he hadn't studied much.,그는 공부를 많이 하지 않았는데도 시험에 합격했다.,even though,even though / in spite of / however,even though + 절
+517,2,"He is rich. Still, he is not happy.",그는 부자이다. 그래도 행복하지 않다.,Still,Still / Because / Since,대조(그래도) → Still
+518,2,"It was late, so we went home.",늦어서 우리는 집에 갔다.,so,so / therefore / thus,콤마만으로 두 절을 잇는 것은 접속사 so (therefore/thus는 접속부사)
+519,3,"It was late; therefore, we went home.",늦었다. 그래서 우리는 집에 갔다.,therefore,therefore / so / and,세미콜론 뒤 접속부사 + 콤마
+520,3,"She was ill; nevertheless, she went to work.",그녀는 아팠지만 그래도 출근했다.,nevertheless,nevertheless / but / although,"; nevertheless, (but은 세미콜론과 함께 쓰지 않음)"
+521,3,"The exam was difficult, but most students passed.",시험은 어려웠지만 대부분의 학생이 합격했다.,but,but / nevertheless / moreover,콤마만으로 잇는 접속사 → but
+522,3,I like tea and coffee.,나는 차와 커피를 좋아한다.,and,and / moreover / however,단어를 이을 때는 접속사 and
+523,2,"I love summer. For example, I can swim every day.",나는 여름이 좋다. 예를 들어 매일 수영할 수 있다.,For example,For example / However / Otherwise,앞 문장의 구체적 예 → For example
+524,2,"Jim studies hard. However, his sister is lazy.",짐은 열심히 공부한다. 그러나 그의 여동생은 게으르다.,However,However / Therefore / Moreover,대조 → However
+525,2,"The room was dirty. So, we cleaned it.",방이 더러웠다. 그래서 우리는 청소했다.,So,So / But / Although,결과 → So
+526,3,"She has a loud voice. Besides, she can sing very well.",그녀는 목소리가 크다. 게다가 노래도 아주 잘한다.,Besides,Besides / Therefore / Meanwhile,추가 → Besides
+527,3,"I enjoy hiking. Unfortunately, I rarely have time for it.",나는 등산을 즐긴다. 안타깝게도 시간이 거의 없다.,Unfortunately,Unfortunately / Moreover / Therefore,Unfortunately = 안타깝게도 (태도 부사)
+528,3,"The bridge was closed. As a result, drivers had to take another road.",다리가 폐쇄되었다. 그 결과 운전자들은 다른 길로 가야 했다.,As a result,As a result / In contrast / Likewise,원인 → 결과 : As a result
+529,3,"Our team practiced every day. As a result, we won the final.",우리 팀은 매일 연습했다. 그 결과 결승에서 이겼다.,As a result,As a result / Instead / Alternatively,결과 → As a result
+530,3,"The first plan failed. Then, we tried a different one.",첫 번째 계획이 실패했다. 그러자 우리는 다른 계획을 시도했다.,Then,Then / Besides / Moreover,시간적 순서 → Then
+531,3,"I enjoyed the trip. However, the food was too expensive.",나는 여행이 즐거웠다. 그러나 음식은 너무 비쌌다.,However,However / Likewise / Therefore,대조 → However
+532,3,"You should sleep well. Otherwise, you will feel tired all day.",잘 자야 한다. 그렇지 않으면 하루 종일 피곤할 것이다.,Otherwise,Otherwise / Moreover / For instance,Otherwise = 그렇지 않으면
+533,3,"Cats are independent. In contrast, dogs need a lot of attention.",고양이는 독립적이다. 반면 개는 많은 관심이 필요하다.,In contrast,In contrast / In addition / As a result,대비 → In contrast
+534,3,"Smartphones are useful. On the other hand, they can be distracting.",스마트폰은 유용하다. 반면 주의를 산만하게 할 수 있다.,On the other hand,On the other hand / For example / Similarly,장단점 → On the other hand
+535,2,"First, choose a topic. Second, write an outline. Finally, write the essay.",먼저 주제를 고른다. 두 번째로 개요를 쓴다. 마지막으로 에세이를 쓴다.,Second,Second / However / For example,나열의 중간 단계 → Second / Next
+536,2,"I have two reasons. First, it is cheap. Second, it is close.","이유가 두 가지 있다. 첫째, 싸다. 둘째, 가깝다.",First,First / Finally / Otherwise,나열의 시작 → First
+537,1,"I like dogs. But, I don't like cats.",나는 개를 좋아한다. 하지만 고양이는 좋아하지 않는다.,But,But / Because / Or,대조 → But
+538,1,You can have tea or coffee.,차나 커피를 마셔도 된다.,or,or / but / so,선택 → or

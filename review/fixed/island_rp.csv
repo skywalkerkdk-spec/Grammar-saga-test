@@ -1,0 +1,552 @@
+﻿번호,난이도(1쉬움~3어려움),완성문장(정답 채움),해석,정답,보기,해설
+1,1,The girl who is singing is my sister.,노래하고 있는 소녀는 내 여동생이다.,who,who / which / whose,"선행사가 사람, 주격 → who"
+2,1,This is the book which I bought yesterday.,이것은 내가 어제 산 책이다.,which,which / who / whose,"선행사가 사물, 목적격 → which"
+3,2,I know a boy whose father is a pilot.,나는 아버지가 조종사인 소년을 안다.,whose,whose / who / which,뒤에 명사(father)가 이어지고 소유 의미 → whose
+4,2,The movie that we watched was boring.,우리가 본 영화는 지루했다.,that,that / who / whose,목적격 관계대명사 that 사용 가능
+5,3,This is the house in which he was born.,이곳이 그가 태어난 집이다.,which,which / that / who,전치사 바로 뒤에는 that을 쓸 수 없어요 → in which
+6,1,The teacher who speaks three languages is famous in my town.,세 가지 언어를 말하는 선생님은 우리 동네에서 유명하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+7,1,The student who speaks three languages is a friend of mine.,세 가지 언어를 말하는 학생은 내 친구이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+8,1,The boy who works at the hospital is my cousin.,병원에서 일하는 소년은 내 사촌이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+9,1,The doctor who teaches English is from Busan.,영어를 가르치는 의사는 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+10,1,The nurse who came late is from Busan.,늦게 온 간호사는 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+11,1,The singer who is standing at the door is very kind.,문 앞에 서 있는 가수는 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+12,1,The doctor who lives next door is from Busan.,옆집에 사는 의사는 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+13,1,The girl who works at the hospital is my cousin.,병원에서 일하는 소녀는 내 사촌이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+14,1,The woman who won the prize is very kind.,상을 받은 여자는 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+15,1,The singer who sings very well is from Busan.,노래를 아주 잘 부르는 가수는 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+16,1,The boy who is standing at the door is very kind.,문 앞에 서 있는 소년은 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+17,1,The student who works at the hospital is very kind.,병원에서 일하는 학생은 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+18,1,The girl who lives next door is famous in my town.,옆집에 사는 소녀는 우리 동네에서 유명하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+19,1,The singer who is wearing a red hat is very kind.,빨간 모자를 쓰고 있는 가수는 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+20,1,The girl who is standing at the door is very kind.,문 앞에 서 있는 소녀는 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+21,1,The boy who is wearing a red hat is famous in my town.,빨간 모자를 쓰고 있는 소년은 우리 동네에서 유명하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+22,1,The student who plays the guitar is very kind.,기타를 치는 학생은 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+23,1,The student who sings very well is my cousin.,노래를 아주 잘 부르는 학생은 내 사촌이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+24,1,The teacher who works at the hospital is a friend of mine.,병원에서 일하는 선생님은 내 친구이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+25,1,The woman who teaches English is famous in my town.,영어를 가르치는 여자는 우리 동네에서 유명하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+26,1,The teacher who sat by the window is very kind.,창가에 앉아 있던 선생님은 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+27,1,The singer who is standing at the door is from Busan.,문 앞에 서 있는 가수는 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+28,1,The woman who works at the hospital is my cousin.,병원에서 일하는 여자는 내 사촌이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+29,1,The student who lives next door is a friend of mine.,옆집에 사는 학생은 내 친구이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+30,1,The neighbor who helped me yesterday is very kind.,어제 나를 도와준 이웃은 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+31,1,The woman who sings very well is very kind.,노래를 아주 잘 부르는 여자는 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+32,1,The woman who is standing at the door is a friend of mine.,문 앞에 서 있는 여자는 내 친구이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+33,1,The teacher who lives next door is from Busan.,옆집에 사는 선생님은 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+34,1,The neighbor who came late is very kind.,늦게 온 이웃은 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+35,1,The neighbor who sat by the window is from Busan.,창가에 앉아 있던 이웃은 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+36,1,The girl who helped me yesterday is very kind.,어제 나를 도와준 소녀는 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+37,1,The woman who works at the hospital is famous in my town.,병원에서 일하는 여자는 우리 동네에서 유명하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+38,1,The boy who lives next door is famous in my town.,옆집에 사는 소년은 우리 동네에서 유명하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+39,1,The teacher who speaks three languages is my cousin.,세 가지 언어를 말하는 선생님은 내 사촌이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+40,1,The boy who speaks three languages is my cousin.,세 가지 언어를 말하는 소년은 내 사촌이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+41,1,The teacher who came late is very kind.,늦게 온 선생님은 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+42,1,The nurse who is wearing a red hat is my cousin.,빨간 모자를 쓰고 있는 간호사는 내 사촌이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+43,1,The doctor who lives next door is my cousin.,옆집에 사는 의사는 내 사촌이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+44,1,The teacher who sings very well is famous in my town.,노래를 아주 잘 부르는 선생님은 우리 동네에서 유명하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+45,1,The boy who helped me yesterday is a friend of mine.,어제 나를 도와준 소년은 내 친구이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+46,1,The nurse who sat by the window is my cousin.,창가에 앉아 있던 간호사는 내 사촌이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+47,1,The nurse who is standing at the door is famous in my town.,문 앞에 서 있는 간호사는 우리 동네에서 유명하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+48,1,The student who came late is my cousin.,늦게 온 학생은 내 사촌이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+49,1,The singer who speaks three languages is a friend of mine.,세 가지 언어를 말하는 가수는 내 친구이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+50,1,The woman who helped me yesterday is a friend of mine.,어제 나를 도와준 여자는 내 친구이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+51,1,The teacher who sings very well is from Busan.,노래를 아주 잘 부르는 선생님은 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+52,1,The girl who lives next door is from Busan.,옆집에 사는 소녀는 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+53,1,The woman who is standing at the door is my cousin.,문 앞에 서 있는 여자는 내 사촌이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+54,1,The teacher who is wearing a red hat is a friend of mine.,빨간 모자를 쓰고 있는 선생님은 내 친구이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+55,1,The singer who is standing at the door is famous in my town.,문 앞에 서 있는 가수는 우리 동네에서 유명하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+56,1,The man who came late is famous in my town.,늦게 온 남자는 우리 동네에서 유명하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+57,1,The neighbor who speaks three languages is from Busan.,세 가지 언어를 말하는 이웃은 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+58,1,The teacher who is standing at the door is a friend of mine.,문 앞에 서 있는 선생님은 내 친구이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+59,1,The girl who came late is from Busan.,늦게 온 소녀는 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+60,1,The doctor who works at the hospital is my cousin.,병원에서 일하는 의사는 내 사촌이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+61,1,The singer who sat by the window is my cousin.,창가에 앉아 있던 가수는 내 사촌이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+62,1,The woman who is standing at the door is from Busan.,문 앞에 서 있는 여자는 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+63,1,The man who teaches English is very kind.,영어를 가르치는 남자는 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+64,1,The singer who works at the hospital is very kind.,병원에서 일하는 가수는 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+65,1,The doctor who helped me yesterday is famous in my town.,어제 나를 도와준 의사는 우리 동네에서 유명하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+66,1,The singer who speaks three languages is my cousin.,세 가지 언어를 말하는 가수는 내 사촌이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+67,1,The girl who is standing at the door is famous in my town.,문 앞에 서 있는 소녀는 우리 동네에서 유명하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+68,1,The teacher who sat by the window is a friend of mine.,창가에 앉아 있던 선생님은 내 친구이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+69,1,The neighbor who is standing at the door is a friend of mine.,문 앞에 서 있는 이웃은 내 친구이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+70,1,The man who won the prize is from Busan.,상을 받은 남자는 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+71,1,The teacher who helped me yesterday is famous in my town.,어제 나를 도와준 선생님은 우리 동네에서 유명하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+72,1,The student who speaks three languages is from Busan.,세 가지 언어를 말하는 학생은 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+73,1,The nurse who is standing at the door is very kind.,문 앞에 서 있는 간호사는 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+74,1,The girl who speaks three languages is a friend of mine.,세 가지 언어를 말하는 소녀는 내 친구이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+75,1,The girl who speaks three languages is from Busan.,세 가지 언어를 말하는 소녀는 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+76,1,The neighbor who helped me yesterday is a friend of mine.,어제 나를 도와준 이웃은 내 친구이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+77,1,The student who is standing at the door is from Busan.,문 앞에 서 있는 학생은 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+78,1,The student who is standing at the door is a friend of mine.,문 앞에 서 있는 학생은 내 친구이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+79,1,The boy who plays the guitar is famous in my town.,기타를 치는 소년은 우리 동네에서 유명하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+80,1,The neighbor who teaches English is from Busan.,영어를 가르치는 이웃은 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+81,1,The neighbor who is wearing a red hat is famous in my town.,빨간 모자를 쓰고 있는 이웃은 우리 동네에서 유명하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+82,1,The doctor who teaches English is very kind.,영어를 가르치는 의사는 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+83,1,The teacher who came late is a friend of mine.,늦게 온 선생님은 내 친구이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+84,1,The nurse who works at the hospital is from Busan.,병원에서 일하는 간호사는 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+85,1,The teacher who is wearing a red hat is very kind.,빨간 모자를 쓰고 있는 선생님은 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+86,1,The singer who plays the guitar is a friend of mine.,기타를 치는 가수는 내 친구이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+87,1,The man who came late is from Busan.,늦게 온 남자는 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+88,1,The girl who speaks three languages is very kind.,세 가지 언어를 말하는 소녀는 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+89,1,The doctor who lives next door is famous in my town.,옆집에 사는 의사는 우리 동네에서 유명하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+90,1,The nurse who plays the guitar is very kind.,기타를 치는 간호사는 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+91,1,The nurse who sings very well is from Busan.,노래를 아주 잘 부르는 간호사는 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+92,1,The man who plays the guitar is very kind.,기타를 치는 남자는 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+93,1,The woman who lives next door is very kind.,옆집에 사는 여자는 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+94,1,The nurse who came late is a friend of mine.,늦게 온 간호사는 내 친구이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+95,1,The girl who plays the guitar is from Busan.,기타를 치는 소녀는 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+96,1,The nurse who won the prize is very kind.,상을 받은 간호사는 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+97,1,The student who helped me yesterday is very kind.,어제 나를 도와준 학생은 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+98,1,The nurse who speaks three languages is famous in my town.,세 가지 언어를 말하는 간호사는 우리 동네에서 유명하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+99,1,The woman who sings very well is from Busan.,노래를 아주 잘 부르는 여자는 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+100,1,The singer who teaches English is very kind.,영어를 가르치는 가수는 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+101,1,The singer who sat by the window is from Busan.,창가에 앉아 있던 가수는 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+102,1,The doctor who came late is from Busan.,늦게 온 의사는 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+103,1,The woman who is wearing a red hat is my cousin.,빨간 모자를 쓰고 있는 여자는 내 사촌이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+104,1,The singer who came late is very kind.,늦게 온 가수는 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+105,1,The singer who lives next door is a friend of mine.,옆집에 사는 가수는 내 친구이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+106,1,The student who won the prize is very kind.,상을 받은 학생은 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+107,1,The man who sat by the window is famous in my town.,창가에 앉아 있던 남자는 우리 동네에서 유명하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+108,1,The student who is wearing a red hat is very kind.,빨간 모자를 쓰고 있는 학생은 매우 친절하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+109,1,The neighbor who plays the guitar is famous in my town.,기타를 치는 이웃은 우리 동네에서 유명하다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+110,1,The doctor who helped me yesterday is from Busan.,어제 나를 도와준 의사는 부산 출신이다.,who,who / which / whose,선행사가 사람이고 뒤에 동사가 바로 이어지는 주격 → who
+111,2,The girl whom I met yesterday is my cousin.,내가 어제 만난 소녀는 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+113,2,The girl whom I met yesterday is kind.,내가 어제 만난 소녀는 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+114,2,The girl whom I met yesterday is from Daegu.,내가 어제 만난 소녀는 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+115,2,The girl whom I saw at the park is my cousin.,내가 공원에서 본 소녀는 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+117,2,The girl whom I saw at the park is kind.,내가 공원에서 본 소녀는 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+118,2,The girl whom I saw at the park is from Daegu.,내가 공원에서 본 소녀는 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+119,2,The girl whom everyone likes is my cousin.,모두가 좋아하는 소녀는 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+121,2,The girl whom everyone likes is kind.,모두가 좋아하는 소녀는 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+122,2,The girl whom everyone likes is from Daegu.,모두가 좋아하는 소녀는 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+123,2,The girl whom the teacher praised is my cousin.,선생님이 칭찬한 소녀는 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+125,2,The girl whom the teacher praised is kind.,선생님이 칭찬한 소녀는 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+126,2,The girl whom the teacher praised is from Daegu.,선생님이 칭찬한 소녀는 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+127,2,The girl whom we invited is my cousin.,우리가 초대한 소녀는 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+128,2,The woman whom we invited is a famous writer.,우리가 초대한 여성는 유명한 작가이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+129,2,The girl whom we invited is kind.,우리가 초대한 소녀는 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+130,2,The girl whom we invited is from Daegu.,우리가 초대한 소녀는 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+131,2,The girl whom I called last night is my cousin.,내가 어젯밤에 전화한 소녀는 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+132,2,The woman whom I called last night is a famous writer.,내가 어젯밤에 전화한 여성는 유명한 작가이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+133,2,The girl whom I called last night is kind.,내가 어젯밤에 전화한 소녀는 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+134,2,The girl whom I called last night is from Daegu.,내가 어젯밤에 전화한 소녀는 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+135,2,The girl whom my mother knows is my cousin.,엄마가 아시는 소녀는 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+136,2,The woman whom my mother knows is a famous writer.,엄마가 아시는 여성는 유명한 작가이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+137,2,The girl whom my mother knows is kind.,엄마가 아시는 소녀는 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+138,2,The girl whom my mother knows is from Daegu.,엄마가 아시는 소녀는 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+139,2,The girl whom I helped last week is my cousin.,내가 지난주에 도와준 소녀는 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+140,2,The woman whom I helped last week is a famous writer.,내가 지난주에 도와준 여성는 유명한 작가이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+141,2,The girl whom I helped last week is kind.,내가 지난주에 도와준 소녀는 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+142,2,The girl whom I helped last week is from Daegu.,내가 지난주에 도와준 소녀는 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+143,2,The boy whom I met yesterday is my cousin.,내가 어제 만난 소년은 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+145,2,The boy whom I met yesterday is kind.,내가 어제 만난 소년은 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+146,2,The boy whom I met yesterday is from Daegu.,내가 어제 만난 소년은 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+147,2,The boy whom I saw at the park is my cousin.,내가 공원에서 본 소년은 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+149,2,The boy whom I saw at the park is kind.,내가 공원에서 본 소년은 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+150,2,The boy whom I saw at the park is from Daegu.,내가 공원에서 본 소년은 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+151,2,The boy whom everyone likes is my cousin.,모두가 좋아하는 소년은 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+153,2,The boy whom everyone likes is kind.,모두가 좋아하는 소년은 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+154,2,The boy whom everyone likes is from Daegu.,모두가 좋아하는 소년은 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+155,2,The boy whom the teacher praised is my cousin.,선생님이 칭찬한 소년은 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+157,2,The boy whom the teacher praised is kind.,선생님이 칭찬한 소년은 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+158,2,The boy whom the teacher praised is from Daegu.,선생님이 칭찬한 소년은 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+159,2,The boy whom we invited is my cousin.,우리가 초대한 소년은 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+161,2,The boy whom we invited is kind.,우리가 초대한 소년은 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+162,2,The boy whom we invited is from Daegu.,우리가 초대한 소년은 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+163,2,The boy whom I called last night is my cousin.,내가 어젯밤에 전화한 소년은 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+165,2,The boy whom I called last night is kind.,내가 어젯밤에 전화한 소년은 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+166,2,The boy whom I called last night is from Daegu.,내가 어젯밤에 전화한 소년은 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+167,2,The boy whom my mother knows is my cousin.,엄마가 아시는 소년은 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+169,2,The boy whom my mother knows is kind.,엄마가 아시는 소년은 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+170,2,The boy whom my mother knows is from Daegu.,엄마가 아시는 소년은 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+171,2,The boy whom I helped last week is my cousin.,내가 지난주에 도와준 소년은 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+173,2,The boy whom I helped last week is kind.,내가 지난주에 도와준 소년은 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+174,2,The boy whom I helped last week is from Daegu.,내가 지난주에 도와준 소년은 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+175,2,The man whom I met yesterday is my cousin.,내가 어제 만난 남자는 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+176,2,The man whom I met yesterday is a famous writer.,내가 어제 만난 남자는 유명한 작가이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+177,2,The man whom I met yesterday is kind.,내가 어제 만난 남자는 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+178,2,The man whom I met yesterday is from Daegu.,내가 어제 만난 남자는 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+179,2,The man whom I saw at the park is my cousin.,내가 공원에서 본 남자는 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+180,2,The man whom I saw at the park is a famous writer.,내가 공원에서 본 남자는 유명한 작가이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+181,2,The man whom I saw at the park is kind.,내가 공원에서 본 남자는 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+182,2,The man whom I saw at the park is from Daegu.,내가 공원에서 본 남자는 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+183,2,The man whom everyone likes is my cousin.,모두가 좋아하는 남자는 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+184,2,The man whom everyone likes is a famous writer.,모두가 좋아하는 남자는 유명한 작가이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+185,2,The man whom everyone likes is kind.,모두가 좋아하는 남자는 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+186,2,The man whom everyone likes is from Daegu.,모두가 좋아하는 남자는 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+187,2,The man whom the teacher praised is my cousin.,선생님이 칭찬한 남자는 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+188,2,The man whom the teacher praised is a famous writer.,선생님이 칭찬한 남자는 유명한 작가이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+189,2,The man whom the teacher praised is kind.,선생님이 칭찬한 남자는 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+190,2,The man whom the teacher praised is from Daegu.,선생님이 칭찬한 남자는 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+191,2,The man whom we invited is my cousin.,우리가 초대한 남자는 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+192,2,The man whom we invited is a famous writer.,우리가 초대한 남자는 유명한 작가이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+193,2,The man whom we invited is kind.,우리가 초대한 남자는 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+194,2,The man whom we invited is from Daegu.,우리가 초대한 남자는 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+195,2,The man whom I called last night is my cousin.,내가 어젯밤에 전화한 남자는 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+196,2,The man whom I called last night is a famous writer.,내가 어젯밤에 전화한 남자는 유명한 작가이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+197,2,The man whom I called last night is kind.,내가 어젯밤에 전화한 남자는 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+198,2,The man whom I called last night is from Daegu.,내가 어젯밤에 전화한 남자는 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+199,2,The man whom my mother knows is my cousin.,엄마가 아시는 남자는 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+200,2,The man whom my mother knows is a famous writer.,엄마가 아시는 남자는 유명한 작가이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+201,2,The man whom my mother knows is kind.,엄마가 아시는 남자는 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+202,2,The man whom my mother knows is from Daegu.,엄마가 아시는 남자는 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+203,2,The man whom I helped last week is my cousin.,내가 지난주에 도와준 남자는 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+204,2,The man whom I helped last week is a famous writer.,내가 지난주에 도와준 남자는 유명한 작가이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+205,2,The man whom I helped last week is kind.,내가 지난주에 도와준 남자는 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+206,2,The man whom I helped last week is from Daegu.,내가 지난주에 도와준 남자는 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+207,2,The woman whom I met yesterday is my cousin.,내가 어제 만난 여자는 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+208,2,The woman whom I met yesterday is a famous writer.,내가 어제 만난 여자는 유명한 작가이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+209,2,The woman whom I met yesterday is kind.,내가 어제 만난 여자는 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+210,2,The woman whom I met yesterday is from Daegu.,내가 어제 만난 여자는 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+211,2,The woman whom I saw at the park is my cousin.,내가 공원에서 본 여자는 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+212,2,The woman whom I saw at the park is a famous writer.,내가 공원에서 본 여자는 유명한 작가이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+213,2,The woman whom I saw at the park is kind.,내가 공원에서 본 여자는 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+214,2,The woman whom I saw at the park is from Daegu.,내가 공원에서 본 여자는 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+215,2,The woman whom everyone likes is my cousin.,모두가 좋아하는 여자는 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+216,2,The woman whom everyone likes is a famous writer.,모두가 좋아하는 여자는 유명한 작가이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+217,2,The woman whom everyone likes is kind.,모두가 좋아하는 여자는 친절하다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+218,2,The woman whom everyone likes is from Daegu.,모두가 좋아하는 여자는 대구 출신이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+219,2,The woman whom the teacher praised is my cousin.,선생님이 칭찬한 여자는 내 사촌이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+220,2,The woman whom the teacher praised is a famous writer.,선생님이 칭찬한 여자는 유명한 작가이다.,whom,whom / which / whose,선행사가 사람이고 뒤에 '주어+동사'가 이어지는 목적격 → whom
+221,3,The girl with whom I danced is my cousin.,내가 함께 춤춘 소녀는 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+223,3,The girl with whom I danced is kind.,내가 함께 춤춘 소녀는 친절하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+224,3,The girl with whom I danced is famous.,내가 함께 춤춘 소녀는 유명하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+225,3,The girl to whom I spoke is my cousin.,내가 말을 건 소녀는 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+227,3,The girl to whom I spoke is kind.,내가 말을 건 소녀는 친절하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+228,3,The girl to whom I spoke is famous.,내가 말을 건 소녀는 유명하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+229,3,The girl for whom she works is my cousin.,그녀가 위해 일하는 소녀는 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+231,3,The girl for whom she works is kind.,그녀가 위해 일하는 소녀는 친절하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+232,3,The girl for whom she works is famous.,그녀가 위해 일하는 소녀는 유명하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+233,3,The girl from whom I borrowed it is my cousin.,나에게 그것을 빌려 준 소녀는 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+235,3,The girl from whom I borrowed it is kind.,나에게 그것을 빌려 준 소녀는 친절하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+236,3,The girl from whom I borrowed it is famous.,나에게 그것을 빌려 준 소녀는 유명하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+237,3,The girl about whom we talked is my cousin.,우리가 이야기한 소녀는 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+239,3,The girl about whom we talked is kind.,우리가 이야기한 소녀는 친절하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+240,3,The girl about whom we talked is famous.,우리가 이야기한 소녀는 유명하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+241,3,The girl on whom she is waiting is my cousin.,그녀가 기다리는 소녀는 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+242,3,The woman on whom she is waiting is a teacher.,그녀가 기다리는 여성는 선생님이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+243,3,The girl on whom she is waiting is kind.,그녀가 기다리는 소녀는 친절하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+244,3,The girl on whom she is waiting is famous.,그녀가 기다리는 소녀는 유명하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+245,3,The boy with whom I danced is my cousin.,내가 함께 춤춘 소년은 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+247,3,The boy with whom I danced is kind.,내가 함께 춤춘 소년은 친절하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+248,3,The boy with whom I danced is famous.,내가 함께 춤춘 소년은 유명하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+249,3,The boy to whom I spoke is my cousin.,내가 말을 건 소년은 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+251,3,The boy to whom I spoke is kind.,내가 말을 건 소년은 친절하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+252,3,The boy to whom I spoke is famous.,내가 말을 건 소년은 유명하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+253,3,The boy for whom she works is my cousin.,그녀가 위해 일하는 소년은 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+255,3,The boy for whom she works is kind.,그녀가 위해 일하는 소년은 친절하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+256,3,The boy for whom she works is famous.,그녀가 위해 일하는 소년은 유명하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+257,3,The boy from whom I borrowed it is my cousin.,나에게 그것을 빌려 준 소년은 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+259,3,The boy from whom I borrowed it is kind.,나에게 그것을 빌려 준 소년은 친절하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+260,3,The boy from whom I borrowed it is famous.,나에게 그것을 빌려 준 소년은 유명하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+261,3,The boy about whom we talked is my cousin.,우리가 이야기한 소년은 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+263,3,The boy about whom we talked is kind.,우리가 이야기한 소년은 친절하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+264,3,The boy about whom we talked is famous.,우리가 이야기한 소년은 유명하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+265,3,The boy on whom she is waiting is my cousin.,그녀가 기다리는 소년은 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+267,3,The boy on whom she is waiting is kind.,그녀가 기다리는 소년은 친절하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+268,3,The boy on whom she is waiting is famous.,그녀가 기다리는 소년은 유명하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+269,3,The man with whom I danced is my cousin.,내가 함께 춤춘 남자는 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+270,3,The man with whom I danced is a teacher.,내가 함께 춤춘 남자는 선생님이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+271,3,The man with whom I danced is kind.,내가 함께 춤춘 남자는 친절하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+272,3,The man with whom I danced is famous.,내가 함께 춤춘 남자는 유명하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+273,3,The man to whom I spoke is my cousin.,내가 말을 건 남자는 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+274,3,The man to whom I spoke is a teacher.,내가 말을 건 남자는 선생님이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+275,3,The man to whom I spoke is kind.,내가 말을 건 남자는 친절하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+276,3,The man to whom I spoke is famous.,내가 말을 건 남자는 유명하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+277,3,The man for whom she works is my cousin.,그녀가 위해 일하는 남자는 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+278,3,The man for whom she works is a teacher.,그녀가 위해 일하는 남자는 선생님이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+279,3,The man for whom she works is kind.,그녀가 위해 일하는 남자는 친절하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+280,3,The man for whom she works is famous.,그녀가 위해 일하는 남자는 유명하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+281,3,The man from whom I borrowed it is my cousin.,내가 그것을 빌린 남자는 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+282,3,The man from whom I borrowed it is a teacher.,내가 그것을 빌린 남자는 선생님이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+283,3,The man from whom I borrowed it is kind.,내가 그것을 빌린 남자는 친절하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+284,3,The man from whom I borrowed it is famous.,내가 그것을 빌린 남자는 유명하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+285,3,The man about whom we talked is my cousin.,우리가 이야기한 남자는 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+286,3,The man about whom we talked is a teacher.,우리가 이야기한 남자는 선생님이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+287,3,The man about whom we talked is kind.,우리가 이야기한 남자는 친절하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+288,3,The man about whom we talked is famous.,우리가 이야기한 남자는 유명하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+289,3,The man on whom she is waiting is my cousin.,그녀가 기다리는 남자는 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+290,3,The man on whom she is waiting is a teacher.,그녀가 기다리는 남자는 선생님이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+291,3,The man on whom she is waiting is kind.,그녀가 기다리는 남자는 친절하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+292,3,The man on whom she is waiting is famous.,그녀가 기다리는 남자는 유명하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+293,3,The woman with whom I danced is my cousin.,내가 함께 춤춘 여자는 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+294,3,The woman with whom I danced is a teacher.,내가 함께 춤춘 여자는 선생님이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+295,3,The woman with whom I danced is kind.,내가 함께 춤춘 여자는 친절하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+296,3,The woman with whom I danced is famous.,내가 함께 춤춘 여자는 유명하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+297,3,The woman to whom I spoke is my cousin.,내가 말을 건 여자는 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+298,3,The woman to whom I spoke is a teacher.,내가 말을 건 여자는 선생님이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+299,3,The woman to whom I spoke is kind.,내가 말을 건 여자는 친절하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+300,3,The woman to whom I spoke is famous.,내가 말을 건 여자는 유명하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+301,3,The woman for whom she works is my cousin.,그녀가 위해 일하는 여자는 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+302,3,The woman for whom she works is a teacher.,그녀가 위해 일하는 여자는 선생님이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+303,3,The woman for whom she works is kind.,그녀가 위해 일하는 여자는 친절하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+304,3,The woman for whom she works is famous.,그녀가 위해 일하는 여자는 유명하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+305,3,The woman from whom I borrowed it is my cousin.,내가 그것을 빌린 여자는 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+306,3,The woman from whom I borrowed it is a teacher.,내가 그것을 빌린 여자는 선생님이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+307,3,The woman from whom I borrowed it is kind.,내가 그것을 빌린 여자는 친절하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+308,3,The woman from whom I borrowed it is famous.,내가 그것을 빌린 여자는 유명하다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+309,3,The woman about whom we talked is my cousin.,우리가 이야기한 여자는 내 사촌이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+310,3,The woman about whom we talked is a teacher.,우리가 이야기한 여자는 선생님이다.,whom,whom / which / whose,전치사 바로 뒤의 사람 선행사 → 전치사 + whom (who 불가)
+311,3,"I met Mr. Kim, who lives next door.","나는 김 씨를 만났는데, 그는 옆집에 산다.",who,who / that / whom,계속적 용법(콤마 뒤)에는 that을 쓰지 않아요.
+312,3,This is the house in which I was born.,이곳이 내가 태어난 집이다.,which,which / that / what,전치사 + 관계대명사에는 which(that은 불가)
+313,3,Whoever comes first will be served first.,먼저 오는 사람은 누구든 먼저 대접받을 것이다.,Whoever,Whoever / Whomever / Whatever,복합관계대명사 whoever: ~하는 누구든지
+314,3,You can have whatever you want.,원하는 것은 무엇이든 가져도 좋다.,whatever,whatever / whoever / however,whatever: ~하는 것은 무엇이든
+315,3,I will go wherever you go.,네가 가는 곳이면 어디든 가겠다.,wherever,wherever / whatever / whoever,복합관계부사 wherever: ~하는 곳은 어디든
+316,3,"He passed the exam, which surprised us.","그는 시험에 합격했는데, 그것이 우리를 놀라게 했다.",which,which / what / that,앞 문장 전체를 받는 계속적 용법의 which
+317,3,The man whose car was stolen called the police.,차를 도둑맞은 남자가 경찰에 신고했다.,whose,whose / who / whom,소유격 관계대명사 whose + 명사
+318,3,"Whatever you may say, I won't change my mind.",네가 무슨 말을 하든 나는 마음을 바꾸지 않겠다.,Whatever,Whatever / Whoever / Wherever,Whatever ~ may: 무엇을 ~하더라도 (양보)
+319,2,The man whom everyone loves looks happy.,모두가 좋아하는 그 남자는 행복해 보인다.,whom,whom / which / whose,"The man은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+320,1,The song which stands on the hill is very useful.,언덕 위에 서 있는 그 노래는 매우 유용하다.,which,which / who / whose,The song은 사물이므로 주격 관계대명사 which (that도 가능)
+321,2,The cake which she lost last week is mine.,그녀가 지난주에 잃어버린 그 케이크는 내 것이다.,which,which / whom / whose,The cake은 사물이고 목적격 관계대명사는 which (that도 가능)
+322,3,The teacher whose class I like is Mr. Kim.,내가 좋아하는 수업을 하는 선생님은 김 선생님이다.,whose,whose / who / which,소유격 관계대명사 whose + 명사: ~의
+323,2,The song which my father made is popular.,우리 아버지가 만드신 그 노래는 인기가 많다.,which,which / whom / whose,The song은 사물이고 목적격 관계대명사는 which (that도 가능)
+324,2,The girl whom my mother knows is famous here.,우리 어머니가 아시는 그 소녀는 여기서 유명하다.,whom,whom / which / whose,"The girl은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+325,3,I know a girl whose father is a pilot.,아버지가 조종사인 소녀를 안다.,whose,whose / who / which,소유격 관계대명사 whose + 명사: ~의
+326,1,The house which came last week is popular.,지난주에 온 그 집은 인기가 많다.,which,which / who / whose,The house은 사물이므로 주격 관계대명사 which (that도 가능)
+327,3,"I found a book, which costs ten dollars.",나는 10달러인 책을 발견했다.,which,which / that / who,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사물 → which
+328,3,The singer whose songs I love came to Korea.,내가 좋아하는 노래를 부른 가수가 한국에 왔다.,whose,whose / who / which,소유격 관계대명사 whose + 명사: ~의
+329,1,The man who speaks Chinese is my friend.,중국어를 하는 그 남자는 내 친구이다.,who,who / which / whose,The man은 사람이므로 주격 관계대명사 who (that도 가능)
+330,1,The man who is standing there is my friend.,저기 서 있는 그 남자는 내 친구이다.,who,who / which / whose,The man은 사람이므로 주격 관계대명사 who (that도 가능)
+331,3,"I found a song, which costs ten dollars.",나는 10달러인 노래를 발견했다.,which,which / that / who,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사물 → which
+332,1,The house which stands on the hill is mine.,언덕 위에 서 있는 그 집은 내 것이다.,which,which / who / whose,The house은 사물이므로 주격 관계대명사 which (that도 가능)
+333,2,The house which she lost last week is special to me.,그녀가 지난주에 잃어버린 그 집은 내게 특별하다.,which,which / whom / whose,The house은 사물이고 목적격 관계대명사는 which (that도 가능)
+334,2,The woman whom I met yesterday looks happy.,내가 어제 만난 그 여자는 행복해 보인다.,whom,whom / which / whose,"The woman은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+335,1,The boy who teaches English is famous here.,영어를 가르치는 그 소년은 여기서 유명하다.,who,who / which / whose,The boy은 사람이므로 주격 관계대명사 who (that도 가능)
+336,1,The bike which looks very old is mine.,매우 낡아 보이는 그 자전거는 내 것이다.,which,which / who / whose,The bike은 사물이므로 주격 관계대명사 which (that도 가능)
+337,1,The phone which was made in Korea is mine.,한국에서 만들어진 그 전화기는 내 것이다.,which,which / who / whose,The phone은 사물이므로 주격 관계대명사 which (that도 가능)
+338,3,Do you know the girl whose hair is long?,머리가 긴 저 소녀를 아니?,whose,whose / who / which,소유격 관계대명사 whose + 명사: ~의
+339,2,The book which Tom wrote is very useful.,톰이 쓴 그 책은 매우 유용하다.,which,which / whom / whose,The book은 사물이고 목적격 관계대명사는 which (that도 가능)
+340,1,The woman who won the contest is my friend.,대회에서 우승한 그 여자는 내 친구이다.,who,who / which / whose,The woman은 사람이므로 주격 관계대명사 who (that도 가능)
+341,1,The phone which stands on the hill is mine.,언덕 위에 서 있는 그 전화기는 내 것이다.,which,which / who / whose,The phone은 사물이므로 주격 관계대명사 which (that도 가능)
+342,1,The girl who is standing there looks happy.,저기 서 있는 그 소녀는 행복해 보인다.,who,who / which / whose,The girl은 사람이므로 주격 관계대명사 who (that도 가능)
+343,1,The student who works at the hospital is famous here.,병원에서 일하는 그 학생은 여기서 유명하다.,who,who / which / whose,The student은 사람이므로 주격 관계대명사 who (that도 가능)
+344,1,The watch which is on the table is very useful.,탁자 위에 있는 그 시계는 매우 유용하다.,which,which / who / whose,The watch은 사물이므로 주격 관계대명사 which (that도 가능)
+345,1,The watch which stands on the hill is very useful.,언덕 위에 서 있는 그 시계는 매우 유용하다.,which,which / who / whose,The watch은 사물이므로 주격 관계대명사 which (that도 가능)
+346,2,My uncle whom I called last night looks happy.,내가 어젯밤에 전화한 삼촌은 행복해 보인다.,whom,whom / which / whose,"My uncle은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+347,3,"I found a bag, which was made in Korea.",나는 한국에서 만들어진 가방을 발견했다.,which,which / that / who,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사물 → which
+348,1,The student who sits next to me is my friend.,내 옆에 앉는 그 학생은 내 친구이다.,who,who / which / whose,The student은 사람이므로 주격 관계대명사 who (that도 가능)
+349,2,The man whom my mother knows is very kind.,우리 어머니가 아시는 그 남자는 매우 친절하다.,whom,whom / which / whose,"The man은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+350,3,"I found an album, which is on the table.",나는 탁자 위에 있는 음반을 발견했다.,which,which / that / who,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사물 → which
+351,3,"I met a girl, who helped me yesterday.",나는 어제 나를 도와준 소녀를 만났다.,who,who / that / which,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사람 → who
+352,1,The boy who lives next door is famous here.,옆집에 사는 그 소년은 여기서 유명하다.,who,who / which / whose,The boy은 사람이므로 주격 관계대명사 who (that도 가능)
+353,1,The book which came last week is special to me.,지난주에 온 그 책은 내게 특별하다.,which,which / who / whose,The book은 사물이므로 주격 관계대명사 which (that도 가능)
+354,3,"I met a boy, who lives next door.",나는 옆집에 사는 소년을 만났다.,who,who / that / which,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사람 → who
+355,2,The boy whom my mother knows is famous here.,우리 어머니가 아시는 그 소년은 여기서 유명하다.,whom,whom / which / whose,"The boy은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+356,1,My uncle who speaks Chinese is my friend.,중국어를 하는 삼촌은 내 친구이다.,who,who / which / whose,My uncle은 사람이므로 주격 관계대명사 who (that도 가능)
+357,2,The teacher whom I called last night is my friend.,내가 어젯밤에 전화한 그 선생님은 내 친구이다.,whom,whom / which / whose,"The teacher은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+358,1,The book which belongs to Tom is very useful.,톰의 것인 그 책은 매우 유용하다.,which,which / who / whose,The book은 사물이므로 주격 관계대명사 which (that도 가능)
+359,2,The watch which she lost last week is very useful.,그녀가 지난주에 잃어버린 그 시계는 매우 유용하다.,which,which / whom / whose,The watch은 사물이고 목적격 관계대명사는 which (that도 가능)
+360,3,"I found a song, which was made in Korea.",나는 한국에서 만들어진 노래를 발견했다.,which,which / that / who,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사물 → which
+361,3,I met a man whose name is the same as mine.,나는 이름이 나와 같은 남자를 만났다.,whose,whose / who / which,소유격 관계대명사 whose + 명사: ~의
+362,1,The cake which looks very old is special to me.,매우 낡아 보이는 그 케이크는 내게 특별하다.,which,which / who / whose,The cake은 사물이므로 주격 관계대명사 which (that도 가능)
+363,3,"I found a bike, which was made in Korea.",나는 한국에서 만들어진 자전거를 발견했다.,which,which / that / who,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사물 → which
+364,2,The man whom I met yesterday is my friend.,내가 어제 만난 그 남자는 내 친구이다.,whom,whom / which / whose,"The man은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+365,1,The house which looks very old is mine.,매우 낡아 보이는 그 집은 내 것이다.,which,which / who / whose,The house은 사물이므로 주격 관계대명사 which (that도 가능)
+366,3,"I met a girl, who is standing there.",나는 저기 서 있는 소녀를 만났다.,who,who / that / which,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사람 → who
+367,3,"I met a girl, who lives next door.",나는 옆집에 사는 소녀를 만났다.,who,who / that / which,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사람 → who
+368,1,My uncle who works at the hospital is very kind.,병원에서 일하는 삼촌은 매우 친절하다.,who,who / which / whose,My uncle은 사람이므로 주격 관계대명사 who (that도 가능)
+369,3,"I met a teacher, who is standing there.",나는 저기 서 있는 선생님을 만났다.,who,who / that / which,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사람 → who
+370,3,"I met Ms. Kim, who teaches English.","나는 김 선생님을 만났는데, 그분은 영어를 가르치신다.",who,who / that / which,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사람 → who
+371,2,The song which I bought yesterday is very useful.,내가 어제 산 그 노래는 매우 유용하다.,which,which / whom / whose,The song은 사물이고 목적격 관계대명사는 which (that도 가능)
+372,2,The girl whom I called last night is my friend.,내가 어젯밤에 전화한 그 소녀는 내 친구이다.,whom,whom / which / whose,"The girl은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+373,2,The song which we need now is very useful.,우리가 지금 필요한 그 노래는 매우 유용하다.,which,which / whom / whose,The song은 사물이고 목적격 관계대명사는 which (that도 가능)
+374,2,The bike which we need now is special to me.,우리가 지금 필요한 그 자전거는 내게 특별하다.,which,which / whom / whose,The bike은 사물이고 목적격 관계대명사는 which (that도 가능)
+375,2,The man whom we saw at the park is my friend.,우리가 공원에서 본 그 남자는 내 친구이다.,whom,whom / which / whose,"The man은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+376,2,The bag which I bought yesterday is popular.,내가 어제 산 그 가방은 인기가 많다.,which,which / whom / whose,The bag은 사물이고 목적격 관계대명사는 which (that도 가능)
+377,1,The cake which stands on the hill is mine.,언덕 위에 서 있는 그 케이크는 내 것이다.,which,which / who / whose,The cake은 사물이므로 주격 관계대명사 which (that도 가능)
+378,1,The cake which is on the table is special to me.,탁자 위에 있는 그 케이크는 내게 특별하다.,which,which / who / whose,The cake은 사물이므로 주격 관계대명사 which (that도 가능)
+379,3,"I met a man, who lives next door.",나는 옆집에 사는 남자를 만났다.,who,who / that / which,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사람 → who
+380,1,The woman who is standing there is my friend.,저기 서 있는 그 여자는 내 친구이다.,who,who / which / whose,The woman은 사람이므로 주격 관계대명사 who (that도 가능)
+381,2,My uncle whom my mother knows is very kind.,우리 어머니가 아시는 삼촌은 매우 친절하다.,whom,whom / which / whose,"My uncle은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+383,2,The boy whom everyone loves is my friend.,모두가 좋아하는 그 소년은 내 친구이다.,whom,whom / which / whose,"The boy은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+384,3,"I found a book, which looks very old.",나는 매우 낡아 보이는 책을 발견했다.,which,which / that / who,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사물 → which
+385,1,My uncle who helped me yesterday is my friend.,어제 나를 도와준 삼촌은 내 친구이다.,who,who / which / whose,My uncle은 사람이므로 주격 관계대명사 who (that도 가능)
+386,1,The cake which costs ten dollars is mine.,10달러인 그 케이크는 내 것이다.,which,which / who / whose,The cake은 사물이므로 주격 관계대명사 which (that도 가능)
+387,2,The student whom I called last night is very kind.,내가 어젯밤에 전화한 그 학생은 매우 친절하다.,whom,whom / which / whose,"The student은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+388,1,The student who lives next door is famous here.,옆집에 사는 그 학생은 여기서 유명하다.,who,who / which / whose,The student은 사람이므로 주격 관계대명사 who (that도 가능)
+389,1,The doctor who teaches English looks happy.,영어를 가르치는 그 의사는 행복해 보인다.,who,who / which / whose,The doctor은 사람이므로 주격 관계대명사 who (that도 가능)
+390,1,The student who won the contest looks happy.,대회에서 우승한 그 학생은 행복해 보인다.,who,who / which / whose,The student은 사람이므로 주격 관계대명사 who (that도 가능)
+391,1,The girl who works at the hospital is famous here.,병원에서 일하는 그 소녀는 여기서 유명하다.,who,who / which / whose,The girl은 사람이므로 주격 관계대명사 who (that도 가능)
+392,3,The boy whose bike was stolen is crying.,자전거를 도난당한 소년이 울고 있다.,whose,whose / who / which,소유격 관계대명사 whose + 명사: ~의
+393,1,My uncle who won the contest looks happy.,대회에서 우승한 삼촌은 행복해 보인다.,who,who / which / whose,My uncle은 사람이므로 주격 관계대명사 who (that도 가능)
+394,3,She has a friend whose dog can dance.,그녀에게는 개가 춤을 출 수 있는 친구가 있다.,whose,whose / who / which,소유격 관계대명사 whose + 명사: ~의
+395,2,The bike which I bought yesterday is very useful.,내가 어제 산 그 자전거는 매우 유용하다.,which,which / whom / whose,The bike은 사물이고 목적격 관계대명사는 which (that도 가능)
+396,1,The bag which came last week is popular.,지난주에 온 그 가방은 인기가 많다.,which,which / who / whose,The bag은 사물이므로 주격 관계대명사 which (that도 가능)
+397,2,The cake which we need now is very useful.,우리가 지금 필요한 그 케이크는 매우 유용하다.,which,which / whom / whose,The cake은 사물이고 목적격 관계대명사는 which (that도 가능)
+398,1,The girl who helped me yesterday is famous here.,어제 나를 도와준 그 소녀는 여기서 유명하다.,who,who / which / whose,The girl은 사람이므로 주격 관계대명사 who (that도 가능)
+399,1,The teacher who works at the hospital is my friend.,병원에서 일하는 그 선생님은 내 친구이다.,who,who / which / whose,The teacher은 사람이므로 주격 관계대명사 who (that도 가능)
+400,1,The bike which came last week is popular.,지난주에 온 그 자전거는 인기가 많다.,which,which / who / whose,The bike은 사물이므로 주격 관계대명사 which (that도 가능)
+401,1,The phone which looks very old is popular.,매우 낡아 보이는 그 전화기는 인기가 많다.,which,which / who / whose,The phone은 사물이므로 주격 관계대명사 which (that도 가능)
+402,3,"I met a woman, who teaches English.",나는 영어를 가르치는 여자를 만났다.,who,who / that / which,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사람 → who
+403,2,The book which she lost last week is popular.,그녀가 지난주에 잃어버린 그 책은 인기가 많다.,which,which / whom / whose,The book은 사물이고 목적격 관계대명사는 which (that도 가능)
+404,2,The song which she lost last week is popular.,그녀가 지난주에 잃어버린 그 노래는 인기가 많다.,which,which / whom / whose,The song은 사물이고 목적격 관계대명사는 which (that도 가능)
+405,1,My uncle who sits next to me is my friend.,내 옆에 앉는 삼촌은 내 친구이다.,who,who / which / whose,My uncle은 사람이므로 주격 관계대명사 who (that도 가능)
+406,1,The bike which is on the table is very useful.,탁자 위에 있는 그 자전거는 매우 유용하다.,which,which / who / whose,The bike은 사물이므로 주격 관계대명사 which (that도 가능)
+407,1,The watch which belongs to Tom is popular.,톰의 것인 그 시계는 인기가 많다.,which,which / who / whose,The watch은 사물이므로 주격 관계대명사 which (that도 가능)
+408,1,The doctor who is standing there is my friend.,저기 서 있는 그 의사는 내 친구이다.,who,who / which / whose,The doctor은 사람이므로 주격 관계대명사 who (that도 가능)
+409,3,"I met a woman, who helped me yesterday.",나는 어제 나를 도와준 여자를 만났다.,who,who / that / which,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사람 → who
+410,1,The watch which came last week is special to me.,지난주에 온 그 시계는 내게 특별하다.,which,which / who / whose,The watch은 사물이므로 주격 관계대명사 which (that도 가능)
+411,1,The man who sits next to me is my friend.,내 옆에 앉는 그 남자는 내 친구이다.,who,who / which / whose,The man은 사람이므로 주격 관계대명사 who (that도 가능)
+412,3,"I met a teacher, who helped me yesterday.",나는 어제 나를 도와준 선생님을 만났다.,who,who / that / which,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사람 → who
+413,3,"I found a book, which was made in Korea.",나는 한국에서 만들어진 책을 발견했다.,which,which / that / who,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사물 → which
+414,1,The phone which came last week is special to me.,지난주에 온 그 전화기는 내게 특별하다.,which,which / who / whose,The phone은 사물이므로 주격 관계대명사 which (that도 가능)
+415,2,The watch which my father made is popular.,우리 아버지가 만드신 그 시계는 인기가 많다.,which,which / whom / whose,The watch은 사물이고 목적격 관계대명사는 which (that도 가능)
+416,2,The phone which Tom wrote is very useful.,톰이 쓴 그 전화기는 매우 유용하다.,which,which / whom / whose,The phone은 사물이고 목적격 관계대명사는 which (that도 가능)
+417,1,The watch which has a red cover is mine.,빨간 표지가 있는 그 시계는 내 것이다.,which,which / who / whose,The watch은 사물이므로 주격 관계대명사 which (that도 가능)
+418,3,"I found a bike, which looks very old.",나는 매우 낡아 보이는 자전거를 발견했다.,which,which / that / who,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사물 → which
+419,2,The teacher whom I met yesterday looks happy.,내가 어제 만난 그 선생님은 행복해 보인다.,whom,whom / which / whose,"The teacher은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+420,2,The watch which we need now is popular.,우리가 지금 필요한 그 시계는 인기가 많다.,which,which / whom / whose,The watch은 사물이고 목적격 관계대명사는 which (that도 가능)
+421,1,The teacher who speaks Chinese looks happy.,중국어를 하는 그 선생님은 행복해 보인다.,who,who / which / whose,The teacher은 사람이므로 주격 관계대명사 who (that도 가능)
+422,1,The book which was made in Korea is popular.,한국에서 만들어진 그 책은 인기가 많다.,which,which / who / whose,The book은 사물이므로 주격 관계대명사 which (that도 가능)
+423,1,The watch which was made in Korea is popular.,한국에서 만들어진 그 시계는 인기가 많다.,which,which / who / whose,The watch은 사물이므로 주격 관계대명사 which (that도 가능)
+424,1,The doctor who works at the hospital is my friend.,병원에서 일하는 그 의사는 내 친구이다.,who,who / which / whose,The doctor은 사람이므로 주격 관계대명사 who (that도 가능)
+425,2,The girl whom I met yesterday is my friend.,내가 어제 만난 그 소녀는 내 친구이다.,whom,whom / which / whose,"The girl은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+426,1,The boy who sits next to me is my friend.,내 옆에 앉는 그 소년은 내 친구이다.,who,who / which / whose,The boy은 사람이므로 주격 관계대명사 who (that도 가능)
+427,2,The woman whom we saw at the park is famous here.,우리가 공원에서 본 그 여자는 여기서 유명하다.,whom,whom / which / whose,"The woman은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+428,2,The doctor whom everyone loves is very kind.,모두가 좋아하는 그 의사는 매우 친절하다.,whom,whom / which / whose,"The doctor은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+429,1,The bag which costs ten dollars is popular.,10달러인 그 가방은 인기가 많다.,which,which / who / whose,The bag은 사물이므로 주격 관계대명사 which (that도 가능)
+430,1,The doctor who sits next to me looks happy.,내 옆에 앉는 그 의사는 행복해 보인다.,who,who / which / whose,The doctor은 사람이므로 주격 관계대명사 who (that도 가능)
+431,3,The students whose project won a prize were proud.,프로젝트가 상을 받은 학생들은 자랑스러워했다.,whose,whose / who / which,소유격 관계대명사 whose + 명사: ~의
+432,2,The phone which she lost last week is special to me.,그녀가 지난주에 잃어버린 그 전화기는 내게 특별하다.,which,which / whom / whose,The phone은 사물이고 목적격 관계대명사는 which (that도 가능)
+433,2,The teacher whom everyone loves looks happy.,모두가 좋아하는 그 선생님은 행복해 보인다.,whom,whom / which / whose,"The teacher은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+434,2,The boy whom we saw at the park is my friend.,우리가 공원에서 본 그 소년은 내 친구이다.,whom,whom / which / whose,"The boy은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+435,2,The teacher whom my mother knows is my friend.,우리 어머니가 아시는 그 선생님은 내 친구이다.,whom,whom / which / whose,"The teacher은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+436,1,My uncle who teaches English looks happy.,영어를 가르치는 삼촌은 행복해 보인다.,who,who / which / whose,My uncle은 사람이므로 주격 관계대명사 who (that도 가능)
+437,1,The doctor who won the contest is very kind.,대회에서 우승한 그 의사는 매우 친절하다.,who,who / which / whose,The doctor은 사람이므로 주격 관계대명사 who (that도 가능)
+438,3,"I found a song, which looks very old.",나는 매우 낡아 보이는 노래를 발견했다.,which,which / that / who,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사물 → which
+439,1,The watch which looks very old is special to me.,매우 낡아 보이는 그 시계는 내게 특별하다.,which,which / who / whose,The watch은 사물이므로 주격 관계대명사 which (that도 가능)
+440,2,The song which Tom wrote is special to me.,톰이 쓴 그 노래는 내게 특별하다.,which,which / whom / whose,The song은 사물이고 목적격 관계대명사는 which (that도 가능)
+441,2,The student whom my mother knows is my friend.,우리 어머니가 아시는 그 학생은 내 친구이다.,whom,whom / which / whose,"The student은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+442,2,The house which we need now is popular.,우리가 지금 필요한 그 집은 인기가 많다.,which,which / whom / whose,The house은 사물이고 목적격 관계대명사는 which (that도 가능)
+443,2,The bike which my father made is very useful.,우리 아버지가 만드신 그 자전거는 매우 유용하다.,which,which / whom / whose,The bike은 사물이고 목적격 관계대명사는 which (that도 가능)
+444,1,The student who teaches English is famous here.,영어를 가르치는 그 학생은 여기서 유명하다.,who,who / which / whose,The student은 사람이므로 주격 관계대명사 who (that도 가능)
+445,1,The bike which costs ten dollars is mine.,10달러인 그 자전거는 내 것이다.,which,which / who / whose,The bike은 사물이므로 주격 관계대명사 which (that도 가능)
+446,1,My uncle who is standing there is very kind.,저기 서 있는 삼촌은 매우 친절하다.,who,who / which / whose,My uncle은 사람이므로 주격 관계대명사 who (that도 가능)
+447,1,The girl who speaks Chinese is my friend.,중국어를 하는 그 소녀는 내 친구이다.,who,who / which / whose,The girl은 사람이므로 주격 관계대명사 who (that도 가능)
+448,2,The teacher whom we saw at the park is my friend.,우리가 공원에서 본 그 선생님은 내 친구이다.,whom,whom / which / whose,"The teacher은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+449,1,The song which has a red cover is very useful.,빨간 표지가 있는 그 노래는 매우 유용하다.,which,which / who / whose,The song은 사물이므로 주격 관계대명사 which (that도 가능)
+450,2,The cake which my father made is very useful.,우리 아버지가 만드신 그 케이크는 매우 유용하다.,which,which / whom / whose,The cake은 사물이고 목적격 관계대명사는 which (that도 가능)
+451,1,The boy who helped me yesterday is my friend.,어제 나를 도와준 그 소년은 내 친구이다.,who,who / which / whose,The boy은 사람이므로 주격 관계대명사 who (that도 가능)
+452,1,The woman who speaks Chinese looks happy.,중국어를 하는 그 여자는 행복해 보인다.,who,who / which / whose,The woman은 사람이므로 주격 관계대명사 who (that도 가능)
+453,3,"I met a man, who teaches English.",나는 영어를 가르치는 남자를 만났다.,who,who / that / which,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사람 → who
+454,3,"I found a bike, which costs ten dollars.",나는 10달러인 자전거를 발견했다.,which,which / that / who,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사물 → which
+455,1,The book which looks very old is popular.,매우 낡아 보이는 그 책은 인기가 많다.,which,which / who / whose,The book은 사물이므로 주격 관계대명사 which (that도 가능)
+456,1,The phone which is on the table is popular.,탁자 위에 있는 그 전화기는 인기가 많다.,which,which / who / whose,The phone은 사물이므로 주격 관계대명사 which (that도 가능)
+457,3,"I found a book, which is on the table.",나는 탁자 위에 있는 책을 발견했다.,which,which / that / who,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사물 → which
+458,3,"I found a bag, which looks very old.",나는 매우 낡아 보이는 가방을 발견했다.,which,which / that / who,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사물 → which
+459,1,The student who speaks Chinese is my friend.,중국어를 하는 그 학생은 내 친구이다.,who,who / which / whose,The student은 사람이므로 주격 관계대명사 who (that도 가능)
+460,3,"I met a boy, who helped me yesterday.",나는 어제 나를 도와준 소년을 만났다.,who,who / that / which,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사람 → who
+461,1,The book which has a red cover is special to me.,빨간 표지가 있는 그 책은 내게 특별하다.,which,which / who / whose,The book은 사물이므로 주격 관계대명사 which (that도 가능)
+462,1,The girl who teaches English is my friend.,영어를 가르치는 그 소녀는 내 친구이다.,who,who / which / whose,The girl은 사람이므로 주격 관계대명사 who (that도 가능)
+463,1,The bag which stands on the hill is mine.,언덕 위에 서 있는 그 가방은 내 것이다.,which,which / who / whose,The bag은 사물이므로 주격 관계대명사 which (that도 가능)
+464,3,"I met a woman, who lives next door.",나는 옆집에 사는 여자를 만났다.,who,who / that / which,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사람 → who
+465,3,"I met a man, who helped me yesterday.",나는 어제 나를 도와준 남자를 만났다.,who,who / that / which,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사람 → who
+466,1,The woman who works at the hospital looks happy.,병원에서 일하는 그 여자는 행복해 보인다.,who,who / which / whose,The woman은 사람이므로 주격 관계대명사 who (that도 가능)
+467,3,"I found a house, which was made in Korea.",나는 한국에서 만들어진 집을 발견했다.,which,which / that / who,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사물 → which
+468,2,The phone which we need now is popular.,우리가 지금 필요한 그 전화기는 인기가 많다.,which,which / whom / whose,The phone은 사물이고 목적격 관계대명사는 which (that도 가능)
+469,2,The cake which I bought yesterday is very useful.,내가 어제 산 그 케이크는 매우 유용하다.,which,which / whom / whose,The cake은 사물이고 목적격 관계대명사는 which (that도 가능)
+470,1,The teacher who teaches English is very kind.,영어를 가르치는 그 선생님은 매우 친절하다.,who,who / which / whose,The teacher은 사람이므로 주격 관계대명사 who (that도 가능)
+471,3,"I met a teacher, who lives next door.",나는 옆집에 사는 선생님을 만났다.,who,who / that / which,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사람 → who
+472,1,The bag which belongs to Tom is very useful.,톰의 것인 그 가방은 매우 유용하다.,which,which / who / whose,The bag은 사물이므로 주격 관계대명사 which (that도 가능)
+473,1,The song which costs ten dollars is very useful.,10달러인 그 노래는 매우 유용하다.,which,which / who / whose,The song은 사물이므로 주격 관계대명사 which (that도 가능)
+474,1,The student who helped me yesterday looks happy.,어제 나를 도와준 그 학생은 행복해 보인다.,who,who / which / whose,The student은 사람이므로 주격 관계대명사 who (that도 가능)
+475,1,The house which is on the table is special to me.,탁자 위에 있는 그 집은 내게 특별하다.,which,which / who / whose,The house은 사물이므로 주격 관계대명사 which (that도 가능)
+476,2,The doctor whom we saw at the park is famous here.,우리가 공원에서 본 그 의사는 여기서 유명하다.,whom,whom / which / whose,"The doctor은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+477,1,The song which belongs to Tom is very useful.,톰의 것인 그 노래는 매우 유용하다.,which,which / who / whose,The song은 사물이므로 주격 관계대명사 which (that도 가능)
+478,1,The cake which came last week is popular.,지난주에 온 그 케이크는 인기가 많다.,which,which / who / whose,The cake은 사물이므로 주격 관계대명사 which (that도 가능)
+479,3,The woman whose car is red is my aunt.,차가 빨간색인 여자는 내 이모이다.,whose,whose / who / which,소유격 관계대명사 whose + 명사: ~의
+480,2,The book which my father made is popular.,우리 아버지가 만드신 그 책은 인기가 많다.,which,which / whom / whose,The book은 사물이고 목적격 관계대명사는 which (that도 가능)
+481,2,The doctor whom I called last night is my friend.,내가 어젯밤에 전화한 그 의사는 내 친구이다.,whom,whom / which / whose,"The doctor은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+482,3,"I found a house, which costs ten dollars.",나는 10달러인 집을 발견했다.,which,which / that / who,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사물 → which
+483,2,The phone which my father made is mine.,우리 아버지가 만드신 그 전화기는 내 것이다.,which,which / whom / whose,The phone은 사물이고 목적격 관계대명사는 which (that도 가능)
+484,1,The book which is on the table is very useful.,탁자 위에 있는 그 책은 매우 유용하다.,which,which / who / whose,The book은 사물이므로 주격 관계대명사 which (that도 가능)
+485,2,The student whom we saw at the park is famous here.,우리가 공원에서 본 그 학생은 여기서 유명하다.,whom,whom / which / whose,"The student은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+486,1,The doctor who lives next door is very kind.,옆집에 사는 그 의사는 매우 친절하다.,who,who / which / whose,The doctor은 사람이므로 주격 관계대명사 who (that도 가능)
+487,2,The bag which we need now is mine.,우리가 지금 필요한 그 가방은 내 것이다.,which,which / whom / whose,The bag은 사물이고 목적격 관계대명사는 which (that도 가능)
+488,2,The bag which she lost last week is special to me.,그녀가 지난주에 잃어버린 그 가방은 내게 특별하다.,which,which / whom / whose,The bag은 사물이고 목적격 관계대명사는 which (that도 가능)
+489,1,The phone which belongs to Tom is special to me.,톰의 것인 그 전화기는 내게 특별하다.,which,which / who / whose,The phone은 사물이므로 주격 관계대명사 which (that도 가능)
+490,3,"I found a bag, which is on the table.",나는 탁자 위에 있는 가방을 발견했다.,which,which / that / who,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사물 → which
+491,1,The woman who sits next to me is famous here.,내 옆에 앉는 그 여자는 여기서 유명하다.,who,who / which / whose,The woman은 사람이므로 주격 관계대명사 who (that도 가능)
+492,1,The boy who won the contest is famous here.,대회에서 우승한 그 소년은 여기서 유명하다.,who,who / which / whose,The boy은 사람이므로 주격 관계대명사 who (that도 가능)
+493,1,The bag which was made in Korea is very useful.,한국에서 만들어진 그 가방은 매우 유용하다.,which,which / who / whose,The bag은 사물이므로 주격 관계대명사 which (that도 가능)
+494,1,The bike which was made in Korea is popular.,한국에서 만들어진 그 자전거는 인기가 많다.,which,which / who / whose,The bike은 사물이므로 주격 관계대명사 which (that도 가능)
+495,2,The woman whom my mother knows is very kind.,우리 어머니가 아시는 그 여자는 매우 친절하다.,whom,whom / which / whose,"The woman은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+496,2,The house which my father made is popular.,우리 아버지가 만드신 그 집은 인기가 많다.,which,which / whom / whose,The house은 사물이고 목적격 관계대명사는 which (that도 가능)
+497,3,"I found a house, which is on the table.",나는 탁자 위에 있는 집을 발견했다.,which,which / that / who,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사물 → which
+498,1,The boy who is standing there looks happy.,저기 서 있는 그 소년은 행복해 보인다.,who,who / which / whose,The boy은 사람이므로 주격 관계대명사 who (that도 가능)
+499,2,The boy whom I met yesterday looks happy.,내가 어제 만난 그 소년은 행복해 보인다.,whom,whom / which / whose,"The boy은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+500,1,The woman who lives next door is famous here.,옆집에 사는 그 여자는 여기서 유명하다.,who,who / which / whose,The woman은 사람이므로 주격 관계대명사 who (that도 가능)
+501,1,The bike which stands on the hill is special to me.,언덕 위에 서 있는 그 자전거는 내게 특별하다.,which,which / who / whose,The bike은 사물이므로 주격 관계대명사 which (that도 가능)
+502,1,The man who teaches English is my friend.,영어를 가르치는 그 남자는 내 친구이다.,who,who / which / whose,The man은 사람이므로 주격 관계대명사 who (that도 가능)
+503,2,The student whom I met yesterday is very kind.,내가 어제 만난 그 학생은 매우 친절하다.,whom,whom / which / whose,"The student은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+504,2,The girl whom everyone loves is my friend.,모두가 좋아하는 그 소녀는 내 친구이다.,whom,whom / which / whose,"The girl은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+505,2,The girl whom we saw at the park is very kind.,우리가 공원에서 본 그 소녀는 매우 친절하다.,whom,whom / which / whose,"The girl은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+506,2,My uncle whom I met yesterday is famous here.,내가 어제 만난 삼촌은 여기서 유명하다.,whom,whom / which / whose,"My uncle은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+507,1,The woman who helped me yesterday is famous here.,어제 나를 도와준 그 여자는 여기서 유명하다.,who,who / which / whose,The woman은 사람이므로 주격 관계대명사 who (that도 가능)
+508,1,The woman who teaches English is my friend.,영어를 가르치는 그 여자는 내 친구이다.,who,who / which / whose,The woman은 사람이므로 주격 관계대명사 who (that도 가능)
+509,1,The song which was made in Korea is very useful.,한국에서 만들어진 그 노래는 매우 유용하다.,which,which / who / whose,The song은 사물이므로 주격 관계대명사 which (that도 가능)
+510,2,The doctor whom I met yesterday looks happy.,내가 어제 만난 그 의사는 행복해 보인다.,whom,whom / which / whose,"The doctor은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+511,1,The bag which has a red cover is very useful.,빨간 표지가 있는 그 가방은 매우 유용하다.,which,which / who / whose,The bag은 사물이므로 주격 관계대명사 which (that도 가능)
+512,2,The student whom everyone loves looks happy.,모두가 좋아하는 그 학생은 행복해 보인다.,whom,whom / which / whose,"The student은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+513,3,"I met a boy, who is standing there.",나는 저기 서 있는 소년을 만났다.,who,who / that / which,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사람 → who
+514,2,The bag which Tom wrote is popular.,톰이 쓴 그 가방은 인기가 많다.,which,which / whom / whose,The bag은 사물이고 목적격 관계대명사는 which (that도 가능)
+515,2,The bike which Tom wrote is special to me.,톰이 쓴 그 자전거는 내게 특별하다.,which,which / whom / whose,The bike은 사물이고 목적격 관계대명사는 which (that도 가능)
+516,1,The song which is on the table is very useful.,탁자 위에 있는 그 노래는 매우 유용하다.,which,which / who / whose,The song은 사물이므로 주격 관계대명사 which (that도 가능)
+517,1,The cake which has a red cover is mine.,빨간 표지가 있는 그 케이크는 내 것이다.,which,which / who / whose,The cake은 사물이므로 주격 관계대명사 which (that도 가능)
+518,3,"I found a bike, which is on the table.",나는 탁자 위에 있는 자전거를 발견했다.,which,which / that / who,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사물 → which
+519,3,"I met a man, who is standing there.",나는 저기 서 있는 남자를 만났다.,who,who / that / which,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사람 → who
+520,2,The phone which I bought yesterday is special to me.,내가 어제 산 그 전화기는 내게 특별하다.,which,which / whom / whose,The phone은 사물이고 목적격 관계대명사는 which (that도 가능)
+521,1,The watch which costs ten dollars is special to me.,10달러인 그 시계는 내게 특별하다.,which,which / who / whose,The watch은 사물이므로 주격 관계대명사 which (that도 가능)
+522,2,The bag which my father made is very useful.,우리 아버지가 만드신 그 가방은 매우 유용하다.,which,which / whom / whose,The bag은 사물이고 목적격 관계대명사는 which (that도 가능)
+523,1,The song which came last week is mine.,지난주에 온 그 노래는 내 것이다.,which,which / who / whose,The song은 사물이므로 주격 관계대명사 which (that도 가능)
+524,2,The woman whom everyone loves looks happy.,모두가 좋아하는 그 여자는 행복해 보인다.,whom,whom / which / whose,"The woman은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+525,2,The house which Tom wrote is mine.,톰이 쓴 그 집은 내 것이다.,which,which / whom / whose,The house은 사물이고 목적격 관계대명사는 which (that도 가능)
+526,1,The house which costs ten dollars is special to me.,10달러인 그 집은 내게 특별하다.,which,which / who / whose,The house은 사물이므로 주격 관계대명사 which (that도 가능)
+527,1,The cake which was made in Korea is mine.,한국에서 만들어진 그 케이크는 내 것이다.,which,which / who / whose,The cake은 사물이므로 주격 관계대명사 which (that도 가능)
+528,1,The girl who won the contest is my friend.,대회에서 우승한 그 소녀는 내 친구이다.,who,who / which / whose,The girl은 사람이므로 주격 관계대명사 who (that도 가능)
+529,2,The watch which Tom wrote is mine.,톰이 쓴 그 시계는 내 것이다.,which,which / whom / whose,The watch은 사물이고 목적격 관계대명사는 which (that도 가능)
+530,2,The woman whom I called last night is my friend.,내가 어젯밤에 전화한 그 여자는 내 친구이다.,whom,whom / which / whose,"The woman은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+531,1,The bag which looks very old is mine.,매우 낡아 보이는 그 가방은 내 것이다.,which,which / who / whose,The bag은 사물이므로 주격 관계대명사 which (that도 가능)
+532,1,The boy who speaks Chinese is my friend.,중국어를 하는 그 소년은 내 친구이다.,who,who / which / whose,The boy은 사람이므로 주격 관계대명사 who (that도 가능)
+533,1,The bag which is on the table is popular.,탁자 위에 있는 그 가방은 인기가 많다.,which,which / who / whose,The bag은 사물이므로 주격 관계대명사 which (that도 가능)
+534,3,Look at the house whose roof is blue.,지붕이 파란 저 집을 봐.,whose,whose / who / which,소유격 관계대명사 whose + 명사: ~의
+535,1,The cake which belongs to Tom is very useful.,톰의 것인 그 케이크는 매우 유용하다.,which,which / who / whose,The cake은 사물이므로 주격 관계대명사 which (that도 가능)
+536,3,"I found a bag, which costs ten dollars.",나는 10달러인 가방을 발견했다.,which,which / that / who,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사물 → which
+537,1,The teacher who sits next to me is famous here.,내 옆에 앉는 그 선생님은 여기서 유명하다.,who,who / which / whose,The teacher은 사람이므로 주격 관계대명사 who (that도 가능)
+538,2,The man whom I called last night is my friend.,내가 어젯밤에 전화한 그 남자는 내 친구이다.,whom,whom / which / whose,"The man은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+539,1,The teacher who is standing there is famous here.,저기 서 있는 그 선생님은 여기서 유명하다.,who,who / which / whose,The teacher은 사람이므로 주격 관계대명사 who (that도 가능)
+540,2,The doctor whom my mother knows is my friend.,우리 어머니가 아시는 그 의사는 내 친구이다.,whom,whom / which / whose,"The doctor은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+541,1,The teacher who helped me yesterday looks happy.,어제 나를 도와준 그 선생님은 행복해 보인다.,who,who / which / whose,The teacher은 사람이므로 주격 관계대명사 who (that도 가능)
+542,3,"I met a teacher, who teaches English.",나는 영어를 가르치는 선생님을 만났다.,who,who / that / which,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사람 → who
+543,1,The book which stands on the hill is mine.,언덕 위에 서 있는 그 책은 내 것이다.,which,which / who / whose,The book은 사물이므로 주격 관계대명사 which (that도 가능)
+544,2,My uncle whom we saw at the park is my friend.,우리가 공원에서 본 삼촌은 내 친구이다.,whom,whom / which / whose,"My uncle은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+545,2,My uncle whom everyone loves is famous here.,모두가 좋아하는 삼촌은 여기서 유명하다.,whom,whom / which / whose,"My uncle은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+546,1,The doctor who speaks Chinese is very kind.,중국어를 하는 그 의사는 매우 친절하다.,who,who / which / whose,The doctor은 사람이므로 주격 관계대명사 who (that도 가능)
+547,2,The house which I bought yesterday is special to me.,내가 어제 산 그 집은 내게 특별하다.,which,which / whom / whose,The house은 사물이고 목적격 관계대명사는 which (that도 가능)
+548,2,The boy whom I called last night is famous here.,내가 어젯밤에 전화한 그 소년은 여기서 유명하다.,whom,whom / which / whose,"The boy은 사람이고 뒤에 「주어 + 동사」가 이어지므로 목적격 관계대명사 whom (who, that도 가능)"
+549,1,The doctor who helped me yesterday is my friend.,어제 나를 도와준 그 의사는 내 친구이다.,who,who / which / whose,The doctor은 사람이므로 주격 관계대명사 who (that도 가능)
+550,1,The book which costs ten dollars is special to me.,10달러인 그 책은 내게 특별하다.,which,which / who / whose,The book은 사물이므로 주격 관계대명사 which (that도 가능)
+551,1,The teacher who won the contest is very kind.,대회에서 우승한 그 선생님은 매우 친절하다.,who,who / which / whose,The teacher은 사람이므로 주격 관계대명사 who (that도 가능)
+552,1,The boy who works at the hospital is my friend.,병원에서 일하는 그 소년은 내 친구이다.,who,who / which / whose,The boy은 사람이므로 주격 관계대명사 who (that도 가능)
+553,1,The bike which belongs to Tom is special to me.,톰의 것인 그 자전거는 내게 특별하다.,which,which / who / whose,The bike은 사물이므로 주격 관계대명사 which (that도 가능)
+554,1,My uncle who lives next door looks happy.,옆집에 사는 삼촌은 행복해 보인다.,who,who / which / whose,My uncle은 사람이므로 주격 관계대명사 who (that도 가능)
+555,3,"I found a house, which looks very old.",나는 매우 낡아 보이는 집을 발견했다.,which,which / that / who,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사물 → which
+556,2,The watch which I bought yesterday is popular.,내가 어제 산 그 시계는 인기가 많다.,which,which / whom / whose,The watch은 사물이고 목적격 관계대명사는 which (that도 가능)
+557,1,The house which has a red cover is special to me.,빨간 표지가 있는 그 집은 내게 특별하다.,which,which / who / whose,The house은 사물이므로 주격 관계대명사 which (that도 가능)
+558,1,The phone which costs ten dollars is very useful.,10달러인 그 전화기는 매우 유용하다.,which,which / who / whose,The phone은 사물이므로 주격 관계대명사 which (that도 가능)
+559,2,The book which I bought yesterday is very useful.,내가 어제 산 그 책은 매우 유용하다.,which,which / whom / whose,The book은 사물이고 목적격 관계대명사는 which (that도 가능)
+560,1,The student who is standing there looks happy.,저기 서 있는 그 학생은 행복해 보인다.,who,who / which / whose,The student은 사람이므로 주격 관계대명사 who (that도 가능)
+561,1,The man who won the contest looks happy.,대회에서 우승한 그 남자는 행복해 보인다.,who,who / which / whose,The man은 사람이므로 주격 관계대명사 who (that도 가능)
+562,1,The song which looks very old is popular.,매우 낡아 보이는 그 노래는 인기가 많다.,which,which / who / whose,The song은 사물이므로 주격 관계대명사 which (that도 가능)
+563,1,The man who helped me yesterday is my friend.,어제 나를 도와준 그 남자는 내 친구이다.,who,who / which / whose,The man은 사람이므로 주격 관계대명사 who (that도 가능)
+564,1,The man who lives next door looks happy.,옆집에 사는 그 남자는 행복해 보인다.,who,who / which / whose,The man은 사람이므로 주격 관계대명사 who (that도 가능)
+565,1,The girl who sits next to me is very kind.,내 옆에 앉는 그 소녀는 매우 친절하다.,who,who / which / whose,The girl은 사람이므로 주격 관계대명사 who (that도 가능)
+566,1,The teacher who lives next door is very kind.,옆집에 사는 그 선생님은 매우 친절하다.,who,who / which / whose,The teacher은 사람이므로 주격 관계대명사 who (that도 가능)
+567,1,The girl who lives next door looks happy.,옆집에 사는 그 소녀는 행복해 보인다.,who,who / which / whose,The girl은 사람이므로 주격 관계대명사 who (that도 가능)
+568,2,The book which we need now is mine.,우리가 지금 필요한 그 책은 내 것이다.,which,which / whom / whose,The book은 사물이고 목적격 관계대명사는 which (that도 가능)
+569,1,The house which belongs to Tom is mine.,톰의 것인 그 집은 내 것이다.,which,which / who / whose,The house은 사물이므로 주격 관계대명사 which (that도 가능)
+570,1,The man who works at the hospital is very kind.,병원에서 일하는 그 남자는 매우 친절하다.,who,who / which / whose,The man은 사람이므로 주격 관계대명사 who (that도 가능)
+571,1,The house which was made in Korea is very useful.,한국에서 만들어진 그 집은 매우 유용하다.,which,which / who / whose,The house은 사물이므로 주격 관계대명사 which (that도 가능)
+572,1,The phone which has a red cover is popular.,빨간 표지가 있는 그 전화기는 인기가 많다.,which,which / who / whose,The phone은 사물이므로 주격 관계대명사 which (that도 가능)
+573,2,The bike which she lost last week is very useful.,그녀가 지난주에 잃어버린 그 자전거는 매우 유용하다.,which,which / whom / whose,The bike은 사물이고 목적격 관계대명사는 which (that도 가능)
+574,1,The bike which has a red cover is popular.,빨간 표지가 있는 그 자전거는 인기가 많다.,which,which / who / whose,The bike은 사물이므로 주격 관계대명사 which (that도 가능)
+575,3,"I met a woman, who is standing there.",나는 저기 서 있는 여자를 만났다.,who,who / that / which,계속적 용법(콤마 뒤)에서는 that을 쓰지 않아요. 사람 → who

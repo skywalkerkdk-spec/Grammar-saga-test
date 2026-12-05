@@ -1,0 +1,201 @@
+﻿파일 id,게임 속 이름(MNAME),그림 파일,등장 던전 id
+acornknight,도토리 기사,mon/acornknight.webp,pv
+alarmgoblin,알람 고블린,mon/alarmgoblin.webp,tn
+anchorgolem,닻 골렘,mon/anchorgolem.webp,rv
+angelwisp,천사 도깨비불,mon/angelwisp.webp,pc
+armorcat,갑옷 고양이,mon/armorcat.webp,d12
+ashwraith,재 유령,mon/ashwraith.webp,d11
+auroraspirit,오로라 정령,mon/auroraspirit.webp,d10
+bakerdough,반죽 괴물,mon/bakerdough.webp,cj
+balloonimp,풍선 임프,mon/balloonimp.webp,d14
+barkgolem,나무껍질 골렘,mon/barkgolem.webp,rp
+barrelmimic,술통 미믹,mon/barrelmimic.webp,cj
+beearcher,꿀벌 궁수,mon/beearcher.webp,pe
+beetleguard,장수풍뎅이 병사,mon/beetleguard.webp,g1
+bellringer,종지기 괴물,mon/bellringer.webp,pn
+blizzardwisp,눈보라 도깨비불,mon/blizzardwisp.webp,d10
+bogwitch,늪 마녀,mon/bogwitch.webp,ps
+boilergolem,보일러 골렘,mon/boilergolem.webp,md
+bookmarkfairy,책갈피 요정,mon/bookmarkfairy.webp,ng
+bookworm,책벌레 기사,mon/bookworm.webp,ng
+bridgetroll,다리 지킴이 트롤,mon/bridgetroll.webp,
+broommaid,빗자루 하녀,mon/broommaid.webp,cj
+butlerskeleton,집사 해골,mon/butlerskeleton.webp,sj
+butterflywitch,나비 마녀,mon/butterflywitch.webp,pe
+cactusimp,선인장 도깨비,mon/cactusimp.webp,d13
+camelmerchant,낙타 상인,mon/camelmerchant.webp,pf
+candlewraith,촛불 망령,mon/candlewraith.webp,pn
+canopicjar,카노푸스 항아리 괴물,mon/canopicjar.webp,pf
+cartwheelgolem,수레바퀴 골렘,mon/cartwheelgolem.webp,cj
+catguard,도시 고양이 경비병,mon/catguard.webp,pn
+cavebatking,동굴 박쥐왕,mon/cavebatking.webp,
+cavespirit,동굴 정령,mon/cavespirit.webp,rv
+chandelierbat,샹들리에 박쥐,mon/chandelierbat.webp,d12
+chronocat,시계 고양이,mon/chronocat.webp,sx
+cinderhound,잿불 사냥개,mon/cinderhound.webp,d11
+clockemperor,시계 황제,mon/clockemperor.webp,
+clockmouse,시계태엽 쥐,mon/clockmouse.webp,d18
+clocktowerwatcher,시계탑 감시자,mon/clocktowerwatcher.webp,sx
+cloudlion,구름 사자,mon/cloudlion.webp,d14
+cloudsheep,구름 양,mon/cloudsheep.webp,pc
+coalimp,석탄 임프,mon/coalimp.webp,md
+cobraguard,코브라 수호자,mon/cobraguard.webp,pf
+coffinmimic,관 미믹,mon/coffinmimic.webp,sx
+cogspider,톱니 거미,mon/cogspider.webp,ps
+conveyormimic,컨베이어 미믹,mon/conveyormimic.webp,pf
+cookingpot,냄비 괴물,mon/cookingpot.webp,pn
+coralgolem,산호 골렘,mon/coralgolem.webp,id
+crystaldeer,수정 사슴,mon/crystaldeer.webp,cp
+crystalscorpion,수정 전갈,mon/crystalscorpion.webp,g2
+cuckoobird,뻐꾸기 시계새,mon/cuckoobird.webp,sx
+daisyfairy,데이지 요정,mon/daisyfairy.webp,pe
+deerwarden,사슴 수호자,mon/deerwarden.webp,pv
+dictionarygolem,사전 골렘,mon/dictionarygolem.webp,rs
+dragonflylancer,잠자리 창병,mon/dragonflylancer.webp,d9
+dragonpriest,용 사제,mon/dragonpriest.webp,d17
+drakeknight,용기사 견습생,mon/drakeknight.webp,iv
+drillmole,드릴 두더지,mon/drillmole.webp,g2
+dropslime,물방울 슬라임,mon/dropslime.webp,d15
+dustdevil,먼지 회오리,mon/dustdevil.webp,d13
+dwarfgolem,드워프 골렘,mon/dwarfgolem.webp,g2
+eggshellgoblin,알 껍질 고블린,mon/eggshellgoblin.webp,iv
+emberfox,불씨 여우,mon/emberfox.webp,d11
+emberwyvern,불씨 와이번,mon/emberwyvern.webp,d17
+firebat,불박쥐,mon/firebat.webp,cp
+flowermantis,꽃 사마귀,mon/flowermantis.webp,g1
+fogwraith,안개 유령,mon/fogwraith.webp,ot
+forestlord,숲의 군주,mon/forestlord.webp,
+forestowl,숲 올빼미,mon/forestowl.webp,g1
+forgeimp,대장간 임프,mon/forgeimp.webp,g1
+foxspirit,숲 여우 정령,mon/foxspirit.webp,pv
+frostgiantking,서리 거인왕,mon/frostgiantking.webp,
+frostgolem,서리 골렘,mon/frostgolem.webp,cp
+gargoyledog,성채 가고일 개,mon/gargoyledog.webp,d12
+gearbat,톱니 박쥐,mon/gearbat.webp,tn
+geargolem,톱니바퀴 골렘,mon/geargolem.webp,d18
+gemspider,보석 거미,mon/gemspider.webp,md
+geodeturtle,지오드 거북,mon/geodeturtle.webp,g2
+ghostship,유령선 요정,mon/ghostship.webp,ps
+globeturtle,지구본 거북,mon/globeturtle.webp,rs
+grammardragon,문법의 용,mon/grammardragon.webp,
+grammarsovereign,문법 대왕,mon/grammarsovereign.webp,
+graveyardcrow,묘지 까마귀,mon/graveyardcrow.webp,sj
+gullpirate,갈매기 해적,mon/gullpirate.webp,rv
+hermitknight,소라게 기사,mon/hermitknight.webp,id
+highlandyak,고원 야크,mon/highlandyak.webp,
+hollowlog,속 빈 통나무 괴물,mon/hollowlog.webp,rp
+icebat,얼음 박쥐,mon/icebat.webp,d10
+icepenguin,얼음 펭귄 전사,mon/icepenguin.webp,d10
+icescorpion,빙결 전갈,mon/icescorpion.webp,cp
+inkblotghost,잉크 얼룩 유령,mon/inkblotghost.webp,d16
+inklizard,잉크 도마뱀,mon/inklizard.webp,ng
+ironknightminer,철갑 광부 기사,mon/ironknightminer.webp,md
+ironrat,강철 쥐,mon/ironrat.webp,tn
+jackintheboxy,깜짝 상자 광대,mon/jackintheboxy.webp,cj
+jellyghost,해파리 유령,mon/jellyghost.webp,id
+kitepirate,연 해적,mon/kitepirate.webp,pc
+krakenking,크라켄 왕,mon/krakenking.webp,
+ladybugsoldier,무당벌레 병사,mon/ladybugsoldier.webp,pn
+lakenymph,호수 요정,mon/lakenymph.webp,id
+lampbot,램프 로봇,mon/lampbot.webp,tn
+lanternfish,등불 물고기,mon/lanternfish.webp,ps
+lanternkeeper,가로등 지기,mon/lanternkeeper.webp,cp
+lanternmole,등불 두더지,mon/lanternmole.webp,md
+lavaslime,용암 슬라임,mon/lavaslime.webp,d11
+lavatitan,용암 타이탄,mon/lavatitan.webp,
+leechking,거머리 군주,mon/leechking.webp,ot
+librarianowl,도서관 사서 부엉이,mon/librarianowl.webp,
+lichqueen,리치 여왕,mon/lichqueen.webp,
+lotusfrog,연꽃 개구리,mon/lotusfrog.webp,d9
+magmacrab,마그마 게,mon/magmacrab.webp,d11
+magnetbeetle,자석 딱정벌레,mon/magnetbeetle.webp,id
+marketparrot,시장 앵무새,mon/marketparrot.webp,pn
+mermaidgunner,인어 포수,mon/mermaidgunner.webp,d15
+minerdwarf,광부 드워프,mon/minerdwarf.webp,g2
+minutehandblade,분침 검객,mon/minutehandblade.webp,d18
+mirageghost,신기루 유령,mon/mirageghost.webp,d13
+mirebeast,수렁 야수,mon/mirebeast.webp,ot
+mirrorwraith,거울 망령,mon/mirrorwraith.webp,sj
+moonmoth,달빛 나방,mon/moonmoth.webp,g1
+moonwolf,달빛 늑대,mon/moonwolf.webp,sj
+mossbear,이끼 곰,mon/mossbear.webp,rp
+mudslime,진흙 슬라임,mon/mudslime.webp,d9
+mushroomdancer,버섯 무희,mon/mushroomdancer.webp,pe
+mushroomwizard,독버섯 마법사,mon/mushroomwizard.webp,pv
+oasisfrog,오아시스 개구리,mon/oasisfrog.webp,pf
+obsidianknight,흑요석 기사,mon/obsidianknight.webp,pv
+octopuspirate,문어 해적,mon/octopuspirate.webp,d15
+papercrane,종이학 전사,mon/papercrane.webp,ng
+pendulumguard,시계추 병사,mon/pendulumguard.webp,sx
+pharaohcolossus,파라오 콜로서스,mon/pharaohcolossus.webp,
+pinecone,솔방울 도깨비,mon/pinecone.webp,pv
+plateaueagle,고원 바람 독수리,mon/plateaueagle.webp,pc
+portraitghost,초상화 유령,mon/portraitghost.webp,d12
+postsquirrel,우체부 다람쥐,mon/postsquirrel.webp,cj
+pufferbomber,복어 폭탄병,mon/pufferbomber.webp,ps
+pumpkinghost,호박 유령,mon/pumpkinghost.webp,sj
+quillimp,깃펜 임프,mon/quillimp.webp,rs
+ragdollcursed,저주받은 봉제 인형,mon/ragdollcursed.webp,sj
+rainbowmoth,무지개 나비,mon/rainbowmoth.webp,rv
+rainspirit,비의 정령,mon/rainspirit.webp,pc
+reedspirit,갈대 정령,mon/reedspirit.webp,d9
+rockbat,바위 박쥐,mon/rockbat.webp,g2
+rocksnail,바위 달팽이,mon/rocksnail.webp,g2
+rosebriarknight,장미 가시 기사,mon/rosebriarknight.webp,pe
+rotstump,썩은 그루터기 요괴,mon/rotstump.webp,ot
+ruleroffencer,자 검객,mon/ruleroffencer.webp,d16
+sandfox,사막 여우,mon/sandfox.webp,pf
+sandspirit,모래시계 정령,mon/sandspirit.webp,tn
+sandworm,모래 지렁이,mon/sandworm.webp,d13
+sandwurm,모래시계 벌레,mon/sandwurm.webp,tn
+scalewarden,비늘 수호자,mon/scalewarden.webp,iv
+scarabknight,스카라베 기사,mon/scarabknight.webp,pf
+scarecrowfarmer,허수아비 농부,mon/scarecrowfarmer.webp,pn
+scarecrowgolem,마을 허수아비,mon/scarecrowgolem.webp,cj
+scorpionpharaoh,전갈 파라오,mon/scorpionpharaoh.webp,
+scribeowl,필경사 부엉이,mon/scribeowl.webp,d16
+scrollsnake,두루마리 뱀,mon/scrollsnake.webp,rs
+seahorseknight,해마 기사,mon/seahorseknight.webp,ps
+seaturtleelder,바다거북 장로,mon/seaturtleelder.webp,
+shadowknight,그림자 기사,mon/shadowknight.webp,d12
+sharksailor,상어 선원,mon/sharksailor.webp,rv
+skyemperor,하늘 황제,mon/skyemperor.webp,
+skywhale,하늘 고래,mon/skywhale.webp,d14
+smokedragonling,연기 새끼용,mon/smokedragonling.webp,rp
+snaildruid,달팽이 드루이드,mon/snaildruid.webp,rp
+snowhare,눈토끼,mon/snowhare.webp,cp
+snowowl,눈 올빼미,mon/snowowl.webp,cp
+spikemole,가시 두더지,mon/spikemole.webp,ot
+springtoy,태엽 장난감 병정,mon/springtoy.webp,tn
+sproutrabbit,새싹 토끼,mon/sproutrabbit.webp,g1
+stampbeast,도장 괴물,mon/stampbeast.webp,d16
+starfishbrawler,불가사리 격투가,mon/starfishbrawler.webp,rv
+stargazer,별 지기,mon/stargazer.webp,d14
+starskeleton,별 마법사 해골,mon/starskeleton.webp,d12
+steambot,증기 로봇,mon/steambot.webp,pc
+stonelion,계곡 석상 사자,mon/stonelion.webp,md
+stonesphinxcub,새끼 스핑크스,mon/stonesphinxcub.webp,d13
+stormdrake,폭풍 드레이크,mon/stormdrake.webp,
+stormhawk,폭풍 매,mon/stormhawk.webp,pv
+sunbird,태양새,mon/sunbird.webp,rv
+sunflowerguard,해바라기 파수꾼,mon/sunflowerguard.webp,g1
+swampdemon,늪의 마귀,mon/swampdemon.webp,
+thunderfox,번개 여우,mon/thunderfox.webp,iv
+timefox,시간 도둑 여우,mon/timefox.webp,d18
+timemage,시간 마법사,mon/timemage.webp,sx
+toadknight,두꺼비 기사,mon/toadknight.webp,d9
+tomebat,고서 박쥐,mon/tomebat.webp,ng
+treasurehoarder,보물 수집 용,mon/treasurehoarder.webp,d17
+tulipmage,튤립 마법사,mon/tulipmage.webp,pe
+tunnelworm,터널 벌레,mon/tunnelworm.webp,md
+vampirebat,뱀파이어 박쥐 소녀,mon/vampirebat.webp,sj
+vinesnake,덩굴 뱀,mon/vinesnake.webp,rp
+volcanotoad,화산 두꺼비,mon/volcanotoad.webp,d11
+walruslord,바다코끼리 족장,mon/walruslord.webp,d10
+weedgoblin,잡초 고블린,mon/weedgoblin.webp,rp
+whelpblue,푸른 새끼용,mon/whelpblue.webp,iv
+whelpred,붉은 새끼용,mon/whelpred.webp,iv
+windchimeghost,풍경 유령,mon/windchimeghost.webp,pc
+windwhale,바람 고래,mon/windwhale.webp,d14
+wrenchgoblin,렌치 고블린,mon/wrenchgoblin.webp,ot
+wyrmlingnest,둥지 지킴이 용,mon/wyrmlingnest.webp,d17

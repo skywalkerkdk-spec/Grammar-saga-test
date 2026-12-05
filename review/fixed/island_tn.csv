@@ -1,0 +1,886 @@
+﻿번호,난이도(1쉬움~3어려움),완성문장(정답 채움),해석,정답,보기,해설
+1,1,I go to school every day.,나는 매일 학교에 간다.,go,go / goes / went,반복되는 습관 → 현재형 go (주어 I)
+2,1,She is cooking dinner now.,그녀는 지금 저녁을 만들고 있다.,is cooking,is cooking / cooks / cooked,now → 현재진행형 (be + -ing)
+3,1,We went to Jeju last summer.,우리는 지난여름에 제주에 갔다.,went,went / go / will go,last summer → 과거형
+4,2,I will call you tomorrow.,내일 전화할게.,will call,will call / called / will to call,tomorrow → 미래 표현 will
+5,2,He was watching TV when I came home.,내가 집에 왔을 때 그는 TV를 보고 있었다.,was watching,was watching / watched / watches,과거의 한 시점에 진행 중이던 일 → 과거진행형
+6,1,My parents ate breakfast last Sunday.,부모님은 지난 일요일에 아침을 먹었다.,ate,ate / will eat / eat,last Sunday는 지난 시점 → 과거형
+7,1,You will read books next Monday.,너는 다음 월요일에 책을 읽을 것이다.,will read,will read / read / will to read,next Monday는 앞으로의 일 → will + 동사원형
+8,1,My brother read books last year.,내 형은 작년에 책을 읽었다.,read,read / is reading / will read,last year는 지난 시점 → 과거형
+9,1,The girls played soccer yesterday.,그 소녀들은 어제 축구를 했다.,played,played / will play / play,yesterday는 지난 시점 → 과거형
+10,1,He went to school last week.,그는 지난주에 학교에 갔다.,went,went / is going / will go,last week는 지난 시점 → 과거형
+11,1,My brother will buy snacks next Monday.,내 형은 다음 월요일에 간식을 살 것이다.,will buy,will buy / will to buy / will does buy,next Monday는 앞으로의 일 → will + 동사원형
+12,2,Our teacher is cleaning the room now.,우리 선생님은 지금 방을 청소하고 있다.,is cleaning,is cleaning / cleans / cleaned,now는 지금 하고 있는 일 → be + -ing (현재진행)
+13,2,Mina always takes a shower.,미나는 항상 샤워를 한다.,takes,takes / took / will take,always는 반복·습관 → 현재형 (3인칭 단수 → -s)
+14,1,I will drink milk next year.,나는 내년에 우유를 마실 것이다.,will drink,will drink / will to drink / will does drink,next year는 앞으로의 일 → will + 동사원형
+15,1,My sister will catch the bus next year.,내 여동생은 내년에 버스를 탈 것이다.,will catch,will catch / will to catch / will does catch,next year는 앞으로의 일 → will + 동사원형
+16,1,Mina will call a friend tomorrow.,미나는 내일 친구에게 전화할 것이다.,will call,will call / will to call / will does call,tomorrow는 앞으로의 일 → will + 동사원형
+17,1,They used a computer last Sunday.,그들은 지난 일요일에 컴퓨터를 사용했다.,used,used / are using / use,last Sunday는 지난 시점 → 과거형
+18,1,Our teacher will draw pictures tomorrow.,우리 선생님은 내일 그림을 그릴 것이다.,will draw,will draw / will to draw / drew,tomorrow는 앞으로의 일 → will + 동사원형
+19,1,Tom will listen to music next Monday.,톰은 다음 월요일에 음악을 들 것이다.,will listen,will listen / will to listen / listened,next Monday는 앞으로의 일 → will + 동사원형
+20,2,Mina washes the dishes every day.,미나는 매일 설거지를 한다.,washes,washes / washed / is washing,every day는 반복·습관 → 현재형 (3인칭 단수 → -s)
+21,1,Her friends make cookies every weekend.,그녀의 친구들은 주말마다 쿠키를 만든다.,make,make / made / will make,every weekend는 반복·습관 → 현재형
+22,2,Our teacher watches TV every morning.,우리 선생님은 매일 아침 TV를 본다.,watches,watches / watched / will watch,every morning는 반복·습관 → 현재형 (3인칭 단수 → -s)
+23,2,She always cooks dinner.,그녀는 항상 저녁을 요리한다.,cooks,cooks / cooked / will cook,always는 반복·습관 → 현재형 (3인칭 단수 → -s)
+24,1,They walk to work every morning.,그들은 매일 아침 직장에 걸어간다.,walk,walk / walked / are walking,every morning는 반복·습관 → 현재형
+25,1,Mina took a shower last Sunday.,미나는 지난 일요일에 샤워를 했다.,took,took / takes / is taking,last Sunday는 지난 시점 → 과거형
+26,2,The boy always cooks dinner.,그 소년은 항상 저녁을 요리한다.,cooks,cooks / cooked / will cook,always는 반복·습관 → 현재형 (3인칭 단수 → -s)
+27,1,My sister wrote letters last Sunday.,내 여동생은 지난 일요일에 편지를 썼다.,wrote,wrote / writes / is writing,last Sunday는 지난 시점 → 과거형
+28,1,She listened to music last year.,그녀는 작년에 음악을 들었다.,listened,listened / will listen / listens,last year는 지난 시점 → 과거형
+29,2,Mina sings songs every day.,미나는 매일 노래를 부른다.,sings,sings / sang / is singing,every day는 반복·습관 → 현재형 (3인칭 단수 → -s)
+30,1,My brother visited grandparents last week.,내 형은 지난주에 조부모님을 방문했다.,visited,visited / is visiting / will visit,last week는 지난 시점 → 과거형
+31,2,The boy is riding a bike right now.,그 소년은 바로 지금 자전거를 타고 있다.,is riding,is riding / rode / rides,right now는 지금 하고 있는 일 → be + -ing (현재진행)
+32,1,My brother will eat breakfast next Monday.,내 형은 다음 월요일에 아침을 먹을 것이다.,will eat,will eat / will to eat / will does eat,next Monday는 앞으로의 일 → will + 동사원형
+33,2,She usually cleans the room.,그녀는 보통 방을 청소한다.,cleans,cleans / cleaned / is cleaning,usually는 반복·습관 → 현재형 (3인칭 단수 → -s)
+34,1,We played soccer last week.,우리는 지난주에 축구를 했다.,played,played / play / will play,last week는 지난 시점 → 과거형
+35,1,My brother drew pictures last Sunday.,내 형은 지난 일요일에 그림을 그렸다.,drew,drew / draws / will draw,last Sunday는 지난 시점 → 과거형
+36,1,We will study English tomorrow.,우리는 내일 영어를 공부할 것이다.,will study,will study / studied / will to study,tomorrow는 앞으로의 일 → will + 동사원형
+37,2,He is reading books at the moment.,그는 지금 이 순간 책을 읽고 있다.,is reading,is reading / read / reads,at the moment는 지금 하고 있는 일 → be + -ing (현재진행)
+38,1,The girls will listen to music tomorrow.,그 소녀들은 내일 음악을 들 것이다.,will listen,will listen / will to listen / will does listen,tomorrow는 앞으로의 일 → will + 동사원형
+39,1,I study English every weekend.,나는 주말마다 영어를 공부한다.,study,study / studied / will study,every weekend는 반복·습관 → 현재형
+40,2,The girls are studying English now.,그 소녀들은 지금 영어를 공부하고 있다.,are studying,are studying / studied / will study,now는 지금 하고 있는 일 → be + -ing (현재진행)
+41,2,Our teacher is singing songs now.,우리 선생님은 지금 노래를 부르고 있다.,is singing,is singing / will sing / sings,now는 지금 하고 있는 일 → be + -ing (현재진행)
+42,1,The students always play soccer.,학생들은 항상 축구를 한다.,play,play / played / will play,always는 반복·습관 → 현재형
+43,1,My parents watched TV last night.,부모님은 어젯밤 TV를 봤다.,watched,watched / are watching / will watch,last night는 지난 시점 → 과거형
+44,1,My parents read books last year.,부모님은 작년에 책을 읽었다.,read,read / will read / are reading,last year는 지난 시점 → 과거형
+45,1,You often catch the bus.,너는 자주 버스를 탄다.,catch,catch / caught / are catching,often는 반복·습관 → 현재형
+46,1,We sang songs last week.,우리는 지난주에 노래를 불렀다.,sang,sang / will sing / sing,last week는 지난 시점 → 과거형
+47,2,The boy usually reads books.,그 소년은 보통 책을 읽는다.,reads,reads / read / is reading,usually는 반복·습관 → 현재형 (3인칭 단수 → -s)
+48,1,Her friends clean the room every morning.,그녀의 친구들은 매일 아침 방을 청소한다.,clean,clean / cleaned / will clean,every morning는 반복·습관 → 현재형
+49,1,I clean the room every weekend.,나는 주말마다 방을 청소한다.,clean,clean / cleaned / will clean,every weekend는 반복·습관 → 현재형
+50,1,He cleaned the room last year.,그는 작년에 방을 청소했다.,cleaned,cleaned / will clean / cleans,last year는 지난 시점 → 과거형
+51,1,The boy will listen to music tonight.,그 소년은 오늘 밤에 음악을 들 것이다.,will listen,will listen / is listening / listens,tonight는 앞으로의 일 → will + 동사원형
+52,1,She will draw pictures next week.,그녀는 다음 주에 그림을 그릴 것이다.,will draw,will draw / will to draw / will does draw,next week는 앞으로의 일 → will + 동사원형
+53,1,The students cooked dinner last night.,학생들은 어젯밤 저녁을 요리했다.,cooked,cooked / cook / will cook,last night는 지난 시점 → 과거형
+54,1,We always learn Chinese.,우리는 항상 중국어를 배운다.,learn,learn / learned / will learn,always는 반복·습관 → 현재형
+55,1,We will buy snacks next year.,우리는 내년에 간식을 살 것이다.,will buy,will buy / will to buy / bought,next year는 앞으로의 일 → will + 동사원형
+56,1,My sister will call a friend next week.,내 여동생은 다음 주에 친구에게 전화할 것이다.,will call,will call / will to call / will does call,next week는 앞으로의 일 → will + 동사원형
+57,2,Our teacher usually drinks milk.,우리 선생님은 보통 우유를 마신다.,drinks,drinks / drank / will drink,usually는 반복·습관 → 현재형 (3인칭 단수 → -s)
+58,2,He uses a computer twice a week.,그는 일주일에 두 번 컴퓨터를 사용한다.,uses,uses / used / will use,twice a week는 반복·습관 → 현재형 (3인칭 단수 → -s)
+59,1,I bought snacks last night.,나는 어젯밤 간식을 샀다.,bought,bought / am buying / buy,last night는 지난 시점 → 과거형
+60,1,I call a friend every weekend.,나는 주말마다 친구에게 전화한다.,call,call / called / am calling,every weekend는 반복·습관 → 현재형
+61,1,Our teacher cleaned the room two days ago.,우리 선생님은 이틀 전에 방을 청소했다.,cleaned,cleaned / will clean / cleans,two days ago는 지난 시점 → 과거형
+62,2,Tom catches the bus every morning.,톰은 매일 아침 버스를 탄다.,catches,catches / caught / is catching,every morning는 반복·습관 → 현재형 (3인칭 단수 → -s)
+63,1,My brother will read books next week.,내 형은 다음 주에 책을 읽을 것이다.,will read,will read / will to read / will does read,next week는 앞으로의 일 → will + 동사원형
+64,1,My parents write letters twice a week.,부모님은 일주일에 두 번 편지를 쓴다.,write,write / wrote / are writing,twice a week는 반복·습관 → 현재형
+65,2,He is cooking dinner at the moment.,그는 지금 이 순간 저녁을 요리하고 있다.,is cooking,is cooking / will cook / cooked,at the moment는 지금 하고 있는 일 → be + -ing (현재진행)
+66,2,My brother watches TV every day.,내 형은 매일 TV를 본다.,watches,watches / watched / will watch,every day는 반복·습관 → 현재형 (3인칭 단수 → -s)
+67,2,She plays the guitar every morning.,그녀는 매일 아침 기타를 친다.,plays,plays / played / will play,every morning는 반복·습관 → 현재형 (3인칭 단수 → -s)
+68,1,We will swim in the sea tomorrow.,우리는 내일 바다에서 수영할 것이다.,will swim,will swim / will to swim / will does swim,tomorrow는 앞으로의 일 → will + 동사원형
+69,1,He called a friend two days ago.,그는 이틀 전에 친구에게 전화했다.,called,called / will call / is calling,two days ago는 지난 시점 → 과거형
+70,2,Tom cooks dinner twice a week.,톰은 일주일에 두 번 저녁을 요리한다.,cooks,cooks / cooked / will cook,twice a week는 반복·습관 → 현재형 (3인칭 단수 → -s)
+71,2,They are buying snacks now.,그들은 지금 간식을 사고 있다.,are buying,are buying / will buy / buy,now는 지금 하고 있는 일 → be + -ing (현재진행)
+72,2,My brother uses a computer every day.,내 형은 매일 컴퓨터를 사용한다.,uses,uses / used / is using,every day는 반복·습관 → 현재형 (3인칭 단수 → -s)
+73,1,The girls played soccer last Sunday.,그 소녀들은 지난 일요일에 축구를 했다.,played,played / play / will play,last Sunday는 지난 시점 → 과거형
+74,1,The boy visited grandparents last night.,그 소년은 어젯밤 조부모님을 방문했다.,visited,visited / visits / is visiting,last night는 지난 시점 → 과거형
+75,1,He cleaned the room two days ago.,그는 이틀 전에 방을 청소했다.,cleaned,cleaned / will clean / is cleaning,two days ago는 지난 시점 → 과거형
+76,1,The students swim in the sea every morning.,학생들은 매일 아침 바다에서 수영한다.,swim,swim / swam / are swimming,every morning는 반복·습관 → 현재형
+77,1,I will draw pictures soon.,나는 곧 그림을 그릴 것이다.,will draw,will draw / am drawing / draw,soon는 앞으로의 일 → will + 동사원형
+78,1,She walked to work yesterday.,그녀는 어제 직장에 걸어갔다.,walked,walked / is walking / walks,yesterday는 지난 시점 → 과거형
+79,1,We eat breakfast on Sundays.,우리는 일요일마다 아침을 먹는다.,eat,eat / ate / will eat,on Sundays는 반복·습관 → 현재형
+80,1,I often take a shower.,나는 자주 샤워를 한다.,take,take / took / will take,often는 반복·습관 → 현재형
+81,2,My sister learns Chinese every morning.,내 여동생은 매일 아침 중국어를 배운다.,learns,learns / learned / will learn,every morning는 반복·습관 → 현재형 (3인칭 단수 → -s)
+82,1,The students will buy snacks next week.,학생들은 다음 주에 간식을 살 것이다.,will buy,will buy / bought / will to buy,next week는 앞으로의 일 → will + 동사원형
+83,1,Mina will buy snacks next year.,미나는 내년에 간식을 살 것이다.,will buy,will buy / bought / will to buy,next year는 앞으로의 일 → will + 동사원형
+84,1,Mina will open the window next Monday.,미나는 다음 월요일에 창문을 열 것이다.,will open,will open / opened / will to open,next Monday는 앞으로의 일 → will + 동사원형
+85,1,My brother bought snacks last year.,내 형은 작년에 간식을 샀다.,bought,bought / will buy / is buying,last year는 지난 시점 → 과거형
+86,1,We make cookies every day.,우리는 매일 쿠키를 만든다.,make,make / made / are making,every day는 반복·습관 → 현재형
+87,1,Mina rode a bike last night.,미나는 어젯밤 자전거를 탔다.,rode,rode / is riding / rides,last night는 지난 시점 → 과거형
+88,1,My brother washed the dishes last week.,내 형은 지난주에 설거지를 했다.,washed,washed / washes / will wash,last week는 지난 시점 → 과거형
+89,2,She always washes the dishes.,그녀는 항상 설거지를 한다.,washes,washes / washed / will wash,always는 반복·습관 → 현재형 (3인칭 단수 → -s)
+90,1,The students will use a computer tonight.,학생들은 오늘 밤에 컴퓨터를 사용할 것이다.,will use,will use / used / are using,tonight는 앞으로의 일 → will + 동사원형
+91,1,The boy caught the bus last year.,그 소년은 작년에 버스를 탔다.,caught,caught / is catching / catches,last year는 지난 시점 → 과거형
+92,1,The girls will drink milk next year.,그 소녀들은 내년에 우유를 마실 것이다.,will drink,will drink / will to drink / will does drink,next year는 앞으로의 일 → will + 동사원형
+93,1,The girls played the guitar last week.,그 소녀들은 지난주에 기타를 쳤다.,played,played / are playing / play,last week는 지난 시점 → 과거형
+94,1,You will cook dinner tomorrow.,너는 내일 저녁을 요리할 것이다.,will cook,will cook / will to cook / will does cook,tomorrow는 앞으로의 일 → will + 동사원형
+95,1,My parents took a shower last week.,부모님은 지난주에 샤워를 했다.,took,took / are taking / take,last week는 지난 시점 → 과거형
+96,2,They are playing the guitar right now.,그들은 바로 지금 기타를 치고 있다.,are playing,are playing / played / will play,right now는 지금 하고 있는 일 → be + -ing (현재진행)
+97,1,My brother will clean the room next week.,내 형은 다음 주에 방을 청소할 것이다.,will clean,will clean / will to clean / will does clean,next week는 앞으로의 일 → will + 동사원형
+98,1,My parents sang songs last night.,부모님은 어젯밤 노래를 불렀다.,sang,sang / are singing / will sing,last night는 지난 시점 → 과거형
+99,1,The students will cook dinner soon.,학생들은 곧 저녁을 요리할 것이다.,will cook,will cook / cook / are cooking,soon는 앞으로의 일 → will + 동사원형
+100,1,He will go to school soon.,그는 곧 학교에 갈 것이다.,will go,will go / goes / is going,soon는 앞으로의 일 → will + 동사원형
+101,1,Tom will make cookies next year.,톰은 내년에 쿠키를 만들 것이다.,will make,will make / will to make / will does make,next year는 앞으로의 일 → will + 동사원형
+102,2,Tom visits grandparents every morning.,톰은 매일 아침 조부모님을 방문한다.,visits,visits / visited / will visit,every morning는 반복·습관 → 현재형 (3인칭 단수 → -s)
+103,2,My sister usually cleans the room.,내 여동생은 보통 방을 청소한다.,cleans,cleans / cleaned / will clean,usually는 반복·습관 → 현재형 (3인칭 단수 → -s)
+104,2,We are drinking milk at the moment.,우리는 지금 이 순간 우유를 마시고 있다.,are drinking,are drinking / will drink / drank,at the moment는 지금 하고 있는 일 → be + -ing (현재진행)
+105,1,We buy snacks every morning.,우리는 매일 아침 간식을 산다.,buy,buy / bought / are buying,every morning는 반복·습관 → 현재형
+106,1,I usually call a friend.,나는 보통 친구에게 전화한다.,call,call / called / will call,usually는 반복·습관 → 현재형
+107,1,Her friends go to school every weekend.,그녀의 친구들은 주말마다 학교에 간다.,go,go / went / are going,every weekend는 반복·습관 → 현재형
+108,1,They use a computer every weekend.,그들은 주말마다 컴퓨터를 사용한다.,use,use / used / are using,every weekend는 반복·습관 → 현재형
+109,2,Mina is playing the guitar right now.,미나는 바로 지금 기타를 치고 있다.,is playing,is playing / plays / played,right now는 지금 하고 있는 일 → be + -ing (현재진행)
+110,1,The students will watch TV tonight.,학생들은 오늘 밤에 TV를 볼 것이다.,will watch,will watch / watched / watch,tonight는 앞으로의 일 → will + 동사원형
+111,1,The girls watch TV twice a week.,그 소녀들은 일주일에 두 번 TV를 본다.,watch,watch / watched / will watch,twice a week는 반복·습관 → 현재형
+112,2,She always learns Chinese.,그녀는 항상 중국어를 배운다.,learns,learns / learned / will learn,always는 반복·습관 → 현재형 (3인칭 단수 → -s)
+113,1,You eat breakfast every morning.,너는 매일 아침 아침을 먹는다.,eat,eat / ate / are eating,every morning는 반복·습관 → 현재형
+114,1,Our teacher will study English tonight.,우리 선생님은 오늘 밤에 영어를 공부할 것이다.,will study,will study / is studying / studied,tonight는 앞으로의 일 → will + 동사원형
+115,1,My parents draw pictures on Sundays.,부모님은 일요일마다 그림을 그린다.,draw,draw / drew / will draw,on Sundays는 반복·습관 → 현재형
+116,2,Our teacher always drinks milk.,우리 선생님은 항상 우유를 마신다.,drinks,drinks / drank / is drinking,always는 반복·습관 → 현재형 (3인칭 단수 → -s)
+117,1,I ate breakfast last night.,나는 어젯밤 아침을 먹었다.,ate,ate / will eat / eat,last night는 지난 시점 → 과거형
+118,1,Her friends take a shower every day.,그녀의 친구들은 매일 샤워를 한다.,take,take / took / are taking,every day는 반복·습관 → 현재형
+119,2,They are swimming in the sea at the moment.,그들은 지금 이 순간 바다에서 수영하고 있다.,are swimming,are swimming / swam / swim,at the moment는 지금 하고 있는 일 → be + -ing (현재진행)
+120,2,Mina is playing the guitar now.,미나는 지금 기타를 치고 있다.,is playing,is playing / played / will play,now는 지금 하고 있는 일 → be + -ing (현재진행)
+121,1,I will study English soon.,나는 곧 영어를 공부할 것이다.,will study,will study / am studying / study,soon는 앞으로의 일 → will + 동사원형
+122,1,She drew pictures two days ago.,그녀는 이틀 전에 그림을 그렸다.,drew,drew / is drawing / will draw,two days ago는 지난 시점 → 과거형
+123,1,My parents write letters every morning.,부모님은 매일 아침 편지를 쓴다.,write,write / wrote / are writing,every morning는 반복·습관 → 현재형
+124,1,Tom learned Chinese yesterday.,톰은 어제 중국어를 배웠다.,learned,learned / is learning / learns,yesterday는 지난 시점 → 과거형
+125,1,The girls always eat breakfast.,그 소녀들은 항상 아침을 먹는다.,eat,eat / ate / are eating,always는 반복·습관 → 현재형
+126,1,We listen to music twice a week.,우리는 일주일에 두 번 음악을 듣는다.,listen,listen / listened / are listening,twice a week는 반복·습관 → 현재형
+127,1,I walked to work last Sunday.,나는 지난 일요일에 직장에 걸어갔다.,walked,walked / am walking / walk,last Sunday는 지난 시점 → 과거형
+128,1,Mina will make cookies tomorrow.,미나는 내일 쿠키를 만들 것이다.,will make,will make / made / will to make,tomorrow는 앞으로의 일 → will + 동사원형
+129,2,She often calls a friend.,그녀는 자주 친구에게 전화한다.,calls,calls / called / is calling,often는 반복·습관 → 현재형 (3인칭 단수 → -s)
+130,1,The students will open the window tonight.,학생들은 오늘 밤에 창문을 열 것이다.,will open,will open / opened / open,tonight는 앞으로의 일 → will + 동사원형
+131,2,Tom is learning Chinese right now.,톰은 바로 지금 중국어를 배우고 있다.,is learning,is learning / learned / learns,right now는 지금 하고 있는 일 → be + -ing (현재진행)
+132,1,I drink milk every weekend.,나는 주말마다 우유를 마신다.,drink,drink / drank / will drink,every weekend는 반복·습관 → 현재형
+133,2,The students are drawing pictures right now.,학생들은 바로 지금 그림을 그리고 있다.,are drawing,are drawing / will draw / draw,right now는 지금 하고 있는 일 → be + -ing (현재진행)
+134,2,The girls are listening to music right now.,그 소녀들은 바로 지금 음악을 듣고 있다.,are listening,are listening / listen / listened,right now는 지금 하고 있는 일 → be + -ing (현재진행)
+135,2,Tom goes to school on Sundays.,톰은 일요일마다 학교에 간다.,goes,goes / went / is going,on Sundays는 반복·습관 → 현재형 (3인칭 단수 → -s)
+136,1,They sang songs yesterday.,그들은 어제 노래를 불렀다.,sang,sang / are singing / sing,yesterday는 지난 시점 → 과거형
+137,1,The students will clean the room tonight.,학생들은 오늘 밤에 방을 청소할 것이다.,will clean,will clean / clean / are cleaning,tonight는 앞으로의 일 → will + 동사원형
+138,1,I played soccer two days ago.,나는 이틀 전에 축구를 했다.,played,played / play / am playing,two days ago는 지난 시점 → 과거형
+139,1,Her friends study English every day.,그녀의 친구들은 매일 영어를 공부한다.,study,study / studied / are studying,every day는 반복·습관 → 현재형
+140,1,He sang songs last Sunday.,그는 지난 일요일에 노래를 불렀다.,sang,sang / sings / will sing,last Sunday는 지난 시점 → 과거형
+141,1,My parents watched TV last year.,부모님은 작년에 TV를 봤다.,watched,watched / will watch / are watching,last year는 지난 시점 → 과거형
+142,2,He is speaking English at the moment.,그는 지금 이 순간 영어를 말하고 있다.,is speaking,is speaking / spoke / will speak,at the moment는 지금 하고 있는 일 → be + -ing (현재진행)
+143,2,The boy is watching TV right now.,그 소년은 바로 지금 TV를 보고 있다.,is watching,is watching / watches / watched,right now는 지금 하고 있는 일 → be + -ing (현재진행)
+144,1,She watched TV last Sunday.,그녀는 지난 일요일에 TV를 봤다.,watched,watched / will watch / is watching,last Sunday는 지난 시점 → 과거형
+145,1,I played soccer last Sunday.,나는 지난 일요일에 축구를 했다.,played,played / will play / am playing,last Sunday는 지난 시점 → 과거형
+146,1,You drank milk last night.,너는 어젯밤 우유를 마셨다.,drank,drank / will drink / drink,last night는 지난 시점 → 과거형
+147,1,The students will make cookies tonight.,학생들은 오늘 밤에 쿠키를 만들 것이다.,will make,will make / make / are making,tonight는 앞으로의 일 → will + 동사원형
+148,1,I will walk to work next year.,나는 내년에 직장에 걸어갈 것이다.,will walk,will walk / will to walk / will does walk,next year는 앞으로의 일 → will + 동사원형
+149,1,Tom called a friend two days ago.,톰은 이틀 전에 친구에게 전화했다.,called,called / will call / is calling,two days ago는 지난 시점 → 과거형
+150,2,The boy often learns Chinese.,그 소년은 자주 중국어를 배운다.,learns,learns / learned / is learning,often는 반복·습관 → 현재형 (3인칭 단수 → -s)
+151,1,I will play the guitar next week.,나는 다음 주에 기타를 칠 것이다.,will play,will play / will to play / played,next week는 앞으로의 일 → will + 동사원형
+152,2,He listens to music on Sundays.,그는 일요일마다 음악을 듣는다.,listens,listens / listened / will listen,on Sundays는 반복·습관 → 현재형 (3인칭 단수 → -s)
+153,2,Our teacher always draws pictures.,우리 선생님은 항상 그림을 그린다.,draws,draws / drew / will draw,always는 반복·습관 → 현재형 (3인칭 단수 → -s)
+154,2,She usually reads books.,그녀는 보통 책을 읽는다.,reads,reads / read / will read,usually는 반복·습관 → 현재형 (3인칭 단수 → -s)
+155,2,The boy cleans the room every weekend.,그 소년은 주말마다 방을 청소한다.,cleans,cleans / cleaned / will clean,every weekend는 반복·습관 → 현재형 (3인칭 단수 → -s)
+156,2,She rides a bike every weekend.,그녀는 주말마다 자전거를 탄다.,rides,rides / rode / is riding,every weekend는 반복·습관 → 현재형 (3인칭 단수 → -s)
+157,2,Our teacher is buying snacks now.,우리 선생님은 지금 간식을 사고 있다.,is buying,is buying / will buy / bought,now는 지금 하고 있는 일 → be + -ing (현재진행)
+158,2,Mina is cleaning the room at the moment.,미나는 지금 이 순간 방을 청소하고 있다.,is cleaning,is cleaning / cleaned / will clean,at the moment는 지금 하고 있는 일 → be + -ing (현재진행)
+159,2,The boy is listening to music now.,그 소년은 지금 음악을 듣고 있다.,is listening,is listening / listened / listens,now는 지금 하고 있는 일 → be + -ing (현재진행)
+160,2,I am making cookies right now.,나는 바로 지금 쿠키를 만들고 있다.,am making,am making / made / make,right now는 지금 하고 있는 일 → be + -ing (현재진행)
+161,2,He buys snacks twice a week.,그는 일주일에 두 번 간식을 산다.,buys,buys / bought / is buying,twice a week는 반복·습관 → 현재형 (3인칭 단수 → -s)
+162,2,The boy swims in the sea on Sundays.,그 소년은 일요일마다 바다에서 수영한다.,swims,swims / swam / is swimming,on Sundays는 반복·습관 → 현재형 (3인칭 단수 → -s)
+163,2,The students are going to school right now.,학생들은 바로 지금 학교에 가고 있다.,are going,are going / will go / went,right now는 지금 하고 있는 일 → be + -ing (현재진행)
+164,2,Tom is studying English now.,톰은 지금 영어를 공부하고 있다.,is studying,is studying / studies / studied,now는 지금 하고 있는 일 → be + -ing (현재진행)
+165,2,She opens the window every day.,그녀는 매일 창문을 연다.,opens,opens / opened / will open,every day는 반복·습관 → 현재형 (3인칭 단수 → -s)
+166,2,Her friends are calling a friend now.,그녀의 친구들은 지금 친구에게 전화하고 있다.,are calling,are calling / call / called,now는 지금 하고 있는 일 → be + -ing (현재진행)
+167,2,Tom uses a computer every weekend.,톰은 주말마다 컴퓨터를 사용한다.,uses,uses / used / will use,every weekend는 반복·습관 → 현재형 (3인칭 단수 → -s)
+168,2,Tom sings songs every day.,톰은 매일 노래를 부른다.,sings,sings / sang / is singing,every day는 반복·습관 → 현재형 (3인칭 단수 → -s)
+169,2,Tom writes letters on Sundays.,톰은 일요일마다 편지를 쓴다.,writes,writes / wrote / will write,on Sundays는 반복·습관 → 현재형 (3인칭 단수 → -s)
+170,2,He eats breakfast every morning.,그는 매일 아침 아침을 먹는다.,eats,eats / ate / is eating,every morning는 반복·습관 → 현재형 (3인칭 단수 → -s)
+171,2,Our teacher opens the window twice a week.,우리 선생님은 일주일에 두 번 창문을 연다.,opens,opens / opened / will open,twice a week는 반복·습관 → 현재형 (3인칭 단수 → -s)
+172,2,My sister plays the guitar every weekend.,내 여동생은 주말마다 기타를 친다.,plays,plays / played / is playing,every weekend는 반복·습관 → 현재형 (3인칭 단수 → -s)
+173,2,My sister is playing soccer now.,내 여동생은 지금 축구를 하고 있다.,is playing,is playing / plays / played,now는 지금 하고 있는 일 → be + -ing (현재진행)
+174,2,She always uses a computer.,그녀는 항상 컴퓨터를 사용한다.,uses,uses / used / will use,always는 반복·습관 → 현재형 (3인칭 단수 → -s)
+175,2,She is reading books at the moment.,그녀는 지금 이 순간 책을 읽고 있다.,is reading,is reading / reads / will read,at the moment는 지금 하고 있는 일 → be + -ing (현재진행)
+176,2,Tom is speaking English right now.,톰은 바로 지금 영어를 말하고 있다.,is speaking,is speaking / spoke / will speak,right now는 지금 하고 있는 일 → be + -ing (현재진행)
+177,2,Tom makes cookies every day.,톰은 매일 쿠키를 만든다.,makes,makes / made / will make,every day는 반복·습관 → 현재형 (3인칭 단수 → -s)
+178,2,The boy watches TV every day.,그 소년은 매일 TV를 본다.,watches,watches / watched / will watch,every day는 반복·습관 → 현재형 (3인칭 단수 → -s)
+179,2,The girls are swimming in the sea right now.,그 소녀들은 바로 지금 바다에서 수영하고 있다.,are swimming,are swimming / swim / swam,right now는 지금 하고 있는 일 → be + -ing (현재진행)
+180,2,He sings songs every day.,그는 매일 노래를 부른다.,sings,sings / sang / will sing,every day는 반복·습관 → 현재형 (3인칭 단수 → -s)
+181,2,Mina is drinking milk now.,미나는 지금 우유를 마시고 있다.,is drinking,is drinking / drank / drinks,now는 지금 하고 있는 일 → be + -ing (현재진행)
+182,2,Tom is reading books at the moment.,톰은 지금 이 순간 책을 읽고 있다.,is reading,is reading / read / will read,at the moment는 지금 하고 있는 일 → be + -ing (현재진행)
+183,2,She often walks to work.,그녀는 자주 직장에 걸어간다.,walks,walks / walked / will walk,often는 반복·습관 → 현재형 (3인칭 단수 → -s)
+184,2,My brother is catching the bus at the moment.,내 형은 지금 이 순간 버스를 타고 있다.,is catching,is catching / caught / catches,at the moment는 지금 하고 있는 일 → be + -ing (현재진행)
+185,2,Our teacher plays the guitar twice a week.,우리 선생님은 일주일에 두 번 기타를 친다.,plays,plays / played / will play,twice a week는 반복·습관 → 현재형 (3인칭 단수 → -s)
+186,2,Mina drinks milk every weekend.,미나는 주말마다 우유를 마신다.,drinks,drinks / drank / is drinking,every weekend는 반복·습관 → 현재형 (3인칭 단수 → -s)
+187,2,You are drinking milk at the moment.,너는 지금 이 순간 우유를 마시고 있다.,are drinking,are drinking / drank / will drink,at the moment는 지금 하고 있는 일 → be + -ing (현재진행)
+188,2,The boy speaks English every morning.,그 소년은 매일 아침 영어를 말한다.,speaks,speaks / spoke / will speak,every morning는 반복·습관 → 현재형 (3인칭 단수 → -s)
+189,2,Tom buys snacks every weekend.,톰은 주말마다 간식을 산다.,buys,buys / bought / is buying,every weekend는 반복·습관 → 현재형 (3인칭 단수 → -s)
+190,2,My sister often learns Chinese.,내 여동생은 자주 중국어를 배운다.,learns,learns / learned / will learn,often는 반복·습관 → 현재형 (3인칭 단수 → -s)
+191,2,Tom calls a friend on Sundays.,톰은 일요일마다 친구에게 전화한다.,calls,calls / called / will call,on Sundays는 반복·습관 → 현재형 (3인칭 단수 → -s)
+192,2,He opens the window every day.,그는 매일 창문을 연다.,opens,opens / opened / is opening,every day는 반복·습관 → 현재형 (3인칭 단수 → -s)
+193,2,You are drinking milk now.,너는 지금 우유를 마시고 있다.,are drinking,are drinking / will drink / drink,now는 지금 하고 있는 일 → be + -ing (현재진행)
+194,2,You are buying snacks right now.,너는 바로 지금 간식을 사고 있다.,are buying,are buying / will buy / bought,right now는 지금 하고 있는 일 → be + -ing (현재진행)
+195,2,The boy always reads books.,그 소년은 항상 책을 읽는다.,reads,reads / read / is reading,always는 반복·습관 → 현재형 (3인칭 단수 → -s)
+196,2,Mina draws pictures every morning.,미나는 매일 아침 그림을 그린다.,draws,draws / drew / will draw,every morning는 반복·습관 → 현재형 (3인칭 단수 → -s)
+197,2,Our teacher always speaks English.,우리 선생님은 항상 영어를 말한다.,speaks,speaks / spoke / is speaking,always는 반복·습관 → 현재형 (3인칭 단수 → -s)
+198,2,My brother is swimming in the sea at the moment.,내 형은 지금 이 순간 바다에서 수영하고 있다.,is swimming,is swimming / will swim / swims,at the moment는 지금 하고 있는 일 → be + -ing (현재진행)
+199,2,My brother is making cookies at the moment.,내 형은 지금 이 순간 쿠키를 만들고 있다.,is making,is making / made / will make,at the moment는 지금 하고 있는 일 → be + -ing (현재진행)
+200,2,You are reading books right now.,너는 바로 지금 책을 읽고 있다.,are reading,are reading / read / will read,right now는 지금 하고 있는 일 → be + -ing (현재진행)
+201,2,Our teacher is calling a friend now.,우리 선생님은 지금 친구에게 전화하고 있다.,is calling,is calling / will call / called,now는 지금 하고 있는 일 → be + -ing (현재진행)
+202,2,Her friends are eating breakfast now.,그녀의 친구들은 지금 아침을 먹고 있다.,are eating,are eating / eat / will eat,now는 지금 하고 있는 일 → be + -ing (현재진행)
+203,2,Tom always writes letters.,톰은 항상 편지를 쓴다.,writes,writes / wrote / is writing,always는 반복·습관 → 현재형 (3인칭 단수 → -s)
+204,2,They are singing songs at the moment.,그들은 지금 이 순간 노래를 부르고 있다.,are singing,are singing / will sing / sing,at the moment는 지금 하고 있는 일 → be + -ing (현재진행)
+205,2,My brother listens to music on Sundays.,내 형은 일요일마다 음악을 듣는다.,listens,listens / listened / is listening,on Sundays는 반복·습관 → 현재형 (3인칭 단수 → -s)
+206,2,He usually watches TV.,그는 보통 TV를 본다.,watches,watches / watched / will watch,usually는 반복·습관 → 현재형 (3인칭 단수 → -s)
+207,2,Her friends are cleaning the room now.,그녀의 친구들은 지금 방을 청소하고 있다.,are cleaning,are cleaning / will clean / cleaned,now는 지금 하고 있는 일 → be + -ing (현재진행)
+208,2,The boy eats breakfast twice a week.,그 소년은 일주일에 두 번 아침을 먹는다.,eats,eats / ate / is eating,twice a week는 반복·습관 → 현재형 (3인칭 단수 → -s)
+209,2,Our teacher watches TV on Sundays.,우리 선생님은 일요일마다 TV를 본다.,watches,watches / watched / will watch,on Sundays는 반복·습관 → 현재형 (3인칭 단수 → -s)
+210,2,Mina goes to school every weekend.,미나는 주말마다 학교에 간다.,goes,goes / went / will go,every weekend는 반복·습관 → 현재형 (3인칭 단수 → -s)
+211,2,Her friends are learning Chinese right now.,그녀의 친구들은 바로 지금 중국어를 배우고 있다.,are learning,are learning / will learn / learn,right now는 지금 하고 있는 일 → be + -ing (현재진행)
+212,2,Tom is playing the guitar now.,톰은 지금 기타를 치고 있다.,is playing,is playing / will play / played,now는 지금 하고 있는 일 → be + -ing (현재진행)
+213,2,She calls a friend every morning.,그녀는 매일 아침 친구에게 전화한다.,calls,calls / called / is calling,every morning는 반복·습관 → 현재형 (3인칭 단수 → -s)
+214,2,He visits grandparents twice a week.,그는 일주일에 두 번 조부모님을 방문한다.,visits,visits / visited / is visiting,twice a week는 반복·습관 → 현재형 (3인칭 단수 → -s)
+215,2,Tom often swims in the sea.,톰은 자주 바다에서 수영한다.,swims,swims / swam / is swimming,often는 반복·습관 → 현재형 (3인칭 단수 → -s)
+216,2,Our teacher rides a bike every morning.,우리 선생님은 매일 아침 자전거를 탄다.,rides,rides / rode / is riding,every morning는 반복·습관 → 현재형 (3인칭 단수 → -s)
+217,2,My sister uses a computer every weekend.,내 여동생은 주말마다 컴퓨터를 사용한다.,uses,uses / used / is using,every weekend는 반복·습관 → 현재형 (3인칭 단수 → -s)
+218,2,We are catching the bus right now.,우리는 바로 지금 버스를 타고 있다.,are catching,are catching / catch / caught,right now는 지금 하고 있는 일 → be + -ing (현재진행)
+219,2,The boy cooks dinner on Sundays.,그 소년은 일요일마다 저녁을 요리한다.,cooks,cooks / cooked / will cook,on Sundays는 반복·습관 → 현재형 (3인칭 단수 → -s)
+220,2,The students are writing letters at the moment.,학생들은 지금 이 순간 편지를 쓰고 있다.,are writing,are writing / wrote / write,at the moment는 지금 하고 있는 일 → be + -ing (현재진행)
+221,3,"If it rains tomorrow, we will stay home.",내일 비가 오면 우리는 집에 있을 것이다.,rains,rains / will rain / is raining,시간·조건 부사절에서는 미래를 현재형으로 → rains
+222,3,I will call you when I get home.,집에 도착하면 전화할게.,get,get / will get / am getting,when 시간절에서는 미래 대신 현재형 → get
+223,3,She will tell us as soon as she arrives.,그녀는 도착하자마자 우리에게 말해 줄 것이다.,arrives,arrives / will arrive / arrived,as soon as 시간절 → 현재형
+224,3,Let's wait until the rain stops.,비가 그칠 때까지 기다리자.,stops,stops / will stop / stopped,until 시간절 → 현재형
+225,3,I know the answer. Please don't tell me.,나는 답을 알고 있어. 말하지 마.,know,know / am knowing / knew,know 같은 상태 동사는 진행형을 쓰지 않아요.
+226,3,I want a new phone right now.,나는 지금 새 휴대전화를 원한다.,want,want / am wanting / will want,want는 상태 동사 → 진행형 불가
+227,3,The sun rises in the east.,해는 동쪽에서 뜬다.,rises,rises / rose / is rising,불변의 진리는 항상 현재형
+228,3,Water boils at 100 degrees Celsius.,물은 섭씨 100도에서 끓는다.,boils,boils / boiled / is boiling,과학적 사실 → 현재형
+229,3,The Earth goes around the sun.,지구는 태양 주위를 돈다.,goes,goes / went / is going,불변의 진리 → 현재형
+230,3,Columbus discovered America in 1492.,콜럼버스는 1492년에 아메리카를 발견했다.,discovered,discovered / discovers / has discovered,역사적 사실 → 과거형
+231,3,World War II ended in 1945.,제2차 세계대전은 1945년에 끝났다.,ended,ended / ends / will end,역사적 사실 → 과거형
+232,3,"While I was watching TV, the phone rang.",TV를 보고 있는데 전화가 울렸다.,was watching,was watching / watched / watch,한창 하던 중에 일어난 일 → 과거진행
+233,3,"When I arrived, they were having dinner.",내가 도착했을 때 그들은 저녁을 먹고 있었다.,were having,were having / have / will have,도착한 시점에 진행 중 → 과거진행
+234,3,She is always complaining about the weather.,그녀는 늘 날씨에 대해 불평한다.,complaining,complaining / complain / complained,be동사 뒤에서 진행형을 만드는 현재분사 complaining을 고릅니다.
+235,3,The train leaves at 7 tomorrow morning.,기차는 내일 아침 7시에 출발한다.,leaves,leaves / left / leaving,시간표에 정해진 미래 → 현재형
+236,3,The meeting starts at nine tomorrow.,회의는 내일 9시에 시작한다.,starts,starts / started / starting,시간표에 정해진 미래 → 현재형
+237,3,He said he would come the next day.,그는 다음 날 오겠다고 말했다.,would come,would come / will come / comes,과거에 한 말 속의 미래 → would
+238,3,She told me that she had a headache.,그녀는 두통이 있다고 말했다.,had,had / has / will have,시제 일치: 과거에 말했으므로 had
+239,3,I have been to Paris three times so far.,나는 지금까지 파리에 세 번 가 봤다.,have been,have been / went / am going,경험은 현재완료
+240,3,Look! It is raining outside.,봐! 밖에 비가 오고 있어.,is raining,is raining / rains / rained,Look!은 지금 눈앞의 상황 → 현재진행
+241,3,Listen! Someone is knocking at the door.,들어봐! 누군가 문을 두드리고 있어.,is knocking,is knocking / knocks / knocked,Listen!은 지금 일어나는 일 → 현재진행
+242,3,He has breakfast at seven every day.,그는 매일 7시에 아침을 먹는다.,has,has / is having / had,every day는 반복 → 현재형
+243,3,We are going to the beach next weekend.,우리는 다음 주말에 해변에 갈 예정이다.,are going,are going / went / go to,이미 정해진 가까운 미래 → be going to / 현재진행
+244,3,I will help you with your homework tonight.,오늘 밤에 숙제 도와줄게.,will help,will help / helped / helps,그 자리에서 정한 의지 → will
+245,3,It looks like it is going to rain.,비가 올 것 같아.,is going to,is going to / is / was,근거가 있는 예측 → be going to
+246,3,"By the way, I saw you at the station yesterday.",그런데 어제 역에서 널 봤어.,saw,saw / see / have seen,yesterday → 과거형
+247,3,He lived in Busan when he was a child.,그는 어렸을 때 부산에 살았다.,lived,lived / lives / has lived,과거의 때를 나타내는 when절 → 과거형
+248,3,My dad reads the newspaper every morning.,아버지는 매일 아침 신문을 읽으신다.,reads,reads / is reading / read,반복되는 습관 → 현재형
+249,3,What were you doing at 9 last night?,어젯밤 9시에 뭐 하고 있었니?,were,were / are / did,과거의 특정 시점 진행 → were + -ing
+250,3,I will give it to him when he arrives here.,그가 여기 오면 그에게 그것을 줄게.,arrives,arrives / will arrive / arrived,시간·조건을 나타내는 부사절에서는 미래 대신 현재형을 써요.
+251,3,"If she studies hard, she will pass the exam.",열심히 공부하면 그녀는 시험에 합격할 것이다.,studies,studies / will study / studied,시간·조건을 나타내는 부사절에서는 미래 대신 현재형을 써요.
+252,3,"Before you leave home, turn off the lights.",집을 나서기 전에 불을 꺼라.,leave,leave / will leave / left,시간·조건을 나타내는 부사절에서는 미래 대신 현재형을 써요.
+253,3,"After he finishes dinner, he will do his homework.",저녁을 다 먹고 나서 그는 숙제를 할 것이다.,finishes,finishes / will finish / finished,시간·조건을 나타내는 부사절에서는 미래 대신 현재형을 써요.
+254,3,I will wait here until you come back.,네가 돌아올 때까지 여기서 기다릴게.,come,come / will come / came,시간·조건을 나타내는 부사절에서는 미래 대신 현재형을 써요.
+255,3,"Unless you leave now, you will miss the bus.",지금 떠나지 않으면 버스를 놓칠 것이다.,leave,leave / will leave / left,시간·조건을 나타내는 부사절에서는 미래 대신 현재형을 써요.
+256,3,"As soon as the movie ends, we will leave.",영화가 끝나자마자 우리는 떠날 것이다.,ends,ends / will end / ended,시간·조건을 나타내는 부사절에서는 미래 대신 현재형을 써요.
+257,3,I wonder what he will do tomorrow.,그가 내일 뭘 할지 궁금하다.,will do,will do / will to do / will does do,시간·조건을 나타내는 부사절에서는 미래 대신 현재형을 써요.
+258,3,We will go on a picnic if the weather is fine.,날씨가 좋으면 우리는 소풍 갈 것이다.,is,is / will be / was,시간·조건을 나타내는 부사절에서는 미래 대신 현재형을 써요.
+259,3,"When the bell rings, the class will begin.",종이 울리면 수업이 시작될 것이다.,rings,rings / will ring / rang,시간·조건을 나타내는 부사절에서는 미래 대신 현재형을 써요.
+260,3,"If Tom buys snacks tomorrow, I will be happy.",톰이 내일 간식을 사면 나는 기쁠 것이다.,buys,buys / will buy / bought,조건 if절에서는 미래를 현재형으로 써요.
+261,3,"If she writes letters tomorrow, I will be happy.",그녀가 내일 편지를 쓰면 나는 기쁠 것이다.,writes,writes / will write / wrote,조건 if절에서는 미래를 현재형으로 써요.
+262,3,"If we walk to work tomorrow, I will be happy.",우리가 내일 직장에 걸어가면 나는 기쁠 것이다.,walk,walk / will walk / walked,조건 if절에서는 미래를 현재형으로 써요.
+263,3,"If she uses a computer tomorrow, I will be happy.",그녀가 내일 컴퓨터를 사용하면 나는 기쁠 것이다.,uses,uses / will use / used,조건 if절에서는 미래를 현재형으로 써요.
+264,3,"If the boy uses a computer tomorrow, I will be happy.",그 소년이 내일 컴퓨터를 사용하면 나는 기쁠 것이다.,uses,uses / will use / used,조건 if절에서는 미래를 현재형으로 써요.
+265,3,"If my brother eats breakfast tomorrow, I will be happy.",내 형이 내일 아침을 먹으면 나는 기쁠 것이다.,eats,eats / will eat / ate,조건 if절에서는 미래를 현재형으로 써요.
+266,3,"If we listen to music tomorrow, I will be happy.",우리가 내일 음악을 들면 나는 기쁠 것이다.,listen,listen / will listen / listened,조건 if절에서는 미래를 현재형으로 써요.
+267,3,"If the girls buy snacks tomorrow, I will be happy.",그 소녀들이 내일 간식을 사면 나는 기쁠 것이다.,buy,buy / will buy / bought,조건 if절에서는 미래를 현재형으로 써요.
+268,3,"If my brother writes letters tomorrow, I will be happy.",내 형이 내일 편지를 쓰면 나는 기쁠 것이다.,writes,writes / will write / wrote,조건 if절에서는 미래를 현재형으로 써요.
+269,3,"If her friends drink milk tomorrow, I will be happy.",그녀의 친구들이 내일 우유를 마시면 나는 기쁠 것이다.,drink,drink / will drink / drank,조건 if절에서는 미래를 현재형으로 써요.
+270,3,"If my parents open the window tomorrow, I will be happy.",부모님이 내일 창문을 열면 나는 기쁠 것이다.,open,open / will open / opened,조건 if절에서는 미래를 현재형으로 써요.
+271,3,"If the girls open the window tomorrow, I will be happy.",그 소녀들이 내일 창문을 열면 나는 기쁠 것이다.,open,open / will open / opened,조건 if절에서는 미래를 현재형으로 써요.
+272,3,"If Mina plays soccer tomorrow, I will be happy.",미나가 내일 축구를 하면 나는 기쁠 것이다.,plays,plays / will play / played,조건 if절에서는 미래를 현재형으로 써요.
+273,3,"If you swim in the sea tomorrow, I will be happy.",네가 내일 바다에서 수영하면 나는 기쁠 것이다.,swim,swim / will swim / swam,조건 if절에서는 미래를 현재형으로 써요.
+274,3,"If the students go to school tomorrow, I will be happy.",학생들이 내일 학교에 가면 나는 기쁠 것이다.,go,go / will go / went,조건 if절에서는 미래를 현재형으로 써요.
+275,3,"If they call a friend tomorrow, I will be happy.",그들이 내일 친구에게 전화하면 나는 기쁠 것이다.,call,call / will call / called,조건 if절에서는 미래를 현재형으로 써요.
+276,3,"If the boy drinks milk tomorrow, I will be happy.",그 소년이 내일 우유를 마시면 나는 기쁠 것이다.,drinks,drinks / will drink / drank,조건 if절에서는 미래를 현재형으로 써요.
+277,3,"If her friends go to school tomorrow, I will be happy.",그녀의 친구들이 내일 학교에 가면 나는 기쁠 것이다.,go,go / will go / went,조건 if절에서는 미래를 현재형으로 써요.
+278,3,"If they sing songs tomorrow, I will be happy.",그들이 내일 노래를 부르면 나는 기쁠 것이다.,sing,sing / will sing / sang,조건 if절에서는 미래를 현재형으로 써요.
+279,3,"If she sings songs tomorrow, I will be happy.",그녀가 내일 노래를 부르면 나는 기쁠 것이다.,sings,sings / will sing / sang,조건 if절에서는 미래를 현재형으로 써요.
+280,3,"If we go to school tomorrow, I will be happy.",우리가 내일 학교에 가면 나는 기쁠 것이다.,go,go / will go / went,조건 if절에서는 미래를 현재형으로 써요.
+281,3,"If they drink milk tomorrow, I will be happy.",그들이 내일 우유를 마시면 나는 기쁠 것이다.,drink,drink / will drink / drank,조건 if절에서는 미래를 현재형으로 써요.
+282,3,"If the boy eats breakfast tomorrow, I will be happy.",그 소년이 내일 아침을 먹으면 나는 기쁠 것이다.,eats,eats / will eat / ate,조건 if절에서는 미래를 현재형으로 써요.
+283,3,"If my parents play soccer tomorrow, I will be happy.",부모님이 내일 축구를 하면 나는 기쁠 것이다.,play,play / will play / played,조건 if절에서는 미래를 현재형으로 써요.
+284,3,"If my brother cooks dinner tomorrow, I will be happy.",내 형이 내일 저녁을 요리하면 나는 기쁠 것이다.,cooks,cooks / will cook / cooked,조건 if절에서는 미래를 현재형으로 써요.
+285,3,"If our teacher drinks milk tomorrow, I will be happy.",우리 선생님이 내일 우유를 마시면 나는 기쁠 것이다.,drinks,drinks / will drink / drank,조건 if절에서는 미래를 현재형으로 써요.
+286,3,"If our teacher reads books tomorrow, I will be happy.",우리 선생님이 내일 책을 읽으면 나는 기쁠 것이다.,reads,reads / will read / read,조건 if절에서는 미래를 현재형으로 써요.
+287,3,"If my brother calls a friend tomorrow, I will be happy.",내 형이 내일 친구에게 전화하면 나는 기쁠 것이다.,calls,calls / will call / called,조건 if절에서는 미래를 현재형으로 써요.
+288,3,"If the girls watch TV tomorrow, I will be happy.",그 소녀들이 내일 TV를 보면 나는 기쁠 것이다.,watch,watch / will watch / watched,조건 if절에서는 미래를 현재형으로 써요.
+289,3,"If my brother walks to work tomorrow, I will be happy.",내 형이 내일 직장에 걸어가면 나는 기쁠 것이다.,walks,walks / will walk / walked,조건 if절에서는 미래를 현재형으로 써요.
+290,3,"If my sister rides a bike tomorrow, I will be happy.",내 여동생이 내일 자전거를 타면 나는 기쁠 것이다.,rides,rides / will ride / rode,조건 if절에서는 미래를 현재형으로 써요.
+291,3,"If you clean the room tomorrow, I will be happy.",네가 내일 방을 청소하면 나는 기쁠 것이다.,clean,clean / will clean / cleaned,조건 if절에서는 미래를 현재형으로 써요.
+292,3,"If Mina opens the window tomorrow, I will be happy.",미나가 내일 창문을 열면 나는 기쁠 것이다.,opens,opens / will open / opened,조건 if절에서는 미래를 현재형으로 써요.
+293,3,"If the boy walks to work tomorrow, I will be happy.",그 소년이 내일 직장에 걸어가면 나는 기쁠 것이다.,walks,walks / will walk / walked,조건 if절에서는 미래를 현재형으로 써요.
+294,3,"If they study English tomorrow, I will be happy.",그들이 내일 영어를 공부하면 나는 기쁠 것이다.,study,study / will study / studied,조건 if절에서는 미래를 현재형으로 써요.
+295,3,"If she washes the dishes tomorrow, I will be happy.",그녀가 내일 설거지를 하면 나는 기쁠 것이다.,washes,washes / will wash / washed,조건 if절에서는 미래를 현재형으로 써요.
+296,3,"If the girls study English tomorrow, I will be happy.",그 소녀들이 내일 영어를 공부하면 나는 기쁠 것이다.,study,study / will study / studied,조건 if절에서는 미래를 현재형으로 써요.
+297,3,"If he opens the window tomorrow, I will be happy.",그가 내일 창문을 열면 나는 기쁠 것이다.,opens,opens / will open / opened,조건 if절에서는 미래를 현재형으로 써요.
+298,3,"If they write letters tomorrow, I will be happy.",그들이 내일 편지를 쓰면 나는 기쁠 것이다.,write,write / will write / wrote,조건 if절에서는 미래를 현재형으로 써요.
+299,3,"If Tom drinks milk tomorrow, I will be happy.",톰이 내일 우유를 마시면 나는 기쁠 것이다.,drinks,drinks / will drink / drank,조건 if절에서는 미래를 현재형으로 써요.
+300,3,"If my brother opens the window tomorrow, I will be happy.",내 형이 내일 창문을 열면 나는 기쁠 것이다.,opens,opens / will open / opened,조건 if절에서는 미래를 현재형으로 써요.
+301,3,"If the students cook dinner tomorrow, I will be happy.",학생들이 내일 저녁을 요리하면 나는 기쁠 것이다.,cook,cook / will cook / cooked,조건 if절에서는 미래를 현재형으로 써요.
+302,3,"If the boy speaks English tomorrow, I will be happy.",그 소년이 내일 영어를 말하면 나는 기쁠 것이다.,speaks,speaks / will speak / spoke,조건 if절에서는 미래를 현재형으로 써요.
+303,3,"If my parents catch the bus tomorrow, I will be happy.",부모님이 내일 버스를 타면 나는 기쁠 것이다.,catch,catch / will catch / caught,조건 if절에서는 미래를 현재형으로 써요.
+304,3,"If our teacher speaks English tomorrow, I will be happy.",우리 선생님이 내일 영어를 말하면 나는 기쁠 것이다.,speaks,speaks / will speak / spoke,조건 if절에서는 미래를 현재형으로 써요.
+305,3,"If the students play soccer tomorrow, I will be happy.",학생들이 내일 축구를 하면 나는 기쁠 것이다.,play,play / will play / played,조건 if절에서는 미래를 현재형으로 써요.
+306,3,"If Mina eats breakfast tomorrow, I will be happy.",미나가 내일 아침을 먹으면 나는 기쁠 것이다.,eats,eats / will eat / ate,조건 if절에서는 미래를 현재형으로 써요.
+307,3,"If her friends call a friend tomorrow, I will be happy.",그녀의 친구들이 내일 친구에게 전화하면 나는 기쁠 것이다.,call,call / will call / called,조건 if절에서는 미래를 현재형으로 써요.
+308,3,"If my brother listens to music tomorrow, I will be happy.",내 형이 내일 음악을 들면 나는 기쁠 것이다.,listens,listens / will listen / listened,조건 if절에서는 미래를 현재형으로 써요.
+309,3,"If my sister eats breakfast tomorrow, I will be happy.",내 여동생이 내일 아침을 먹으면 나는 기쁠 것이다.,eats,eats / will eat / ate,조건 if절에서는 미래를 현재형으로 써요.
+310,3,"If my brother watches TV tomorrow, I will be happy.",내 형이 내일 TV를 보면 나는 기쁠 것이다.,watches,watches / will watch / watched,조건 if절에서는 미래를 현재형으로 써요.
+311,1,I am going to visit my aunt.,나는 이모를 방문할 예정이다.,to,to / for / at,be going to + 동사원형: 미래 계획
+312,2,"When I get home, I'll call you.",집에 도착하면 전화할게.,get,get / will get / got,시간 부사절에서는 미래를 현재형으로
+313,2,He was reading when I came in.,내가 들어왔을 때 그는 책을 읽고 있었다.,came,came / come / was come,과거진행(was reading) + 과거의 한 시점(came)
+314,2,I was watching TV when the phone rang.,TV를 보고 있는데 전화가 울렸다.,rang,rang / rings / has rung,과거진행 뒤의 짧은 사건은 단순과거
+315,3,"By next year, I will have lived here for ten years.",내년이면 나는 여기에 10년째 살게 된다.,will have lived,will have lived / will live / have lived,미래완료: will have p.p. (미래 시점까지의 계속)
+316,3,My parents were buying some bread when I arrived yesterday.,내가 어제 도착했을 때 부모님은 빵을 사고 있었다.,were buying,were buying / was buying / did buying,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+317,1,My uncle uses a smartphone every day.,삼촌은 매일 스마트폰을 사용한다.,uses,uses / used / will use,every day는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+318,2,The children don't run in the park every morning.,아이들은 매일 아침 공원에서 달리지 않는다.,run,run / runs / ran,don't/doesn't 뒤에는 동사원형
+319,1,Jisu fixed the computer yesterday.,지수는 어제 컴퓨터를 고쳤다.,fixed,fixed / fixes / will fix,yesterday는 지난 시점 → 과거형
+320,3,Jisu was looking for a wallet when I arrived yesterday.,내가 어제 도착했을 때 지수는 지갑을 찾고 있었다.,was looking,was looking / was look / did looking,어제 도착한 시점에 진행 중 → 과거진행
+321,3,My uncle was holding a meeting when I arrived yesterday.,내가 어제 도착했을 때 삼촌은 회의를 열고 있었다.,was holding,was holding / held / had held,어제 도착한 시점에 진행 중 → 과거진행
+322,1,He read a book last year.,그는 작년에 책을 읽었다.,read,read / reads / will read,last year는 지난 시점 → 과거형
+323,2,My friends will not fix the computer next Sunday.,내 친구들은 다음 일요일에 컴퓨터를 고치지 않을 것이다.,fix,fix / fixes / fixing,will 뒤에는 동사원형
+324,2,The twins were watching TV when I called.,내가 전화했을 때 쌍둥이는 TV를 보고 있었다.,were watching,were watching / watched / are watching,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+325,1,My brother ate lunch two days ago.,내 남동생은 이틀 전에 점심을 먹었다.,ate,ate / eats / will eat,two days ago는 지난 시점 → 과거형
+326,2,We were watching a movie when I called.,내가 전화했을 때 우리는 영화를 보고 있었다.,were watching,were watching / watched / are watching,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+327,1,My sister will play soccer tomorrow morning.,내 여동생은 내일 아침에 축구를 할 것이다.,will play,will play / will to play / played,tomorrow morning는 앞으로의 일 → will + 동사원형
+328,2,I don't open the window every weekend.,나는 주말마다 창문을 열지 않는다.,open,open / opens / opened,don't/doesn't 뒤에는 동사원형
+329,3,The children were selling old books when I arrived yesterday.,내가 어제 도착했을 때 아이들은 헌책을 팔고 있었다.,were selling,were selling / was selling / did selling,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+330,1,I am buying some bread now.,나는 지금 빵을 사고 있다.,am buying,am buying / buy / bought,now는 지금 진행 중인 동작 → be동사 + -ing
+331,2,I don't play computer games every weekend.,나는 주말마다 컴퓨터 게임을 하지 않는다.,play,play / plays / played,don't/doesn't 뒤에는 동사원형
+332,3,My uncle was studying math when I arrived yesterday.,내가 어제 도착했을 때 삼촌은 수학을 공부하고 있었다.,was studying,was studying / studied / had studied,어제 도착한 시점에 진행 중 → 과거진행
+333,1,The children build model houses after school.,아이들은 방과 후에 모형 집을 만든다.,build,build / built / will build,after school는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+334,2,He was looking for a wallet when I called.,내가 전화했을 때 그는 지갑을 찾고 있었다.,was looking,was looking / was look / did looking,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+335,1,She is playing soccer at the moment.,그녀는 지금 축구를 하고 있다.,is playing,is playing / plays / played,at the moment는 지금 진행 중인 동작 → be동사 + -ing
+336,2,They were walking to school when I called.,내가 전화했을 때 그들은 학교까지 걷고 있었다.,were walking,were walking / walked / are walking,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+337,3,Our class was meeting my friends when I arrived yesterday.,내가 어제 도착했을 때 우리 반은 친구들을 만나고 있었다.,was meeting,was meeting / met / had met,어제 도착한 시점에 진행 중 → 과거진행
+338,1,I made a cake two days ago.,나는 이틀 전에 케이크를 만들었다.,made,made / make / will make,two days ago는 지난 시점 → 과거형
+339,3,My friends were singing a song when I arrived yesterday.,내가 어제 도착했을 때 내 친구들은 노래를 부르고 있었다.,were singing,were singing / was singing / did singing,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+340,1,My uncle will use a smartphone tomorrow.,삼촌은 내일 스마트폰을 사용할 것이다.,will use,will use / will to use / used,tomorrow는 앞으로의 일 → will + 동사원형
+341,2,The students were studying math when I called.,내가 전화했을 때 학생들은 수학을 공부하고 있었다.,were studying,were studying / studied / are studying,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+342,1,My sister will visit my uncle next month.,내 여동생은 다음 달에 삼촌을 방문할 것이다.,will visit,will visit / will to visit / visited,next month는 앞으로의 일 → will + 동사원형
+343,1,The teacher will sell old books next month.,선생님은 다음 달에 헌책을 팔 것이다.,will sell,will sell / will to sell / will does sell,next month는 앞으로의 일 → will + 동사원형
+344,2,You were buying a new bag when I called.,내가 전화했을 때 너는 새 가방을 사고 있었다.,were buying,were buying / bought / are buying,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+345,3,Mina was walking to school when I arrived yesterday.,내가 어제 도착했을 때 미나는 학교까지 걷고 있었다.,was walking,was walking / walked / had walked,어제 도착한 시점에 진행 중 → 과거진행
+346,2,The boys were reading the newspaper when I called.,내가 전화했을 때 소년들은 신문을 읽고 있었다.,were reading,were reading / read / are reading,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+347,2,Our class will not buy some bread next Sunday.,우리 반은 다음 일요일에 빵을 사지 않을 것이다.,buy,buy / buys / buying,will 뒤에는 동사원형
+348,3,My friends were taking a shower when I arrived yesterday.,내가 어제 도착했을 때 내 친구들은 샤워를 하고 있었다.,were taking,were taking / was taking / did taking,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+349,1,The girl listens to music every day.,그 소녀는 매일 음악을 듣는다.,listens,listens / listened / listening,every day는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+350,3,The twins were meeting my friends when I arrived yesterday.,내가 어제 도착했을 때 쌍둥이는 친구들을 만나고 있었다.,were meeting,were meeting / was meeting / did meeting,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+351,1,My brother will sell old books next month.,내 남동생은 다음 달에 헌책을 팔 것이다.,will sell,will sell / will to sell / will does sell,next month는 앞으로의 일 → will + 동사원형
+352,1,The boys are buying some bread right now.,소년들은 지금 당장 빵을 사고 있다.,are buying,are buying / buy / bought,right now는 지금 진행 중인 동작 → be동사 + -ing
+353,2,My brother was selling old books when I called.,내가 전화했을 때 내 남동생은 헌책을 팔고 있었다.,was selling,was selling / sold / is selling,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+354,3,My sister was riding a bike when I arrived yesterday.,내가 어제 도착했을 때 내 여동생은 자전거를 타고 있었다.,was riding,was riding / rode / had ridden,어제 도착한 시점에 진행 중 → 과거진행
+355,2,My brother was swimming in the pool when I called.,내가 전화했을 때 내 남동생은 수영장에서 수영하고 있었다.,was swimming,was swimming / swam / is swimming,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+356,2,The girl will not swim in the river tomorrow.,그 소녀는 내일 강에서 수영하지 않을 것이다.,swim,swim / swims / swimming,will 뒤에는 동사원형
+357,2,My sister doesn't bring my lunch every weekend.,내 여동생은 주말마다 도시락을 가져오지 않는다.,bring,bring / brings / brought,don't/doesn't 뒤에는 동사원형
+358,1,The children will wash the dishes next week.,아이들은 다음 주에 설거지를 할 것이다.,will wash,will wash / will to wash / washed,next week는 앞으로의 일 → will + 동사원형
+359,1,The children run in the park every morning.,아이들은 매일 아침 공원에서 달린다.,run,run / ran / will run,every morning는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+360,1,I will make a cake next week.,나는 다음 주에 케이크를 만들 것이다.,will make,will make / will to make / made,next week는 앞으로의 일 → will + 동사원형
+361,1,I am fixing the computer now.,나는 지금 컴퓨터를 고치고 있다.,am fixing,am fixing / fix / fixed,now는 지금 진행 중인 동작 → be동사 + -ing
+362,2,The teacher will not draw a picture tomorrow.,선생님은 내일 그림을 그리지 않을 것이다.,draw,draw / draws / drawing,will 뒤에는 동사원형
+363,2,My brother will not build a house next Sunday.,내 남동생은 다음 일요일에 집을 짓지 않을 것이다.,build,build / builds / building,will 뒤에는 동사원형
+364,1,The teacher is playing soccer right now.,선생님은 지금 당장 축구를 하고 있다.,is playing,is playing / plays / played,right now는 지금 진행 중인 동작 → be동사 + -ing
+365,2,The girl was looking for a wallet when I called.,내가 전화했을 때 그 소녀는 지갑을 찾고 있었다.,was looking,was looking / was look / did looking,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+366,2,They don't walk to school on Sundays.,그들은 일요일마다 학교까지 걷지 않는다.,walk,walk / walks / walked,don't/doesn't 뒤에는 동사원형
+367,2,My brother will not swim in the pool next month.,내 남동생은 다음 달에 수영장에서 수영하지 않을 것이다.,swim,swim / swims / swimming,will 뒤에는 동사원형
+368,1,We invited some friends yesterday.,우리는 어제 친구들을 초대했다.,invited,invited / invite / will invite,yesterday는 지난 시점 → 과거형
+369,3,You were going to the library when I arrived yesterday.,내가 어제 도착했을 때 너는 도서관에 가고 있었다.,were going,were going / was going / did going,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+370,2,Our class will not make a cake tomorrow morning.,우리 반은 내일 아침에 케이크를 만들지 않을 것이다.,make,make / makes / making,will 뒤에는 동사원형
+371,3,They were swimming in the pool when I arrived yesterday.,내가 어제 도착했을 때 그들은 수영장에서 수영하고 있었다.,were swimming,were swimming / was swimming / did swimming,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+372,2,My friends will not swim in the river tomorrow.,내 친구들은 내일 강에서 수영하지 않을 것이다.,swim,swim / swims / swimming,will 뒤에는 동사원형
+373,1,My uncle is going to the park at the moment.,삼촌은 지금 공원에 가고 있다.,is going,is going / goes / went,at the moment는 지금 진행 중인 동작 → be동사 + -ing
+374,2,Our class doesn't send an email every day.,우리 반은 매일 이메일을 보내지 않는다.,send,send / sends / sent,don't/doesn't 뒤에는 동사원형
+375,2,She will not study math tomorrow.,그녀는 내일 수학을 공부하지 않을 것이다.,study,study / studies / studying,will 뒤에는 동사원형
+376,1,The children go to school on Sundays.,아이들은 일요일마다 학교에 간다.,go,go / went / will go,on Sundays는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+377,1,Mr. Kim is taking a shower right now.,김 선생님은 지금 당장 샤워를 하고 있다.,is taking,is taking / takes / took,right now는 지금 진행 중인 동작 → be동사 + -ing
+378,1,Mina is washing the dishes at the moment.,미나는 지금 설거지를 하고 있다.,is washing,is washing / washes / washed,at the moment는 지금 진행 중인 동작 → be동사 + -ing
+379,2,The teacher was playing soccer when I called.,내가 전화했을 때 선생님은 축구를 하고 있었다.,was playing,was playing / played / is playing,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+380,1,The children ran in the park last night.,아이들은 어젯밤에 공원에서 달렸다.,ran,ran / run / will run,last night는 지난 시점 → 과거형
+381,1,The boys drank milk last night.,소년들은 어젯밤에 우유를 마셨다.,drank,drank / drink / will drink,last night는 지난 시점 → 과거형
+382,2,The students were swimming in the pool when I called.,내가 전화했을 때 학생들은 수영장에서 수영하고 있었다.,were swimming,were swimming / swam / are swimming,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+383,2,Jisu was writing a diary when I called.,내가 전화했을 때 지수는 일기를 쓰고 있었다.,was writing,was writing / wrote / is writing,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+384,3,The boys were going to the market when I arrived yesterday.,내가 어제 도착했을 때 소년들은 시장에 가고 있었다.,were going,were going / was going / did going,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+385,2,Jisu doesn't swim in the pool after school.,지수는 방과 후에 수영장에서 수영하지 않는다.,swim,swim / swims / swam,don't/doesn't 뒤에는 동사원형
+386,1,Jisu played computer games yesterday.,지수는 어제 컴퓨터 게임을 했다.,played,played / plays / will play,yesterday는 지난 시점 → 과거형
+387,2,I was inviting some friends when my sister called.,내 자매가 전화했을 때 나는 친구들을 초대하고 있었다.,was inviting,was inviting / invited / am inviting,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+388,1,My friends are playing the piano right now.,내 친구들은 지금 당장 피아노를 치고 있다.,are playing,are playing / play / played,right now는 지금 진행 중인 동작 → be동사 + -ing
+389,2,We were carrying the bag when I called.,내가 전화했을 때 우리는 가방을 들고 있었다.,were carrying,were carrying / carried / are carrying,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+390,1,She took a shower yesterday.,그녀는 어제 샤워를 했다.,took,took / takes / will take,yesterday는 지난 시점 → 과거형
+391,1,My sister will sell old books tomorrow.,내 여동생은 내일 헌책을 팔 것이다.,will sell,will sell / will to sell / will does sell,tomorrow는 앞으로의 일 → will + 동사원형
+392,2,My sister doesn't visit my uncle every day.,내 여동생은 매일 삼촌을 방문하지 않는다.,visit,visit / visits / visited,don't/doesn't 뒤에는 동사원형
+393,1,The twins bring my lunch on Sundays.,쌍둥이는 일요일마다 도시락을 가져온다.,bring,bring / brought / will bring,on Sundays는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+394,1,You write a letter on Sundays.,너는 일요일마다 편지를 쓴다.,write,write / wrote / will write,on Sundays는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+395,3,She was bringing my lunch when I arrived yesterday.,내가 어제 도착했을 때 그녀는 도시락을 가져오고 있었다.,was bringing,was bringing / brought / had brought,어제 도착한 시점에 진행 중 → 과거진행
+396,1,Our class is meeting my friends right now.,우리 반은 지금 당장 친구들을 만나고 있다.,is meeting,is meeting / meets / met,right now는 지금 진행 중인 동작 → be동사 + -ing
+397,1,He will buy some bread tomorrow.,그는 내일 빵을 살 것이다.,will buy,will buy / will to buy / bought,tomorrow는 앞으로의 일 → will + 동사원형
+398,1,We will watch a movie tomorrow morning.,우리는 내일 아침에 영화를 볼 것이다.,will watch,will watch / will to watch / watched,tomorrow morning는 앞으로의 일 → will + 동사원형
+399,2,My uncle doesn't play soccer after school.,삼촌은 방과 후에 축구를 하지 않는다.,play,play / plays / played,don't/doesn't 뒤에는 동사원형
+400,3,Our class was using a smartphone when I arrived yesterday.,내가 어제 도착했을 때 우리 반은 스마트폰을 사용하고 있었다.,was using,was using / used / had used,어제 도착한 시점에 진행 중 → 과거진행
+401,2,My uncle was looking for a wallet when I called.,내가 전화했을 때 삼촌은 지갑을 찾고 있었다.,was looking,was looking / was look / did looking,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+402,2,My parents will not watch TV tomorrow morning.,부모님은 내일 아침에 TV를 보지 않을 것이다.,watch,watch / watches / watching,will 뒤에는 동사원형
+403,2,He will not sing a song next week.,그는 다음 주에 노래를 부르지 않을 것이다.,sing,sing / sings / singing,will 뒤에는 동사원형
+404,3,My uncle was going to the park when I arrived yesterday.,내가 어제 도착했을 때 삼촌은 공원에 가고 있었다.,was going,was going / went / had gone,어제 도착한 시점에 진행 중 → 과거진행
+405,1,She studied English last night.,그녀는 어젯밤에 영어를 공부했다.,studied,studied / studies / will study,last night는 지난 시점 → 과거형
+406,1,Our class bought some bread last night.,우리 반은 어젯밤에 빵을 샀다.,bought,bought / buys / will buy,last night는 지난 시점 → 과거형
+407,1,Our class is making a cake right now.,우리 반은 지금 당장 케이크를 만들고 있다.,is making,is making / makes / made,right now는 지금 진행 중인 동작 → be동사 + -ing
+408,3,She was singing a song when I arrived yesterday.,내가 어제 도착했을 때 그녀는 노래를 부르고 있었다.,was singing,was singing / sang / had sung,어제 도착한 시점에 진행 중 → 과거진행
+409,3,You were inviting some friends when I arrived yesterday.,내가 어제 도착했을 때 너는 친구들을 초대하고 있었다.,were inviting,were inviting / was inviting / did inviting,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+410,1,We will learn Chinese tomorrow morning.,우리는 내일 아침에 중국어를 배울 것이다.,will learn,will learn / will to learn / learned,tomorrow morning는 앞으로의 일 → will + 동사원형
+411,3,My friends were playing the piano when I arrived yesterday.,내가 어제 도착했을 때 내 친구들은 피아노를 치고 있었다.,were playing,were playing / was playing / did playing,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+412,3,My friends were bringing my lunch when I arrived yesterday.,내가 어제 도착했을 때 내 친구들은 도시락을 가져오고 있었다.,were bringing,were bringing / was bringing / did bringing,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+413,3,My uncle was reading the newspaper when I arrived yesterday.,내가 어제 도착했을 때 삼촌은 신문을 읽고 있었다.,was reading,was reading / read / had read,어제 도착한 시점에 진행 중 → 과거진행
+414,2,The teacher doesn't swim in the pool every weekend.,선생님은 주말마다 수영장에서 수영하지 않는다.,swim,swim / swims / swam,don't/doesn't 뒤에는 동사원형
+415,1,Our class used a smartphone last year.,우리 반은 작년에 스마트폰을 사용했다.,used,used / uses / will use,last year는 지난 시점 → 과거형
+416,3,We will start the game when everyone is ready.,모두 준비되면 경기를 시작할 것이다.,is ready,is ready / will be ready / was ready,"시간·조건을 나타내는 부사절(when, if, until, as soon as…)에서는 미래의 일도 현재형으로 써요."
+417,1,Jisu is studying at the library now.,지수는 지금 도서관에서 공부하고 있다.,is studying,is studying / studies / studied,now는 지금 진행 중인 동작 → be동사 + -ing
+418,1,My brother is swimming in the pool at the moment.,내 남동생은 지금 수영장에서 수영하고 있다.,is swimming,is swimming / swims / swam,at the moment는 지금 진행 중인 동작 → be동사 + -ing
+419,1,I will buy some bread tomorrow morning.,나는 내일 아침에 빵을 살 것이다.,will buy,will buy / will to buy / bought,tomorrow morning는 앞으로의 일 → will + 동사원형
+420,2,You were visiting my uncle when I called.,내가 전화했을 때 너는 삼촌을 방문하고 있었다.,were visiting,were visiting / visited / are visiting,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+421,2,Jisu will not drink milk tomorrow.,지수는 내일 우유를 마시지 않을 것이다.,drink,drink / drinks / drinking,will 뒤에는 동사원형
+422,3,Mr. Kim was opening the window when I arrived yesterday.,내가 어제 도착했을 때 김 선생님은 창문을 열고 있었다.,was opening,was opening / opened / had opened,어제 도착한 시점에 진행 중 → 과거진행
+423,2,I don't fix the computer after school.,나는 방과 후에 컴퓨터를 고치지 않는다.,fix,fix / fixes / fixed,don't/doesn't 뒤에는 동사원형
+424,2,I will not open the window tomorrow.,나는 내일 창문을 열지 않을 것이다.,open,open / opens / opening,will 뒤에는 동사원형
+425,2,My brother was reading a book when I called.,내가 전화했을 때 내 남동생은 책을 읽고 있었다.,was reading,was reading / read / is reading,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+426,3,We were walking to school when I arrived yesterday.,내가 어제 도착했을 때 우리는 학교까지 걷고 있었다.,were walking,were walking / was walking / did walking,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+427,3,Jisu was swimming in the pool when I arrived yesterday.,내가 어제 도착했을 때 지수는 수영장에서 수영하고 있었다.,was swimming,was swimming / swam / had swum,어제 도착한 시점에 진행 중 → 과거진행
+428,2,The teacher was selling old books when I called.,내가 전화했을 때 선생님은 헌책을 팔고 있었다.,was selling,was selling / sold / is selling,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+429,3,Jisu was holding a meeting when I arrived yesterday.,내가 어제 도착했을 때 지수는 회의를 열고 있었다.,was holding,was holding / held / had held,어제 도착한 시점에 진행 중 → 과거진행
+430,2,The girl doesn't carry a wallet on Sundays.,그 소녀는 일요일마다 지갑을 가지고 다니지 않는다.,carry,carry / carrys / carrying,don't/doesn't 뒤에는 동사원형
+431,1,The teacher went to the market last week.,선생님은 지난주에 시장에 갔다.,went,went / goes / will go,last week는 지난 시점 → 과거형
+432,3,Our class was watching a movie when I arrived yesterday.,내가 어제 도착했을 때 우리 반은 영화를 보고 있었다.,was watching,was watching / watched / had watched,어제 도착한 시점에 진행 중 → 과거진행
+433,3,Jisu was swimming in the river when I arrived yesterday.,내가 어제 도착했을 때 지수는 강에서 수영하고 있었다.,was swimming,was swimming / swam / had swum,어제 도착한 시점에 진행 중 → 과거진행
+434,1,I will fix the computer next week.,나는 다음 주에 컴퓨터를 고칠 것이다.,will fix,will fix / will to fix / fixed,next week는 앞으로의 일 → will + 동사원형
+435,3,The teacher was buying a new bag when I arrived yesterday.,내가 어제 도착했을 때 선생님은 새 가방을 사고 있었다.,was buying,was buying / bought / had bought,어제 도착한 시점에 진행 중 → 과거진행
+436,1,She brings my lunch every morning.,그녀는 매일 아침 도시락을 가져온다.,brings,brings / brought / will bring,every morning는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+437,3,He was reading a book when I arrived yesterday.,내가 어제 도착했을 때 그는 책을 읽고 있었다.,was reading,was reading / read / had read,어제 도착한 시점에 진행 중 → 과거진행
+438,2,Tom doesn't swim in the pool every morning.,톰은 매일 아침 수영장에서 수영하지 않는다.,swim,swim / swims / swam,don't/doesn't 뒤에는 동사원형
+439,1,The students are studying math right now.,학생들은 지금 당장 수학을 공부하고 있다.,are studying,are studying / study / studied,right now는 지금 진행 중인 동작 → be동사 + -ing
+440,3,The teacher was buying some bread when I arrived yesterday.,내가 어제 도착했을 때 선생님은 빵을 사고 있었다.,was buying,was buying / bought / had bought,어제 도착한 시점에 진행 중 → 과거진행
+441,2,My brother was singing a song when I called.,내가 전화했을 때 내 남동생은 노래를 부르고 있었다.,was singing,was singing / sang / is singing,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+442,2,Mina was drawing a picture when I called.,내가 전화했을 때 미나는 그림을 그리고 있었다.,was drawing,was drawing / drew / is drawing,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+443,1,My uncle sends an email on Sundays.,삼촌은 일요일마다 이메일을 보낸다.,sends,sends / sent / will send,on Sundays는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+444,1,The students drank milk two days ago.,학생들은 이틀 전에 우유를 마셨다.,drank,drank / drink / will drink,two days ago는 지난 시점 → 과거형
+445,3,My brother was selling old books when I arrived yesterday.,내가 어제 도착했을 때 내 남동생은 헌책을 팔고 있었다.,was selling,was selling / sold / had sold,어제 도착한 시점에 진행 중 → 과거진행
+446,2,My sister will not read a book tomorrow.,내 여동생은 내일 책을 읽지 않을 것이다.,read,read / reads / reading,will 뒤에는 동사원형
+447,1,I am inviting some friends now.,나는 지금 친구들을 초대하고 있다.,am inviting,am inviting / invite / invited,now는 지금 진행 중인 동작 → be동사 + -ing
+448,2,She doesn't go to the park every morning.,그녀는 매일 아침 공원에 가지 않는다.,go,go / goes / went,don't/doesn't 뒤에는 동사원형
+449,3,I was drawing a picture when my brother came home yesterday.,어제 내 형제가 집에 돌아왔을 때 나는 그림을 그리고 있었다.,was drawing,was drawing / drew / had drawn,어제 도착한 시점에 진행 중 → 과거진행
+450,2,You will not teach English next month.,너는 다음 달에 영어를 가르치지 않을 것이다.,teach,teach / teaches / teaching,will 뒤에는 동사원형
+451,1,They swam in the river two days ago.,그들은 이틀 전에 강에서 수영했다.,swam,swam / swim / will swim,two days ago는 지난 시점 → 과거형
+452,2,Our class was holding a meeting when I called.,내가 전화했을 때 우리 반은 회의를 열고 있었다.,was holding,was holding / held / is holding,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+453,1,Tom studies English every day.,톰은 매일 영어를 공부한다.,studies,studies / studied / will study,every day는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+454,3,Jisu was drawing a picture when I arrived yesterday.,내가 어제 도착했을 때 지수는 그림을 그리고 있었다.,was drawing,was drawing / drew / had drawn,어제 도착한 시점에 진행 중 → 과거진행
+455,3,She was sending an email when I arrived yesterday.,내가 어제 도착했을 때 그녀는 이메일을 보내고 있었다.,was sending,was sending / sent / had sent,어제 도착한 시점에 진행 중 → 과거진행
+456,1,The children built a house last night.,아이들은 어젯밤에 집을 지었다.,built,built / build / will build,last night는 지난 시점 → 과거형
+457,2,They don't swim in the pool every day.,그들은 매일 수영장에서 수영하지 않는다.,swim,swim / swims / swam,don't/doesn't 뒤에는 동사원형
+458,1,You went to the library last week.,너는 지난주에 도서관에 갔다.,went,went / go / will go,last week는 지난 시점 → 과거형
+459,2,The boys were carrying the bag when I called.,내가 전화했을 때 소년들은 가방을 들고 있었다.,were carrying,were carrying / carried / are carrying,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+460,3,She was going to the park when I arrived yesterday.,내가 어제 도착했을 때 그녀는 공원에 가고 있었다.,was going,was going / went / had gone,어제 도착한 시점에 진행 중 → 과거진행
+461,1,Mina meets my friends every day.,미나는 매일 친구들을 만난다.,meets,meets / met / will meet,every day는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+462,2,I don't go to the library on Sundays.,나는 일요일마다 도서관에 가지 않는다.,go,go / goes / went,don't/doesn't 뒤에는 동사원형
+463,3,My brother was swimming in the pool when I arrived yesterday.,내가 어제 도착했을 때 내 남동생은 수영장에서 수영하고 있었다.,was swimming,was swimming / swam / had swum,어제 도착한 시점에 진행 중 → 과거진행
+464,1,My parents are watching TV at the moment.,부모님은 지금 TV를 보고 있다.,are watching,are watching / watch / watched,at the moment는 지금 진행 중인 동작 → be동사 + -ing
+465,3,He was eating an apple when I arrived yesterday.,내가 어제 도착했을 때 그는 사과를 먹고 있었다.,was eating,was eating / ate / had eaten,어제 도착한 시점에 진행 중 → 과거진행
+466,2,The girl will not carry the bag next month.,그 소녀는 다음 달에 가방을 들지 않을 것이다.,carry,carry / carries / carrying,will 뒤에는 동사원형
+467,2,Mr. Kim was holding a meeting when I called.,내가 전화했을 때 김 선생님은 회의를 열고 있었다.,was holding,was holding / held / is holding,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+468,3,The teacher was taking a shower when I arrived yesterday.,내가 어제 도착했을 때 선생님은 샤워를 하고 있었다.,was taking,was taking / took / had taken,어제 도착한 시점에 진행 중 → 과거진행
+469,1,You helped my mother yesterday.,너는 어제 어머니를 도와드렸다.,helped,helped / help / will help,yesterday는 지난 시점 → 과거형
+470,2,The teacher was buying some bread when I called.,내가 전화했을 때 선생님은 빵을 사고 있었다.,was buying,was buying / bought / is buying,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+471,3,The boys were buying some bread when I arrived yesterday.,내가 어제 도착했을 때 소년들은 빵을 사고 있었다.,were buying,were buying / was buying / did buying,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+472,2,Mr. Kim was going to bed when I called.,내가 전화했을 때 김 선생님은 잠자리에 들고 있었다.,was going,was going / went / is going,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+473,2,The boys were going to school when I called.,내가 전화했을 때 소년들은 학교에 가고 있었다.,were going,were going / went / are going,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+474,3,They were drinking milk when I arrived yesterday.,내가 어제 도착했을 때 그들은 우유를 마시고 있었다.,were drinking,were drinking / was drinking / did drinking,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+475,3,Tom was holding a meeting when I arrived yesterday.,내가 어제 도착했을 때 톰은 회의를 열고 있었다.,was holding,was holding / held / had held,어제 도착한 시점에 진행 중 → 과거진행
+476,2,Mr. Kim will not open the window next week.,김 선생님은 다음 주에 창문을 열지 않을 것이다.,open,open / opens / opening,will 뒤에는 동사원형
+477,3,My friends were helping my mother when I arrived yesterday.,내가 어제 도착했을 때 내 친구들은 어머니를 도와드리고 있었다.,were helping,were helping / was helping / did helping,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+478,2,My brother doesn't sing a song after school.,내 남동생은 방과 후에 노래를 부르지 않는다.,sing,sing / sings / sang,don't/doesn't 뒤에는 동사원형
+479,1,The students drink milk every day.,학생들은 매일 우유를 마신다.,drink,drink / drank / will drink,every day는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+480,2,Mina will not carry a wallet next week.,미나는 다음 주에 지갑을 가지고 다니지 않을 것이다.,carry,carry / carrys / carrying,will 뒤에는 동사원형
+481,2,The students don't clean the room on Sundays.,학생들은 일요일마다 방을 청소하지 않는다.,clean,clean / cleans / cleaned,don't/doesn't 뒤에는 동사원형
+482,3,Jisu was fixing the computer when I arrived yesterday.,내가 어제 도착했을 때 지수는 컴퓨터를 고치고 있었다.,was fixing,was fixing / fixed / had fixed,어제 도착한 시점에 진행 중 → 과거진행
+483,2,Mr. Kim doesn't go to bed on Sundays.,김 선생님은 일요일마다 잠자리에 들지 않는다.,go,go / goes / went,don't/doesn't 뒤에는 동사원형
+484,2,You don't walk to school every morning.,너는 매일 아침 학교까지 걷지 않는다.,walk,walk / walks / walked,don't/doesn't 뒤에는 동사원형
+485,2,Jisu will not fix the computer tomorrow morning.,지수는 내일 아침에 컴퓨터를 고치지 않을 것이다.,fix,fix / fixes / fixing,will 뒤에는 동사원형
+486,2,The children don't help my mother after school.,아이들은 방과 후에 어머니를 도와드리지 않는다.,help,help / helps / helped,don't/doesn't 뒤에는 동사원형
+487,1,The teacher will buy a new bag next week.,선생님은 다음 주에 새 가방을 살 것이다.,will buy,will buy / will to buy / bought,next week는 앞으로의 일 → will + 동사원형
+488,3,My friends were watching a movie when I arrived yesterday.,내가 어제 도착했을 때 내 친구들은 영화를 보고 있었다.,were watching,were watching / was watching / did watching,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+489,3,He was fixing the computer when I arrived yesterday.,내가 어제 도착했을 때 그는 컴퓨터를 고치고 있었다.,was fixing,was fixing / fixed / had fixed,어제 도착한 시점에 진행 중 → 과거진행
+490,3,My friends were carrying the bag when I arrived yesterday.,내가 어제 도착했을 때 내 친구들은 가방을 들고 있었다.,were carrying,were carrying / was carrying / did carrying,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+491,1,They will build a house tomorrow.,그들은 내일 집을 지을 것이다.,will build,will build / will to build / will does build,tomorrow는 앞으로의 일 → will + 동사원형
+492,3,The girl was reading a book when I arrived yesterday.,내가 어제 도착했을 때 그 소녀는 책을 읽고 있었다.,was reading,was reading / read / had read,어제 도착한 시점에 진행 중 → 과거진행
+493,2,The students were drinking milk when I called.,내가 전화했을 때 학생들은 우유를 마시고 있었다.,were drinking,were drinking / drank / are drinking,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+494,3,Tom was using a smartphone when I arrived yesterday.,내가 어제 도착했을 때 톰은 스마트폰을 사용하고 있었다.,was using,was using / used / had used,어제 도착한 시점에 진행 중 → 과거진행
+495,1,The children will sell old books tomorrow morning.,아이들은 내일 아침에 헌책을 팔 것이다.,will sell,will sell / will to sell / will does sell,tomorrow morning는 앞으로의 일 → will + 동사원형
+496,1,They are writing a letter right now.,그들은 지금 당장 편지를 쓰고 있다.,are writing,are writing / write / wrote,right now는 지금 진행 중인 동작 → be동사 + -ing
+497,3,My brother was running in the park when I arrived yesterday.,내가 어제 도착했을 때 내 남동생은 공원에서 달리고 있었다.,was running,was running / ran / had run,어제 도착한 시점에 진행 중 → 과거진행
+498,3,You were building a house when I arrived yesterday.,내가 어제 도착했을 때 너는 집을 짓고 있었다.,were building,were building / was building / did building,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+499,2,She doesn't sing a song after school.,그녀는 방과 후에 노래를 부르지 않는다.,sing,sing / sings / sang,don't/doesn't 뒤에는 동사원형
+500,3,We were studying math when I arrived yesterday.,내가 어제 도착했을 때 우리는 수학을 공부하고 있었다.,were studying,were studying / was studying / did studying,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+501,1,The twins will learn Chinese tomorrow morning.,쌍둥이는 내일 아침에 중국어를 배울 것이다.,will learn,will learn / will to learn / learned,tomorrow morning는 앞으로의 일 → will + 동사원형
+502,3,We were playing computer games when I arrived yesterday.,내가 어제 도착했을 때 우리는 컴퓨터 게임을 하고 있었다.,were playing,were playing / was playing / did playing,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+503,3,The teacher was going to school when I arrived yesterday.,내가 어제 도착했을 때 선생님은 학교에 가고 있었다.,was going,was going / went / had gone,어제 도착한 시점에 진행 중 → 과거진행
+504,1,Mina went to bed yesterday.,미나는 어제 잠자리에 들었다.,went,went / goes / will go,yesterday는 지난 시점 → 과거형
+505,2,You will not watch a movie next Sunday.,너는 다음 일요일에 영화를 보지 않을 것이다.,watch,watch / watches / watching,will 뒤에는 동사원형
+506,3,The teacher was riding a bike when I arrived yesterday.,내가 어제 도착했을 때 선생님은 자전거를 타고 있었다.,was riding,was riding / rode / had ridden,어제 도착한 시점에 진행 중 → 과거진행
+507,1,He will call my grandmother next week.,그는 다음 주에 할머니께 전화를 할 것이다.,will call,will call / will to call / called,next week는 앞으로의 일 → will + 동사원형
+508,2,Mina was buying a new bag when I called.,내가 전화했을 때 미나는 새 가방을 사고 있었다.,was buying,was buying / bought / is buying,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+509,2,The twins will not watch TV tomorrow morning.,쌍둥이는 내일 아침에 TV를 보지 않을 것이다.,watch,watch / watches / watching,will 뒤에는 동사원형
+510,3,The children were buying some bread when I arrived yesterday.,내가 어제 도착했을 때 아이들은 빵을 사고 있었다.,were buying,were buying / was buying / did buying,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+511,3,My sister was swimming in the river when I arrived yesterday.,내가 어제 도착했을 때 내 여동생은 강에서 수영하고 있었다.,was swimming,was swimming / swam / had swum,어제 도착한 시점에 진행 중 → 과거진행
+512,1,My brother sold old books two days ago.,내 남동생은 이틀 전에 헌책을 팔았다.,sold,sold / sells / will sell,two days ago는 지난 시점 → 과거형
+513,3,Our class was playing soccer when I arrived yesterday.,내가 어제 도착했을 때 우리 반은 축구를 하고 있었다.,was playing,was playing / played / had played,어제 도착한 시점에 진행 중 → 과거진행
+514,2,My uncle was holding a meeting when I called.,내가 전화했을 때 삼촌은 회의를 열고 있었다.,was holding,was holding / held / is holding,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+515,2,My parents will not clean the room next Sunday.,부모님은 다음 일요일에 방을 청소하지 않을 것이다.,clean,clean / cleans / cleaning,will 뒤에는 동사원형
+516,1,The students are drinking milk now.,학생들은 지금 우유를 마시고 있다.,are drinking,are drinking / drink / drank,now는 지금 진행 중인 동작 → be동사 + -ing
+517,3,Mina was cooking dinner when I arrived yesterday.,내가 어제 도착했을 때 미나는 저녁을 요리하고 있었다.,was cooking,was cooking / cooked / had cooked,어제 도착한 시점에 진행 중 → 과거진행
+518,1,My brother will carry the bag next Sunday.,내 남동생은 다음 일요일에 가방을 들 것이다.,will carry,will carry / will to carry / carried,next Sunday는 앞으로의 일 → will + 동사원형
+519,1,The twins will bring my lunch tomorrow.,쌍둥이는 내일 도시락을 가져올 것이다.,will bring,will bring / will to bring / will does bring,tomorrow는 앞으로의 일 → will + 동사원형
+520,1,You go to the library on Sundays.,너는 일요일마다 도서관에 간다.,go,go / went / will go,on Sundays는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+521,2,My uncle doesn't go to the park every weekend.,삼촌은 주말마다 공원에 가지 않는다.,go,go / goes / went,don't/doesn't 뒤에는 동사원형
+522,2,My uncle was using a smartphone when I called.,내가 전화했을 때 삼촌은 스마트폰을 사용하고 있었다.,was using,was using / used / is using,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+523,1,She plays the piano every morning.,그녀는 매일 아침 피아노를 친다.,plays,plays / played / will play,every morning는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+524,1,The girl will listen to music tomorrow morning.,그 소녀는 내일 아침에 음악을 들을 것이다.,will listen,will listen / will listens / will listening,tomorrow morning는 앞으로의 일 → will + 동사원형
+525,3,They were calling my grandmother when I arrived yesterday.,내가 어제 도착했을 때 그들은 할머니께 전화를 하고 있었다.,were calling,were calling / was calling / did calling,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+526,3,You were bringing my lunch when I arrived yesterday.,내가 어제 도착했을 때 너는 도시락을 가져오고 있었다.,were bringing,were bringing / was bringing / did bringing,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+527,3,Jisu was studying math when I arrived yesterday.,내가 어제 도착했을 때 지수는 수학을 공부하고 있었다.,was studying,was studying / studied / had studied,어제 도착한 시점에 진행 중 → 과거진행
+528,3,Mina was going to the market when I arrived yesterday.,내가 어제 도착했을 때 미나는 시장에 가고 있었다.,was going,was going / went / had gone,어제 도착한 시점에 진행 중 → 과거진행
+529,3,He was calling my grandmother when I arrived yesterday.,내가 어제 도착했을 때 그는 할머니께 전화를 하고 있었다.,was calling,was calling / called / had called,어제 도착한 시점에 진행 중 → 과거진행
+530,3,The children were building a house when I arrived yesterday.,내가 어제 도착했을 때 아이들은 집을 짓고 있었다.,were building,were building / was building / did building,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+531,2,The students were reading a book when I called.,내가 전화했을 때 학생들은 책을 읽고 있었다.,were reading,were reading / read / are reading,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+532,3,I was fixing the computer when my brother came home yesterday.,어제 내 형제가 집에 돌아왔을 때 나는 컴퓨터를 고치고 있었다.,was fixing,was fixing / fixed / had fixed,어제 도착한 시점에 진행 중 → 과거진행
+533,1,The boys are building a house at the moment.,소년들은 지금 집을 짓고 있다.,are building,are building / build / built,at the moment는 지금 진행 중인 동작 → be동사 + -ing
+534,1,Jisu is fixing the computer now.,지수는 지금 컴퓨터를 고치고 있다.,is fixing,is fixing / fixes / fixed,now는 지금 진행 중인 동작 → be동사 + -ing
+535,3,Mr. Kim was holding a meeting when I arrived yesterday.,내가 어제 도착했을 때 김 선생님은 회의를 열고 있었다.,was holding,was holding / held / had held,어제 도착한 시점에 진행 중 → 과거진행
+536,2,She was studying math when I called.,내가 전화했을 때 그녀는 수학을 공부하고 있었다.,was studying,was studying / studied / is studying,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+537,1,You are teaching English right now.,너는 지금 당장 영어를 가르치고 있다.,are teaching,are teaching / teach / taught,right now는 지금 진행 중인 동작 → be동사 + -ing
+538,2,Jisu will not write a diary next week.,지수는 다음 주에 일기를 쓰지 않을 것이다.,write,write / writes / writing,will 뒤에는 동사원형
+539,2,The students will not read the newspaper tomorrow morning.,학생들은 내일 아침에 신문을 읽지 않을 것이다.,read,read / reads / reading,will 뒤에는 동사원형
+540,1,The boys will listen to music next month.,소년들은 다음 달에 음악을 들을 것이다.,will listen,will listen / will listens / will listening,next month는 앞으로의 일 → will + 동사원형
+541,3,Mina was fixing the computer when I arrived yesterday.,내가 어제 도착했을 때 미나는 컴퓨터를 고치고 있었다.,was fixing,was fixing / fixed / had fixed,어제 도착한 시점에 진행 중 → 과거진행
+542,2,The girl will not carry a wallet tomorrow morning.,그 소녀는 내일 아침에 지갑을 가지고 다니지 않을 것이다.,carry,carry / carrys / carrying,will 뒤에는 동사원형
+543,1,We will play computer games tomorrow.,우리는 내일 컴퓨터 게임을 할 것이다.,will play,will play / will to play / played,tomorrow는 앞으로의 일 → will + 동사원형
+544,1,Mr. Kim goes to the park after school.,김 선생님은 방과 후에 공원에 간다.,goes,goes / went / will go,after school는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+545,1,The teacher played soccer last week.,선생님은 지난주에 축구를 했다.,played,played / plays / will play,last week는 지난 시점 → 과거형
+546,2,The twins will not learn Chinese tomorrow morning.,쌍둥이는 내일 아침에 중국어를 배우지 않을 것이다.,learn,learn / learns / learning,will 뒤에는 동사원형
+547,1,She sang a song last Sunday.,그녀는 지난 일요일에 노래를 불렀다.,sang,sang / sings / will sing,last Sunday는 지난 시점 → 과거형
+548,1,I am making a cake now.,나는 지금 케이크를 만들고 있다.,am making,am making / make / made,now는 지금 진행 중인 동작 → be동사 + -ing
+549,2,Our class doesn't hold a meeting every weekend.,우리 반은 주말마다 회의를 열지 않는다.,hold,hold / holds / held,don't/doesn't 뒤에는 동사원형
+550,2,Jisu was swimming in the river when I called.,내가 전화했을 때 지수는 강에서 수영하고 있었다.,was swimming,was swimming / swam / is swimming,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+551,1,My friends took a shower last night.,내 친구들은 어젯밤에 샤워를 했다.,took,took / take / will take,last night는 지난 시점 → 과거형
+552,2,You don't visit my uncle every morning.,너는 매일 아침 삼촌을 방문하지 않는다.,visit,visit / visits / visited,don't/doesn't 뒤에는 동사원형
+553,1,Jisu drank milk yesterday.,지수는 어제 우유를 마셨다.,drank,drank / drinks / will drink,yesterday는 지난 시점 → 과거형
+554,2,My parents don't walk to school every day.,부모님은 매일 학교까지 걷지 않는다.,walk,walk / walks / walked,don't/doesn't 뒤에는 동사원형
+555,1,Our class painted the wall last night.,우리 반은 어젯밤에 벽을 칠했다.,painted,painted / paints / will paint,last night는 지난 시점 → 과거형
+556,1,Mr. Kim is visiting my uncle at the moment.,김 선생님은 지금 삼촌을 방문하고 있다.,is visiting,is visiting / visits / visited,at the moment는 지금 진행 중인 동작 → be동사 + -ing
+557,3,You were holding a meeting when I arrived yesterday.,내가 어제 도착했을 때 너는 회의를 열고 있었다.,were holding,were holding / was holding / did holding,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+558,1,My brother fixed the computer last year.,내 남동생은 작년에 컴퓨터를 고쳤다.,fixed,fixed / fixes / will fix,last year는 지난 시점 → 과거형
+559,2,Mina was studying English when I called.,내가 전화했을 때 미나는 영어를 공부하고 있었다.,was studying,was studying / studied / is studying,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+560,3,I will tell him the news as soon as he arrives.,그가 도착하는 대로 소식을 전할 것이다.,arrives,arrives / will arrive / arrived,"시간·조건을 나타내는 부사절(when, if, until, as soon as…)에서는 미래의 일도 현재형으로 써요."
+561,2,The twins will not read the newspaper next month.,쌍둥이는 다음 달에 신문을 읽지 않을 것이다.,read,read / reads / reading,will 뒤에는 동사원형
+562,3,My sister was selling old books when I arrived yesterday.,내가 어제 도착했을 때 내 여동생은 헌책을 팔고 있었다.,was selling,was selling / sold / had sold,어제 도착한 시점에 진행 중 → 과거진행
+563,3,The twins were riding a bike when I arrived yesterday.,내가 어제 도착했을 때 쌍둥이는 자전거를 타고 있었다.,were riding,were riding / was riding / did riding,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+564,3,Mina was buying a new bag when I arrived yesterday.,내가 어제 도착했을 때 미나는 새 가방을 사고 있었다.,was buying,was buying / bought / had bought,어제 도착한 시점에 진행 중 → 과거진행
+565,2,Mr. Kim will not swim in the river tomorrow.,김 선생님은 내일 강에서 수영하지 않을 것이다.,swim,swim / swims / swimming,will 뒤에는 동사원형
+566,2,My brother was building a house when I called.,내가 전화했을 때 내 남동생은 집을 짓고 있었다.,was building,was building / built / is building,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+567,3,Tom was writing a diary when I arrived yesterday.,내가 어제 도착했을 때 톰은 일기를 쓰고 있었다.,was writing,was writing / wrote / had written,어제 도착한 시점에 진행 중 → 과거진행
+568,2,I was going to the market when my sister called.,내 자매가 전화했을 때 나는 시장에 가고 있었다.,was going,was going / went / am going,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+569,2,The teacher will not go to the market next Sunday.,선생님은 다음 일요일에 시장에 가지 않을 것이다.,go,go / goes / going,will 뒤에는 동사원형
+570,2,My uncle will not read the newspaper next week.,삼촌은 다음 주에 신문을 읽지 않을 것이다.,read,read / reads / reading,will 뒤에는 동사원형
+571,2,Jisu doesn't fix the computer every morning.,지수는 매일 아침 컴퓨터를 고치지 않는다.,fix,fix / fixes / fixed,don't/doesn't 뒤에는 동사원형
+572,2,The twins were making a cake when I called.,내가 전화했을 때 쌍둥이는 케이크를 만들고 있었다.,were making,were making / made / are making,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+573,2,Mr. Kim doesn't open the window every morning.,김 선생님은 매일 아침 창문을 열지 않는다.,open,open / opens / opened,don't/doesn't 뒤에는 동사원형
+574,3,The twins were watching TV when I arrived yesterday.,내가 어제 도착했을 때 쌍둥이는 TV를 보고 있었다.,were watching,were watching / was watching / did watching,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+575,3,The children were using a smartphone when I arrived yesterday.,내가 어제 도착했을 때 아이들은 스마트폰을 사용하고 있었다.,were using,were using / was using / did using,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+576,1,He bought some bread two days ago.,그는 이틀 전에 빵을 샀다.,bought,bought / buys / will buy,two days ago는 지난 시점 → 과거형
+577,1,She sings a song after school.,그녀는 방과 후에 노래를 부른다.,sings,sings / sang / will sing,after school는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+578,1,They fix the computer every morning.,그들은 매일 아침 컴퓨터를 고친다.,fix,fix / fixed / will fix,every morning는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+579,3,We were watching TV when I arrived yesterday.,내가 어제 도착했을 때 우리는 TV를 보고 있었다.,were watching,were watching / was watching / did watching,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+580,3,She was playing the piano when I arrived yesterday.,내가 어제 도착했을 때 그녀는 피아노를 치고 있었다.,was playing,was playing / played / had played,어제 도착한 시점에 진행 중 → 과거진행
+581,1,I cook dinner on Sundays.,나는 일요일마다 저녁을 요리한다.,cook,cook / cooked / will cook,on Sundays는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+582,3,The girl was singing a song when I arrived yesterday.,내가 어제 도착했을 때 그 소녀는 노래를 부르고 있었다.,was singing,was singing / sang / had sung,어제 도착한 시점에 진행 중 → 과거진행
+583,3,She was walking to school when I arrived yesterday.,내가 어제 도착했을 때 그녀는 학교까지 걷고 있었다.,was walking,was walking / walked / had walked,어제 도착한 시점에 진행 중 → 과거진행
+584,1,I fix the computer after school.,나는 방과 후에 컴퓨터를 고친다.,fix,fix / fixed / will fix,after school는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+585,2,Mr. Kim will not study English tomorrow.,김 선생님은 내일 영어를 공부하지 않을 것이다.,study,study / studies / studying,will 뒤에는 동사원형
+586,3,He was looking for a wallet when I arrived yesterday.,내가 어제 도착했을 때 그는 지갑을 찾고 있었다.,was looking,was looking / was look / did looking,어제 도착한 시점에 진행 중 → 과거진행
+587,1,The students will study math next week.,학생들은 다음 주에 수학을 공부할 것이다.,will study,will study / will to study / studied,next week는 앞으로의 일 → will + 동사원형
+588,1,We are carrying the bag right now.,우리는 지금 당장 가방을 들고 있다.,are carrying,are carrying / carry / carried,right now는 지금 진행 중인 동작 → be동사 + -ing
+589,3,We were learning Chinese when I arrived yesterday.,내가 어제 도착했을 때 우리는 중국어를 배우고 있었다.,were learning,were learning / was learning / did learning,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+590,1,The students are swimming in the pool right now.,학생들은 지금 당장 수영장에서 수영하고 있다.,are swimming,are swimming / swim / swam,right now는 지금 진행 중인 동작 → be동사 + -ing
+591,3,The students were swimming in the pool when I arrived yesterday.,내가 어제 도착했을 때 학생들은 수영장에서 수영하고 있었다.,were swimming,were swimming / was swimming / did swimming,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+592,3,You were walking to school when I arrived yesterday.,내가 어제 도착했을 때 너는 학교까지 걷고 있었다.,were walking,were walking / was walking / did walking,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+593,3,The students were going to the park when I arrived yesterday.,내가 어제 도착했을 때 학생들은 공원에 가고 있었다.,were going,were going / was going / did going,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+594,3,Tom was looking for a wallet when I arrived yesterday.,내가 어제 도착했을 때 톰은 지갑을 찾고 있었다.,was looking,was looking / was look / did looking,어제 도착한 시점에 진행 중 → 과거진행
+595,1,My uncle wrote a diary yesterday.,삼촌은 어제 일기를 썼다.,wrote,wrote / writes / will write,yesterday는 지난 시점 → 과거형
+596,1,Tom carries the bag every day.,톰은 매일 가방을 든다.,carries,carries / carried / will carry,every day는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+597,3,Tom was calling my grandmother when I arrived yesterday.,내가 어제 도착했을 때 톰은 할머니께 전화를 하고 있었다.,was calling,was calling / called / had called,어제 도착한 시점에 진행 중 → 과거진행
+598,3,The girl was washing the dishes when I arrived yesterday.,내가 어제 도착했을 때 그 소녀는 설거지를 하고 있었다.,was washing,was washing / washed / had washed,어제 도착한 시점에 진행 중 → 과거진행
+599,3,The boys were building a house when I arrived yesterday.,내가 어제 도착했을 때 소년들은 집을 짓고 있었다.,were building,were building / was building / did building,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+600,2,She will not take a shower tomorrow morning.,그녀는 내일 아침에 샤워를 하지 않을 것이다.,take,take / takes / taking,will 뒤에는 동사원형
+601,2,We will not watch TV tomorrow.,우리는 내일 TV를 보지 않을 것이다.,watch,watch / watches / watching,will 뒤에는 동사원형
+602,2,My brother doesn't listen to music every day.,내 남동생은 매일 음악을 듣지 않는다.,listen,listen / listens / listening,don't/doesn't 뒤에는 동사원형
+603,1,He played soccer two days ago.,그는 이틀 전에 축구를 했다.,played,played / plays / will play,two days ago는 지난 시점 → 과거형
+604,2,She will not walk to school next Sunday.,그녀는 다음 일요일에 학교까지 걷지 않을 것이다.,walk,walk / walks / walking,will 뒤에는 동사원형
+605,1,The children wrote a letter last night.,아이들은 어젯밤에 편지를 썼다.,wrote,wrote / write / will write,last night는 지난 시점 → 과거형
+606,2,The teacher was taking a shower when I called.,내가 전화했을 때 선생님은 샤워를 하고 있었다.,was taking,was taking / took / is taking,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+607,3,Mr. Kim was helping my mother when I arrived yesterday.,내가 어제 도착했을 때 김 선생님은 어머니를 도와드리고 있었다.,was helping,was helping / helped / had helped,어제 도착한 시점에 진행 중 → 과거진행
+608,1,The children buy some bread on Sundays.,아이들은 일요일마다 빵을 산다.,buy,buy / bought / will buy,on Sundays는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+609,3,I was playing computer games when my brother came home yesterday.,어제 내 형제가 집에 돌아왔을 때 나는 컴퓨터 게임을 하고 있었다.,was playing,was playing / played / had played,어제 도착한 시점에 진행 중 → 과거진행
+610,1,The teacher took a shower two days ago.,선생님은 이틀 전에 샤워를 했다.,took,took / takes / will take,two days ago는 지난 시점 → 과거형
+611,3,The twins were learning Chinese when I arrived yesterday.,내가 어제 도착했을 때 쌍둥이는 중국어를 배우고 있었다.,were learning,were learning / was learning / did learning,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+612,2,Tom was studying English when I called.,내가 전화했을 때 톰은 영어를 공부하고 있었다.,was studying,was studying / studied / is studying,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+613,3,Tom was swimming in the pool when I arrived yesterday.,내가 어제 도착했을 때 톰은 수영장에서 수영하고 있었다.,was swimming,was swimming / swam / had swum,어제 도착한 시점에 진행 중 → 과거진행
+614,1,My uncle is playing soccer right now.,삼촌은 지금 당장 축구를 하고 있다.,is playing,is playing / plays / played,right now는 지금 진행 중인 동작 → be동사 + -ing
+615,3,You were visiting my uncle when I arrived yesterday.,내가 어제 도착했을 때 너는 삼촌을 방문하고 있었다.,were visiting,were visiting / was visiting / did visiting,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+616,1,The boys are drinking milk right now.,소년들은 지금 당장 우유를 마시고 있다.,are drinking,are drinking / drink / drank,right now는 지금 진행 중인 동작 → be동사 + -ing
+617,1,My sister is bringing my lunch now.,내 여동생은 지금 도시락을 가져오고 있다.,is bringing,is bringing / brings / brought,now는 지금 진행 중인 동작 → be동사 + -ing
+618,2,Tom doesn't study English every day.,톰은 매일 영어를 공부하지 않는다.,study,study / studies / studied,don't/doesn't 뒤에는 동사원형
+619,2,My brother was carrying the bag when I called.,내가 전화했을 때 내 남동생은 가방을 들고 있었다.,was carrying,was carrying / carried / is carrying,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+620,2,She will not play the piano tomorrow.,그녀는 내일 피아노를 치지 않을 것이다.,play,play / plays / playing,will 뒤에는 동사원형
+621,1,The children are buying a new bag now.,아이들은 지금 새 가방을 사고 있다.,are buying,are buying / buy / bought,now는 지금 진행 중인 동작 → be동사 + -ing
+622,3,We were riding a bike when I arrived yesterday.,내가 어제 도착했을 때 우리는 자전거를 타고 있었다.,were riding,were riding / was riding / did riding,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+623,1,My brother will fix the computer tomorrow.,내 남동생은 내일 컴퓨터를 고칠 것이다.,will fix,will fix / will to fix / fixed,tomorrow는 앞으로의 일 → will + 동사원형
+624,1,My friends sing a song every weekend.,내 친구들은 주말마다 노래를 부른다.,sing,sing / sang / will sing,every weekend는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+625,3,The girl was going to school when I arrived yesterday.,내가 어제 도착했을 때 그 소녀는 학교에 가고 있었다.,was going,was going / went / had gone,어제 도착한 시점에 진행 중 → 과거진행
+626,2,We don't play computer games every morning.,우리는 매일 아침 컴퓨터 게임을 하지 않는다.,play,play / plays / played,don't/doesn't 뒤에는 동사원형
+627,2,Tom was carrying the bag when I called.,내가 전화했을 때 톰은 가방을 들고 있었다.,was carrying,was carrying / carried / is carrying,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+628,2,They were calling my grandmother when I called.,내가 전화했을 때 그들은 할머니께 전화를 하고 있었다.,were calling,were calling / called / are calling,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+629,2,We will not watch a movie tomorrow morning.,우리는 내일 아침에 영화를 보지 않을 것이다.,watch,watch / watches / watching,will 뒤에는 동사원형
+630,1,They will swim in the river next week.,그들은 다음 주에 강에서 수영할 것이다.,will swim,will swim / will to swim / will does swim,next week는 앞으로의 일 → will + 동사원형
+631,2,The boys will not drink milk next Sunday.,소년들은 다음 일요일에 우유를 마시지 않을 것이다.,drink,drink / drinks / drinking,will 뒤에는 동사원형
+632,2,Mina will not draw a picture tomorrow.,미나는 내일 그림을 그리지 않을 것이다.,draw,draw / draws / drawing,will 뒤에는 동사원형
+633,2,Mr. Kim doesn't visit my uncle on Sundays.,김 선생님은 일요일마다 삼촌을 방문하지 않는다.,visit,visit / visits / visited,don't/doesn't 뒤에는 동사원형
+634,3,You were helping my mother when I arrived yesterday.,내가 어제 도착했을 때 너는 어머니를 도와드리고 있었다.,were helping,were helping / was helping / did helping,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+635,3,Mina was going to bed when I arrived yesterday.,내가 어제 도착했을 때 미나는 잠자리에 들고 있었다.,was going,was going / went / had gone,어제 도착한 시점에 진행 중 → 과거진행
+636,1,My parents watch TV after school.,부모님은 방과 후에 TV를 본다.,watch,watch / watched / will watch,after school는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+637,3,My sister was eating lunch when I arrived yesterday.,내가 어제 도착했을 때 내 여동생은 점심을 먹고 있었다.,was eating,was eating / ate / had eaten,어제 도착한 시점에 진행 중 → 과거진행
+638,1,She is studying English now.,그녀는 지금 영어를 공부하고 있다.,is studying,is studying / studies / studied,now는 지금 진행 중인 동작 → be동사 + -ing
+639,2,My friends will not sing a song next Sunday.,내 친구들은 다음 일요일에 노래를 부르지 않을 것이다.,sing,sing / sings / singing,will 뒤에는 동사원형
+640,3,Jisu was drinking milk when I arrived yesterday.,내가 어제 도착했을 때 지수는 우유를 마시고 있었다.,was drinking,was drinking / drank / had drunk,어제 도착한 시점에 진행 중 → 과거진행
+641,1,They swim in the pool every day.,그들은 매일 수영장에서 수영한다.,swim,swim / swam / will swim,every day는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+642,1,He built a house last week.,그는 지난주에 집을 지었다.,built,built / builds / will build,last week는 지난 시점 → 과거형
+643,1,You are visiting my uncle right now.,너는 지금 당장 삼촌을 방문하고 있다.,are visiting,are visiting / visit / visited,right now는 지금 진행 중인 동작 → be동사 + -ing
+644,2,Tom will not go to the library next month.,톰은 다음 달에 도서관에 가지 않을 것이다.,go,go / goes / going,will 뒤에는 동사원형
+645,2,My brother doesn't swim in the pool every morning.,내 남동생은 매일 아침 수영장에서 수영하지 않는다.,swim,swim / swims / swam,don't/doesn't 뒤에는 동사원형
+646,1,Tom will buy a wallet next Sunday.,톰은 다음 일요일에 지갑을 살 것이다.,will buy,will buy / will to buy / will buys,next Sunday는 앞으로의 일 → will + 동사원형
+647,3,My sister was playing soccer when I arrived yesterday.,내가 어제 도착했을 때 내 여동생은 축구를 하고 있었다.,was playing,was playing / played / had played,어제 도착한 시점에 진행 중 → 과거진행
+648,2,My brother was fixing the computer when I called.,내가 전화했을 때 내 남동생은 컴퓨터를 고치고 있었다.,was fixing,was fixing / fixed / is fixing,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+649,3,The boys were teaching English when I arrived yesterday.,내가 어제 도착했을 때 소년들은 영어를 가르치고 있었다.,were teaching,were teaching / was teaching / did teaching,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+650,2,She was using a smartphone when I called.,내가 전화했을 때 그녀는 스마트폰을 사용하고 있었다.,was using,was using / used / is using,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+651,3,The students were cleaning the room when I arrived yesterday.,내가 어제 도착했을 때 학생들은 방을 청소하고 있었다.,were cleaning,were cleaning / was cleaning / did cleaning,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+652,1,Tom is drawing a picture right now.,톰은 지금 당장 그림을 그리고 있다.,is drawing,is drawing / draws / drew,right now는 지금 진행 중인 동작 → be동사 + -ing
+653,3,My friends were fixing the computer when I arrived yesterday.,내가 어제 도착했을 때 내 친구들은 컴퓨터를 고치고 있었다.,were fixing,were fixing / was fixing / did fixing,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+654,2,Our class will not paint the wall tomorrow morning.,우리 반은 내일 아침에 벽을 칠하지 않을 것이다.,paint,paint / paints / painting,will 뒤에는 동사원형
+655,1,She will study math tomorrow.,그녀는 내일 수학을 공부할 것이다.,will study,will study / will to study / studied,tomorrow는 앞으로의 일 → will + 동사원형
+656,2,Jisu doesn't study math after school.,지수는 방과 후에 수학을 공부하지 않는다.,study,study / studies / studied,don't/doesn't 뒤에는 동사원형
+657,1,The children are buying some bread now.,아이들은 지금 빵을 사고 있다.,are buying,are buying / buy / bought,now는 지금 진행 중인 동작 → be동사 + -ing
+658,1,My friends play the piano after school.,내 친구들은 방과 후에 피아노를 친다.,play,play / played / will play,after school는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+659,1,We study English every day.,우리는 매일 영어를 공부한다.,study,study / studied / will study,every day는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+660,1,My friends sang a song two days ago.,내 친구들은 이틀 전에 노래를 불렀다.,sang,sang / sing / will sing,two days ago는 지난 시점 → 과거형
+661,2,My friends don't help my mother every day.,내 친구들은 매일 어머니를 도와드리지 않는다.,help,help / helps / helped,don't/doesn't 뒤에는 동사원형
+662,1,My friends help my mother every day.,내 친구들은 매일 어머니를 도와드린다.,help,help / helped / will help,every day는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+663,1,The students will go to bed tomorrow morning.,학생들은 내일 아침에 잠자리에 들 것이다.,will go,will go / will to go / went,tomorrow morning는 앞으로의 일 → will + 동사원형
+664,2,The students were going to the park when I called.,내가 전화했을 때 학생들은 공원에 가고 있었다.,were going,were going / went / are going,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+665,2,You were watching a movie when I called.,내가 전화했을 때 너는 영화를 보고 있었다.,were watching,were watching / watched / are watching,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+666,3,Mina was watching TV when I arrived yesterday.,내가 어제 도착했을 때 미나는 TV를 보고 있었다.,was watching,was watching / watched / had watched,어제 도착한 시점에 진행 중 → 과거진행
+667,3,I was going to the library when my brother came home yesterday.,어제 내 형제가 집에 돌아왔을 때 나는 도서관에 가고 있었다.,was going,was going / went / had gone,어제 도착한 시점에 진행 중 → 과거진행
+668,1,The twins will watch TV tomorrow morning.,쌍둥이는 내일 아침에 TV를 볼 것이다.,will watch,will watch / will to watch / watched,tomorrow morning는 앞으로의 일 → will + 동사원형
+669,3,My parents were watching a movie when I arrived yesterday.,내가 어제 도착했을 때 부모님은 영화를 보고 있었다.,were watching,were watching / was watching / did watching,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+670,2,The children were helping my mother when I called.,내가 전화했을 때 아이들은 어머니를 도와드리고 있었다.,were helping,were helping / helped / are helping,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+671,2,He was calling my grandmother when I called.,내가 전화했을 때 그는 할머니께 전화를 하고 있었다.,was calling,was calling / called / is calling,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+672,2,Mina was fixing the computer when I called.,내가 전화했을 때 미나는 컴퓨터를 고치고 있었다.,was fixing,was fixing / fixed / is fixing,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+673,2,Our class was studying at the library when I called.,내가 전화했을 때 우리 반은 도서관에서 공부하고 있었다.,was studying,was studying / studied / is studying,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+674,2,My parents don't buy some bread after school.,부모님은 방과 후에 빵을 사지 않는다.,buy,buy / buys / bought,don't/doesn't 뒤에는 동사원형
+675,1,She walked to school last Sunday.,그녀는 지난 일요일에 학교까지 걸었다.,walked,walked / walks / will walk,last Sunday는 지난 시점 → 과거형
+676,3,The boys were looking for a wallet when I arrived yesterday.,내가 어제 도착했을 때 소년들은 지갑을 찾고 있었다.,were looking,were looking / were look / did looking,어제 도착한 시점에 진행 중 → 과거진행
+677,3,The twins were using a smartphone when I arrived yesterday.,내가 어제 도착했을 때 쌍둥이는 스마트폰을 사용하고 있었다.,were using,were using / was using / did using,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+678,2,The boys will not carry a wallet next Sunday.,소년들은 다음 일요일에 지갑을 가지고 다니지 않을 것이다.,carry,carry / carrys / carrying,will 뒤에는 동사원형
+679,1,The teacher sends an email on Sundays.,선생님은 일요일마다 이메일을 보낸다.,sends,sends / sent / will send,on Sundays는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+680,1,Tom used a smartphone last year.,톰은 작년에 스마트폰을 사용했다.,used,used / uses / will use,last year는 지난 시점 → 과거형
+681,2,We don't take a shower on Sundays.,우리는 일요일마다 샤워를 하지 않는다.,take,take / takes / took,don't/doesn't 뒤에는 동사원형
+682,2,She will not play soccer next month.,그녀는 다음 달에 축구를 하지 않을 것이다.,play,play / plays / playing,will 뒤에는 동사원형
+683,3,Our class was painting the wall when I arrived yesterday.,내가 어제 도착했을 때 우리 반은 벽을 칠하고 있었다.,was painting,was painting / painted / had painted,어제 도착한 시점에 진행 중 → 과거진행
+684,3,The children were washing the dishes when I arrived yesterday.,내가 어제 도착했을 때 아이들은 설거지를 하고 있었다.,were washing,were washing / was washing / did washing,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+685,2,The twins will not use a smartphone next month.,쌍둥이는 다음 달에 스마트폰을 사용하지 않을 것이다.,use,use / uses / using,will 뒤에는 동사원형
+686,3,My friends were studying math when I arrived yesterday.,내가 어제 도착했을 때 내 친구들은 수학을 공부하고 있었다.,were studying,were studying / was studying / did studying,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+687,1,She studies English on Sundays.,그녀는 일요일마다 영어를 공부한다.,studies,studies / studied / will study,on Sundays는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+688,3,The twins were singing a song when I arrived yesterday.,내가 어제 도착했을 때 쌍둥이는 노래를 부르고 있었다.,were singing,were singing / was singing / did singing,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+689,3,I was cooking dinner when my brother came home yesterday.,어제 내 형제가 집에 돌아왔을 때 나는 저녁을 요리하고 있었다.,was cooking,was cooking / cooked / had cooked,어제 도착한 시점에 진행 중 → 과거진행
+690,2,Jisu will not study math tomorrow morning.,지수는 내일 아침에 수학을 공부하지 않을 것이다.,study,study / studies / studying,will 뒤에는 동사원형
+691,2,The girl doesn't learn Chinese on Sundays.,그 소녀는 일요일마다 중국어를 배우지 않는다.,learn,learn / learns / learned,don't/doesn't 뒤에는 동사원형
+692,2,Mr. Kim doesn't study English on Sundays.,김 선생님은 일요일마다 영어를 공부하지 않는다.,study,study / studies / studied,don't/doesn't 뒤에는 동사원형
+693,3,My parents were going to school when I arrived yesterday.,내가 어제 도착했을 때 부모님은 학교에 가고 있었다.,were going,were going / was going / did going,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+694,1,My friends fixed the computer last week.,내 친구들은 지난주에 컴퓨터를 고쳤다.,fixed,fixed / fix / will fix,last week는 지난 시점 → 과거형
+695,2,The girl was swimming in the river when I called.,내가 전화했을 때 그 소녀는 강에서 수영하고 있었다.,was swimming,was swimming / swam / is swimming,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+696,2,The girl will not go to school tomorrow morning.,그 소녀는 내일 아침에 학교에 가지 않을 것이다.,go,go / goes / going,will 뒤에는 동사원형
+697,3,She will be happy when she hears the good news.,그녀는 좋은 소식을 들으면 기뻐할 것이다.,hears,hears / will hear / heard,"시간·조건을 나타내는 부사절(when, if, until, as soon as…)에서는 미래의 일도 현재형으로 써요."
+698,3,My sister was carrying the bag when I arrived yesterday.,내가 어제 도착했을 때 내 여동생은 가방을 들고 있었다.,was carrying,was carrying / carried / had carried,어제 도착한 시점에 진행 중 → 과거진행
+699,2,Jisu doesn't write a diary every weekend.,지수는 주말마다 일기를 쓰지 않는다.,write,write / writes / wrote,don't/doesn't 뒤에는 동사원형
+700,3,The children were going to school when I arrived yesterday.,내가 어제 도착했을 때 아이들은 학교에 가고 있었다.,were going,were going / was going / did going,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+701,1,The boys go to the market after school.,소년들은 방과 후에 시장에 간다.,go,go / went / will go,after school는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+702,1,She will use a smartphone next week.,그녀는 다음 주에 스마트폰을 사용할 것이다.,will use,will use / will to use / used,next week는 앞으로의 일 → will + 동사원형
+703,2,We will not carry the bag next week.,우리는 다음 주에 가방을 들지 않을 것이다.,carry,carry / carries / carrying,will 뒤에는 동사원형
+704,2,Tom will not study English tomorrow morning.,톰은 내일 아침에 영어를 공부하지 않을 것이다.,study,study / studies / studying,will 뒤에는 동사원형
+705,3,My brother was building a house when I arrived yesterday.,내가 어제 도착했을 때 내 남동생은 집을 짓고 있었다.,was building,was building / built / had built,어제 도착한 시점에 진행 중 → 과거진행
+706,2,They will not build a house tomorrow.,그들은 내일 집을 짓지 않을 것이다.,build,build / builds / building,will 뒤에는 동사원형
+707,1,He will draw a picture next month.,그는 다음 달에 그림을 그릴 것이다.,will draw,will draw / will to draw / drew,next month는 앞으로의 일 → will + 동사원형
+708,2,My parents were selling old books when I called.,내가 전화했을 때 부모님은 헌책을 팔고 있었다.,were selling,were selling / sold / are selling,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+709,1,I opened the window yesterday.,나는 어제 창문을 열었다.,opened,opened / open / will open,yesterday는 지난 시점 → 과거형
+710,3,My uncle was using a smartphone when I arrived yesterday.,내가 어제 도착했을 때 삼촌은 스마트폰을 사용하고 있었다.,was using,was using / used / had used,어제 도착한 시점에 진행 중 → 과거진행
+711,2,The children were washing the dishes when I called.,내가 전화했을 때 아이들은 설거지를 하고 있었다.,were washing,were washing / washed / are washing,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+712,2,My brother doesn't eat lunch every day.,내 남동생은 매일 점심을 먹지 않는다.,eat,eat / eats / ate,don't/doesn't 뒤에는 동사원형
+713,1,Jisu is studying math right now.,지수는 지금 당장 수학을 공부하고 있다.,is studying,is studying / studies / studied,right now는 지금 진행 중인 동작 → be동사 + -ing
+714,3,The boys were going to the library when I arrived yesterday.,내가 어제 도착했을 때 소년들은 도서관에 가고 있었다.,were going,were going / was going / did going,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+715,2,He doesn't call my grandmother every day.,그는 매일 할머니께 전화를 하지 않는다.,call,call / calls / called,don't/doesn't 뒤에는 동사원형
+716,3,My uncle was sending an email when I arrived yesterday.,내가 어제 도착했을 때 삼촌은 이메일을 보내고 있었다.,was sending,was sending / sent / had sent,어제 도착한 시점에 진행 중 → 과거진행
+717,3,The teacher was going to the market when I arrived yesterday.,내가 어제 도착했을 때 선생님은 시장에 가고 있었다.,was going,was going / went / had gone,어제 도착한 시점에 진행 중 → 과거진행
+718,1,We play computer games every morning.,우리는 매일 아침 컴퓨터 게임을 한다.,play,play / played / will play,every morning는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+719,3,The students were fixing the computer when I arrived yesterday.,내가 어제 도착했을 때 학생들은 컴퓨터를 고치고 있었다.,were fixing,were fixing / was fixing / did fixing,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+720,1,You bring my lunch after school.,너는 방과 후에 도시락을 가져온다.,bring,bring / brought / will bring,after school는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+721,3,The teacher was drawing a picture when I arrived yesterday.,내가 어제 도착했을 때 선생님은 그림을 그리고 있었다.,was drawing,was drawing / drew / had drawn,어제 도착한 시점에 진행 중 → 과거진행
+722,2,The boys were buying some bread when I called.,내가 전화했을 때 소년들은 빵을 사고 있었다.,were buying,were buying / bought / are buying,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+723,3,They were looking for a wallet when I arrived yesterday.,내가 어제 도착했을 때 그들은 지갑을 찾고 있었다.,were looking,were looking / were look / did looking,어제 도착한 시점에 진행 중 → 과거진행
+724,3,He was singing a song when I arrived yesterday.,내가 어제 도착했을 때 그는 노래를 부르고 있었다.,was singing,was singing / sang / had sung,어제 도착한 시점에 진행 중 → 과거진행
+725,1,You taught English last week.,너는 지난주에 영어를 가르쳤다.,taught,taught / teach / will teach,last week는 지난 시점 → 과거형
+726,1,The girl is listening to music at the moment.,그 소녀는 지금 음악을 듣고 있다.,is listening,is listening / is listen / is listened,at the moment는 지금 진행 중인 동작 → be동사 + -ing
+727,3,Let's go out after the rain stops.,비가 그친 뒤에 나가자.,stops,stops / will stop / stopped,"시간·조건을 나타내는 부사절(when, if, until, as soon as…)에서는 미래의 일도 현재형으로 써요."
+728,2,Mina will not fix the computer tomorrow.,미나는 내일 컴퓨터를 고치지 않을 것이다.,fix,fix / fixes / fixing,will 뒤에는 동사원형
+729,3,She was playing soccer when I arrived yesterday.,내가 어제 도착했을 때 그녀는 축구를 하고 있었다.,was playing,was playing / played / had played,어제 도착한 시점에 진행 중 → 과거진행
+730,3,My brother was reading the newspaper when I arrived yesterday.,내가 어제 도착했을 때 내 남동생은 신문을 읽고 있었다.,was reading,was reading / read / had read,어제 도착한 시점에 진행 중 → 과거진행
+731,3,I will help you if you ask me.,네가 부탁하면 도와줄게.,ask,ask / will ask / asked,"시간·조건을 나타내는 부사절(when, if, until, as soon as…)에서는 미래의 일도 현재형으로 써요."
+732,1,Mina fixed the computer last Sunday.,미나는 지난 일요일에 컴퓨터를 고쳤다.,fixed,fixed / fixes / will fix,last Sunday는 지난 시점 → 과거형
+733,1,Our class is sending an email right now.,우리 반은 지금 당장 이메일을 보내고 있다.,is sending,is sending / sends / sent,right now는 지금 진행 중인 동작 → be동사 + -ing
+734,1,My parents walk to school every day.,부모님은 매일 학교까지 걷는다.,walk,walk / walked / will walk,every day는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+735,1,The boys will go to the market next Sunday.,소년들은 다음 일요일에 시장에 갈 것이다.,will go,will go / will to go / went,next Sunday는 앞으로의 일 → will + 동사원형
+736,3,The boys were listening to music when I arrived yesterday.,내가 어제 도착했을 때 소년들은 음악을 듣고 있었다.,were listening,were listening / were listen / did listening,어제 도착한 시점에 진행 중 → 과거진행
+737,3,Tom was studying English when I arrived yesterday.,내가 어제 도착했을 때 톰은 영어를 공부하고 있었다.,was studying,was studying / studied / had studied,어제 도착한 시점에 진행 중 → 과거진행
+738,1,The twins will meet my friends next Sunday.,쌍둥이는 다음 일요일에 친구들을 만날 것이다.,will meet,will meet / will to meet / met,next Sunday는 앞으로의 일 → will + 동사원형
+739,1,You bought a new bag last night.,너는 어젯밤에 새 가방을 샀다.,bought,bought / buy / will buy,last night는 지난 시점 → 과거형
+740,1,We will study English next Sunday.,우리는 다음 일요일에 영어를 공부할 것이다.,will study,will study / will to study / studied,next Sunday는 앞으로의 일 → will + 동사원형
+741,1,My brother will read a book tomorrow morning.,내 남동생은 내일 아침에 책을 읽을 것이다.,will read,will read / will to read / read,tomorrow morning는 앞으로의 일 → will + 동사원형
+742,3,They were building a house when I arrived yesterday.,내가 어제 도착했을 때 그들은 집을 짓고 있었다.,were building,were building / was building / did building,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+743,2,Tom was writing a diary when I called.,내가 전화했을 때 톰은 일기를 쓰고 있었다.,was writing,was writing / wrote / is writing,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+744,2,I don't invite some friends every day.,나는 매일 친구들을 초대하지 않는다.,invite,invite / invites / invited,don't/doesn't 뒤에는 동사원형
+745,1,The twins fix the computer every weekend.,쌍둥이는 주말마다 컴퓨터를 고친다.,fix,fix / fixed / will fix,every weekend는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+746,1,The girl is looking for a wallet right now.,그 소녀는 지금 당장 지갑을 찾고 있다.,is looking,is looking / is look / did looking,right now는 지금 진행 중인 동작 → be동사 + -ing
+747,1,My sister carries the bag after school.,내 여동생은 방과 후에 가방을 든다.,carries,carries / carried / will carry,after school는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+748,3,Tom was listening to music when I arrived yesterday.,내가 어제 도착했을 때 톰은 음악을 듣고 있었다.,was listening,was listening / was listen / did listening,어제 도착한 시점에 진행 중 → 과거진행
+749,1,You will walk to school tomorrow.,너는 내일 학교까지 걷을 것이다.,will walk,will walk / will to walk / walked,tomorrow는 앞으로의 일 → will + 동사원형
+750,1,The twins learn Chinese on Sundays.,쌍둥이는 일요일마다 중국어를 배운다.,learn,learn / learned / will learn,on Sundays는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+751,3,My brother was listening to music when I arrived yesterday.,내가 어제 도착했을 때 내 남동생은 음악을 듣고 있었다.,was listening,was listening / was listen / did listening,어제 도착한 시점에 진행 중 → 과거진행
+752,3,I was playing soccer when my brother came home yesterday.,어제 내 형제가 집에 돌아왔을 때 나는 축구를 하고 있었다.,was playing,was playing / played / had played,어제 도착한 시점에 진행 중 → 과거진행
+753,3,The twins were fixing the computer when I arrived yesterday.,내가 어제 도착했을 때 쌍둥이는 컴퓨터를 고치고 있었다.,were fixing,were fixing / was fixing / did fixing,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+754,3,My uncle was looking for a wallet when I arrived yesterday.,내가 어제 도착했을 때 삼촌은 지갑을 찾고 있었다.,was looking,was looking / was look / did looking,어제 도착한 시점에 진행 중 → 과거진행
+755,1,Jisu swims in the river every morning.,지수는 매일 아침 강에서 수영한다.,swims,swims / swam / will swim,every morning는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+756,3,My sister was painting the wall when I arrived yesterday.,내가 어제 도착했을 때 내 여동생은 벽을 칠하고 있었다.,was painting,was painting / painted / had painted,어제 도착한 시점에 진행 중 → 과거진행
+757,1,My friends will play the piano next month.,내 친구들은 다음 달에 피아노를 칠 것이다.,will play,will play / will to play / played,next month는 앞으로의 일 → will + 동사원형
+758,2,He doesn't play soccer every morning.,그는 매일 아침 축구를 하지 않는다.,play,play / plays / played,don't/doesn't 뒤에는 동사원형
+759,2,The girl doesn't study math after school.,그 소녀는 방과 후에 수학을 공부하지 않는다.,study,study / studies / studied,don't/doesn't 뒤에는 동사원형
+760,2,The twins don't fix the computer every weekend.,쌍둥이는 주말마다 컴퓨터를 고치지 않는다.,fix,fix / fixes / fixed,don't/doesn't 뒤에는 동사원형
+761,3,The teacher was using a smartphone when I arrived yesterday.,내가 어제 도착했을 때 선생님은 스마트폰을 사용하고 있었다.,was using,was using / used / had used,어제 도착한 시점에 진행 중 → 과거진행
+762,2,The teacher was going to the market when I called.,내가 전화했을 때 선생님은 시장에 가고 있었다.,was going,was going / went / is going,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+763,3,My sister was reading a book when I arrived yesterday.,내가 어제 도착했을 때 내 여동생은 책을 읽고 있었다.,was reading,was reading / read / had read,어제 도착한 시점에 진행 중 → 과거진행
+764,2,Mina will not cook dinner next month.,미나는 다음 달에 저녁을 요리하지 않을 것이다.,cook,cook / cooks / cooking,will 뒤에는 동사원형
+765,3,My sister was finishing the work when I arrived yesterday.,내가 어제 도착했을 때 내 여동생은 일을 끝내고 있었다.,was finishing,was finishing / finished / had finished,어제 도착한 시점에 진행 중 → 과거진행
+766,1,My uncle played soccer last year.,삼촌은 작년에 축구를 했다.,played,played / plays / will play,last year는 지난 시점 → 과거형
+767,1,My friends wash the dishes every weekend.,내 친구들은 주말마다 설거지를 한다.,wash,wash / washed / will wash,every weekend는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+768,1,She is running in the park now.,그녀는 지금 공원에서 달리고 있다.,is running,is running / runs / ran,now는 지금 진행 중인 동작 → be동사 + -ing
+769,1,The students run in the park on Sundays.,학생들은 일요일마다 공원에서 달린다.,run,run / ran / will run,on Sundays는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+770,2,My uncle will not play soccer tomorrow morning.,삼촌은 내일 아침에 축구를 하지 않을 것이다.,play,play / plays / playing,will 뒤에는 동사원형
+771,1,The children are selling old books now.,아이들은 지금 헌책을 팔고 있다.,are selling,are selling / sell / sold,now는 지금 진행 중인 동작 → be동사 + -ing
+772,3,The girl was swimming in the river when I arrived yesterday.,내가 어제 도착했을 때 그 소녀는 강에서 수영하고 있었다.,was swimming,was swimming / swam / had swum,어제 도착한 시점에 진행 중 → 과거진행
+773,3,She was studying math when I arrived yesterday.,내가 어제 도착했을 때 그녀는 수학을 공부하고 있었다.,was studying,was studying / studied / had studied,어제 도착한 시점에 진행 중 → 과거진행
+774,1,We are taking a shower now.,우리는 지금 샤워를 하고 있다.,are taking,are taking / take / took,now는 지금 진행 중인 동작 → be동사 + -ing
+775,1,They build model houses every morning.,그들은 매일 아침 모형 집을 만든다.,build,build / built / will build,every morning는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+776,2,The children were writing a letter when I called.,내가 전화했을 때 아이들은 편지를 쓰고 있었다.,were writing,were writing / wrote / are writing,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+777,2,Our class was watching a movie when I called.,내가 전화했을 때 우리 반은 영화를 보고 있었다.,was watching,was watching / watched / is watching,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+778,1,My parents teach English every morning.,부모님은 매일 아침 영어를 가르친다.,teach,teach / taught / will teach,every morning는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+779,1,The twins ride a bike after school.,쌍둥이는 방과 후에 자전거를 탄다.,ride,ride / rode / will ride,after school는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+780,3,My sister was bringing my lunch when I arrived yesterday.,내가 어제 도착했을 때 내 여동생은 도시락을 가져오고 있었다.,was bringing,was bringing / brought / had brought,어제 도착한 시점에 진행 중 → 과거진행
+781,1,You are holding a meeting now.,너는 지금 회의를 열고 있다.,are holding,are holding / hold / held,now는 지금 진행 중인 동작 → be동사 + -ing
+782,3,He was building a house when I arrived yesterday.,내가 어제 도착했을 때 그는 집을 짓고 있었다.,was building,was building / built / had built,어제 도착한 시점에 진행 중 → 과거진행
+783,3,My sister was opening the window when I arrived yesterday.,내가 어제 도착했을 때 내 여동생은 창문을 열고 있었다.,was opening,was opening / opened / had opened,어제 도착한 시점에 진행 중 → 과거진행
+784,2,I don't play soccer after school.,나는 방과 후에 축구를 하지 않는다.,play,play / plays / played,don't/doesn't 뒤에는 동사원형
+785,3,The students were reading the newspaper when I arrived yesterday.,내가 어제 도착했을 때 학생들은 신문을 읽고 있었다.,were reading,were reading / was reading / did reading,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+786,1,He is studying English right now.,그는 지금 당장 영어를 공부하고 있다.,is studying,is studying / studies / studied,right now는 지금 진행 중인 동작 → be동사 + -ing
+787,3,Mina was studying English when I arrived yesterday.,내가 어제 도착했을 때 미나는 영어를 공부하고 있었다.,was studying,was studying / studied / had studied,어제 도착한 시점에 진행 중 → 과거진행
+788,3,Mr. Kim was going to bed when I arrived yesterday.,내가 어제 도착했을 때 김 선생님은 잠자리에 들고 있었다.,was going,was going / went / had gone,어제 도착한 시점에 진행 중 → 과거진행
+789,1,She runs in the park after school.,그녀는 방과 후에 공원에서 달린다.,runs,runs / ran / will run,after school는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+790,1,Jisu drew a picture two days ago.,지수는 이틀 전에 그림을 그렸다.,drew,drew / draws / will draw,two days ago는 지난 시점 → 과거형
+791,1,The twins are swimming in the pool now.,쌍둥이는 지금 수영장에서 수영하고 있다.,are swimming,are swimming / swim / swam,now는 지금 진행 중인 동작 → be동사 + -ing
+792,3,The children were helping my mother when I arrived yesterday.,내가 어제 도착했을 때 아이들은 어머니를 도와드리고 있었다.,were helping,were helping / was helping / did helping,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+793,2,The students don't drink milk every day.,학생들은 매일 우유를 마시지 않는다.,drink,drink / drinks / drank,don't/doesn't 뒤에는 동사원형
+794,3,He was drawing a picture when I arrived yesterday.,내가 어제 도착했을 때 그는 그림을 그리고 있었다.,was drawing,was drawing / drew / had drawn,어제 도착한 시점에 진행 중 → 과거진행
+795,1,Mr. Kim visits my uncle on Sundays.,김 선생님은 일요일마다 삼촌을 방문한다.,visits,visits / visited / will visit,on Sundays는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+796,1,My parents are selling old books right now.,부모님은 지금 당장 헌책을 팔고 있다.,are selling,are selling / sell / sold,right now는 지금 진행 중인 동작 → be동사 + -ing
+797,2,My sister doesn't swim in the river after school.,내 여동생은 방과 후에 강에서 수영하지 않는다.,swim,swim / swims / swam,don't/doesn't 뒤에는 동사원형
+798,2,The children were buying a new bag when I called.,내가 전화했을 때 아이들은 새 가방을 사고 있었다.,were buying,were buying / bought / are buying,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+799,2,They will not play computer games next Sunday.,그들은 다음 일요일에 컴퓨터 게임을 하지 않을 것이다.,play,play / plays / playing,will 뒤에는 동사원형
+800,2,They don't fix the computer every morning.,그들은 매일 아침 컴퓨터를 고치지 않는다.,fix,fix / fixes / fixed,don't/doesn't 뒤에는 동사원형
+801,1,My parents went to school yesterday.,부모님은 어제 학교에 갔다.,went,went / go / will go,yesterday는 지난 시점 → 과거형
+802,2,Our class was buying a new bag when I called.,내가 전화했을 때 우리 반은 새 가방을 사고 있었다.,was buying,was buying / bought / is buying,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+803,2,My parents were calling my grandmother when I called.,내가 전화했을 때 부모님은 할머니께 전화를 하고 있었다.,were calling,were calling / called / are calling,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+804,2,The students will not drink milk next month.,학생들은 다음 달에 우유를 마시지 않을 것이다.,drink,drink / drinks / drinking,will 뒤에는 동사원형
+805,3,Tom was drawing a picture when I arrived yesterday.,내가 어제 도착했을 때 톰은 그림을 그리고 있었다.,was drawing,was drawing / drew / had drawn,어제 도착한 시점에 진행 중 → 과거진행
+806,3,Mina was meeting my friends when I arrived yesterday.,내가 어제 도착했을 때 미나는 친구들을 만나고 있었다.,was meeting,was meeting / met / had met,어제 도착한 시점에 진행 중 → 과거진행
+807,1,He studied English last year.,그는 작년에 영어를 공부했다.,studied,studied / studies / will study,last year는 지난 시점 → 과거형
+808,1,The children will run in the park next Sunday.,아이들은 다음 일요일에 공원에서 달릴 것이다.,will run,will run / will to run / ran,next Sunday는 앞으로의 일 → will + 동사원형
+809,1,Our class will buy a new bag next month.,우리 반은 다음 달에 새 가방을 살 것이다.,will buy,will buy / will to buy / bought,next month는 앞으로의 일 → will + 동사원형
+810,1,My friends will fix the computer next Sunday.,내 친구들은 다음 일요일에 컴퓨터를 고칠 것이다.,will fix,will fix / will to fix / fixed,next Sunday는 앞으로의 일 → will + 동사원형
+811,1,My brother carries the bag after school.,내 남동생은 방과 후에 가방을 든다.,carries,carries / carried / will carry,after school는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+812,1,They will buy a wallet next Sunday.,그들은 다음 일요일에 지갑을 살 것이다.,will buy,will buy / will to buy / will buys,next Sunday는 앞으로의 일 → will + 동사원형
+813,1,Tom swam in the pool yesterday.,톰은 어제 수영장에서 수영했다.,swam,swam / swims / will swim,yesterday는 지난 시점 → 과거형
+814,3,You were buying a new bag when I arrived yesterday.,내가 어제 도착했을 때 너는 새 가방을 사고 있었다.,were buying,were buying / was buying / did buying,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+815,1,He fixes the computer every day.,그는 매일 컴퓨터를 고친다.,fixes,fixes / fixed / will fix,every day는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+816,1,You watch a movie every morning.,너는 매일 아침 영화를 본다.,watch,watch / watched / will watch,every morning는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+817,3,He was studying English when I arrived yesterday.,내가 어제 도착했을 때 그는 영어를 공부하고 있었다.,was studying,was studying / studied / had studied,어제 도착한 시점에 진행 중 → 과거진행
+818,2,Tom will not draw a picture tomorrow.,톰은 내일 그림을 그리지 않을 것이다.,draw,draw / draws / drawing,will 뒤에는 동사원형
+819,3,The children were visiting my uncle when I arrived yesterday.,내가 어제 도착했을 때 아이들은 삼촌을 방문하고 있었다.,were visiting,were visiting / was visiting / did visiting,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+820,2,My friends will not wash the dishes next week.,내 친구들은 다음 주에 설거지를 하지 않을 것이다.,wash,wash / washes / washing,will 뒤에는 동사원형
+821,3,You were teaching English when I arrived yesterday.,내가 어제 도착했을 때 너는 영어를 가르치고 있었다.,were teaching,were teaching / was teaching / did teaching,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+822,3,My parents were painting the wall when I arrived yesterday.,내가 어제 도착했을 때 부모님은 벽을 칠하고 있었다.,were painting,were painting / was painting / did painting,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+823,2,The teacher doesn't send an email on Sundays.,선생님은 일요일마다 이메일을 보내지 않는다.,send,send / sends / sent,don't/doesn't 뒤에는 동사원형
+824,3,My parents were riding a bike when I arrived yesterday.,내가 어제 도착했을 때 부모님은 자전거를 타고 있었다.,were riding,were riding / was riding / did riding,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+825,3,I'll send you a message after I finish dinner.,저녁을 끝낸 뒤에 메시지를 보낼게.,finish,finish / will finish / finished,"시간·조건을 나타내는 부사절(when, if, until, as soon as…)에서는 미래의 일도 현재형으로 써요."
+826,1,My brother listens to music every day.,내 남동생은 매일 음악을 듣는다.,listens,listens / listened / listening,every day는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+827,2,The students were running in the park when I called.,내가 전화했을 때 학생들은 공원에서 달리고 있었다.,were running,were running / ran / are running,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+828,3,We were studying English when I arrived yesterday.,내가 어제 도착했을 때 우리는 영어를 공부하고 있었다.,were studying,were studying / was studying / did studying,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+829,3,He was buying some bread when I arrived yesterday.,내가 어제 도착했을 때 그는 빵을 사고 있었다.,was buying,was buying / bought / had bought,어제 도착한 시점에 진행 중 → 과거진행
+830,3,We were carrying the bag when I arrived yesterday.,내가 어제 도착했을 때 우리는 가방을 들고 있었다.,were carrying,were carrying / was carrying / did carrying,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+831,1,She goes to the park every morning.,그녀는 매일 아침 공원에 간다.,goes,goes / went / will go,every morning는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+832,2,Tom will not hold a meeting next week.,톰은 다음 주에 회의를 열지 않을 것이다.,hold,hold / holds / holding,will 뒤에는 동사원형
+833,1,Tom swims in the pool every morning.,톰은 매일 아침 수영장에서 수영한다.,swims,swims / swam / will swim,every morning는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+834,3,Tom was going to the library when I arrived yesterday.,내가 어제 도착했을 때 톰은 도서관에 가고 있었다.,was going,was going / went / had gone,어제 도착한 시점에 진행 중 → 과거진행
+835,2,I will not play computer games tomorrow morning.,나는 내일 아침에 컴퓨터 게임을 하지 않을 것이다.,play,play / plays / playing,will 뒤에는 동사원형
+836,1,I went to school last week.,나는 지난주에 학교에 갔다.,went,went / go / will go,last week는 지난 시점 → 과거형
+837,2,Jisu will not draw a picture next month.,지수는 다음 달에 그림을 그리지 않을 것이다.,draw,draw / draws / drawing,will 뒤에는 동사원형
+838,3,Jisu was going to school when I arrived yesterday.,내가 어제 도착했을 때 지수는 학교에 가고 있었다.,was going,was going / went / had gone,어제 도착한 시점에 진행 중 → 과거진행
+839,3,My brother was buying some bread when I arrived yesterday.,내가 어제 도착했을 때 내 남동생은 빵을 사고 있었다.,was buying,was buying / bought / had bought,어제 도착한 시점에 진행 중 → 과거진행
+840,2,The boys were going to the market when I called.,내가 전화했을 때 소년들은 시장에 가고 있었다.,were going,were going / went / are going,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+841,2,Our class will not hold a meeting tomorrow.,우리 반은 내일 회의를 열지 않을 것이다.,hold,hold / holds / holding,will 뒤에는 동사원형
+842,3,Our class was learning Chinese when I arrived yesterday.,내가 어제 도착했을 때 우리 반은 중국어를 배우고 있었다.,was learning,was learning / learned / had learned,어제 도착한 시점에 진행 중 → 과거진행
+843,2,Mina doesn't go to bed every day.,미나는 매일 잠자리에 들지 않는다.,go,go / goes / went,don't/doesn't 뒤에는 동사원형
+844,3,You were watching a movie when I arrived yesterday.,내가 어제 도착했을 때 너는 영화를 보고 있었다.,were watching,were watching / was watching / did watching,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+845,2,The girl will not study math next month.,그 소녀는 다음 달에 수학을 공부하지 않을 것이다.,study,study / studies / studying,will 뒤에는 동사원형
+846,2,My uncle will not write a diary next Sunday.,삼촌은 다음 일요일에 일기를 쓰지 않을 것이다.,write,write / writes / writing,will 뒤에는 동사원형
+847,2,The twins were reading the newspaper when I called.,내가 전화했을 때 쌍둥이는 신문을 읽고 있었다.,were reading,were reading / read / are reading,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+848,2,They were playing computer games when I called.,내가 전화했을 때 그들은 컴퓨터 게임을 하고 있었다.,were playing,were playing / played / are playing,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+849,3,The twins were building a house when I arrived yesterday.,내가 어제 도착했을 때 쌍둥이는 집을 짓고 있었다.,were building,were building / was building / did building,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+850,2,Mina was watching TV when I called.,내가 전화했을 때 미나는 TV를 보고 있었다.,was watching,was watching / watched / is watching,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+851,1,The students go to bed after school.,학생들은 방과 후에 잠자리에 든다.,go,go / went / will go,after school는 반복되는 습관 → 현재형 (3인칭 단수 주어에는 -s)
+852,3,I was making a cake when my brother came home yesterday.,어제 내 형제가 집에 돌아왔을 때 나는 케이크를 만들고 있었다.,was making,was making / made / had made,어제 도착한 시점에 진행 중 → 과거진행
+853,1,We are playing computer games at the moment.,우리는 지금 컴퓨터 게임을 하고 있다.,are playing,are playing / play / played,at the moment는 지금 진행 중인 동작 → be동사 + -ing
+854,1,Mr. Kim helped my mother yesterday.,김 선생님은 어제 어머니를 도와드렸다.,helped,helped / helps / will help,yesterday는 지난 시점 → 과거형
+855,3,They were cooking dinner when I arrived yesterday.,내가 어제 도착했을 때 그들은 저녁을 요리하고 있었다.,were cooking,were cooking / was cooking / did cooking,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+856,1,Jisu will study at the library tomorrow.,지수는 내일 도서관에서 공부할 것이다.,will study,will study / will to study / studied,tomorrow는 앞으로의 일 → will + 동사원형
+857,3,Our class was sending an email when I arrived yesterday.,내가 어제 도착했을 때 우리 반은 이메일을 보내고 있었다.,was sending,was sending / sent / had sent,어제 도착한 시점에 진행 중 → 과거진행
+858,3,My uncle was learning Chinese when I arrived yesterday.,내가 어제 도착했을 때 삼촌은 중국어를 배우고 있었다.,was learning,was learning / learned / had learned,어제 도착한 시점에 진행 중 → 과거진행
+859,3,My uncle was fixing the computer when I arrived yesterday.,내가 어제 도착했을 때 삼촌은 컴퓨터를 고치고 있었다.,was fixing,was fixing / fixed / had fixed,어제 도착한 시점에 진행 중 → 과거진행
+860,3,The girl was listening to music when I arrived yesterday.,내가 어제 도착했을 때 그 소녀는 음악을 듣고 있었다.,was listening,was listening / was listen / did listening,어제 도착한 시점에 진행 중 → 과거진행
+861,3,The girl was looking for a wallet when I arrived yesterday.,내가 어제 도착했을 때 그 소녀는 지갑을 찾고 있었다.,was looking,was looking / was look / did looking,어제 도착한 시점에 진행 중 → 과거진행
+862,3,The boys were carrying the bag when I arrived yesterday.,내가 어제 도착했을 때 소년들은 가방을 들고 있었다.,were carrying,were carrying / was carrying / did carrying,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+863,2,You don't invite some friends every weekend.,너는 주말마다 친구들을 초대하지 않는다.,invite,invite / invites / invited,don't/doesn't 뒤에는 동사원형
+864,1,The students are learning Chinese now.,학생들은 지금 중국어를 배우고 있다.,are learning,are learning / learn / learned,now는 지금 진행 중인 동작 → be동사 + -ing
+865,3,Mr. Kim was studying math when I arrived yesterday.,내가 어제 도착했을 때 김 선생님은 수학을 공부하고 있었다.,was studying,was studying / studied / had studied,어제 도착한 시점에 진행 중 → 과거진행
+866,3,We were taking a shower when I arrived yesterday.,내가 어제 도착했을 때 우리는 샤워를 하고 있었다.,were taking,were taking / was taking / did taking,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+867,1,Mr. Kim took a shower last week.,김 선생님은 지난주에 샤워를 했다.,took,took / takes / will take,last week는 지난 시점 → 과거형
+868,3,The girl was learning Chinese when I arrived yesterday.,내가 어제 도착했을 때 그 소녀는 중국어를 배우고 있었다.,was learning,was learning / learned / had learned,어제 도착한 시점에 진행 중 → 과거진행
+869,2,My uncle doesn't use a smartphone every day.,삼촌은 매일 스마트폰을 사용하지 않는다.,use,use / uses / used,don't/doesn't 뒤에는 동사원형
+870,3,The students were reading a book when I arrived yesterday.,내가 어제 도착했을 때 학생들은 책을 읽고 있었다.,were reading,were reading / was reading / did reading,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+871,2,Tom will not use a smartphone tomorrow morning.,톰은 내일 아침에 스마트폰을 사용하지 않을 것이다.,use,use / uses / using,will 뒤에는 동사원형
+872,2,My sister will not carry the bag next month.,내 여동생은 다음 달에 가방을 들지 않을 것이다.,carry,carry / carries / carrying,will 뒤에는 동사원형
+873,2,The children will not sell old books tomorrow morning.,아이들은 내일 아침에 헌책을 팔지 않을 것이다.,sell,sell / sells / selling,will 뒤에는 동사원형
+874,3,My brother was eating lunch when I arrived yesterday.,내가 어제 도착했을 때 내 남동생은 점심을 먹고 있었다.,was eating,was eating / ate / had eaten,어제 도착한 시점에 진행 중 → 과거진행
+875,3,The girl was cleaning the room when I arrived yesterday.,내가 어제 도착했을 때 그 소녀는 방을 청소하고 있었다.,was cleaning,was cleaning / cleaned / had cleaned,어제 도착한 시점에 진행 중 → 과거진행
+876,2,My parents were riding a bike when I called.,내가 전화했을 때 부모님은 자전거를 타고 있었다.,were riding,were riding / rode / are riding,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+877,3,The teacher was selling old books when I arrived yesterday.,내가 어제 도착했을 때 선생님은 헌책을 팔고 있었다.,was selling,was selling / sold / had sold,어제 도착한 시점에 진행 중 → 과거진행
+878,2,The twins were building a house when I called.,내가 전화했을 때 쌍둥이는 집을 짓고 있었다.,were building,were building / built / are building,과거의 한 시점에 진행 중이던 일 → was/were + -ing
+879,1,The teacher will play soccer tomorrow morning.,선생님은 내일 아침에 축구를 할 것이다.,will play,will play / will to play / played,tomorrow morning는 앞으로의 일 → will + 동사원형
+880,1,The children walked to school yesterday.,아이들은 어제 학교까지 걸었다.,walked,walked / walk / will walk,yesterday는 지난 시점 → 과거형
+881,3,The twins were swimming in the pool when I arrived yesterday.,내가 어제 도착했을 때 쌍둥이는 수영장에서 수영하고 있었다.,were swimming,were swimming / was swimming / did swimming,과거에 진행 중인 일은 was/were + 동사-ing로 나타냅니다. 주어에 맞는 be동사를 선택합니다.
+882,2,We don't carry the bag after school.,우리는 방과 후에 가방을 들지 않는다.,carry,carry / carries / carried,don't/doesn't 뒤에는 동사원형
+883,3,"Before you leave the house, turn off the lights.",집을 떠나기 전에 불을 꺼라.,leave,leave / will leave / left,"시간·조건을 나타내는 부사절(when, if, until, as soon as…)에서는 미래의 일도 현재형으로 써요."
+884,3,Mr. Kim was eating lunch when I arrived yesterday.,내가 어제 도착했을 때 김 선생님은 점심을 먹고 있었다.,was eating,was eating / ate / had eaten,어제 도착한 시점에 진행 중 → 과거진행
+885,2,The twins don't swim in the pool on Sundays.,쌍둥이는 일요일마다 수영장에서 수영하지 않는다.,swim,swim / swims / swam,don't/doesn't 뒤에는 동사원형

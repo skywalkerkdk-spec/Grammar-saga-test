@@ -1,0 +1,560 @@
+﻿번호,난이도(1쉬움~3어려움),완성문장(정답 채움),해석,정답,보기,해설
+1,1,"Watching TV, he ate dinner.",TV를 보면서 그는 저녁을 먹었다.,Watching,Watching / Watched / Watch,동시동작 → 현재분사
+2,2,"Feeling tired, she went to bed early.",피곤해서 그녀는 일찍 잤다.,Feeling,Feeling / Felt / Feel,이유(Because she felt tired) → 현재분사 Feeling
+3,2,"Frightened by the noise, the baby cried.",소음에 놀라서 아기가 울었다.,Frightened,Frightened / Frightening / Frighten,아기는 놀람을 당하는 입장 → 과거분사
+4,3,"Opening the door, I found a stranger.",문을 열자 낯선 사람이 있었다.,Opening,Opening / Opened / Open,내가 문을 연 것(능동) → 현재분사
+5,3,"Not knowing what to do, he called me.",무엇을 해야 할지 몰라서 그는 내게 전화했다.,knowing,knowing / known / know,분사구문의 부정은 분사 앞에 not
+6,1,"Opening the door, I saw a cat.",문을 열자 나는 고양이를 보았다.,Opening,Opening / Opened / Open,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+7,1,"Eating lunch, he talked with friends.",점심을 먹으면서 그는 친구들과 이야기했다.,Eating,Eating / Eaten / Eat,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+8,1,"Turning left, he found the shop.",왼쪽으로 돌자 그는 그 가게를 찾았다.,Turning,Turning / Turned / Turn,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+9,1,"Walking to school, they met a friend.",학교에 걸어가다가 그들은 친구를 만났다.,Walking,Walking / Walked / Walk,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+10,1,"Living in Seoul, I knew the city well.",서울에 살아서 나는 그 도시를 잘 알았다.,Living,Living / Lived / Live,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+11,1,"Turning left, they found the shop.",왼쪽으로 돌자 그들은 그 가게를 찾았다.,Turning,Turning / Turned / Turn,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+12,1,"Watching TV, I fell asleep.",TV를 보다가 나는 잠이 들었다.,Watching,Watching / Watched / Watch,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+13,1,"Seeing the teacher, he waved.",선생님을 보고 그는 손을 흔들었다.,Seeing,Seeing / Seen / See,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+14,1,"Looking out of the window, she saw a rainbow.",창밖을 내다보다가 그녀는 무지개를 보았다.,Looking,Looking / Looked / Look,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+15,1,"Hearing the news, we started to cry.",그 소식을 듣고 우리는 울기 시작했다.,Hearing,Hearing / Heard / Hear,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+16,1,"Running in the park, I met an old friend.",공원에서 달리다가 나는 옛 친구를 만났다.,Running,Running / Ran / Run,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+17,1,"Being sick, we stayed home.",아파서 우리는 집에 있었다.,Being,Being / Been / Be,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+18,1,"Looking out of the window, we saw a rainbow.",창밖을 내다보다가 우리는 무지개를 보았다.,Looking,Looking / Looked / Look,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+19,1,"Standing on the chair, he changed the bulb.",의자 위에 서서 그는 전구를 갈았다.,Standing,Standing / Stood / Stand,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+20,1,"Running in the park, they met an old friend.",공원에서 달리다가 그들은 옛 친구를 만났다.,Running,Running / Ran / Run,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+21,1,"Hearing the news, I started to cry.",그 소식을 듣고 나는 울기 시작했다.,Hearing,Hearing / Heard / Hear,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+22,1,"Waiting for the bus, we read a magazine.",버스를 기다리면서 우리는 잡지를 읽었다.,Waiting,Waiting / Waited / Wait,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+23,1,"Listening to music, we did the homework.",음악을 들으면서 우리는 숙제를 했다.,Listening,Listening / Listened / Listen,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+24,1,"Having no money, he couldn't buy it.",돈이 없어서 그는 그것을 살 수 없었다.,Having,Having / Had / Have,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+25,1,"Knowing the answer, I raised a hand.",답을 알아서 나는 손을 들었다.,Knowing,Knowing / Known / Know,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+26,1,"Feeling tired, he went to bed early.",피곤해서 그는 일찍 잤다.,Feeling,Feeling / Felt / Feel,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+27,1,"Smiling happily, we opened the gift.",행복하게 웃으며 우리는 선물을 열었다.,Smiling,Smiling / Smiled / Smile,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+28,1,"Hearing the news, she started to cry.",그 소식을 듣고 그녀는 울기 시작했다.,Hearing,Hearing / Heard / Hear,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+29,1,"Standing on the chair, we changed the bulb.",의자 위에 서서 우리는 전구를 갈았다.,Standing,Standing / Stood / Stand,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+30,1,"Hearing the news, they started to cry.",그 소식을 듣고 그들은 울기 시작했다.,Hearing,Hearing / Heard / Hear,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+31,1,"Running in the park, he met an old friend.",공원에서 달리다가 그는 옛 친구를 만났다.,Running,Running / Ran / Run,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+32,1,"Running in the park, she met an old friend.",공원에서 달리다가 그녀는 옛 친구를 만났다.,Running,Running / Ran / Run,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+33,1,"Smiling happily, I opened the gift.",행복하게 웃으며 나는 선물을 열었다.,Smiling,Smiling / Smiled / Smile,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+34,1,"Turning left, we found the shop.",왼쪽으로 돌자 우리는 그 가게를 찾았다.,Turning,Turning / Turned / Turn,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+35,1,"Turning left, I found the shop.",왼쪽으로 돌자 나는 그 가게를 찾았다.,Turning,Turning / Turned / Turn,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+36,1,"Watching TV, we fell asleep.",TV를 보다가 우리는 잠이 들었다.,Watching,Watching / Watched / Watch,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+37,1,"Waiting for the bus, I read a magazine.",버스를 기다리면서 나는 잡지를 읽었다.,Waiting,Waiting / Waited / Wait,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+38,1,"Feeling tired, I went to bed early.",피곤해서 나는 일찍 잤다.,Feeling,Feeling / Felt / Feel,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+39,1,"Walking to school, he met a friend.",학교에 걸어가다가 그는 친구를 만났다.,Walking,Walking / Walked / Walk,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+40,1,"Looking out of the window, they saw a rainbow.",창밖을 내다보다가 그들은 무지개를 보았다.,Looking,Looking / Looked / Look,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+41,1,"Seeing the teacher, they waved.",선생님을 보고 그들은 손을 흔들었다.,Seeing,Seeing / Seen / See,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+42,1,"Running in the park, we met an old friend.",공원에서 달리다가 우리는 옛 친구를 만났다.,Running,Running / Ran / Run,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+43,1,"Watching TV, she fell asleep.",TV를 보다가 그녀는 잠이 들었다.,Watching,Watching / Watched / Watch,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+44,1,"Listening to music, she did the homework.",음악을 들으면서 그녀는 숙제를 했다.,Listening,Listening / Listened / Listen,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+45,1,"Having no money, they couldn't buy it.",돈이 없어서 그들은 그것을 살 수 없었다.,Having,Having / Had / Have,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+46,1,"Turning left, she found the shop.",왼쪽으로 돌자 그녀는 그 가게를 찾았다.,Turning,Turning / Turned / Turn,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+47,1,"Looking out of the window, I saw a rainbow.",창밖을 내다보다가 나는 무지개를 보았다.,Looking,Looking / Looked / Look,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+48,1,"Listening to music, they did the homework.",음악을 들으면서 그들은 숙제를 했다.,Listening,Listening / Listened / Listen,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+49,1,"Listening to music, he did the homework.",음악을 들으면서 그는 숙제를 했다.,Listening,Listening / Listened / Listen,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+50,1,"Waiting for the bus, he read a magazine.",버스를 기다리면서 그는 잡지를 읽었다.,Waiting,Waiting / Waited / Wait,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+51,1,"Standing on the chair, I changed the bulb.",의자 위에 서서 나는 전구를 갈았다.,Standing,Standing / Stood / Stand,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+52,1,"Knowing the answer, we raised a hand.",답을 알아서 우리는 손을 들었다.,Knowing,Knowing / Known / Know,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+53,1,"Waiting for the bus, they read a magazine.",버스를 기다리면서 그들은 잡지를 읽었다.,Waiting,Waiting / Waited / Wait,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+54,1,"Walking to school, we met a friend.",학교에 걸어가다가 우리는 친구를 만났다.,Walking,Walking / Walked / Walk,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+55,1,"Listening to music, I did the homework.",음악을 들으면서 나는 숙제를 했다.,Listening,Listening / Listened / Listen,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+56,1,"Watching TV, he fell asleep.",TV를 보다가 그는 잠이 들었다.,Watching,Watching / Watched / Watch,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+57,1,"Eating lunch, they talked with friends.",점심을 먹으면서 그들은 친구들과 이야기했다.,Eating,Eating / Eaten / Eat,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+58,1,"Being sick, he stayed home.",아파서 그는 집에 있었다.,Being,Being / Been / Be,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+59,1,"Entering the room, I turned on the light.",방에 들어가서 나는 불을 켰다.,Entering,Entering / Entered / Enter,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+60,1,"Living in Seoul, she knew the city well.",서울에 살아서 그녀는 그 도시를 잘 알았다.,Living,Living / Lived / Live,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+61,1,"Opening the door, she saw a cat.",문을 열자 그녀는 고양이를 보았다.,Opening,Opening / Opened / Open,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+62,1,"Entering the room, we turned on the light.",방에 들어가서 우리는 불을 켰다.,Entering,Entering / Entered / Enter,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+63,1,"Being sick, she stayed home.",아파서 그녀는 집에 있었다.,Being,Being / Been / Be,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+64,1,"Entering the room, she turned on the light.",방에 들어가서 그녀는 불을 켰다.,Entering,Entering / Entered / Enter,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+65,1,"Opening the door, we saw a cat.",문을 열자 우리는 고양이를 보았다.,Opening,Opening / Opened / Open,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+66,1,"Seeing the teacher, she waved.",선생님을 보고 그녀는 손을 흔들었다.,Seeing,Seeing / Seen / See,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+67,1,"Standing on the chair, she changed the bulb.",의자 위에 서서 그녀는 전구를 갈았다.,Standing,Standing / Stood / Stand,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+68,1,"Eating lunch, she talked with friends.",점심을 먹으면서 그녀는 친구들과 이야기했다.,Eating,Eating / Eaten / Eat,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+69,1,"Hearing the news, he started to cry.",그 소식을 듣고 그는 울기 시작했다.,Hearing,Hearing / Heard / Hear,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+70,1,"Smiling happily, they opened the gift.",행복하게 웃으며 그들은 선물을 열었다.,Smiling,Smiling / Smiled / Smile,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+71,1,"Feeling tired, they went to bed early.",피곤해서 그들은 일찍 잤다.,Feeling,Feeling / Felt / Feel,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+72,1,"Standing on the chair, they changed the bulb.",의자 위에 서서 그들은 전구를 갈았다.,Standing,Standing / Stood / Stand,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+73,1,"Knowing the answer, she raised a hand.",답을 알아서 그녀는 손을 들었다.,Knowing,Knowing / Known / Know,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+74,1,"Having no money, she couldn't buy it.",돈이 없어서 그녀는 그것을 살 수 없었다.,Having,Having / Had / Have,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+75,1,"Seeing the teacher, we waved.",선생님을 보고 우리는 손을 흔들었다.,Seeing,Seeing / Seen / See,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+76,1,"Looking out of the window, he saw a rainbow.",창밖을 내다보다가 그는 무지개를 보았다.,Looking,Looking / Looked / Look,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+77,1,"Knowing the answer, they raised a hand.",답을 알아서 그들은 손을 들었다.,Knowing,Knowing / Known / Know,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+78,1,"Living in Seoul, we knew the city well.",서울에 살아서 우리는 그 도시를 잘 알았다.,Living,Living / Lived / Live,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+79,1,"Eating lunch, I talked with friends.",점심을 먹으면서 나는 친구들과 이야기했다.,Eating,Eating / Eaten / Eat,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+80,1,"Feeling tired, she went to bed early.",피곤해서 그녀는 일찍 잤다.,Feeling,Feeling / Felt / Feel,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+81,1,"Watching TV, they fell asleep.",TV를 보다가 그들은 잠이 들었다.,Watching,Watching / Watched / Watch,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+82,1,"Smiling happily, she opened the gift.",행복하게 웃으며 그녀는 선물을 열었다.,Smiling,Smiling / Smiled / Smile,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+83,1,"Opening the door, he saw a cat.",문을 열자 그는 고양이를 보았다.,Opening,Opening / Opened / Open,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+84,1,"Living in Seoul, they knew the city well.",서울에 살아서 그들은 그 도시를 잘 알았다.,Living,Living / Lived / Live,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+85,1,"Feeling tired, we went to bed early.",피곤해서 우리는 일찍 잤다.,Feeling,Feeling / Felt / Feel,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+86,1,"Being sick, I stayed home.",아파서 나는 집에 있었다.,Being,Being / Been / Be,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+87,1,"Living in Seoul, he knew the city well.",서울에 살아서 그는 그 도시를 잘 알았다.,Living,Living / Lived / Live,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+88,1,"Having no money, I couldn't buy it.",돈이 없어서 나는 그것을 살 수 없었다.,Having,Having / Had / Have,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+89,1,"Walking to school, I met a friend.",학교에 걸어가다가 나는 친구를 만났다.,Walking,Walking / Walked / Walk,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+90,1,"Waiting for the bus, she read a magazine.",버스를 기다리면서 그녀는 잡지를 읽었다.,Waiting,Waiting / Waited / Wait,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+91,1,"Smiling happily, he opened the gift.",행복하게 웃으며 그는 선물을 열었다.,Smiling,Smiling / Smiled / Smile,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+92,1,"Opening the door, they saw a cat.",문을 열자 그들은 고양이를 보았다.,Opening,Opening / Opened / Open,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+93,1,"Seeing the teacher, I waved.",선생님을 보고 나는 손을 흔들었다.,Seeing,Seeing / Seen / See,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+94,1,"Walking to school, she met a friend.",학교에 걸어가다가 그녀는 친구를 만났다.,Walking,Walking / Walked / Walk,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+95,1,"Entering the room, he turned on the light.",방에 들어가서 그는 불을 켰다.,Entering,Entering / Entered / Enter,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+96,1,"Being sick, they stayed home.",아파서 그들은 집에 있었다.,Being,Being / Been / Be,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+97,1,"Eating lunch, we talked with friends.",점심을 먹으면서 우리는 친구들과 이야기했다.,Eating,Eating / Eaten / Eat,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+98,1,"Knowing the answer, he raised a hand.",답을 알아서 그는 손을 들었다.,Knowing,Knowing / Known / Know,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+99,1,"Having no money, we couldn't buy it.",돈이 없어서 우리는 그것을 살 수 없었다.,Having,Having / Had / Have,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+100,1,"Entering the room, they turned on the light.",방에 들어가서 그들은 불을 켰다.,Entering,Entering / Entered / Enter,주어와 능동 관계(~하면서/~해서) → 현재분사(-ing) 분사구문
+101,2,"Embarrassed by the mistake, she blushed.",실수가 창피해서 그녀는 얼굴이 빨개졌다.,Embarrassed,Embarrassed / Embarrassing / Embarrass,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+102,2,"Left alone, he cried.",혼자 남겨져서 그는 울었다.,Left,Left / Leaving / Leave,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+103,2,"Tired from the long walk, we sat down.",긴 산책으로 지쳐서 우리는 주저앉았다.,Tired,Tired / Tiring / Tire,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+104,2,"Disappointed with the score, he left early.",점수에 실망해서 그는 일찍 떠났다.,Disappointed,Disappointed / Disappointing / Disappoint,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+105,2,"Amazed by the view, he took many photos.",경치에 감탄해서 그는 사진을 많이 찍었다.,Amazed,Amazed / Amazing / Amaze,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+106,2,"Disappointed with the score, we left early.",점수에 실망해서 우리는 일찍 떠났다.,Disappointed,Disappointed / Disappointing / Disappoint,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+107,2,"Surprised by the news, I cried.",소식에 놀라서 나는 울었다.,Surprised,Surprised / Surprising / Surprise,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+108,2,"Excited about the trip, she couldn't sleep.",여행 생각에 들떠서 그녀는 잠을 못 잤다.,Excited,Excited / Exciting / Excite,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+109,2,"Annoyed by his behavior, he shouted at him.",그의 행동에 짜증이 나서 그는 그에게 소리쳤다.,Annoyed,Annoyed / Annoying / Annoy,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+110,2,"Surprised by the news, he cried.",소식에 놀라서 그는 울었다.,Surprised,Surprised / Surprising / Surprise,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+111,2,"Confused by the map, he asked for help.",지도가 헷갈려서 그는 도움을 청했다.,Confused,Confused / Confusing / Confuse,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+112,2,"Disappointed with the score, they left early.",점수에 실망해서 그들은 일찍 떠났다.,Disappointed,Disappointed / Disappointing / Disappoint,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+113,2,"Embarrassed by the mistake, we blushed.",실수가 창피해서 우리는 얼굴이 빨개졌다.,Embarrassed,Embarrassed / Embarrassing / Embarrass,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+114,2,"Excited about the trip, I couldn't sleep.",여행 생각에 들떠서 나는 잠을 못 잤다.,Excited,Excited / Exciting / Excite,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+115,2,"Left alone, we cried.",혼자 남겨져서 우리는 울었다.,Left,Left / Leaving / Leave,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+116,2,"Left alone, I cried.",혼자 남겨져서 나는 울었다.,Left,Left / Leaving / Leave,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+117,2,"Confused by the map, they asked for help.",지도가 헷갈려서 그들은 도움을 청했다.,Confused,Confused / Confusing / Confuse,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+118,2,"Born in a small town, he moved to the city.",작은 마을에서 태어나 그는 도시로 이사했다.,Born,Born / Bearing / Bear,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+119,2,"Embarrassed by the mistake, he blushed.",실수가 창피해서 그는 얼굴이 빨개졌다.,Embarrassed,Embarrassed / Embarrassing / Embarrass,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+120,2,"Amazed by the view, I took many photos.",경치에 감탄해서 나는 사진을 많이 찍었다.,Amazed,Amazed / Amazing / Amaze,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+121,2,"Tired from the long walk, he sat down.",긴 산책으로 지쳐서 그는 주저앉았다.,Tired,Tired / Tiring / Tire,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+122,2,"Frightened by the noise, he ran away.",그 소리에 놀라서 그는 도망쳤다.,Frightened,Frightened / Frightening / Frighten,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+123,2,"Annoyed by his behavior, they shouted at him.",그의 행동에 짜증이 나서 그들은 그에게 소리쳤다.,Annoyed,Annoyed / Annoying / Annoy,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+124,2,"Confused by the map, we asked for help.",지도가 헷갈려서 우리는 도움을 청했다.,Confused,Confused / Confusing / Confuse,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+125,2,"Shocked by the result, we said nothing.",결과에 충격을 받아서 우리는 아무 말도 하지 못했다.,Shocked,Shocked / Shocking / Shock,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+126,2,"Tired from the long walk, she sat down.",긴 산책으로 지쳐서 그녀는 주저앉았다.,Tired,Tired / Tiring / Tire,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+127,2,"Annoyed by his behavior, I shouted at him.",그의 행동에 짜증이 나서 나는 그에게 소리쳤다.,Annoyed,Annoyed / Annoying / Annoy,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+128,2,"Excited about the trip, we couldn't sleep.",여행 생각에 들떠서 우리는 잠을 못 잤다.,Excited,Excited / Exciting / Excite,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+129,2,"Tired from the long walk, I sat down.",긴 산책으로 지쳐서 나는 주저앉았다.,Tired,Tired / Tiring / Tire,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+130,2,"Frightened by the noise, they ran away.",그 소리에 놀라서 그들은 도망쳤다.,Frightened,Frightened / Frightening / Frighten,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+131,2,"Amazed by the view, we took many photos.",경치에 감탄해서 우리는 사진을 많이 찍었다.,Amazed,Amazed / Amazing / Amaze,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+132,2,"Left alone, they cried.",혼자 남겨져서 그들은 울었다.,Left,Left / Leaving / Leave,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+133,2,"Frightened by the noise, we ran away.",그 소리에 놀라서 우리는 도망쳤다.,Frightened,Frightened / Frightening / Frighten,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+134,2,"Confused by the map, I asked for help.",지도가 헷갈려서 나는 도움을 청했다.,Confused,Confused / Confusing / Confuse,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+135,2,"Shocked by the result, they said nothing.",결과에 충격을 받아서 그들은 아무 말도 하지 못했다.,Shocked,Shocked / Shocking / Shock,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+136,2,"Surprised by the news, we cried.",소식에 놀라서 우리는 울었다.,Surprised,Surprised / Surprising / Surprise,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+137,2,"Embarrassed by the mistake, they blushed.",실수가 창피해서 그들은 얼굴이 빨개졌다.,Embarrassed,Embarrassed / Embarrassing / Embarrass,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+138,2,"Shocked by the result, I said nothing.",결과에 충격을 받아서 나는 아무 말도 하지 못했다.,Shocked,Shocked / Shocking / Shock,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+139,2,"Surprised by the news, they cried.",소식에 놀라서 그들은 울었다.,Surprised,Surprised / Surprising / Surprise,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+140,2,"Frightened by the noise, I ran away.",그 소리에 놀라서 나는 도망쳤다.,Frightened,Frightened / Frightening / Frighten,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+141,2,"Annoyed by his behavior, she shouted at him.",그의 행동에 짜증이 나서 그녀는 그에게 소리쳤다.,Annoyed,Annoyed / Annoying / Annoy,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+142,2,"Born in a small town, we moved to the city.",작은 마을에서 태어나 우리는 도시로 이사했다.,Born,Born / Bearing / Bear,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+143,2,"Surprised by the news, she cried.",소식에 놀라서 그녀는 울었다.,Surprised,Surprised / Surprising / Surprise,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+144,2,"Embarrassed by the mistake, I blushed.",실수가 창피해서 나는 얼굴이 빨개졌다.,Embarrassed,Embarrassed / Embarrassing / Embarrass,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+145,2,"Tired from the long walk, they sat down.",긴 산책으로 지쳐서 그들은 주저앉았다.,Tired,Tired / Tiring / Tire,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+146,2,"Left alone, she cried.",혼자 남겨져서 그녀는 울었다.,Left,Left / Leaving / Leave,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+147,2,"Born in a small town, they moved to the city.",작은 마을에서 태어나 그들은 도시로 이사했다.,Born,Born / Bearing / Bear,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+148,2,"Annoyed by his behavior, we shouted at him.",그의 행동에 짜증이 나서 우리는 그에게 소리쳤다.,Annoyed,Annoyed / Annoying / Annoy,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+149,2,"Disappointed with the score, she left early.",점수에 실망해서 그녀는 일찍 떠났다.,Disappointed,Disappointed / Disappointing / Disappoint,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+150,2,"Shocked by the result, he said nothing.",결과에 충격을 받아서 그는 아무 말도 하지 못했다.,Shocked,Shocked / Shocking / Shock,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+151,2,"Disappointed with the score, I left early.",점수에 실망해서 나는 일찍 떠났다.,Disappointed,Disappointed / Disappointing / Disappoint,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+152,2,"Shocked by the result, she said nothing.",결과에 충격을 받아서 그녀는 아무 말도 하지 못했다.,Shocked,Shocked / Shocking / Shock,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+153,2,"Frightened by the noise, she ran away.",그 소리에 놀라서 그녀는 도망쳤다.,Frightened,Frightened / Frightening / Frighten,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+154,2,"Excited about the trip, he couldn't sleep.",여행 생각에 들떠서 그는 잠을 못 잤다.,Excited,Excited / Exciting / Excite,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+155,2,"Amazed by the view, she took many photos.",경치에 감탄해서 그녀는 사진을 많이 찍었다.,Amazed,Amazed / Amazing / Amaze,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+156,2,"Confused by the map, she asked for help.",지도가 헷갈려서 그녀는 도움을 청했다.,Confused,Confused / Confusing / Confuse,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+157,2,"Excited about the trip, they couldn't sleep.",여행 생각에 들떠서 그들은 잠을 못 잤다.,Excited,Excited / Exciting / Excite,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+158,2,"Born in a small town, she moved to the city.",작은 마을에서 태어나 그녀는 도시로 이사했다.,Born,Born / Bearing / Bear,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+159,2,"Amazed by the view, they took many photos.",경치에 감탄해서 그들은 사진을 많이 찍었다.,Amazed,Amazed / Amazing / Amaze,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+160,2,"Born in a small town, I moved to the city.",작은 마을에서 태어나 나는 도시로 이사했다.,Born,Born / Bearing / Bear,주어가 그 감정을 느끼는(수동) 입장 → 과거분사 분사구문
+161,2,"Seen from the sky, the city looked tiny.",하늘에서 보면 그 도시는 작아 보였다.,Seen,Seen / Seeing / See,주어(사물)가 동작을 당하는 입장 → 과거분사 분사구문
+162,2,"Written in simple English, the book is easy to read.",쉬운 영어로 쓰여서 그 책은 읽기 쉽다.,Written,Written / Writing / Write,주어(사물)가 동작을 당하는 입장 → 과거분사 분사구문
+163,2,"Made of wood, the table is very strong.",나무로 만들어져서 그 탁자는 매우 튼튼하다.,Made,Made / Making / Make,주어(사물)가 동작을 당하는 입장 → 과거분사 분사구문
+164,2,"Painted in bright colors, the house looked cheerful.",밝은 색으로 칠해져서 그 집은 명랑해 보였다.,Painted,Painted / Painting / Paint,주어(사물)가 동작을 당하는 입장 → 과거분사 분사구문
+165,2,"Given more time, I could finish the work.",시간이 더 주어지면 나는 그 일을 끝낼 수 있을 것이다.,Given,Given / Giving / Give,주어(사물)가 동작을 당하는 입장 → 과거분사 분사구문
+166,2,"Compared with last year, sales have increased.",작년과 비교하면 매출이 늘었다.,Compared,Compared / Comparing / Compare,주어(사물)가 동작을 당하는 입장 → 과거분사 분사구문
+167,2,"Built in 1900, the bridge is still strong.",1900년에 지어졌지만 그 다리는 여전히 튼튼하다.,Built,Built / Building / Build,주어(사물)가 동작을 당하는 입장 → 과거분사 분사구문
+168,2,"Served with rice, the dish tastes better.",밥과 함께 나오면 그 요리는 더 맛있다.,Served,Served / Serving / Serve,주어(사물)가 동작을 당하는 입장 → 과거분사 분사구문
+169,2,"Taken by a famous artist, the photo sold for a high price.",유명한 예술가가 찍은 그 사진은 높은 가격에 팔렸다.,Taken,Taken / Taking / Take,주어(사물)가 동작을 당하는 입장 → 과거분사 분사구문
+170,2,"Covered with snow, the mountain looked beautiful.",눈으로 덮여 그 산은 아름다워 보였다.,Covered,Covered / Covering / Cover,주어(사물)가 동작을 당하는 입장 → 과거분사 분사구문
+171,2,"The speech was amazing, so she felt amazed.",그 연설은 굉장했다. 그래서 그녀는 깜짝 놀랐다.,amazed,amazed / amazing / amaz,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+172,1,"The game was amazing, so they felt amazed.",그 경기는 굉장했다. 그래서 그들은 깜짝 놀랐다.,amazing,amazing / amazed / amaz,사물·상황이 감정을 일으키는 쪽 → -ing (현재분사)
+173,1,"The news was disappointing, so I felt disappointed.",그 소식은 실망스러웠다. 그래서 나는 실망했다.,disappointing,disappointing / disappointed / disappoint,사물·상황이 감정을 일으키는 쪽 → -ing (현재분사)
+174,2,"The speech was tiring, so he felt tired.",그 연설은 힘들었다. 그래서 그는 피곤해했다.,tired,tired / tiring / tir,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+175,1,"The result was boring, so they felt bored.",그 결과는 지루했다. 그래서 그들은 지루해했다.,boring,boring / bored / bor,사물·상황이 감정을 일으키는 쪽 → -ing (현재분사)
+176,2,"The game was annoying, so I felt annoyed.",그 경기는 짜증스러웠다. 그래서 나는 짜증이 났다.,annoyed,annoyed / annoying / annoy,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+177,2,"The result was satisfying, so he felt satisfied.",그 결과는 만족스러웠다. 그래서 그는 만족했다.,satisfied,satisfied / satisfying / satisfi,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+178,2,"The speech was annoying, so he felt annoyed.",그 연설은 짜증스러웠다. 그래서 그는 짜증이 났다.,annoyed,annoyed / annoying / annoy,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+179,2,"The story was boring, so he felt bored.",그 이야기는 지루했다. 그래서 그는 지루해했다.,bored,bored / boring / bor,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+180,2,"The game was surprising, so he felt surprised.",그 경기는 놀라웠다. 그래서 그는 놀랐다.,surprised,surprised / surprising / surpris,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+181,1,"The game was confusing, so we felt confused.",그 경기는 헷갈렸다. 그래서 우리는 혼란스러워했다.,confusing,confusing / confused / confus,사물·상황이 감정을 일으키는 쪽 → -ing (현재분사)
+182,1,"The news was disappointing, so she felt disappointed.",그 소식은 실망스러웠다. 그래서 그녀는 실망했다.,disappointing,disappointing / disappointed / disappoint,사물·상황이 감정을 일으키는 쪽 → -ing (현재분사)
+183,1,"The speech was frightening, so I felt frightened.",그 연설은 무서웠다. 그래서 나는 겁에 질렸다.,frightening,frightening / frightened / frighten,사물·상황이 감정을 일으키는 쪽 → -ing (현재분사)
+184,1,"The game was exciting, so he felt excited.",그 경기는 흥미진진했다. 그래서 그는 신이 났다.,exciting,exciting / excited / excit,사물·상황이 감정을 일으키는 쪽 → -ing (현재분사)
+185,1,"The story was surprising, so he felt surprised.",그 이야기는 놀라웠다. 그래서 그는 놀랐다.,surprising,surprising / surprised / surpris,사물·상황이 감정을 일으키는 쪽 → -ing (현재분사)
+186,2,"The result was boring, so he felt bored.",그 결과는 지루했다. 그래서 그는 지루해했다.,bored,bored / boring / bor,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+187,2,"The news was pleasing, so they felt pleased.",그 소식은 기분 좋았다. 그래서 그들은 기뻐했다.,pleased,pleased / pleasing / pleas,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+188,2,"The news was satisfying, so she felt satisfied.",그 소식은 만족스러웠다. 그래서 그녀는 만족했다.,satisfied,satisfied / satisfying / satisfi,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+189,2,"The trip was surprising, so Mina felt surprised.",그 여행은 놀라웠다. 그래서 미나는 놀랐다.,surprised,surprised / surprising / surpris,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+190,1,"The trip was boring, so Mina felt bored.",그 여행은 지루했다. 그래서 미나는 지루해했다.,boring,boring / bored / bor,사물·상황이 감정을 일으키는 쪽 → -ing (현재분사)
+191,1,"The story was confusing, so Mina felt confused.",그 이야기는 헷갈렸다. 그래서 미나는 혼란스러워했다.,confusing,confusing / confused / confus,사물·상황이 감정을 일으키는 쪽 → -ing (현재분사)
+192,2,"The speech was confusing, so I felt confused.",그 연설은 헷갈렸다. 그래서 나는 혼란스러워했다.,confused,confused / confusing / confus,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+193,2,"The result was surprising, so Tom felt surprised.",그 결과는 놀라웠다. 그래서 톰은 놀랐다.,surprised,surprised / surprising / surpris,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+194,2,"The lesson was disappointing, so she felt disappointed.",그 수업은 실망스러웠다. 그래서 그녀는 실망했다.,disappointed,disappointed / disappointing / disappoint,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+195,2,"The lesson was satisfying, so we felt satisfied.",그 수업은 만족스러웠다. 그래서 우리는 만족했다.,satisfied,satisfied / satisfying / satisfi,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+196,2,"The story was amazing, so they felt amazed.",그 이야기는 굉장했다. 그래서 그들은 깜짝 놀랐다.,amazed,amazed / amazing / amaz,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+197,2,"The trip was amazing, so he felt amazed.",그 여행은 굉장했다. 그래서 그는 깜짝 놀랐다.,amazed,amazed / amazing / amaz,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+198,2,"The result was tiring, so I felt tired.",그 결과는 힘들었다. 그래서 나는 피곤해했다.,tired,tired / tiring / tir,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+199,2,"The trip was interesting, so I felt interested.",그 여행은 흥미로웠다. 그래서 나는 흥미를 느꼈다.,interested,interested / interesting / interest,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+200,2,"The story was annoying, so she felt annoyed.",그 이야기는 짜증스러웠다. 그래서 그녀는 짜증이 났다.,annoyed,annoyed / annoying / annoy,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+201,2,"The trip was satisfying, so she felt satisfied.",그 여행은 만족스러웠다. 그래서 그녀는 만족했다.,satisfied,satisfied / satisfying / satisfi,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+202,2,"The trip was boring, so they felt bored.",그 여행은 지루했다. 그래서 그들은 지루해했다.,bored,bored / boring / bor,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+203,2,"The speech was exciting, so she felt excited.",그 연설은 흥미진진했다. 그래서 그녀는 신이 났다.,excited,excited / exciting / excit,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+204,2,"The news was surprising, so Tom felt surprised.",그 소식은 놀라웠다. 그래서 톰은 놀랐다.,surprised,surprised / surprising / surpris,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+205,2,"The game was amazing, so he felt amazed.",그 경기는 굉장했다. 그래서 그는 깜짝 놀랐다.,amazed,amazed / amazing / amaz,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+206,2,"The lesson was embarrassing, so he felt embarrassed.",그 수업은 당황스러웠다. 그래서 그는 당황했다.,embarrassed,embarrassed / embarrassing / embarrass,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+207,2,"The movie was frightening, so they felt frightened.",그 영화는 무서웠다. 그래서 그들은 겁에 질렸다.,frightened,frightened / frightening / frighten,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+208,2,"The result was surprising, so Mina felt surprised.",그 결과는 놀라웠다. 그래서 미나는 놀랐다.,surprised,surprised / surprising / surpris,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+209,2,"The trip was confusing, so Tom felt confused.",그 여행은 헷갈렸다. 그래서 톰은 혼란스러워했다.,confused,confused / confusing / confus,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+210,2,"The result was interesting, so they felt interested.",그 결과는 흥미로웠다. 그래서 그들은 흥미를 느꼈다.,interested,interested / interesting / interest,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+211,2,"The news was amazing, so Tom felt amazed.",그 소식은 굉장했다. 그래서 톰은 깜짝 놀랐다.,amazed,amazed / amazing / amaz,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+212,2,"The movie was annoying, so Mina felt annoyed.",그 영화는 짜증스러웠다. 그래서 미나는 짜증이 났다.,annoyed,annoyed / annoying / annoy,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+213,2,"The movie was satisfying, so Tom felt satisfied.",그 영화는 만족스러웠다. 그래서 톰은 만족했다.,satisfied,satisfied / satisfying / satisfi,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+214,2,"The story was amazing, so she felt amazed.",그 이야기는 굉장했다. 그래서 그녀는 깜짝 놀랐다.,amazed,amazed / amazing / amaz,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+215,2,"The news was interesting, so Mina felt interested.",그 소식은 흥미로웠다. 그래서 미나는 흥미를 느꼈다.,interested,interested / interesting / interest,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+216,2,"The trip was shocking, so we felt shocked.",그 여행은 충격적이었다. 그래서 우리는 충격을 받았다.,shocked,shocked / shocking / shock,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+217,2,"The story was frightening, so Mina felt frightened.",그 이야기는 무서웠다. 그래서 미나는 겁에 질렸다.,frightened,frightened / frightening / frighten,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+218,2,"The result was confusing, so we felt confused.",그 결과는 헷갈렸다. 그래서 우리는 혼란스러워했다.,confused,confused / confusing / confus,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+219,2,"The news was surprising, so we felt surprised.",그 소식은 놀라웠다. 그래서 우리는 놀랐다.,surprised,surprised / surprising / surpris,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+220,2,"The story was surprising, so I felt surprised.",그 이야기는 놀라웠다. 그래서 나는 놀랐다.,surprised,surprised / surprising / surpris,사람이 감정을 느끼는 쪽 → -ed (과거분사)
+221,3,"Not having a key, she asked for help.",열쇠가 없어서 그녀는 도움을 청했다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+222,3,"Not wanting to be late, we said nothing.",늦고 싶지 않아서 우리는 아무 말도 하지 않았다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+223,3,"Not having a key, they called me.",열쇠가 없어서 그들은 나에게 전화했다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+224,3,"Not seeing him, I went out.",그를 보지 못해서 나는 나갔다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+225,3,"Not wanting to be late, he stayed at home.",늦고 싶지 않아서 그는 집에 머물렀다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+226,3,"Not seeing him, I asked for help.",그를 보지 못해서 나는 도움을 청했다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+227,3,"Not wanting to be late, they asked for help.",늦고 싶지 않아서 그들은 도움을 청했다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+228,3,"Not knowing what to do, she asked for help.",무엇을 해야 할지 몰라서 그녀는 도움을 청했다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+229,3,"Not hearing the alarm, they stayed at home.",알람 소리를 듣지 못해서 그들은 집에 머물렀다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+230,3,"Not knowing what to do, we said nothing.",무엇을 해야 할지 몰라서 우리는 아무 말도 하지 않았다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+231,3,"Not being sure, we went out.",확신이 없어서 우리는 나갔다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+232,3,"Not hearing the alarm, we called me.",알람 소리를 듣지 못해서 우리는 나에게 전화했다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+233,3,"Not seeing him, I said nothing.",그를 보지 못해서 나는 아무 말도 하지 않았다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+234,3,"Not wanting to be late, we asked for help.",늦고 싶지 않아서 우리는 도움을 청했다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+235,3,"Not hearing the alarm, we stayed at home.",알람 소리를 듣지 못해서 우리는 집에 머물렀다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+236,3,"Not understanding the question, I said nothing.",질문을 이해하지 못해서 나는 아무 말도 하지 않았다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+237,3,"Not having a key, she called me.",열쇠가 없어서 그녀는 나에게 전화했다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+238,3,"Not hearing the alarm, I went out.",알람 소리를 듣지 못해서 나는 나갔다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+239,3,"Not wanting to be late, he asked for help.",늦고 싶지 않아서 그는 도움을 청했다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+240,3,"Not having a key, he went out.",열쇠가 없어서 그는 나갔다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+241,3,"Not having a key, they stayed at home.",열쇠가 없어서 그들은 집에 머물렀다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+242,3,"Not wanting to be late, she called me.",늦고 싶지 않아서 그녀는 나에게 전화했다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+243,3,"Not having a key, he called me.",열쇠가 없어서 그는 나에게 전화했다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+244,3,"Not feeling well, he asked for help.",몸이 좋지 않아서 그는 도움을 청했다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+245,3,"Not having a key, I stayed at home.",열쇠가 없어서 나는 집에 머물렀다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+246,3,"Not feeling well, she said nothing.",몸이 좋지 않아서 그녀는 아무 말도 하지 않았다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+247,3,"Not hearing the alarm, I stayed at home.",알람 소리를 듣지 못해서 나는 집에 머물렀다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+248,3,"Not knowing what to do, she stayed at home.",무엇을 해야 할지 몰라서 그녀는 집에 머물렀다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+249,3,"Not having a key, we went out.",열쇠가 없어서 우리는 나갔다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+250,3,"Not having a key, I called me.",열쇠가 없어서 나는 나에게 전화했다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+251,3,"Not seeing him, she asked for help.",그를 보지 못해서 그녀는 도움을 청했다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+252,3,"Not feeling well, we asked for help.",몸이 좋지 않아서 우리는 도움을 청했다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+253,3,"Not wanting to be late, I went out.",늦고 싶지 않아서 나는 나갔다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+254,3,"Not understanding the question, he called me.",질문을 이해하지 못해서 그는 나에게 전화했다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+255,3,"Not hearing the alarm, she said nothing.",알람 소리를 듣지 못해서 그녀는 아무 말도 하지 않았다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+256,3,"Not knowing what to do, they stayed at home.",무엇을 해야 할지 몰라서 그들은 집에 머물렀다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+257,3,"Not seeing him, we said nothing.",그를 보지 못해서 우리는 아무 말도 하지 않았다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+258,3,"Not feeling well, we stayed at home.",몸이 좋지 않아서 우리는 집에 머물렀다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+259,3,"Not hearing the alarm, they called me.",알람 소리를 듣지 못해서 그들은 나에게 전화했다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+260,3,"Not knowing what to do, they asked for help.",무엇을 해야 할지 몰라서 그들은 도움을 청했다.,Not,Not / No / Never,분사구문의 부정은 분사 바로 앞에 not (Not -ing)
+261,3,"Having read the book, we wrote a report.",그 책을 읽고 우리는 보고서를 썼다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+262,3,"Having eaten lunch, they took a nap.",점심을 먹고 그들은 낮잠을 잤다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+263,3,"Having seen the movie twice, they knew the story.",그 영화를 두 번 봐서 그들은 줄거리를 알았다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+264,3,"Having done the work, she went home.",일을 끝내고 그녀는 집에 갔다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+265,3,"Having lost the key, I couldn't get in.",열쇠를 잃어버려서 나는 들어갈 수 없었다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+266,3,"Having eaten lunch, I took a nap.",점심을 먹고 나는 낮잠을 잤다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+267,3,"Having eaten lunch, he took a nap.",점심을 먹고 그는 낮잠을 잤다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+268,3,"Having taken a shower, he felt fresh.",샤워를 하고 그는 개운했다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+269,3,"Having seen the movie twice, she knew the story.",그 영화를 두 번 봐서 그녀는 줄거리를 알았다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+270,3,"Having taken a shower, she felt fresh.",샤워를 하고 그녀는 개운했다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+271,3,"Having lost the key, she couldn't get in.",열쇠를 잃어버려서 그녀는 들어갈 수 없었다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+272,3,"Having taken a shower, we felt fresh.",샤워를 하고 우리는 개운했다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+273,3,"Having cleaned the room, we opened the window.",방을 청소하고 우리는 창문을 열었다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+274,3,"Having taken a shower, they felt fresh.",샤워를 하고 그들은 개운했다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+275,3,"Having done the work, he went home.",일을 끝내고 그는 집에 갔다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+276,3,"Having finished his homework, they went out.",숙제를 끝내고 그들은 나갔다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+277,3,"Having seen the movie twice, I knew the story.",그 영화를 두 번 봐서 나는 줄거리를 알았다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+278,3,"Having done the work, I went home.",일을 끝내고 나는 집에 갔다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+279,3,"Having done the work, they went home.",일을 끝내고 그들은 집에 갔다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+280,3,"Having written the letter, we mailed it.",편지를 쓰고 우리는 부쳤다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+281,3,"Having washed the dishes, he watched TV.",설거지를 끝내고 그는 TV를 봤다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+282,3,"Having seen the movie twice, he knew the story.",그 영화를 두 번 봐서 그는 줄거리를 알았다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+283,3,"Having written the letter, they mailed it.",편지를 쓰고 그들은 부쳤다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+284,3,"Having washed the dishes, I watched TV.",설거지를 끝내고 나는 TV를 봤다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+285,3,"Having finished his homework, she went out.",숙제를 끝내고 그녀는 나갔다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+286,3,"Having cleaned the room, she opened the window.",방을 청소하고 그녀는 창문을 열었다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+287,3,"Having finished his homework, he went out.",숙제를 끝내고 그는 나갔다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+288,3,"Having written the letter, he mailed it.",편지를 쓰고 그는 부쳤다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+289,3,"Having written the letter, I mailed it.",편지를 쓰고 나는 부쳤다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+290,3,"Having written the letter, she mailed it.",편지를 쓰고 그녀는 부쳤다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+291,3,"Having taken a shower, I felt fresh.",샤워를 하고 나는 개운했다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+292,3,"Having read the book, she wrote a report.",그 책을 읽고 그녀는 보고서를 썼다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+293,3,"Having lost the key, he couldn't get in.",열쇠를 잃어버려서 그는 들어갈 수 없었다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+294,3,"Having cleaned the room, he opened the window.",방을 청소하고 그는 창문을 열었다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+295,3,"Having washed the dishes, she watched TV.",설거지를 끝내고 그녀는 TV를 봤다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+296,3,"Having finished his homework, we went out.",숙제를 끝내고 우리는 나갔다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+297,3,"Having read the book, I wrote a report.",그 책을 읽고 나는 보고서를 썼다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+298,3,"Having washed the dishes, they watched TV.",설거지를 끝내고 그들은 TV를 봤다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+299,3,"Having done the work, we went home.",일을 끝내고 우리는 집에 갔다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+300,3,"Having finished his homework, I went out.",숙제를 끝내고 나는 나갔다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+301,3,"Having cleaned the room, I opened the window.",방을 청소하고 나는 창문을 열었다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+302,3,"Having cleaned the room, they opened the window.",방을 청소하고 그들은 창문을 열었다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+303,3,"Having read the book, they wrote a report.",그 책을 읽고 그들은 보고서를 썼다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+304,3,"Having eaten lunch, she took a nap.",점심을 먹고 그녀는 낮잠을 잤다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+305,3,"Having lost the key, we couldn't get in.",열쇠를 잃어버려서 우리는 들어갈 수 없었다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+306,3,"Having washed the dishes, we watched TV.",설거지를 끝내고 우리는 TV를 봤다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+307,3,"Having seen the movie twice, we knew the story.",그 영화를 두 번 봐서 우리는 줄거리를 알았다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+308,3,"Having eaten lunch, we took a nap.",점심을 먹고 우리는 낮잠을 잤다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+309,3,"Having lost the key, they couldn't get in.",열쇠를 잃어버려서 그들은 들어갈 수 없었다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+310,3,"Having read the book, he wrote a report.",그 책을 읽고 그는 보고서를 썼다.,Having,Having / Being / Had,주절보다 앞선 일 → 완료 분사구문 Having + 과거분사
+311,2,"Studying at the library, my uncle forgot the time.",도서관에서 공부하면서 삼촌은 시간 가는 줄 몰랐다.,Studying,Studying / Studied / To study,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+312,1,The girl watching TV is my sister.,TV를 보고 있는 그 소녀는 내 여동생이다.,watching,watching / watched / to watch,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+313,1,The boy swimming in the pool is my brother.,수영장에서 수영하고 있는 그 소년은 내 남동생이다.,swimming,swimming / swum / to swim,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+314,2,"Calling my grandmother, we smiled happily.",할머니께 전화를 하면서 우리는 행복하게 미소 지었다.,Calling,Calling / Called / To call,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+315,1,She wore a printed dress.,그녀는 무늬가 인쇄된 드레스를 입었다.,printed,printed / printing / print,과거분사: 인쇄된
+316,1,The woman writing a letter is my sister.,편지를 쓰고 있는 그 여자는 내 여동생이다.,writing,writing / written / to write,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+317,1,The girl walking to school is my sister.,학교까지 걷고 있는 그 소녀는 내 여동생이다.,walking,walking / walked / to walk,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+318,1,The boy eating lunch is my brother.,점심을 먹고 있는 그 소년은 내 남동생이다.,eating,eating / eaten / to eat,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+319,1,The man playing the piano is my brother.,피아노를 치고 있는 그 남자는 내 남동생이다.,playing,playing / played / to play,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+320,1,The boy finishing the work is my brother.,일을 끝내고 있는 그 소년은 내 남동생이다.,finishing,finishing / finished / to finish,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+321,1,The girl riding a bike is my sister.,자전거를 타고 있는 그 소녀는 내 여동생이다.,riding,riding / ridden / to ride,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+322,2,"Learning Chinese, the students forgot the time.",중국어를 배우면서 학생들은 시간 가는 줄 몰랐다.,Learning,Learning / Learned / To learn,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+323,1,The man going to the market is my brother.,시장에 가고 있는 그 남자는 내 남동생이다.,going,going / gone / to go,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+324,1,The boy writing a letter is my brother.,편지를 쓰고 있는 그 소년은 내 남동생이다.,writing,writing / written / to write,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+325,3,"Walking the street, I met my teacher.",길을 걷다가 선생님을 만났다.,Walking,Walking / Walked / To walk,분사구문: 능동 → -ing
+326,1,We were surprised at the news.,우리는 그 소식에 놀랐다.,surprised,surprised / surprising / surprise,감정을 느끼는 쪽은 -ed
+327,2,She was satisfied with her test score.,그녀는 시험 점수에 만족했다.,satisfied,satisfied / satisfying / satisfy,감정을 느끼는 쪽은 -ed
+328,1,The man running in the park is my brother.,공원에서 달리고 있는 그 남자는 내 남동생이다.,running,running / run / to run,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+329,1,The boy holding a meeting is my brother.,회의를 열고 있는 그 소년은 내 남동생이다.,holding,holding / held / to hold,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+330,1,The woman singing a song is my sister.,노래를 부르고 있는 그 여자는 내 여동생이다.,singing,singing / sung / to sing,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+331,2,"Drawing a picture, we fell asleep.",그림을 그리면서 우리는 잠이 들었다.,Drawing,Drawing / Drawn / To draw,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+332,1,The man finishing the work is my brother.,일을 끝내고 있는 그 남자는 내 남동생이다.,finishing,finishing / finished / to finish,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+333,1,The man watching TV is my brother.,TV를 보고 있는 그 남자는 내 남동생이다.,watching,watching / watched / to watch,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+334,3,"Having sent an email, Jisu went home.",이메일을 보낸 후에 지수는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+335,2,"Going to the library, Tom smiled happily.",도서관에 가면서 톰은 행복하게 미소 지었다.,Going,Going / Gone / To go,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+336,3,"Having read a book, you went home.",책을 읽은 후에 너는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+337,3,"Having gone to bed, the teacher went home.",잠자리에 든 후에 선생님은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+338,1,The man reading the newspaper is my brother.,신문을 읽고 있는 그 남자는 내 남동생이다.,reading,reading / read / to read,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+339,3,"Having cooked dinner, the twins went home.",저녁을 요리한 후에 쌍둥이는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+340,1,The boy going to school is my brother.,학교에 가고 있는 그 소년은 내 남동생이다.,going,going / gone / to go,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+341,3,"Having held a meeting, he went home.",회의를 연 후에 그는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+342,3,"Having studied math, we went home.",수학을 공부한 후에 우리는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+343,2,"Finding a wallet, the girl fell asleep.",지갑을 찾면서 그 소녀는 잠이 들었다.,Finding,Finding / Found / To find,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+344,2,"Studying math, the boys smiled happily.",수학을 공부하면서 소년들은 행복하게 미소 지었다.,Studying,Studying / Studied / To study,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+345,3,The language spoken in Brazil is Portuguese.,브라질에서 말해지는 언어는 포르투갈어이다.,spoken,spoken / speaking / spoke,과거분사 후치수식 (수동)
+346,1,The woman loving music is my sister.,음악을 사랑하고 있는 그 여자는 내 여동생이다.,loving,loving / loved / to love,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+347,1,The man holding a meeting is my brother.,회의를 열고 있는 그 남자는 내 남동생이다.,holding,holding / held / to hold,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+348,1,The boy playing the piano is my brother.,피아노를 치고 있는 그 소년은 내 남동생이다.,playing,playing / played / to play,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+349,2,"Using a smartphone, the teacher felt very tired.",스마트폰을 사용하면서 선생님은 매우 피곤함을 느꼈다.,Using,Using / Used / To use,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+350,1,The man fixing the computer is my brother.,컴퓨터를 고치고 있는 그 남자는 내 남동생이다.,fixing,fixing / fixed / to fix,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+351,1,The woman building a house is my sister.,집을 짓고 있는 그 여자는 내 여동생이다.,building,building / built / to build,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+352,3,"He sat there, reading a book.",그는 책을 읽으며 거기 앉아 있었다.,reading,reading / read / to read,동시 동작(~하면서) → -ing
+353,2,"Loving music, Mr. Kim forgot the time.",음악을 사랑하면서 김 선생님은 시간 가는 줄 몰랐다.,Loving,Loving / Loved / To love,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+354,1,The woman buying some bread is my sister.,빵을 사고 있는 그 여자는 내 여동생이다.,buying,buying / bought / to buy,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+355,1,The girl studying math is my sister.,수학을 공부하고 있는 그 소녀는 내 여동생이다.,studying,studying / studied / to study,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+356,1,The woman studying English is my sister.,영어를 공부하고 있는 그 여자는 내 여동생이다.,studying,studying / studied / to study,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+357,1,The girl using a smartphone is my sister.,스마트폰을 사용하고 있는 그 소녀는 내 여동생이다.,using,using / used / to use,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+358,2,"Running in the park, the teacher smiled happily.",공원에서 달리면서 선생님은 행복하게 미소 지었다.,Running,Running / Run / To run,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+359,3,"Having played soccer, the twins went home.",축구를 한 후에 쌍둥이는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+360,1,The woman calling my grandmother is my sister.,할머니께 전화를 하고 있는 그 여자는 내 여동생이다.,calling,calling / called / to call,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+361,1,The man eating lunch is my brother.,점심을 먹고 있는 그 남자는 내 남동생이다.,eating,eating / eaten / to eat,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+362,3,"Having played the piano, the students went home.",피아노를 친 후에 학생들은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+363,3,"Having studied at the library, my sister went home.",도서관에서 공부한 후에 내 여동생은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+364,3,"Having loved music, he went home.",음악을 사랑한 후에 그는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+365,3,"Having made a cake, the girl went home.",케이크를 만든 후에 그 소녀는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+366,3,"Having gone to the park, the teacher went home.",공원에 간 후에 선생님은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+367,1,The boy teaching English is my brother.,영어를 가르치고 있는 그 소년은 내 남동생이다.,teaching,teaching / taught / to teach,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+368,2,He felt tired after the trip.,그는 여행 뒤에 피곤함을 느꼈다.,tired,tired / tiring / tire,감정을 느끼는 쪽은 -ed
+369,2,The kids were excited about the trip.,아이들은 여행에 신이 났다.,excited,excited / exciting / excite,감정을 느끼는 쪽은 -ed
+370,3,"Surrounded by his friends, he felt happy.",친구들에게 둘러싸여 그는 행복했다.,Surrounded,Surrounded / Surrounding / Surround,분사구문: 수동 → p.p.
+371,1,The man eating an apple is my brother.,사과를 먹고 있는 그 남자는 내 남동생이다.,eating,eating / eaten / to eat,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+372,2,"Going to the park, the boys felt very tired.",공원에 가면서 소년들은 매우 피곤함을 느꼈다.,Going,Going / Gone / To go,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+373,3,"Having walked to school, my uncle went home.",학교까지 걷은 후에 삼촌은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+374,1,The woman swimming in the pool is my sister.,수영장에서 수영하고 있는 그 여자는 내 여동생이다.,swimming,swimming / swum / to swim,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+375,2,"Cleaning the room, my uncle smiled happily.",방을 청소하면서 삼촌은 행복하게 미소 지었다.,Cleaning,Cleaning / Cleaned / To clean,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+376,1,The woman going to the park is my sister.,공원에 가고 있는 그 여자는 내 여동생이다.,going,going / gone / to go,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+377,2,"Singing a song, my parents felt very tired.",노래를 부르면서 부모님은 매우 피곤함을 느꼈다.,Singing,Singing / Sung / To sing,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+378,3,"Having used a smartphone, they went home.",스마트폰을 사용한 후에 그들은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+379,1,The man selling old books is my brother.,헌책을 팔고 있는 그 남자는 내 남동생이다.,selling,selling / sold / to sell,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+380,1,The girl washing the dishes is my sister.,설거지를 하고 있는 그 소녀는 내 여동생이다.,washing,washing / washed / to wash,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+381,1,The woman cleaning the room is my sister.,방을 청소하고 있는 그 여자는 내 여동생이다.,cleaning,cleaning / cleaned / to clean,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+382,3,"She left the room, leaving the door open.",그녀는 문을 열어 둔 채 방을 나갔다.,leaving,leaving / left / leave,동시 상황 → -ing
+383,1,The man studying at the library is my brother.,도서관에서 공부하고 있는 그 남자는 내 남동생이다.,studying,studying / studied / to study,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+384,1,The man buying a new bag is my brother.,새 가방을 사고 있는 그 남자는 내 남동생이다.,buying,buying / bought / to buy,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+385,1,The man going to bed is my brother.,잠자리에 들고 있는 그 남자는 내 남동생이다.,going,going / gone / to go,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+386,2,"Eating lunch, you forgot the time.",점심을 먹면서 너는 시간 가는 줄 몰랐다.,Eating,Eating / Eaten / To eat,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+387,1,The long trip was tiring.,그 긴 여행은 피곤했다.,tiring,tiring / tired / tire,감정을 일으키는 쪽은 -ing
+388,1,The man taking a shower is my brother.,샤워를 하고 있는 그 남자는 내 남동생이다.,taking,taking / taken / to take,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+389,1,The woman studying at the library is my sister.,도서관에서 공부하고 있는 그 여자는 내 여동생이다.,studying,studying / studied / to study,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+390,2,"Opening the window, they felt very tired.",창문을 열면서 그들은 매우 피곤함을 느꼈다.,Opening,Opening / Opened / To open,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+391,3,"Having finished the homework, I watched TV.",숙제를 끝낸 뒤에 나는 TV를 봤다.,Having finished,Having finished / Finishing / Finished,완료분사구문: Having p.p.
+392,2,"Going to bed, Mina smiled happily.",잠자리에 들면서 미나는 행복하게 미소 지었다.,Going,Going / Gone / To go,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+393,1,The woman drinking milk is my sister.,우유를 마시고 있는 그 여자는 내 여동생이다.,drinking,drinking / drunk / to drink,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+394,2,"Sending an email, our class fell asleep.",이메일을 보내면서 우리 반은 잠이 들었다.,Sending,Sending / Sent / To send,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+395,1,The woman reading a book is my sister.,책을 읽고 있는 그 여자는 내 여동생이다.,reading,reading / read / to read,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+396,1,The woman inviting some friends is my sister.,친구들을 초대하고 있는 그 여자는 내 여동생이다.,inviting,inviting / invited / to invite,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+397,2,"Writing a diary, my parents forgot the time.",일기를 쓰면서 부모님은 시간 가는 줄 몰랐다.,Writing,Writing / Written / To write,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+398,1,The girl meeting my friends is my sister.,친구들을 만나고 있는 그 소녀는 내 여동생이다.,meeting,meeting / met / to meet,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+399,2,"Watching TV, my uncle smiled happily.",TV를 보면서 삼촌은 행복하게 미소 지었다.,Watching,Watching / Watched / To watch,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+400,1,The girl sending an email is my sister.,이메일을 보내고 있는 그 소녀는 내 여동생이다.,sending,sending / sent / to send,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+401,1,The man opening the window is my brother.,창문을 열고 있는 그 남자는 내 남동생이다.,opening,opening / opened / to open,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+402,3,"Having written a diary, my parents went home.",일기를 쓴 후에 부모님은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+403,1,The boy playing soccer is my brother.,축구를 하고 있는 그 소년은 내 남동생이다.,playing,playing / played / to play,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+404,3,"Born in Korea, he speaks Korean well.",한국에서 태어나서 그는 한국어를 잘한다.,Born,Born / Bearing / Bear,be born의 분사구문 → Born
+405,1,The boy going to the library is my brother.,도서관에 가고 있는 그 소년은 내 남동생이다.,going,going / gone / to go,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+406,3,"Having drawn a picture, Jisu went home.",그림을 그린 후에 지수는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+407,2,He picked up the broken glass.,그는 깨진 유리잔을 집었다.,broken,broken / breaking / break,과거분사: 깨진
+408,3,The letter written in English was hard to read.,영어로 쓰인 편지는 읽기 어려웠다.,written,written / writing / wrote,과거분사: ~된 (뒤에서 꾸밈)
+409,1,The girl running in the park is my sister.,공원에서 달리고 있는 그 소녀는 내 여동생이다.,running,running / run / to run,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+410,1,The girl cleaning the room is my sister.,방을 청소하고 있는 그 소녀는 내 여동생이다.,cleaning,cleaning / cleaned / to clean,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+411,1,The woman meeting my friends is my sister.,친구들을 만나고 있는 그 여자는 내 여동생이다.,meeting,meeting / met / to meet,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+412,2,"Swimming in the river, we forgot the time.",강에서 수영하면서 우리는 시간 가는 줄 몰랐다.,Swimming,Swimming / Swum / To swim,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+413,1,The girl finding a wallet is my sister.,지갑을 찾고 있는 그 소녀는 내 여동생이다.,finding,finding / found / to find,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+414,1,The boy eating an apple is my brother.,사과를 먹고 있는 그 소년은 내 남동생이다.,eating,eating / eaten / to eat,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+415,1,The man using a smartphone is my brother.,스마트폰을 사용하고 있는 그 남자는 내 남동생이다.,using,using / used / to use,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+416,1,The man sending an email is my brother.,이메일을 보내고 있는 그 남자는 내 남동생이다.,sending,sending / sent / to send,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+417,3,"Having bought a new bag, the children went home.",새 가방을 산 후에 아이들은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+418,1,The woman reading the newspaper is my sister.,신문을 읽고 있는 그 여자는 내 여동생이다.,reading,reading / read / to read,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+419,2,"Going to school, my sister felt very tired.",학교에 가면서 내 여동생은 매우 피곤함을 느꼈다.,Going,Going / Gone / To go,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+420,2,Be careful with the boiling water.,끓고 있는 물을 조심해라.,boiling,boiling / boiled / boil,현재분사: 끓고 있는
+421,1,The woman carrying the bag is my sister.,가방을 들고 있는 그 여자는 내 여동생이다.,carrying,carrying / carried / to carry,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+422,3,"Having invited some friends, you went home.",친구들을 초대한 후에 너는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+423,1,She has a broken phone.,그녀는 고장 난 휴대폰이 있다.,broken,broken / breaking / break,"과거분사: 깨진, 고장 난"
+424,1,The girl going to the library is my sister.,도서관에 가고 있는 그 소녀는 내 여동생이다.,going,going / gone / to go,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+425,1,I was bored by the movie.,나는 그 영화가 지루했다.,bored,bored / boring / bore,감정을 느끼는 쪽(사람)은 -ed
+426,3,"Having carried the bag, we went home.",가방을 든 후에 우리는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+427,1,The man going to school is my brother.,학교에 가고 있는 그 남자는 내 남동생이다.,going,going / gone / to go,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+428,1,The woman riding a bike is my sister.,자전거를 타고 있는 그 여자는 내 여동생이다.,riding,riding / ridden / to ride,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+429,2,"Visiting my uncle, the girl forgot the time.",삼촌을 방문하면서 그 소녀는 시간 가는 줄 몰랐다.,Visiting,Visiting / Visited / To visit,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+430,2,"Teaching English, my parents felt very tired.",영어를 가르치면서 부모님은 매우 피곤함을 느꼈다.,Teaching,Teaching / Taught / To teach,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+431,3,"Having met my friends, I went home.",친구들을 만난 후에 나는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+432,2,"Buying a new bag, the twins fell asleep.",새 가방을 사면서 쌍둥이는 잠이 들었다.,Buying,Buying / Bought / To buy,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+433,3,"Having painted the wall, he went home.",벽을 칠한 후에 그는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+434,3,Do you know the girl talking with Tom?,톰과 이야기하고 있는 소녀를 아니?,talking,talking / talked / talk,현재분사 후치수식
+435,2,"Going to the market, I smiled happily.",시장에 가면서 나는 행복하게 미소 지었다.,Going,Going / Gone / To go,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+436,1,The girl learning Chinese is my sister.,중국어를 배우고 있는 그 소녀는 내 여동생이다.,learning,learning / learned / to learn,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+437,1,The man watching a movie is my brother.,영화를 보고 있는 그 남자는 내 남동생이다.,watching,watching / watched / to watch,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+438,2,"Playing computer games, our class forgot the time.",컴퓨터 게임을 하면서 우리 반은 시간 가는 줄 몰랐다.,Playing,Playing / Played / To play,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+439,1,The girl writing a diary is my sister.,일기를 쓰고 있는 그 소녀는 내 여동생이다.,writing,writing / written / to write,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+440,2,"Bringing my lunch, my brother smiled happily.",도시락을 가져오면서 내 남동생은 행복하게 미소 지었다.,Bringing,Bringing / Brought / To bring,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+441,3,The man standing at the door is my uncle.,문 앞에 서 있는 남자는 삼촌이다.,standing,standing / stood / stand,현재분사: ~하고 있는
+442,3,"Having studied English, the girl went home.",영어를 공부한 후에 그 소녀는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+443,2,"Reading the newspaper, the students fell asleep.",신문을 읽면서 학생들은 잠이 들었다.,Reading,Reading / Read / To read,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+444,2,"Buying some bread, my uncle fell asleep.",빵을 사면서 삼촌은 잠이 들었다.,Buying,Buying / Bought / To buy,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+445,1,The man washing the dishes is my brother.,설거지를 하고 있는 그 남자는 내 남동생이다.,washing,washing / washed / to wash,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+446,1,I am interested in music.,나는 음악에 관심이 있다.,interested,interested / interesting / interest,be interested in: ~에 관심이 있다
+447,1,The girl drinking milk is my sister.,우유를 마시고 있는 그 소녀는 내 여동생이다.,drinking,drinking / drunk / to drink,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+448,1,The man finding a wallet is my brother.,지갑을 찾고 있는 그 남자는 내 남동생이다.,finding,finding / found / to find,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+449,1,The boy making a cake is my brother.,케이크를 만들고 있는 그 소년은 내 남동생이다.,making,making / made / to make,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+450,2,"Cooking dinner, our class fell asleep.",저녁을 요리하면서 우리 반은 잠이 들었다.,Cooking,Cooking / Cooked / To cook,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+451,2,"Helping my mother, the students felt very tired.",어머니를 도와드리면서 학생들은 매우 피곤함을 느꼈다.,Helping,Helping / Helped / To help,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+452,3,"Having swum in the river, the children went home.",강에서 수영한 후에 아이들은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+453,3,"Having taught English, my friends went home.",영어를 가르친 후에 내 친구들은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+454,1,The boy visiting my uncle is my brother.,삼촌을 방문하고 있는 그 소년은 내 남동생이다.,visiting,visiting / visited / to visit,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+455,2,"Riding a bike, the twins forgot the time.",자전거를 타면서 쌍둥이는 시간 가는 줄 몰랐다.,Riding,Riding / Ridden / To ride,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+456,2,"Playing the piano, my brother smiled happily.",피아노를 치면서 내 남동생은 행복하게 미소 지었다.,Playing,Playing / Played / To play,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+457,1,The man visiting my uncle is my brother.,삼촌을 방문하고 있는 그 남자는 내 남동생이다.,visiting,visiting / visited / to visit,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+458,1,The girl going to the market is my sister.,시장에 가고 있는 그 소녀는 내 여동생이다.,going,going / gone / to go,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+459,3,"Having helped my mother, our class went home.",어머니를 도와드린 후에 우리 반은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+460,1,Look at the sleeping baby.,자고 있는 아기를 봐.,sleeping,sleeping / slept / sleep,현재분사: ~하고 있는 (진행의 뜻)
+461,1,The woman painting the wall is my sister.,벽을 칠하고 있는 그 여자는 내 여동생이다.,painting,painting / painted / to paint,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+462,3,"Having ridden a bike, the students went home.",자전거를 탄 후에 학생들은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+463,2,The exciting news made us happy.,흥미로운 소식이 우리를 기쁘게 했다.,exciting,exciting / excited / excite,감정을 일으키는 쪽은 -ing
+464,1,The girl cooking dinner is my sister.,저녁을 요리하고 있는 그 소녀는 내 여동생이다.,cooking,cooking / cooked / to cook,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+465,2,"Playing soccer, Tom felt very tired.",축구를 하면서 톰은 매우 피곤함을 느꼈다.,Playing,Playing / Played / To play,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+466,1,The girl building a house is my sister.,집을 짓고 있는 그 소녀는 내 여동생이다.,building,building / built / to build,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+467,1,The woman drawing a picture is my sister.,그림을 그리고 있는 그 여자는 내 여동생이다.,drawing,drawing / drawn / to draw,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+468,3,"Having fixed the computer, our class went home.",컴퓨터를 고친 후에 우리 반은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+469,1,I like the baked bread.,나는 구운 빵을 좋아한다.,baked,baked / baking / bake,과거분사: 구워진
+470,1,The woman swimming in the river is my sister.,강에서 수영하고 있는 그 여자는 내 여동생이다.,swimming,swimming / swum / to swim,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+471,3,"Having swum in the pool, my sister went home.",수영장에서 수영한 후에 내 여동생은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+472,2,"Making a cake, the boys fell asleep.",케이크를 만들면서 소년들은 잠이 들었다.,Making,Making / Made / To make,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+473,1,The boy learning Chinese is my brother.,중국어를 배우고 있는 그 소년은 내 남동생이다.,learning,learning / learned / to learn,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+474,1,The woman playing soccer is my sister.,축구를 하고 있는 그 여자는 내 여동생이다.,playing,playing / played / to play,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+475,3,"Having sung a song, my sister went home.",노래를 부른 후에 내 여동생은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+476,3,"Having sold old books, the twins went home.",헌책을 판 후에 쌍둥이는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+477,3,"Having run in the park, the girl went home.",공원에서 달린 후에 그 소녀는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+478,3,"Having bought some bread, she went home.",빵을 산 후에 그녀는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+479,1,The man singing a song is my brother.,노래를 부르고 있는 그 남자는 내 남동생이다.,singing,singing / sung / to sing,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+480,2,"Reading a book, the twins smiled happily.",책을 읽면서 쌍둥이는 행복하게 미소 지었다.,Reading,Reading / Read / To read,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+481,1,The woman cooking dinner is my sister.,저녁을 요리하고 있는 그 여자는 내 여동생이다.,cooking,cooking / cooked / to cook,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+482,1,The news was surprising.,그 소식은 놀라웠다.,surprising,surprising / surprised / surprise,감정을 일으키는 쪽은 -ing
+483,2,"Carrying the bag, we felt very tired.",가방을 들면서 우리는 매우 피곤함을 느꼈다.,Carrying,Carrying / Carried / To carry,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+484,1,The broken window is open.,깨진 창문이 열려 있다.,broken,broken / breaking / break,과거분사: 깨진
+485,1,The boy buying a new bag is my brother.,새 가방을 사고 있는 그 소년은 내 남동생이다.,buying,buying / bought / to buy,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+486,1,The man inviting some friends is my brother.,친구들을 초대하고 있는 그 남자는 내 남동생이다.,inviting,inviting / invited / to invite,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+487,2,"Selling old books, my sister fell asleep.",헌책을 팔면서 내 여동생은 잠이 들었다.,Selling,Selling / Sold / To sell,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+488,3,"Having played computer games, my uncle went home.",컴퓨터 게임을 한 후에 삼촌은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+489,1,The woman going to bed is my sister.,잠자리에 들고 있는 그 여자는 내 여동생이다.,going,going / gone / to go,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+490,1,The boy playing computer games is my brother.,컴퓨터 게임을 하고 있는 그 소년은 내 남동생이다.,playing,playing / played / to play,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+491,2,"Drinking milk, my friends felt very tired.",우유를 마시면서 내 친구들은 매우 피곤함을 느꼈다.,Drinking,Drinking / Drunk / To drink,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+492,1,The girl calling my grandmother is my sister.,할머니께 전화를 하고 있는 그 소녀는 내 여동생이다.,calling,calling / called / to call,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+493,2,"Fixing the computer, she felt very tired.",컴퓨터를 고치면서 그녀는 매우 피곤함을 느꼈다.,Fixing,Fixing / Fixed / To fix,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+494,1,The game was very exciting.,그 경기는 매우 흥미진진했다.,exciting,exciting / excited / excite,감정을 일으키는 쪽은 -ing
+495,2,"Washing the dishes, my friends fell asleep.",설거지를 하면서 내 친구들은 잠이 들었다.,Washing,Washing / Washed / To wash,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+496,2,"Eating an apple, my uncle smiled happily.",사과를 먹면서 삼촌은 행복하게 미소 지었다.,Eating,Eating / Eaten / To eat,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+497,3,"Having gone to the library, he went home.",도서관에 간 후에 그는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+498,3,"Having cleaned the room, we went home.",방을 청소한 후에 우리는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+499,1,The boy painting the wall is my brother.,벽을 칠하고 있는 그 소년은 내 남동생이다.,painting,painting / painted / to paint,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+500,3,"Having taken a shower, my sister went home.",샤워를 한 후에 내 여동생은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+501,1,The boy going to the park is my brother.,공원에 가고 있는 그 소년은 내 남동생이다.,going,going / gone / to go,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+502,2,"Swimming in the pool, the twins felt very tired.",수영장에서 수영하면서 쌍둥이는 매우 피곤함을 느꼈다.,Swimming,Swimming / Swum / To swim,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+503,2,"Meeting my friends, the children fell asleep.",친구들을 만나면서 아이들은 잠이 들었다.,Meeting,Meeting / Met / To meet,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+504,1,I ate a boiled egg.,나는 삶은 달걀을 먹었다.,boiled,boiled / boiling / boil,"과거분사: ~된, ~한 (수동의 뜻)"
+505,2,"Studying English, the girl forgot the time.",영어를 공부하면서 그 소녀는 시간 가는 줄 몰랐다.,Studying,Studying / Studied / To study,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+506,1,The smiling girl is my cousin.,미소 짓고 있는 소녀는 내 사촌이다.,smiling,smiling / smiled / smile,현재분사: ~하고 있는
+507,3,"Having learned Chinese, my brother went home.",중국어를 배운 후에 내 남동생은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+508,3,"Having gone to the market, you went home.",시장에 간 후에 너는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+509,1,The girl swimming in the river is my sister.,강에서 수영하고 있는 그 소녀는 내 여동생이다.,swimming,swimming / swum / to swim,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+510,1,The boy writing a diary is my brother.,일기를 쓰고 있는 그 소년은 내 남동생이다.,writing,writing / written / to write,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+511,1,The woman bringing my lunch is my sister.,도시락을 가져오고 있는 그 여자는 내 여동생이다.,bringing,bringing / brought / to bring,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+512,2,The fallen leaves covered the road.,떨어진 나뭇잎들이 길을 덮었다.,fallen,fallen / falling / fall,과거분사: 이미 떨어진
+513,3,"Having brought my lunch, the teacher went home.",도시락을 가져온 후에 선생님은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+514,1,The man studying English is my brother.,영어를 공부하고 있는 그 남자는 내 남동생이다.,studying,studying / studied / to study,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+515,1,The girl bringing my lunch is my sister.,도시락을 가져오고 있는 그 소녀는 내 여동생이다.,bringing,bringing / brought / to bring,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+516,2,"Writing a letter, my brother fell asleep.",편지를 쓰면서 내 남동생은 잠이 들었다.,Writing,Writing / Written / To write,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+517,1,The man reading a book is my brother.,책을 읽고 있는 그 남자는 내 남동생이다.,reading,reading / read / to read,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+518,2,"Walking to school, she felt very tired.",학교까지 걷면서 그녀는 매우 피곤함을 느꼈다.,Walking,Walking / Walked / To walk,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+519,3,"Having visited my uncle, she went home.",삼촌을 방문한 후에 그녀는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+520,1,The man helping my mother is my brother.,어머니를 도와드리고 있는 그 남자는 내 남동생이다.,helping,helping / helped / to help,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+521,3,"Having eaten lunch, you went home.",점심을 먹은 후에 너는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+522,1,The movie was boring.,그 영화는 지루했다.,boring,boring / bored / bore,감정을 일으키는 쪽(사물)은 -ing
+523,1,The man studying math is my brother.,수학을 공부하고 있는 그 남자는 내 남동생이다.,studying,studying / studied / to study,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+524,1,The woman watching a movie is my sister.,영화를 보고 있는 그 여자는 내 여동생이다.,watching,watching / watched / to watch,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+525,1,The girl loving music is my sister.,음악을 사랑하고 있는 그 소녀는 내 여동생이다.,loving,loving / loved / to love,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+526,2,"Holding a meeting, my parents forgot the time.",회의를 열면서 부모님은 시간 가는 줄 몰랐다.,Holding,Holding / Held / To hold,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+527,3,"Having written a letter, the boys went home.",편지를 쓴 후에 소년들은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+528,1,The boy carrying the bag is my brother.,가방을 들고 있는 그 소년은 내 남동생이다.,carrying,carrying / carried / to carry,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+529,2,"Inviting some friends, she felt very tired.",친구들을 초대하면서 그녀는 매우 피곤함을 느꼈다.,Inviting,Inviting / Invited / To invite,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+530,3,"Having opened the window, my parents went home.",창문을 연 후에 부모님은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+531,2,"Building a house, Tom fell asleep.",집을 짓면서 톰은 잠이 들었다.,Building,Building / Built / To build,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+532,3,"Having drunk milk, I went home.",우유를 마신 후에 나는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+533,2,"Taking a shower, Tom forgot the time.",샤워를 하면서 톰은 시간 가는 줄 몰랐다.,Taking,Taking / Taken / To take,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+534,3,"Having found a wallet, the twins went home.",지갑을 찾은 후에 쌍둥이는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+535,3,"Having finished the work, she went home.",일을 끝낸 후에 그녀는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+536,3,"Having watched TV, my sister went home.",TV를 본 후에 내 여동생은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+537,3,"Having eaten an apple, our class went home.",사과를 먹은 후에 우리 반은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+538,3,"Having called my grandmother, Mr. Kim went home.",할머니께 전화를 한 후에 김 선생님은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+539,1,The man making a cake is my brother.,케이크를 만들고 있는 그 남자는 내 남동생이다.,making,making / made / to make,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+540,1,The boy fixing the computer is my brother.,컴퓨터를 고치고 있는 그 소년은 내 남동생이다.,fixing,fixing / fixed / to fix,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+541,1,The boy buying some bread is my brother.,빵을 사고 있는 그 소년은 내 남동생이다.,buying,buying / bought / to buy,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+542,2,"Painting the wall, Mr. Kim felt very tired.",벽을 칠하면서 김 선생님은 매우 피곤함을 느꼈다.,Painting,Painting / Painted / To paint,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+543,1,I bought a used car.,나는 중고차를 샀다.,used,used / using / use,과거분사: 사용된 → 중고의
+544,3,"Having gone to school, Tom went home.",학교에 간 후에 톰은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+545,2,"Watching a movie, our class felt very tired.",영화를 보면서 우리 반은 매우 피곤함을 느꼈다.,Watching,Watching / Watched / To watch,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+546,1,The boy drawing a picture is my brother.,그림을 그리고 있는 그 소년은 내 남동생이다.,drawing,drawing / drawn / to draw,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+547,1,The story is interesting.,그 이야기는 흥미롭다.,interesting,interesting / interested / interest,감정을 일으키는 쪽은 -ing
+548,1,The girl opening the window is my sister.,창문을 열고 있는 그 소녀는 내 여동생이다.,opening,opening / opened / to open,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+549,1,The boy selling old books is my brother.,헌책을 팔고 있는 그 소년은 내 남동생이다.,selling,selling / sold / to sell,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+550,3,"Having built a house, Mina went home.",집을 짓은 후에 미나는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+551,3,"Having washed the dishes, the students went home.",설거지를 한 후에 학생들은 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+552,3,"Having read the newspaper, he went home.",신문을 읽은 후에 그는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+553,3,"Not knowing what to say, he kept silent.",무슨 말을 해야 할지 몰라서 그는 침묵했다.,Not knowing,Not knowing / Knowing not / Not known,분사구문의 부정: Not + -ing
+554,1,The man playing computer games is my brother.,컴퓨터 게임을 하고 있는 그 남자는 내 남동생이다.,playing,playing / played / to play,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+555,1,The boy taking a shower is my brother.,샤워를 하고 있는 그 소년은 내 남동생이다.,taking,taking / taken / to take,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+556,2,"Finishing the work, the boys smiled happily.",일을 끝내면서 소년들은 행복하게 미소 지었다.,Finishing,Finishing / Finished / To finish,분사구문: 접속사+주어를 줄이고 동사를 -ing로 (~하면서)
+557,1,The boy helping my mother is my brother.,어머니를 도와드리고 있는 그 소년은 내 남동생이다.,helping,helping / helped / to help,명사를 뒤에서 꾸미는 현재분사(-ing): ~하고 있는
+558,3,"Having watched a movie, the twins went home.",영화를 본 후에 쌍둥이는 집에 갔다.,Having,Having / Being / Have,완료분사구문: Having + p.p. (주절보다 앞선 일)
+559,1,Don't wake the sleeping dog.,자고 있는 개를 깨우지 마라.,sleeping,sleeping / slept / sleep,현재분사: 자고 있는

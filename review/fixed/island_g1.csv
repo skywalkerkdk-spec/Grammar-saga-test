@@ -1,0 +1,951 @@
+﻿번호,난이도(1쉬움~3어려움),완성문장(정답 채움),해석,정답,보기,해설
+1,1,I am a student.,나는 학생이다.,am,am / is / are,주어 I에는 be동사 am을 써요.
+2,1,She is my sister.,그녀는 내 여동생(누나)이다.,is,is / am / are,주어 she(3인칭 단수)에는 is를 써요.
+3,1,They are in the park.,그들은 공원에 있다.,are,are / is / am,주어 they(복수)에는 are를 써요.
+4,1,My father is a doctor.,우리 아버지는 의사이시다.,is,is / are / am,my father = he(3인칭 단수) → is
+5,1,We are good friends.,우리는 좋은 친구이다.,are,are / is / am,주어 we(복수)에는 are를 써요.
+6,1,It is very cute.,그것은 매우 귀엽다.,is,is / are / am,주어 it(3인칭 단수) → is
+7,1,You are late today.,너는 오늘 늦었다.,are,are / is / am,주어 you에는 단수·복수 모두 are를 써요.
+8,1,The books are on the desk.,책들이 책상 위에 있다.,are,are / is / am,the books(복수) → are
+9,1,This is my bag.,이것은 내 가방이다.,is,is / are / am,this(단수) → is
+10,1,Those boys are tall.,저 소년들은 키가 크다.,are,are / is / am,those boys(복수) → are
+11,1,The water is cold.,물이 차갑다.,is,is / are / am,"water(셀 수 없는 명사, 단수 취급) → is"
+12,1,I am not hungry.,나는 배고프지 않다.,am,am / is / are,I am not ~ (am not은 줄여 쓰지 않아요)
+13,1,He is not at home.,그는 집에 없다.,is,is / are / am,"he → is, 부정은 is not(isn’t)"
+14,1,Tom and Jane are classmates.,톰과 제인은 반 친구이다.,are,are / is / am,A and B는 복수 → are
+15,2,Are you a teacher?,당신은 선생님입니까?,Are,Are / Is / Am,의문문은 be동사를 앞으로! 주어 you → Are
+16,2,Is he your brother?,그는 네 형(동생)이니?,Is,Is / Are / Am,주어 he → Is
+17,2,She was happy yesterday.,그녀는 어제 행복했다.,was,was / is / were,yesterday = 과거 → was
+18,2,We were in Busan last week.,우리는 지난주에 부산에 있었다.,were,were / was / are,we의 과거형 → were
+19,2,The students were not late yesterday.,학생들은 어제 늦지 않았다.,were,were / was / are,복수 주어의 과거 → were
+20,2,There is a cat under the table.,탁자 아래에 고양이가 한 마리 있다.,is,is / are / am,There is + 단수 명사
+21,2,There are many people in the hall.,홀에 많은 사람이 있다.,are,are / is / was,There are + 복수 명사
+22,2,My parents are at work now.,부모님은 지금 직장에 계신다.,are,are / is / were,"parents(복수), now(현재) → are"
+23,2,Both Tom and Mary are kind.,톰과 메리 둘 다 친절하다.,are,are / is / be,both A and B는 복수 취급 → are
+24,2,I was tired last night.,나는 어젯밤에 피곤했다.,was,was / were / am,I의 과거형 → was
+25,3,Everyone is here now.,모두가 지금 여기에 있다.,is,is / are / be,everyone은 단수 취급 → is
+26,3,Mathematics is my favorite subject.,수학은 내가 가장 좋아하는 과목이다.,is,is / are / were,학문명 -ics는 단수 취급 → is
+27,3,Ten dollars is too much for a pen.,펜 한 자루에 10달러는 너무 많다.,is,is / are / were,금액·거리·시간은 하나의 덩어리로 보아 단수 → is
+28,3,A number of students are absent today.,많은 학생이 오늘 결석했다.,are,are / is / was,a number of(많은) + 복수 → are
+29,3,The number of students is thirty.,학생 수는 30명이다.,is,is / are / were,the number of(~의 수)는 number가 주어 → is
+30,3,"If I were you, I would study harder.",내가 너라면 더 열심히 공부할 텐데.,were,were / was / am,가정법 과거에서 be동사는 주어와 상관없이 were
+31,2,You were happy yesterday.,어제 너는 행복했다.,were,were / are / is,you에는 단수·복수 모두 were (과거)
+32,2,Her cousins were nervous.,그녀의 사촌들은 긴장했다.,were,were / is / was,"주어 Her cousins는 복수, 과거 → were"
+33,2,I am not lazy.,나는 게으르지 않다.,am not,am not / aren't / isn't,I에는 am를 써요. → 부정은 be동사 뒤에 not
+34,2,The soup was cold yesterday.,어제 그 수프는 차가웠다.,was,was / is / were,"주어 The soup는 단수, 과거 → was"
+35,2,Was our teacher a farmer yesterday?,어제 우리 선생님은 농부였니?,Was,Was / Is / Are,"의문문은 be동사를 주어 앞으로! 주어 Our teacher는 단수, 과거 → was"
+36,2,Our teacher wasn't at the gym yesterday.,어제 우리 선생님은 체육관에 있지 않았다.,wasn't,wasn't / isn't / aren't,"주어 Our teacher는 단수, 과거 → was → 부정은 be동사 뒤에 not"
+37,2,Were her cousins careful yesterday?,어제 그녀의 사촌들은 조심스러웠니?,Were,Were / Was / Are,"의문문은 be동사를 주어 앞으로! 주어 Her cousins는 복수, 과거 → were"
+38,2,Her cousins aren't polite.,그녀의 사촌들은 예의 바르지 않다.,aren't,aren't / am not / isn't,"주어 Her cousins는 복수, 현재 → are → 부정은 be동사 뒤에 not"
+39,2,Was Mina at home?,미나는 집에 있었니?,Was,Was / Were / Are,"의문문은 be동사를 주어 앞으로! 주어 Mina는 단수, 과거 → was"
+40,1,Are you angry?,너는 화가 나 있니?,Are,Are / Is / Am,의문문은 be동사를 주어 앞으로! you에는 단수·복수 모두 are (현재)
+41,1,Is my phone safe?,내 휴대전화는 안전하니?,Is,Is / Am / Are,"의문문은 be동사를 주어 앞으로! 주어 My phone는 단수, 현재 → is"
+42,2,The soup was hot yesterday.,어제 그 수프는 뜨거웠다.,was,was / are / is,"주어 The soup는 단수, 과거 → was"
+43,2,The girls weren't smart yesterday.,어제 그 소녀들은 똑똑하지 않았다.,weren't,weren't / aren't / wasn't,"주어 The girls는 복수, 과거 → were → 부정은 be동사 뒤에 not"
+44,1,Is Mina late?,미나는 늦니?,Is,Is / Am / Are,"의문문은 be동사를 주어 앞으로! 주어 Mina는 단수, 현재 → is"
+45,2,My parents weren't thirsty yesterday.,어제 부모님은 목마르지 않았다.,weren't,weren't / aren't / isn't,"주어 My parents는 복수, 과거 → were → 부정은 be동사 뒤에 not"
+46,2,Mina wasn't busy yesterday.,어제 미나는 바쁘지 않았다.,wasn't,wasn't / isn't / aren't,"주어 Mina는 단수, 과거 → was → 부정은 be동사 뒤에 not"
+47,2,Were the children farmers yesterday?,어제 아이들은 농부였니?,Were,Were / Is / Are,"의문문은 be동사를 주어 앞으로! 주어 The children는 복수, 과거 → were"
+48,2,The pizzas aren't broken.,그 피자들은 고장 나 있지 않다.,aren't,aren't / isn't / am not,"주어 The pizzas는 복수, 현재 → are → 부정은 be동사 뒤에 not"
+49,1,The students are farmers.,학생들은 농부이다.,are,are / is / am,"주어 The students는 복수, 현재 → are"
+50,1,The students are in Daegu.,학생들은 대구에 있다.,are,are / am / is,"주어 The students는 복수, 현재 → are"
+51,1,Her cousins are at the station.,그녀의 사촌들은 역에 있다.,are,are / am / is,"주어 Her cousins는 복수, 현재 → are"
+52,2,Was Mr. Park at school yesterday?,어제 박 선생님은 학교에 있었니?,Was,Was / Is / Are,"의문문은 be동사를 주어 앞으로! 주어 Mr. Park는 단수, 과거 → was"
+53,1,The boys are scientists.,그 소년들은 과학자이다.,are,are / is / am,"주어 The boys는 복수, 현재 → are"
+54,2,My brother was an engineer.,내 형은 기술자였다.,was,was / are / were,"주어 My brother는 단수, 과거 → was"
+55,2,The students were at school yesterday.,어제 학생들은 학교에 있었다.,were,were / was / are,"주어 The students는 복수, 과거 → were"
+56,1,Are my friends engineers?,내 친구들은 기술자이니?,Are,Are / Am / Is,"의문문은 be동사를 주어 앞으로! 주어 My friends는 복수, 현재 → are"
+57,2,Mina wasn't in the kitchen yesterday.,어제 미나는 부엌에 있지 않았다.,wasn't,wasn't / weren't / isn't,"주어 Mina는 단수, 과거 → was → 부정은 be동사 뒤에 not"
+58,2,Were my friends absent yesterday?,어제 내 친구들은 결석했니?,Were,Were / Are / Is,"의문문은 be동사를 주어 앞으로! 주어 My friends는 복수, 과거 → were"
+59,1,Are these shoes big?,이 신발은 크니?,Are,Are / Am / Is,"의문문은 be동사를 주어 앞으로! 주어 These shoes는 복수, 현재 → are"
+60,1,It is wet.,그것은 젖어 있다.,is,is / are / am,"주어 It는 단수, 현재 → is"
+61,1,Am I lazy?,나는 게으르니?,Am,Am / Is / Are,의문문은 be동사를 주어 앞으로! I에는 am를 써요.
+62,2,The players weren't cooks.,선수들은 요리사가 아니었다.,weren't,weren't / wasn't / isn't,"주어 The players는 복수, 과거 → were → 부정은 be동사 뒤에 not"
+63,1,Are the tickets ready?,그 표들은 준비되어 있니?,Are,Are / Am / Is,"의문문은 be동사를 주어 앞으로! 주어 The tickets는 복수, 현재 → are"
+64,2,Was I a police officer yesterday?,어제 나는 경찰관이었니?,Was,Was / Are / Is,의문문은 be동사를 주어 앞으로! I에는 was를 써요.
+65,1,Is the nurse at school?,그 간호사는 학교에 있니?,Is,Is / Am / Are,"의문문은 be동사를 주어 앞으로! 주어 The nurse는 단수, 현재 → is"
+66,2,The windows weren't dirty yesterday.,어제 그 창문들은 더럽지 않았다.,weren't,weren't / isn't / aren't,"주어 The windows는 복수, 과거 → were → 부정은 be동사 뒤에 not"
+67,2,My father isn't absent.,우리 아버지는 결석하지 않다.,isn't,isn't / am not / aren't,"주어 My father는 단수, 현재 → is → 부정은 be동사 뒤에 not"
+68,1,Is my father nervous?,우리 아버지는 긴장하니?,Is,Is / Am / Are,"의문문은 be동사를 주어 앞으로! 주어 My father는 단수, 현재 → is"
+69,1,Is her sister a farmer?,그녀의 언니는 농부이니?,Is,Is / Are / Am,"의문문은 be동사를 주어 앞으로! 주어 Her sister는 단수, 현재 → is"
+70,2,Was he at the gym yesterday?,어제 그는 체육관에 있었니?,Was,Was / Is / Were,"의문문은 be동사를 주어 앞으로! 주어 He는 단수, 과거 → was"
+71,2,Were the visitors happy yesterday?,어제 방문객들은 행복했니?,Were,Were / Are / Is,"의문문은 be동사를 주어 앞으로! 주어 The visitors는 복수, 과거 → were"
+72,2,The nurse wasn't a police officer.,그 간호사는 경찰관이 아니었다.,wasn't,wasn't / aren't / weren't,"주어 The nurse는 단수, 과거 → was → 부정은 be동사 뒤에 not"
+73,2,Was I late yesterday?,어제 나는 늦었니?,Was,Was / Are / Is,의문문은 be동사를 주어 앞으로! I에는 was를 써요.
+74,1,We are honest.,우리는 정직하다.,are,are / am / is,"주어 We는 복수, 현재 → are"
+75,2,Our teacher isn't at the station.,우리 선생님은 역에 있지 않다.,isn't,isn't / am not / aren't,"주어 Our teacher는 단수, 현재 → is → 부정은 be동사 뒤에 not"
+76,2,Were my friends nervous yesterday?,어제 내 친구들은 긴장했니?,Were,Were / Are / Is,"의문문은 be동사를 주어 앞으로! 주어 My friends는 복수, 과거 → were"
+77,2,My brother was a student yesterday.,어제 내 형은 학생이었다.,was,was / are / is,"주어 My brother는 단수, 과거 → was"
+78,1,Are the students hungry?,학생들은 배고프니?,Are,Are / Am / Is,"의문문은 be동사를 주어 앞으로! 주어 The students는 복수, 현재 → are"
+79,1,Is Mr. Park a cook?,박 선생님은 요리사이니?,Is,Is / Are / Am,"의문문은 be동사를 주어 앞으로! 주어 Mr. Park는 단수, 현재 → is"
+80,2,This room isn't broken.,이 방은 고장 나 있지 않다.,isn't,isn't / am not / aren't,"주어 This room는 단수, 현재 → is → 부정은 be동사 뒤에 not"
+81,2,My parents were in the kitchen.,부모님은 부엌에 있었다.,were,were / was / is,"주어 My parents는 복수, 과거 → were"
+82,2,I was thirsty yesterday.,어제 나는 목말랐다.,was,was / is / were,I에는 was를 써요.
+83,2,The soup wasn't fresh yesterday.,어제 그 수프는 신선하지 않았다.,wasn't,wasn't / weren't / isn't,"주어 The soup는 단수, 과거 → was → 부정은 be동사 뒤에 not"
+84,2,My brother isn't a pilot.,내 형은 조종사가 아니다.,isn't,isn't / am not / aren't,"주어 My brother는 단수, 현재 → is → 부정은 be동사 뒤에 not"
+85,2,Was my father in the kitchen?,우리 아버지는 부엌에 있었니?,Was,Was / Were / Are,"의문문은 be동사를 주어 앞으로! 주어 My father는 단수, 과거 → was"
+86,2,Your coat isn't dirty.,네 코트는 더럽지 않다.,isn't,isn't / aren't / am not,"주어 Your coat는 단수, 현재 → is → 부정은 be동사 뒤에 not"
+87,1,The visitors are scientists.,방문객들은 과학자이다.,are,are / is / am,"주어 The visitors는 복수, 현재 → are"
+88,1,My brother is in the library.,내 형은 도서관에 있다.,is,is / am / are,"주어 My brother는 단수, 현재 → is"
+89,1,Is the nurse careful?,그 간호사는 조심스럽니?,Is,Is / Are / Am,"의문문은 be동사를 주어 앞으로! 주어 The nurse는 단수, 현재 → is"
+90,2,The students aren't excited.,학생들은 신이 나 있지 않다.,aren't,aren't / am not / isn't,"주어 The students는 복수, 현재 → are → 부정은 be동사 뒤에 not"
+91,1,Our teacher is a science teacher.,우리 선생님은 과학 교사이다.,is,is / are / am,"주어 Our teacher는 단수, 현재 → is"
+92,2,Mina was a farmer yesterday.,어제 미나는 농부였다.,was,was / is / were,"주어 Mina는 단수, 과거 → was"
+93,2,Was it sweet?,그것은 달았니?,Was,Was / Are / Were,"의문문은 be동사를 주어 앞으로! 주어 It는 단수, 과거 → was"
+94,1,The children are smart.,아이들은 똑똑하다.,are,are / am / is,"주어 The children는 복수, 현재 → are"
+95,1,Are these shoes dirty?,이 신발은 더럽니?,Are,Are / Am / Is,"의문문은 be동사를 주어 앞으로! 주어 These shoes는 복수, 현재 → are"
+96,2,Was Mr. Park polite yesterday?,어제 박 선생님은 예의 발랐니?,Was,Was / Is / Were,"의문문은 be동사를 주어 앞으로! 주어 Mr. Park는 단수, 과거 → was"
+97,2,My friends aren't in the park.,내 친구들은 공원에 있지 않다.,aren't,aren't / am not / isn't,"주어 My friends는 복수, 현재 → are → 부정은 be동사 뒤에 not"
+98,1,My friends are doctors.,내 친구들은 의사이다.,are,are / is / am,"주어 My friends는 복수, 현재 → are"
+99,2,The boys aren't sleepy.,그 소년들은 졸리지 않다.,aren't,aren't / am not / isn't,"주어 The boys는 복수, 현재 → are → 부정은 be동사 뒤에 not"
+100,2,Mr. Park was in the park.,박 선생님은 공원에 있었다.,was,was / are / were,"주어 Mr. Park는 단수, 과거 → was"
+101,2,The players were excited.,선수들은 신이 나 있었다.,were,were / was / is,"주어 The players는 복수, 과거 → were"
+102,1,The bags are hot.,그 가방들은 뜨겁다.,are,are / is / am,"주어 The bags는 복수, 현재 → are"
+103,2,The nurse was careful yesterday.,어제 그 간호사는 조심스러웠다.,was,was / were / is,"주어 The nurse는 단수, 과거 → was"
+104,1,Are the players polite?,선수들은 예의 바르니?,Are,Are / Am / Is,"의문문은 be동사를 주어 앞으로! 주어 The players는 복수, 현재 → are"
+105,2,Was Mr. Park a singer yesterday?,어제 박 선생님은 가수였니?,Was,Was / Is / Are,"의문문은 be동사를 주어 앞으로! 주어 Mr. Park는 단수, 과거 → was"
+106,1,My brother is a scientist.,내 형은 과학자이다.,is,is / am / are,"주어 My brother는 단수, 현재 → is"
+107,2,My brother was at the gym.,내 형은 체육관에 있었다.,was,was / were / are,"주어 My brother는 단수, 과거 → was"
+108,2,Mr. Park was an engineer.,박 선생님은 기술자였다.,was,was / were / are,"주어 Mr. Park는 단수, 과거 → was"
+109,2,She was hungry yesterday.,어제 그녀는 배고팠다.,was,was / are / is,"주어 She는 단수, 과거 → was"
+110,2,The bags were ready yesterday.,어제 그 가방들은 준비되어 있었다.,were,were / are / is,"주어 The bags는 복수, 과거 → were"
+111,1,The children are absent.,아이들은 결석했다.,are,are / is / am,"주어 The children는 복수, 현재 → are"
+112,1,Her sister is shy.,그녀의 언니는 수줍음이 많다.,is,is / am / are,"주어 Her sister는 단수, 현재 → is"
+113,1,Are the pizzas safe?,그 피자들은 안전하니?,Are,Are / Am / Is,"의문문은 be동사를 주어 앞으로! 주어 The pizzas는 복수, 현재 → are"
+114,2,Were the children busy?,아이들은 바빴니?,Were,Were / Was / Is,"의문문은 be동사를 주어 앞으로! 주어 The children는 복수, 과거 → were"
+115,2,Were her cousins in Daegu yesterday?,어제 그녀의 사촌들은 대구에 있었니?,Were,Were / Was / Are,"의문문은 be동사를 주어 앞으로! 주어 Her cousins는 복수, 과거 → were"
+116,2,Were the boys hungry yesterday?,어제 그 소년들은 배고팠니?,Were,Were / Is / Are,"의문문은 be동사를 주어 앞으로! 주어 The boys는 복수, 과거 → were"
+117,2,These shoes aren't expensive.,이 신발은 비싸지 않다.,aren't,aren't / isn't / am not,"주어 These shoes는 복수, 현재 → are → 부정은 be동사 뒤에 not"
+118,2,The boys weren't honest yesterday.,어제 그 소년들은 정직하지 않았다.,weren't,weren't / isn't / aren't,"주어 The boys는 복수, 과거 → were → 부정은 be동사 뒤에 not"
+119,1,Are the children at the gym?,아이들은 체육관에 있니?,Are,Are / Am / Is,"의문문은 be동사를 주어 앞으로! 주어 The children는 복수, 현재 → are"
+120,1,Is your coat open?,네 코트는 열려 있니?,Is,Is / Am / Are,"의문문은 be동사를 주어 앞으로! 주어 Your coat는 단수, 현재 → is"
+121,2,Tom and Mary aren't polite.,톰과 메리는 예의 바르지 않다.,aren't,aren't / isn't / am not,"주어 Tom and Mary는 복수, 현재 → are → 부정은 be동사 뒤에 not"
+122,2,It isn't safe.,그것은 안전하지 않다.,isn't,isn't / aren't / am not,"주어 It는 단수, 현재 → is → 부정은 be동사 뒤에 not"
+123,2,These apples aren't clean.,이 사과들은 깨끗하지 않다.,aren't,aren't / am not / isn't,"주어 These apples는 복수, 현재 → are → 부정은 be동사 뒤에 not"
+124,1,Is the lake open?,그 호수는 열려 있니?,Is,Is / Are / Am,"의문문은 be동사를 주어 앞으로! 주어 The lake는 단수, 현재 → is"
+125,2,The boys were excited yesterday.,어제 그 소년들은 신이 나 있었다.,were,were / are / was,"주어 The boys는 복수, 과거 → were"
+126,1,This room is heavy.,이 방은 무겁다.,is,is / am / are,"주어 This room는 단수, 현재 → is"
+127,2,Were my friends honest yesterday?,어제 내 친구들은 정직했니?,Were,Were / Is / Are,"의문문은 be동사를 주어 앞으로! 주어 My friends는 복수, 과거 → were"
+128,2,Was Mina thirsty yesterday?,어제 미나는 목말랐니?,Was,Was / Is / Were,"의문문은 be동사를 주어 앞으로! 주어 Mina는 단수, 과거 → was"
+129,2,The children were in the kitchen yesterday.,어제 아이들은 부엌에 있었다.,were,were / are / was,"주어 The children는 복수, 과거 → were"
+130,2,The nurse was quiet yesterday.,어제 그 간호사는 조용했다.,was,was / are / is,"주어 The nurse는 단수, 과거 → was"
+131,2,Her cousins aren't lazy.,그녀의 사촌들은 게으르지 않다.,aren't,aren't / isn't / am not,"주어 Her cousins는 복수, 현재 → are → 부정은 be동사 뒤에 not"
+132,2,We were careful.,우리는 조심스러웠다.,were,were / was / is,"주어 We는 복수, 과거 → were"
+133,2,Mina was at the airport yesterday.,어제 미나는 공항에 있었다.,was,was / is / were,"주어 Mina는 단수, 과거 → was"
+134,2,The children were shy yesterday.,어제 아이들은 수줍음이 많았다.,were,were / is / are,"주어 The children는 복수, 과거 → were"
+135,2,Mina isn't at school.,미나는 학교에 있지 않다.,isn't,isn't / aren't / am not,"주어 Mina는 단수, 현재 → is → 부정은 be동사 뒤에 not"
+136,1,These shoes are heavy.,이 신발은 무겁다.,are,are / am / is,"주어 These shoes는 복수, 현재 → are"
+137,1,The nurse is happy.,그 간호사는 행복하다.,is,is / are / am,"주어 The nurse는 단수, 현재 → is"
+138,1,Are my parents polite?,부모님은 예의 바르니?,Are,Are / Am / Is,"의문문은 be동사를 주어 앞으로! 주어 My parents는 복수, 현재 → are"
+139,2,They aren't in the garden.,그들은 정원에 있지 않다.,aren't,aren't / isn't / am not,"주어 They는 복수, 현재 → are → 부정은 be동사 뒤에 not"
+140,2,Were they late yesterday?,어제 그들은 늦었니?,Were,Were / Are / Is,"의문문은 be동사를 주어 앞으로! 주어 They는 복수, 과거 → were"
+141,2,The children aren't at the airport.,아이들은 공항에 있지 않다.,aren't,aren't / am not / isn't,"주어 The children는 복수, 현재 → are → 부정은 be동사 뒤에 not"
+142,2,Was your coat expensive yesterday?,어제 네 코트는 비쌌니?,Was,Was / Is / Are,"의문문은 be동사를 주어 앞으로! 주어 Your coat는 단수, 과거 → was"
+143,2,The players aren't sleepy.,선수들은 졸리지 않다.,aren't,aren't / am not / isn't,"주어 The players는 복수, 현재 → are → 부정은 be동사 뒤에 not"
+144,1,Her cousins are farmers.,그녀의 사촌들은 농부이다.,are,are / is / am,"주어 Her cousins는 복수, 현재 → are"
+145,1,The windows are heavy.,그 창문들은 무겁다.,are,are / is / am,"주어 The windows는 복수, 현재 → are"
+146,1,Is the coffee new?,그 커피는 새것이니?,Is,Is / Are / Am,"의문문은 be동사를 주어 앞으로! 주어 The coffee는 단수, 현재 → is"
+147,2,The nurse isn't a farmer.,그 간호사는 농부가 아니다.,isn't,isn't / am not / aren't,"주어 The nurse는 단수, 현재 → is → 부정은 be동사 뒤에 not"
+148,2,My friends aren't hungry.,내 친구들은 배고프지 않다.,aren't,aren't / am not / isn't,"주어 My friends는 복수, 현재 → are → 부정은 be동사 뒤에 not"
+149,2,The man isn't in the garden.,그 남자는 정원에 있지 않다.,isn't,isn't / am not / aren't,"주어 The man는 단수, 현재 → is → 부정은 be동사 뒤에 not"
+150,2,Your coat was clean.,네 코트는 깨끗했다.,was,was / were / are,"주어 Your coat는 단수, 과거 → was"
+151,1,The girls are absent.,그 소녀들은 결석했다.,are,are / am / is,"주어 The girls는 복수, 현재 → are"
+152,2,He was at home.,그는 집에 있었다.,was,was / are / were,"주어 He는 단수, 과거 → was"
+153,1,He is proud.,그는 자랑스러워하다.,is,is / am / are,"주어 He는 단수, 현재 → is"
+154,2,Our teacher isn't at the airport.,우리 선생님은 공항에 있지 않다.,isn't,isn't / aren't / am not,"주어 Our teacher는 단수, 현재 → is → 부정은 be동사 뒤에 not"
+155,2,The pizzas aren't ready.,그 피자들은 준비되어 있지 않다.,aren't,aren't / isn't / am not,"주어 The pizzas는 복수, 현재 → are → 부정은 be동사 뒤에 not"
+156,1,Are my parents happy?,부모님은 행복하니?,Are,Are / Is / Am,"의문문은 be동사를 주어 앞으로! 주어 My parents는 복수, 현재 → are"
+157,2,I was shy yesterday.,어제 나는 수줍음이 많았다.,was,was / is / are,I에는 was를 써요.
+158,1,The boys are polite.,그 소년들은 예의 바르다.,are,are / am / is,"주어 The boys는 복수, 현재 → are"
+159,2,Were the players in the garden yesterday?,어제 선수들은 정원에 있었니?,Were,Were / Is / Are,"의문문은 be동사를 주어 앞으로! 주어 The players는 복수, 과거 → were"
+160,2,The children were students.,아이들은 학생이었다.,were,were / was / is,"주어 The children는 복수, 과거 → were"
+161,2,Were these apples new?,이 사과들은 새것이었니?,Were,Were / Was / Is,"의문문은 be동사를 주어 앞으로! 주어 These apples는 복수, 과거 → were"
+162,2,Her cousins weren't students yesterday.,어제 그녀의 사촌들은 학생이 아니었다.,weren't,weren't / aren't / wasn't,"주어 Her cousins는 복수, 과거 → were → 부정은 be동사 뒤에 not"
+163,1,Are my friends at school?,내 친구들은 학교에 있니?,Are,Are / Am / Is,"의문문은 be동사를 주어 앞으로! 주어 My friends는 복수, 현재 → are"
+164,2,She wasn't honest yesterday.,어제 그녀는 정직하지 않았다.,wasn't,wasn't / aren't / isn't,"주어 She는 단수, 과거 → was → 부정은 be동사 뒤에 not"
+165,2,Tom and Mary aren't tired.,톰과 메리는 피곤하지 않다.,aren't,aren't / isn't / am not,"주어 Tom and Mary는 복수, 현재 → are → 부정은 be동사 뒤에 not"
+166,1,Is my phone dirty?,내 휴대전화는 더럽니?,Is,Is / Am / Are,"의문문은 be동사를 주어 앞으로! 주어 My phone는 단수, 현재 → is"
+167,1,The bags are broken.,그 가방들은 고장 나 있다.,are,are / am / is,"주어 The bags는 복수, 현재 → are"
+168,1,Her sister is happy.,그녀의 언니는 행복하다.,is,is / am / are,"주어 Her sister는 단수, 현재 → is"
+169,2,The visitors aren't in the library.,방문객들은 도서관에 있지 않다.,aren't,aren't / am not / isn't,"주어 The visitors는 복수, 현재 → are → 부정은 be동사 뒤에 not"
+170,1,The man is a pilot.,그 남자는 조종사이다.,is,is / are / am,"주어 The man는 단수, 현재 → is"
+171,1,Is my father in the park?,우리 아버지는 공원에 있니?,Is,Is / Am / Are,"의문문은 be동사를 주어 앞으로! 주어 My father는 단수, 현재 → is"
+172,2,The man was afraid.,그 남자는 무서워했다.,was,was / are / were,"주어 The man는 단수, 과거 → was"
+173,2,I was safe.,나는 안전했다.,was,was / are / were,I에는 was를 써요.
+174,2,The bags aren't empty.,그 가방들은 비어 있지 않다.,aren't,aren't / isn't / am not,"주어 The bags는 복수, 현재 → are → 부정은 be동사 뒤에 not"
+175,1,Am I a doctor?,나는 의사이니?,Am,Am / Is / Are,의문문은 be동사를 주어 앞으로! I에는 am를 써요.
+176,2,Were my friends careful?,내 친구들은 조심스러웠니?,Were,Were / Was / Is,"의문문은 be동사를 주어 앞으로! 주어 My friends는 복수, 과거 → were"
+177,2,The visitors were doctors yesterday.,어제 방문객들은 의사였다.,were,were / are / was,"주어 The visitors는 복수, 과거 → were"
+178,2,My father was careful.,우리 아버지는 조심스러웠다.,was,was / were / are,"주어 My father는 단수, 과거 → was"
+179,1,Is the nurse at the station?,그 간호사는 역에 있니?,Is,Is / Are / Am,"의문문은 be동사를 주어 앞으로! 주어 The nurse는 단수, 현재 → is"
+180,2,Was my phone ready?,내 휴대전화는 준비되어 있었니?,Was,Was / Were / Are,"의문문은 be동사를 주어 앞으로! 주어 My phone는 단수, 과거 → was"
+181,2,These apples were dirty yesterday.,어제 이 사과들은 더러웠다.,were,were / are / was,"주어 These apples는 복수, 과거 → were"
+182,1,This room is cheap.,이 방은 싸다.,is,is / are / am,"주어 This room는 단수, 현재 → is"
+183,1,Her sister is in the library.,그녀의 언니는 도서관에 있다.,is,is / are / am,"주어 Her sister는 단수, 현재 → is"
+184,2,The students were nervous.,학생들은 긴장했다.,were,were / is / was,"주어 The students는 복수, 과거 → were"
+185,2,You aren't careful.,너는 조심스럽지 않다.,aren't,aren't / am not / isn't,you에는 단수·복수 모두 are (현재) → 부정은 be동사 뒤에 not
+186,1,My friends are engineers.,내 친구들은 기술자이다.,are,are / am / is,"주어 My friends는 복수, 현재 → are"
+187,1,Are Tom and Mary artists?,톰과 메리는 화가이니?,Are,Are / Is / Am,"의문문은 be동사를 주어 앞으로! 주어 Tom and Mary는 복수, 현재 → are"
+188,2,The man wasn't nervous.,그 남자는 긴장하지 않았다.,wasn't,wasn't / weren't / aren't,"주어 The man는 단수, 과거 → was → 부정은 be동사 뒤에 not"
+189,1,The lake is heavy.,그 호수는 무겁다.,is,is / are / am,"주어 The lake는 단수, 현재 → is"
+190,2,Was Mina in the kitchen?,미나는 부엌에 있었니?,Was,Was / Were / Are,"의문문은 be동사를 주어 앞으로! 주어 Mina는 단수, 과거 → was"
+191,2,Mr. Park was at the station yesterday.,어제 박 선생님은 역에 있었다.,was,was / is / are,"주어 Mr. Park는 단수, 과거 → was"
+192,2,Was her sister lazy?,그녀의 언니는 게을렀니?,Was,Was / Are / Were,"의문문은 be동사를 주어 앞으로! 주어 Her sister는 단수, 과거 → was"
+193,1,The man is a cook.,그 남자는 요리사이다.,is,is / are / am,"주어 The man는 단수, 현재 → is"
+194,2,She isn't in the library.,그녀는 도서관에 있지 않다.,isn't,isn't / aren't / am not,"주어 She는 단수, 현재 → is → 부정은 be동사 뒤에 not"
+195,2,The visitors were police officers.,방문객들은 경찰관이었다.,were,were / was / is,"주어 The visitors는 복수, 과거 → were"
+196,1,The man is hungry.,그 남자는 배고프다.,is,is / are / am,"주어 The man는 단수, 현재 → is"
+197,2,Was the coffee safe yesterday?,어제 그 커피는 안전했니?,Was,Was / Are / Is,"의문문은 be동사를 주어 앞으로! 주어 The coffee는 단수, 과거 → was"
+198,2,Tom and Mary weren't at the airport yesterday.,어제 톰과 메리는 공항에 있지 않았다.,weren't,weren't / wasn't / aren't,"주어 Tom and Mary는 복수, 과거 → were → 부정은 be동사 뒤에 not"
+199,2,The nurse isn't a singer.,그 간호사는 가수가 아니다.,isn't,isn't / am not / aren't,"주어 The nurse는 단수, 현재 → is → 부정은 be동사 뒤에 not"
+200,2,The visitors weren't excited yesterday.,어제 방문객들은 신이 나 있지 않았다.,weren't,weren't / wasn't / aren't,"주어 The visitors는 복수, 과거 → were → 부정은 be동사 뒤에 not"
+201,1,Are Tom and Mary engineers?,톰과 메리는 기술자이니?,Are,Are / Am / Is,"의문문은 be동사를 주어 앞으로! 주어 Tom and Mary는 복수, 현재 → are"
+202,2,The lake wasn't free yesterday.,어제 그 호수는 무료이지 않았다.,wasn't,wasn't / aren't / isn't,"주어 The lake는 단수, 과거 → was → 부정은 be동사 뒤에 not"
+203,2,I wasn't happy yesterday.,어제 나는 행복하지 않았다.,wasn't,wasn't / aren't / isn't,I에는 was를 써요. → 부정은 be동사 뒤에 not
+204,2,My friends weren't tired.,내 친구들은 피곤하지 않았다.,weren't,weren't / wasn't / isn't,"주어 My friends는 복수, 과거 → were → 부정은 be동사 뒤에 not"
+205,1,The man is excited.,그 남자는 신이 나 있다.,is,is / are / am,"주어 The man는 단수, 현재 → is"
+206,1,Is the nurse kind?,그 간호사는 친절하니?,Is,Is / Are / Am,"의문문은 be동사를 주어 앞으로! 주어 The nurse는 단수, 현재 → is"
+207,2,I was a cook yesterday.,어제 나는 요리사였다.,was,was / is / are,I에는 was를 써요.
+208,2,She isn't late.,그녀는 늦지 않다.,isn't,isn't / am not / aren't,"주어 She는 단수, 현재 → is → 부정은 be동사 뒤에 not"
+209,1,Are her cousins safe?,그녀의 사촌들은 안전하니?,Are,Are / Am / Is,"의문문은 be동사를 주어 앞으로! 주어 Her cousins는 복수, 현재 → are"
+210,1,Are the pizzas cold?,그 피자들은 차갑니?,Are,Are / Am / Is,"의문문은 be동사를 주어 앞으로! 주어 The pizzas는 복수, 현재 → are"
+211,1,She is a police officer.,그녀는 경찰관이다.,is,is / am / are,"주어 She는 단수, 현재 → is"
+212,1,The boys are safe.,그 소년들은 안전하다.,are,are / am / is,"주어 The boys는 복수, 현재 → are"
+213,1,The children are late.,아이들은 늦다.,are,are / am / is,"주어 The children는 복수, 현재 → are"
+214,1,Are you in Daegu?,너는 대구에 있니?,Are,Are / Am / Is,의문문은 be동사를 주어 앞으로! you에는 단수·복수 모두 are (현재)
+215,1,Is it safe?,그것은 안전하니?,Is,Is / Am / Are,"의문문은 be동사를 주어 앞으로! 주어 It는 단수, 현재 → is"
+216,1,Am I at home?,나는 집에 있니?,Am,Am / Are / Is,의문문은 be동사를 주어 앞으로! I에는 am를 써요.
+217,1,Are the visitors careful?,방문객들은 조심스럽니?,Are,Are / Is / Am,"의문문은 be동사를 주어 앞으로! 주어 The visitors는 복수, 현재 → are"
+218,1,The man is at the airport.,그 남자는 공항에 있다.,is,is / are / am,"주어 The man는 단수, 현재 → is"
+219,1,The boys are happy.,그 소년들은 행복하다.,are,are / is / am,"주어 The boys는 복수, 현재 → are"
+220,1,The tickets are small.,그 표들은 작다.,are,are / is / am,"주어 The tickets는 복수, 현재 → are"
+221,1,The players are athletes.,선수들은 운동선수이다.,are,are / is / am,"주어 The players는 복수, 현재 → are"
+222,1,The visitors are pilots.,방문객들은 조종사이다.,are,are / am / is,"주어 The visitors는 복수, 현재 → are"
+223,1,She is an artist.,그녀는 화가이다.,is,is / am / are,"주어 She는 단수, 현재 → is"
+224,1,Mina is tired.,미나는 피곤하다.,is,is / are / am,"주어 Mina는 단수, 현재 → is"
+225,1,Is Mr. Park an artist?,박 선생님은 화가이니?,Is,Is / Are / Am,"의문문은 be동사를 주어 앞으로! 주어 Mr. Park는 단수, 현재 → is"
+226,1,Is the man safe?,그 남자는 안전하니?,Is,Is / Are / Am,"의문문은 be동사를 주어 앞으로! 주어 The man는 단수, 현재 → is"
+227,1,Is the coffee small?,그 커피는 작니?,Is,Is / Are / Am,"의문문은 be동사를 주어 앞으로! 주어 The coffee는 단수, 현재 → is"
+228,1,Am I afraid?,나는 무서워하니?,Am,Am / Is / Are,의문문은 be동사를 주어 앞으로! I에는 am를 써요.
+229,1,Mr. Park is a singer.,박 선생님은 가수이다.,is,is / am / are,"주어 Mr. Park는 단수, 현재 → is"
+230,1,You are polite.,너는 예의 바르다.,are,are / am / is,you에는 단수·복수 모두 are (현재)
+231,1,Your coat is free.,네 코트는 무료이다.,is,is / are / am,"주어 Your coat는 단수, 현재 → is"
+232,1,The tickets are dirty.,그 표들은 더럽다.,are,are / am / is,"주어 The tickets는 복수, 현재 → are"
+233,1,Mr. Park is late.,박 선생님은 늦다.,is,is / are / am,"주어 Mr. Park는 단수, 현재 → is"
+234,1,Our teacher is late.,우리 선생님은 늦다.,is,is / am / are,"주어 Our teacher는 단수, 현재 → is"
+235,1,Are the tickets open?,그 표들은 열려 있니?,Are,Are / Is / Am,"의문문은 be동사를 주어 앞으로! 주어 The tickets는 복수, 현재 → are"
+236,1,The visitors are cooks.,방문객들은 요리사이다.,are,are / am / is,"주어 The visitors는 복수, 현재 → are"
+237,1,He is careful.,그는 조심스럽다.,is,is / are / am,"주어 He는 단수, 현재 → is"
+238,1,Is Mr. Park a scientist?,박 선생님은 과학자이니?,Is,Is / Am / Are,"의문문은 be동사를 주어 앞으로! 주어 Mr. Park는 단수, 현재 → is"
+239,1,They are artists.,그들은 화가이다.,are,are / am / is,"주어 They는 복수, 현재 → are"
+240,1,They are kind.,그들은 친절하다.,are,are / is / am,"주어 They는 복수, 현재 → are"
+241,1,My father is shy.,우리 아버지는 수줍음이 많다.,is,is / am / are,"주어 My father는 단수, 현재 → is"
+242,1,Is she thirsty?,그녀는 목마르니?,Is,Is / Am / Are,"의문문은 be동사를 주어 앞으로! 주어 She는 단수, 현재 → is"
+243,1,The visitors are in the park.,방문객들은 공원에 있다.,are,are / is / am,"주어 The visitors는 복수, 현재 → are"
+244,1,Mr. Park is a farmer.,박 선생님은 농부이다.,is,is / are / am,"주어 Mr. Park는 단수, 현재 → is"
+245,1,Tom and Mary are nervous.,톰과 메리는 긴장하다.,are,are / is / am,"주어 Tom and Mary는 복수, 현재 → are"
+246,1,Am I happy?,나는 행복하니?,Am,Am / Is / Are,의문문은 be동사를 주어 앞으로! I에는 am를 써요.
+247,1,Am I at the airport?,나는 공항에 있니?,Am,Am / Is / Are,의문문은 be동사를 주어 앞으로! I에는 am를 써요.
+248,1,Are her cousins absent?,그녀의 사촌들은 결석하니?,Are,Are / Is / Am,"의문문은 be동사를 주어 앞으로! 주어 Her cousins는 복수, 현재 → are"
+249,1,Tom and Mary are afraid.,톰과 메리는 무서워하다.,are,are / is / am,"주어 Tom and Mary는 복수, 현재 → are"
+250,1,My parents are ready.,부모님은 준비되어 있다.,are,are / is / am,"주어 My parents는 복수, 현재 → are"
+251,3,The causes of the problem are complex.,그 문제의 원인들은 복잡하다.,are,are / is / be,핵심 주어는 수식어구가 아니라 'The causes' (복수) → are
+252,3,The author of those novels is responsible.,저 소설들의 작가는 책임이 있다.,is,is / are / be,핵심 주어는 수식어구가 아니라 'The author' (단수) → is
+253,3,The quality of the products is impressive.,그 제품들의 품질은 인상적이다.,is,is / are / be,핵심 주어는 수식어구가 아니라 'The quality' (단수) → is
+254,3,The director of the museums was aware.,그 박물관들의 관장은 알고 있었다.,was,was / were / been,핵심 주어는 수식어구가 아니라 'The director' (단수) → was
+255,3,The windows of the old house were broken.,그 낡은 집의 창문들은 깨져 있었다.,were,were / was / been,핵심 주어는 수식어구가 아니라 'The windows' (복수) → were
+256,3,The manager of the stores was qualified.,그 상점들의 매니저는 자격이 있었다.,was,was / were / been,핵심 주어는 수식어구가 아니라 'The manager' (단수) → was
+257,3,The manager of the stores is present.,그 상점들의 매니저는 참석해 있다.,is,is / are / be,핵심 주어는 수식어구가 아니라 'The manager' (단수) → is
+258,3,The importance of these rules was unclear.,이 규칙들의 중요성은 불분명했다.,was,was / were / been,핵심 주어는 수식어구가 아니라 'The importance' (단수) → was
+259,3,The effects of the new policy are significant.,새 정책의 효과들은 중요하다.,are,are / is / be,핵심 주어는 수식어구가 아니라 'The effects' (복수) → are
+260,3,The causes of the problem were unclear.,그 문제의 원인들은 불분명했다.,were,were / was / been,핵심 주어는 수식어구가 아니라 'The causes' (복수) → were
+261,3,The answers to the question were surprising.,그 질문의 답들은 놀라웠다.,were,were / was / been,핵심 주어는 수식어구가 아니라 'The answers' (복수) → were
+262,3,The price of the tickets is reasonable.,그 표들의 가격은 합리적이다.,is,is / are / be,핵심 주어는 수식어구가 아니라 'The price' (단수) → is
+263,3,The members of the committee were reluctant.,그 위원회의 위원들은 주저했다.,were,were / was / been,핵심 주어는 수식어구가 아니라 'The members' (복수) → were
+264,3,The importance of these rules is essential.,이 규칙들의 중요성은 필수적이다.,is,is / are / be,핵심 주어는 수식어구가 아니라 'The importance' (단수) → is
+265,3,The beauty of these paintings is obvious.,이 그림들의 아름다움은 분명하다.,is,is / are / be,핵심 주어는 수식어구가 아니라 'The beauty' (단수) → is
+266,3,The beauty of these paintings was impressive.,이 그림들의 아름다움은 인상적이었다.,was,was / were / been,핵심 주어는 수식어구가 아니라 'The beauty' (단수) → was
+267,3,The results of the experiments were significant.,그 실험들의 결과는 중요했다.,were,were / was / been,핵심 주어는 수식어구가 아니라 'The results' (복수) → were
+268,3,The results of the experiments are controversial.,그 실험들의 결과는 논란이 많다.,are,are / is / be,핵심 주어는 수식어구가 아니라 'The results' (복수) → are
+269,3,The cause of the accidents was unclear.,그 사고들의 원인은 불분명했다.,was,was / were / been,핵심 주어는 수식어구가 아니라 'The cause' (단수) → was
+270,3,The height of the buildings is impressive.,그 건물들의 높이는 인상적이다.,is,is / are / be,핵심 주어는 수식어구가 아니라 'The height' (단수) → is
+271,3,The ingredients in this soup are expensive.,이 수프에 든 재료들은 비싸다.,are,are / is / be,핵심 주어는 수식어구가 아니라 'The ingredients' (복수) → are
+272,3,The teacher of the twins is proud.,그 쌍둥이의 선생님은 자랑스러워하다.,is,is / are / be,핵심 주어는 수식어구가 아니라 'The teacher' (단수) → is
+273,3,The students in the back row are eager.,뒷줄에 있는 학생들은 열망하다.,are,are / is / be,핵심 주어는 수식어구가 아니라 'The students' (복수) → are
+274,3,The workers at the factory are eager.,그 공장의 직원들은 열망하다.,are,are / is / be,핵심 주어는 수식어구가 아니라 'The workers' (복수) → are
+275,3,The workers at the factory were responsible.,그 공장의 직원들은 책임이 있었다.,were,were / was / been,핵심 주어는 수식어구가 아니라 'The workers' (복수) → were
+276,3,The effects of the new policy are beneficial.,새 정책의 효과들은 이롭다.,are,are / is / be,핵심 주어는 수식어구가 아니라 'The effects' (복수) → are
+277,3,The price of the tickets was questionable.,그 표들의 가격은 의심스러웠다.,was,was / were / been,핵심 주어는 수식어구가 아니라 'The price' (단수) → was
+278,3,The ingredients in this soup were healthy.,이 수프에 든 재료들은 건강에 좋았다.,were,were / was / been,핵심 주어는 수식어구가 아니라 'The ingredients' (복수) → were
+279,3,The members of the committee are present.,그 위원회의 위원들은 참석해 있다.,are,are / is / be,핵심 주어는 수식어구가 아니라 'The members' (복수) → are
+280,3,The students in the back row are present.,뒷줄에 있는 학생들은 참석해 있다.,are,are / is / be,핵심 주어는 수식어구가 아니라 'The students' (복수) → are
+281,3,The rules of the game were unclear.,그 경기의 규칙은 불분명했다.,were,were / was / been,핵심 주어는 수식어구가 아니라 'The rules' (복수) → were
+282,3,The cost of repairs is surprising.,수리 비용은 놀랍다.,is,is / are / be,핵심 주어는 수식어구가 아니라 'The cost' (단수) → is
+283,3,The author of those novels is qualified.,저 소설들의 작가는 자격이 있다.,is,is / are / be,핵심 주어는 수식어구가 아니라 'The author' (단수) → is
+284,3,The price of the tickets was unclear.,그 표들의 가격은 불분명했다.,was,was / were / been,핵심 주어는 수식어구가 아니라 'The price' (단수) → was
+285,3,The rules of the game were simple.,그 경기의 규칙은 단순했다.,were,were / was / been,핵심 주어는 수식어구가 아니라 'The rules' (복수) → were
+286,3,The causes of the problem were obvious.,그 문제의 원인들은 분명했다.,were,were / was / been,핵심 주어는 수식어구가 아니라 'The causes' (복수) → were
+287,3,The workers at the factory are unaware.,그 공장의 직원들은 모르고 있다.,are,are / is / be,핵심 주어는 수식어구가 아니라 'The workers' (복수) → are
+288,3,The cause of the accidents is obvious.,그 사고들의 원인은 분명하다.,is,is / are / be,핵심 주어는 수식어구가 아니라 'The cause' (단수) → is
+289,3,The importance of these rules is obvious.,이 규칙들의 중요성은 분명하다.,is,is / are / be,핵심 주어는 수식어구가 아니라 'The importance' (단수) → is
+290,3,The key to the doors is missing.,그 문들의 열쇠는 없어졌다.,is,is / are / be,핵심 주어는 수식어구가 아니라 'The key' (단수) → is
+291,3,The members of the committee were responsible.,그 위원회의 위원들은 책임이 있었다.,were,were / was / been,핵심 주어는 수식어구가 아니라 'The members' (복수) → were
+292,3,The cost of repairs was reasonable.,수리 비용은 합리적이었다.,was,was / were / been,핵심 주어는 수식어구가 아니라 'The cost' (단수) → was
+293,3,The effects of the new policy are questionable.,새 정책의 효과들은 의심스럽다.,are,are / is / be,핵심 주어는 수식어구가 아니라 'The effects' (복수) → are
+294,3,The windows of the old house are dirty.,그 낡은 집의 창문들은 더럽다.,are,are / is / be,핵심 주어는 수식어구가 아니라 'The windows' (복수) → are
+295,3,The man with two dogs was qualified.,개 두 마리를 데리고 있는 남자는 자격이 있었다.,was,was / were / been,핵심 주어는 수식어구가 아니라 'The man' (단수) → was
+296,3,The answers to the question were unclear.,그 질문의 답들은 불분명했다.,were,were / was / been,핵심 주어는 수식어구가 아니라 'The answers' (복수) → were
+297,3,The man with two dogs was aware.,개 두 마리를 데리고 있는 남자는 알고 있었다.,was,was / were / been,핵심 주어는 수식어구가 아니라 'The man' (단수) → was
+298,3,The cost of repairs was significant.,수리 비용은 중요했다.,was,was / were / been,핵심 주어는 수식어구가 아니라 'The cost' (단수) → was
+299,3,The windows of the old house are open.,그 낡은 집의 창문들은 열려 있다.,are,are / is / be,핵심 주어는 수식어구가 아니라 'The windows' (복수) → are
+300,3,The members of the committee are aware.,그 위원회의 위원들은 알고 있다.,are,are / is / be,핵심 주어는 수식어구가 아니라 'The members' (복수) → are
+301,3,The key to the doors is useful.,그 문들의 열쇠는 유용하다.,is,is / are / be,핵심 주어는 수식어구가 아니라 'The key' (단수) → is
+302,3,The man with two dogs is polite.,개 두 마리를 데리고 있는 남자는 예의 바르다.,is,is / are / be,핵심 주어는 수식어구가 아니라 'The man' (단수) → is
+303,3,The height of the buildings is surprising.,그 건물들의 높이는 놀랍다.,is,is / are / be,핵심 주어는 수식어구가 아니라 'The height' (단수) → is
+304,3,The teacher of the twins was available.,그 쌍둥이의 선생님은 시간이 되었다.,was,was / were / been,핵심 주어는 수식어구가 아니라 'The teacher' (단수) → was
+305,3,The director of the museums is responsible.,그 박물관들의 관장은 책임이 있다.,is,is / are / be,핵심 주어는 수식어구가 아니라 'The director' (단수) → is
+306,3,The students in the back row were quiet.,뒷줄에 있는 학생들은 조용했다.,were,were / was / been,핵심 주어는 수식어구가 아니라 'The students' (복수) → were
+307,3,The cause of the accidents was controversial.,그 사고들의 원인은 논란이 많았다.,was,was / were / been,핵심 주어는 수식어구가 아니라 'The cause' (단수) → was
+308,3,The number of visitors was significant.,방문객 수는 상당했다.,was,was / were / been,핵심 주어는 수식어구가 아니라 'The number' (단수) → was
+309,3,The number of visitors was surprising.,방문객 수는 놀라웠다.,was,was / were / been,핵심 주어는 수식어구가 아니라 'The number' (단수) → was
+310,3,The results of the experiments are surprising.,그 실험들의 결과는 놀랍다.,are,are / is / be,핵심 주어는 수식어구가 아니라 'The results' (복수) → are
+311,3,The teacher of the twins is reluctant.,그 쌍둥이의 선생님은 주저하다.,is,is / are / be,핵심 주어는 수식어구가 아니라 'The teacher' (단수) → is
+312,3,The rules of the game are complex.,그 경기의 규칙은 복잡하다.,are,are / is / be,핵심 주어는 수식어구가 아니라 'The rules' (복수) → are
+313,3,The director of the museums is available.,그 박물관들의 관장은 시간이 된다.,is,is / are / be,핵심 주어는 수식어구가 아니라 'The director' (단수) → is
+314,3,The ingredients in this soup were fresh.,이 수프에 든 재료들은 신선했다.,were,were / was / been,핵심 주어는 수식어구가 아니라 'The ingredients' (복수) → were
+315,3,The quality of the products was questionable.,그 제품들의 품질은 의심스러웠다.,was,was / were / been,핵심 주어는 수식어구가 아니라 'The quality' (단수) → was
+316,3,The author of those novels is unaware.,저 소설들의 작가는 모르고 있다.,is,is / are / be,핵심 주어는 수식어구가 아니라 'The author' (단수) → is
+317,3,The answers to the question were obvious.,그 질문의 답들은 분명했다.,were,were / was / been,핵심 주어는 수식어구가 아니라 'The answers' (복수) → were
+318,3,Neither the manager nor the workers were aware of the change.,매니저도 직원들도 그 변화를 알지 못했다.,were,were / was / been,"Neither~nor~에서는 동사가 가까운 주어(the workers, 복수)에 일치 → were"
+319,3,Neither the manager nor the players were aware of the change.,매니저도 선수들도 그 변화를 알지 못했다.,were,were / was / been,"Neither~nor~에서는 동사가 가까운 주어(the players, 복수)에 일치 → were"
+320,3,Either the workers or my sister is aware of the change.,직원들나 내 여동생 중 한쪽은 그 변화를 알고 있다.,is,is / are / been,"Either~or~에서는 동사가 가까운 주어(my sister, 단수)에 일치 → is"
+321,3,Either the coach or the players were aware of the change.,감독나 선수들 중 한쪽은 그 변화를 알고 있었다.,were,were / was / been,"Either~or~에서는 동사가 가까운 주어(the players, 복수)에 일치 → were"
+322,3,Neither the passengers nor the driver was aware of the change.,승객들도 운전사도 그 변화를 알지 못했다.,was,was / were / been,"Neither~nor~에서는 동사가 가까운 주어(the driver, 단수)에 일치 → was"
+323,3,Neither the teacher nor my brothers are aware of the change.,선생님도 내 형제들도 그 변화를 알지 못한다.,are,are / is / been,"Neither~nor~에서는 동사가 가까운 주어(my brothers, 복수)에 일치 → are"
+324,3,Either the passengers or the manager is aware of the change.,승객들나 매니저 중 한쪽은 그 변화를 알고 있다.,is,is / are / been,"Either~or~에서는 동사가 가까운 주어(the manager, 단수)에 일치 → is"
+325,3,Neither the driver nor my brothers are aware of the change.,운전사도 내 형제들도 그 변화를 알지 못한다.,are,are / is / been,"Neither~nor~에서는 동사가 가까운 주어(my brothers, 복수)에 일치 → are"
+326,3,Neither the driver nor the students were aware of the change.,운전사도 학생들도 그 변화를 알지 못했다.,were,were / was / been,"Neither~nor~에서는 동사가 가까운 주어(the students, 복수)에 일치 → were"
+327,3,Neither the workers nor the driver was aware of the change.,직원들도 운전사도 그 변화를 알지 못했다.,was,was / were / been,"Neither~nor~에서는 동사가 가까운 주어(the driver, 단수)에 일치 → was"
+328,3,Neither the students nor the teacher was aware of the change.,학생들도 선생님도 그 변화를 알지 못했다.,was,was / were / been,"Neither~nor~에서는 동사가 가까운 주어(the teacher, 단수)에 일치 → was"
+329,3,Neither my brothers nor the coach is aware of the change.,내 형제들도 감독도 그 변화를 알지 못한다.,is,is / are / been,"Neither~nor~에서는 동사가 가까운 주어(the coach, 단수)에 일치 → is"
+330,3,Neither the students nor my sister was aware of the change.,학생들도 내 여동생도 그 변화를 알지 못했다.,was,was / were / been,"Neither~nor~에서는 동사가 가까운 주어(my sister, 단수)에 일치 → was"
+331,3,Either my sister or my brothers were aware of the change.,내 여동생나 내 형제들 중 한쪽은 그 변화를 알고 있었다.,were,were / was / been,"Either~or~에서는 동사가 가까운 주어(my brothers, 복수)에 일치 → were"
+332,3,Neither the manager nor the students were aware of the change.,매니저도 학생들도 그 변화를 알지 못했다.,were,were / was / been,"Neither~nor~에서는 동사가 가까운 주어(the students, 복수)에 일치 → were"
+333,3,Neither the students nor the driver was aware of the change.,학생들도 운전사도 그 변화를 알지 못했다.,was,was / were / been,"Neither~nor~에서는 동사가 가까운 주어(the driver, 단수)에 일치 → was"
+334,3,Either my brothers or the teacher is aware of the change.,내 형제들나 선생님 중 한쪽은 그 변화를 알고 있다.,is,is / are / been,"Either~or~에서는 동사가 가까운 주어(the teacher, 단수)에 일치 → is"
+335,3,Either the teacher or the workers were aware of the change.,선생님나 직원들 중 한쪽은 그 변화를 알고 있었다.,were,were / was / been,"Either~or~에서는 동사가 가까운 주어(the workers, 복수)에 일치 → were"
+336,3,Neither the students nor the coach is aware of the change.,학생들도 감독도 그 변화를 알지 못한다.,is,is / are / been,"Neither~nor~에서는 동사가 가까운 주어(the coach, 단수)에 일치 → is"
+337,3,Neither my brothers nor my sister is aware of the change.,내 형제들도 내 여동생도 그 변화를 알지 못한다.,is,is / are / been,"Neither~nor~에서는 동사가 가까운 주어(my sister, 단수)에 일치 → is"
+338,3,Either the passengers or the coach is aware of the change.,승객들나 감독 중 한쪽은 그 변화를 알고 있다.,is,is / are / been,"Either~or~에서는 동사가 가까운 주어(the coach, 단수)에 일치 → is"
+339,3,Either my brothers or the driver was aware of the change.,내 형제들나 운전사 중 한쪽은 그 변화를 알고 있었다.,was,was / were / been,"Either~or~에서는 동사가 가까운 주어(the driver, 단수)에 일치 → was"
+340,3,Neither the coach nor the passengers are aware of the change.,감독도 승객들도 그 변화를 알지 못한다.,are,are / is / been,"Neither~nor~에서는 동사가 가까운 주어(the passengers, 복수)에 일치 → are"
+341,3,Either the workers or the coach is aware of the change.,직원들나 감독 중 한쪽은 그 변화를 알고 있다.,is,is / are / been,"Either~or~에서는 동사가 가까운 주어(the coach, 단수)에 일치 → is"
+342,3,Either the coach or the workers are aware of the change.,감독나 직원들 중 한쪽은 그 변화를 알고 있다.,are,are / is / been,"Either~or~에서는 동사가 가까운 주어(the workers, 복수)에 일치 → are"
+343,3,Neither the manager nor the passengers were aware of the change.,매니저도 승객들도 그 변화를 알지 못했다.,were,were / was / been,"Neither~nor~에서는 동사가 가까운 주어(the passengers, 복수)에 일치 → were"
+344,3,Neither the players nor the coach was aware of the change.,선수들도 감독도 그 변화를 알지 못했다.,was,was / were / been,"Neither~nor~에서는 동사가 가까운 주어(the coach, 단수)에 일치 → was"
+345,3,Neither the workers nor the teacher is aware of the change.,직원들도 선생님도 그 변화를 알지 못한다.,is,is / are / been,"Neither~nor~에서는 동사가 가까운 주어(the teacher, 단수)에 일치 → is"
+346,3,Neither the teacher nor the passengers were aware of the change.,선생님도 승객들도 그 변화를 알지 못했다.,were,were / was / been,"Neither~nor~에서는 동사가 가까운 주어(the passengers, 복수)에 일치 → were"
+347,3,Neither my sister nor the workers are aware of the change.,내 여동생도 직원들도 그 변화를 알지 못한다.,are,are / is / been,"Neither~nor~에서는 동사가 가까운 주어(the workers, 복수)에 일치 → are"
+348,3,Most of the answers were damaged.,그 답들의 대부분은 손상되어 있었다.,were,were / was / being,Most of + 명사에서는 of 뒤 명사(answers)에 동사를 일치 → were
+349,3,All of the apples are outdated.,그 사과들 전부가 낡아 있다.,are,are / is / being,All of + 명사에서는 of 뒤 명사(apples)에 동사를 일치 → are
+350,3,Most of the apples were useful.,그 사과들의 대부분은 유용했다.,were,were / was / being,Most of + 명사에서는 of 뒤 명사(apples)에 동사를 일치 → were
+351,3,Half of the equipment was outdated.,그 장비의 절반은 낡아 있었다.,was,was / were / being,Half of + 명사에서는 of 뒤 명사(equipment)에 동사를 일치 → was
+352,3,All of the water was damaged.,그 물 전부가 손상되어 있었다.,was,was / were / being,All of + 명사에서는 of 뒤 명사(water)에 동사를 일치 → was
+353,3,Some of the advice was missing.,그 조언의 일부는 없어졌었다.,was,was / were / being,Some of + 명사에서는 of 뒤 명사(advice)에 동사를 일치 → was
+354,3,Half of the evidence is missing.,그 증거의 절반은 없어졌다.,is,is / are / being,Half of + 명사에서는 of 뒤 명사(evidence)에 동사를 일치 → is
+355,3,Half of the water is outdated.,그 물의 절반은 낡아 있다.,is,is / are / being,Half of + 명사에서는 of 뒤 명사(water)에 동사를 일치 → is
+356,3,Most of the apples are outdated.,그 사과들의 대부분은 낡아 있다.,are,are / is / being,Most of + 명사에서는 of 뒤 명사(apples)에 동사를 일치 → are
+357,3,Some of the water is wasted.,그 물의 일부는 낭비되고 있다.,is,is / are / being,Some of + 명사에서는 of 뒤 명사(water)에 동사를 일치 → is
+358,3,All of the advice was damaged.,그 조언 전부가 손상되어 있었다.,was,was / were / being,All of + 명사에서는 of 뒤 명사(advice)에 동사를 일치 → was
+359,3,Most of the money was useful.,그 돈의 대부분은 유용했다.,was,was / were / being,Most of + 명사에서는 of 뒤 명사(money)에 동사를 일치 → was
+360,3,All of the advice is outdated.,그 조언 전부가 낡아 있다.,is,is / are / being,All of + 명사에서는 of 뒤 명사(advice)에 동사를 일치 → is
+361,3,Most of the furniture was useful.,그 가구의 대부분은 유용했다.,was,was / were / being,Most of + 명사에서는 of 뒤 명사(furniture)에 동사를 일치 → was
+362,3,Half of the water was damaged.,그 물의 절반은 손상되어 있었다.,was,was / were / being,Half of + 명사에서는 of 뒤 명사(water)에 동사를 일치 → was
+363,3,Most of the tickets are wasted.,그 표들의 대부분은 낭비되고 있다.,are,are / is / being,Most of + 명사에서는 of 뒤 명사(tickets)에 동사를 일치 → are
+364,3,Most of the information is outdated.,그 정보의 대부분은 낡아 있다.,is,is / are / being,Most of + 명사에서는 of 뒤 명사(information)에 동사를 일치 → is
+365,3,Some of the money was useful.,그 돈의 일부는 유용했다.,was,was / were / being,Some of + 명사에서는 of 뒤 명사(money)에 동사를 일치 → was
+366,3,All of the water was useful.,그 물 전부가 유용했다.,was,was / were / being,All of + 명사에서는 of 뒤 명사(water)에 동사를 일치 → was
+367,3,All of the money is missing.,그 돈 전부가 없어졌다.,is,is / are / being,All of + 명사에서는 of 뒤 명사(money)에 동사를 일치 → is
+368,3,Some of the equipment was missing.,그 장비의 일부는 없어졌었다.,was,was / were / being,Some of + 명사에서는 of 뒤 명사(equipment)에 동사를 일치 → was
+369,3,Some of the apples are outdated.,그 사과들의 일부는 낡아 있다.,are,are / is / being,Some of + 명사에서는 of 뒤 명사(apples)에 동사를 일치 → are
+370,3,Most of the furniture is wasted.,그 가구의 대부분은 낭비되고 있다.,is,is / are / being,Most of + 명사에서는 of 뒤 명사(furniture)에 동사를 일치 → is
+371,3,Half of the evidence was outdated.,그 증거의 절반은 낡아 있었다.,was,was / were / being,Half of + 명사에서는 of 뒤 명사(evidence)에 동사를 일치 → was
+372,3,Half of the furniture is missing.,그 가구의 절반은 없어졌다.,is,is / are / being,Half of + 명사에서는 of 뒤 명사(furniture)에 동사를 일치 → is
+373,3,All of the files were missing.,그 파일들 전부가 없어졌었다.,were,were / was / being,All of + 명사에서는 of 뒤 명사(files)에 동사를 일치 → were
+374,3,All of the tickets were damaged.,그 표들 전부가 손상되어 있었다.,were,were / was / being,All of + 명사에서는 of 뒤 명사(tickets)에 동사를 일치 → were
+375,3,All of the information is outdated.,그 정보 전부가 낡아 있다.,is,is / are / being,All of + 명사에서는 of 뒤 명사(information)에 동사를 일치 → is
+376,3,Half of the answers are outdated.,그 답들의 절반은 낡아 있다.,are,are / is / being,Half of + 명사에서는 of 뒤 명사(answers)에 동사를 일치 → are
+377,3,Most of the advice was outdated.,그 조언의 대부분은 낡아 있었다.,was,was / were / being,Most of + 명사에서는 of 뒤 명사(advice)에 동사를 일치 → was
+378,3,Most of the water was outdated.,그 물의 대부분은 낡아 있었다.,was,was / were / being,Most of + 명사에서는 of 뒤 명사(water)에 동사를 일치 → was
+379,3,All of the information is useful.,그 정보 전부가 유용하다.,is,is / are / being,All of + 명사에서는 of 뒤 명사(information)에 동사를 일치 → is
+380,3,Some of the files are outdated.,그 파일들의 일부는 낡아 있다.,are,are / is / being,Some of + 명사에서는 of 뒤 명사(files)에 동사를 일치 → are
+381,3,Most of the money is outdated.,그 돈의 대부분은 낡아 있다.,is,is / are / being,Most of + 명사에서는 of 뒤 명사(money)에 동사를 일치 → is
+382,3,Most of the files are useful.,그 파일들의 대부분은 유용하다.,are,are / is / being,Most of + 명사에서는 of 뒤 명사(files)에 동사를 일치 → are
+383,3,Was the girl at school last week?,그 소녀는 지난주에 학교에 있었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+384,1,Mr. Kim is in the classroom.,김 선생님은 교실에 있다.,is,is / am / are,주어 Mr. Kim에는 be동사 is를 써요.
+385,3,Was Jisu good at math last night?,지수는 어젯밤에 수학을 잘했니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+386,1,He is afraid of dogs.,그는 개를 무서워한다.,is,is / am / are,주어 He에는 be동사 is를 써요.
+387,3,Was the teacher at the clinic last week?,선생님은 지난주에 진료소에 있었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+388,2,The children were sleepy last week.,아이들은 지난주에 졸렸다.,were,were / was / is,last week는 지난 시점 → 과거형 were
+389,2,Are the boys kind?,소년들은 친절하니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. The boys에는 Are
+390,2,Are the boys afraid of dogs?,소년들은 개를 무서워하니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. The boys에는 Are
+391,3,Was my sister happy yesterday?,내 여동생은 어제 행복했니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+392,2,Our class was hungry yesterday.,우리 반은 어제 배고팠다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+393,3,Was I from Korea yesterday?,나는 어제 한국 출신이었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+394,2,The children were hungry last week.,아이들은 지난주에 배고팠다.,were,were / was / is,last week는 지난 시점 → 과거형 were
+395,1,She is busy.,그녀는 바쁘다.,is,is / am / are,주어 She에는 be동사 is를 써요.
+396,1,Our class is happy.,우리 반은 행복하다.,is,is / am / are,주어 Our class에는 be동사 is를 써요.
+397,2,Are the students absent today?,학생들은 오늘 결석이니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. The students에는 Are
+398,1,There is a bus at the stop.,정류장에 버스 한 대가 있다.,is,is / are / am,There be 구문은 뒤의 명사(a bus)에 맞춰요. → is
+399,2,The students were in the library yesterday.,학생들은 어제 도서관에 있었다.,were,were / was / is,yesterday는 지난 시점 → 과거형 were
+400,2,My sister was in the classroom yesterday.,내 여동생은 어제 교실에 있었다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+401,1,My friends are in the library.,내 친구들은 도서관에 있다.,are,are / am / is,주어 My friends에는 be동사 are를 써요.
+402,3,Was Jisu tired yesterday?,지수는 어제 피곤했니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+403,1,We are in the classroom.,우리는 교실에 있다.,are,are / am / is,주어 We에는 be동사 are를 써요.
+404,2,Mina was at the school concert last week.,미나는 지난주에 학교 음악회에 있었다.,was,was / were / is,last week는 지난 시점 → 과거형 was
+405,3,Was Jisu angry last night?,지수는 어젯밤에 화가 나 있었니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+406,3,Was our class good at math yesterday?,우리 반은 어제 수학을 잘했니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+407,2,I was in the classroom yesterday.,나는 어제 교실에 있었다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+408,2,Are you good at math?,너는 수학을 잘하니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. You에는 Are
+409,1,The students are in the classroom.,학생들은 교실에 있다.,are,are / am / is,주어 The students에는 be동사 are를 써요.
+410,2,Mr. Kim was at the hospital last night.,김 선생님은 어젯밤에 병원에 있었다.,was,was / were / is,last night는 지난 시점 → 과거형 was
+411,2,My parents were absent yesterday.,부모님은 어제 결석이었다.,were,were / was / is,yesterday는 지난 시점 → 과거형 were
+412,2,Is Mr. Kim a student?,김 선생님은 학생이니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. Mr. Kim에는 Is
+413,1,My brother is a good singer.,내 남동생은 노래를 잘 부른다.,is,is / am / are,주어 My brother에는 be동사 is를 써요.
+414,2,Are the boys good at math?,소년들은 수학을 잘하니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. The boys에는 Are
+415,1,They are hungry.,그들은 배고프다.,are,are / am / is,주어 They에는 be동사 are를 써요.
+416,1,The children are sleepy.,아이들은 졸리다.,are,are / am / is,주어 The children에는 be동사 are를 써요.
+417,1,They are in the library.,그들은 도서관에 있다.,are,are / am / is,주어 They에는 be동사 are를 써요.
+418,3,Is there a bus at the stop?,정류장에 버스 한 대가 있니?,Is,Is / Are / Am,There be 의문문은 be동사를 앞으로. 뒤의 명사에 맞춰 Is
+419,2,Is our class in the classroom?,우리 반은 교실에 있니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. Our class에는 Is
+420,2,Mina was tired yesterday.,미나는 어제 피곤했다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+421,3,Was Jisu in the classroom last week?,지수는 지난주에 교실에 있었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+422,2,Our class was absent yesterday.,우리 반은 어제 결석이었다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+423,1,My friends are from Korea.,내 친구들은 한국 출신이다.,are,are / am / is,주어 My friends에는 be동사 are를 써요.
+424,2,The twins were good at math last week.,쌍둥이는 지난주에 수학을 잘했다.,were,were / was / is,last week는 지난 시점 → 과거형 were
+425,1,There are two cats on the sofa.,소파 위에 고양이 두 마리가 있다.,are,are / is / am,There be 구문은 뒤의 명사(two cats)에 맞춰요. → are
+426,3,Was he in the classroom yesterday?,그는 어제 교실에 있었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+427,3,Were the boys angry yesterday?,소년들은 어제 화가 나 있었니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+428,1,My parents are late for school.,부모님은 학교에 늦다.,are,are / am / is,주어 My parents에는 be동사 are를 써요.
+429,2,The students were absent yesterday.,학생들은 어제 결석이었다.,were,were / was / is,yesterday는 지난 시점 → 과거형 were
+430,2,My uncle was at home yesterday.,삼촌은 어제 집에 있었다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+431,1,My brother is afraid of dogs.,내 남동생은 개를 무서워한다.,is,is / am / are,주어 My brother에는 be동사 is를 써요.
+432,1,Mina is from Korea.,미나는 한국 출신이다.,is,is / am / are,주어 Mina에는 be동사 is를 써요.
+433,3,Was my uncle absent yesterday?,삼촌은 어제 결석이었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+434,3,Was she kind last week?,그녀는 지난주에 친절했니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+435,1,Tom is afraid of dogs.,톰은 개를 무서워한다.,is,is / am / are,주어 Tom에는 be동사 is를 써요.
+436,2,Is our class ready?,우리 반은 준비되어 있니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. Our class에는 Is
+437,3,Was I in the classroom yesterday?,나는 어제 교실에 있었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+438,1,Tom is a good singer.,톰은 노래를 잘 부른다.,is,is / am / are,주어 Tom에는 be동사 is를 써요.
+439,1,Mr. Kim is afraid of dogs.,김 선생님은 개를 무서워한다.,is,is / am / are,주어 Mr. Kim에는 be동사 is를 써요.
+440,1,He is tired.,그는 피곤하다.,is,is / am / are,주어 He에는 be동사 is를 써요.
+441,3,Were the boys in the park last week?,소년들은 지난주에 공원에 있었니?,Were,Were / Was / Is,과거 의문문: last week → Were + 주어
+442,2,Jisu was in the park last night.,지수는 어젯밤에 공원에 있었다.,was,was / were / is,last night는 지난 시점 → 과거형 was
+443,1,You are a student.,너는 학생이다.,are,are / am / is,주어 You에는 be동사 are를 써요.
+444,3,Were we in the classroom last week?,우리는 지난주에 교실에 있었니?,Were,Were / Was / Is,과거 의문문: last week → Were + 주어
+445,1,He is angry.,그는 화가 나 있다.,is,is / am / are,주어 He에는 be동사 is를 써요.
+446,1,The teacher is sleepy.,선생님은 졸리다.,is,is / am / are,주어 The teacher에는 be동사 is를 써요.
+447,3,Were the students students last week?,학생들은 지난주에 학생이었니?,Were,Were / Was / Is,과거 의문문: last week → Were + 주어
+448,2,Are they busy?,그들은 바쁘니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. They에는 Are
+449,3,Was she tired yesterday?,그녀는 어제 피곤했니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+450,1,Our class is busy.,우리 반은 바쁘다.,is,is / am / are,주어 Our class에는 be동사 is를 써요.
+451,3,Was I kind yesterday?,나는 어제 친절했니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+452,2,Are they late for school?,그들은 학교에 늦니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. They에는 Are
+453,1,Jisu is a good singer.,지수는 노래를 잘 부른다.,is,is / am / are,주어 Jisu에는 be동사 is를 써요.
+454,2,Is my uncle from Korea?,삼촌은 한국 출신이니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. My uncle에는 Is
+455,1,They are busy.,그들은 바쁘다.,are,are / am / is,주어 They에는 be동사 are를 써요.
+456,3,Was my brother in the library yesterday?,내 남동생은 어제 도서관에 있었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+457,2,Is Tom tired?,톰은 피곤하니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. Tom에는 Is
+458,2,The twins were kind last week.,쌍둥이는 지난주에 친절했다.,were,were / was / is,last week는 지난 시점 → 과거형 were
+459,2,The girl was tired last week.,그 소녀는 지난주에 피곤했다.,was,was / were / is,last week는 지난 시점 → 과거형 was
+460,3,Were my friends at the clinic yesterday?,내 친구들은 어제 진료소에 있었니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+461,1,The teacher is angry.,선생님은 화가 나 있다.,is,is / am / are,주어 The teacher에는 be동사 is를 써요.
+462,2,They were ready last week.,그들은 지난주에 준비되어 있었다.,were,were / was / is,last week는 지난 시점 → 과거형 were
+463,2,My uncle was in the library yesterday.,삼촌은 어제 도서관에 있었다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+464,1,I am at home.,나는 집에 있다.,am,am / is / are,주어 I에는 be동사 am를 써요.
+465,1,You are ready.,너는 준비되어 있다.,are,are / am / is,주어 You에는 be동사 are를 써요.
+466,3,Were we sleepy last week?,우리는 지난주에 졸렸니?,Were,Were / Was / Is,과거 의문문: last week → Were + 주어
+467,2,There were two boys under the bridge yesterday.,어제 다리 아래에 소년 두 명이 있었다.,were,were / are / was,yesterday → 과거. 뒤의 명사(two boys)에 맞춰 were
+468,1,We are happy.,우리는 행복하다.,are,are / am / is,주어 We에는 be동사 are를 써요.
+469,3,Are there two cats on the sofa?,소파 위에 고양이 두 마리가 있니?,Are,Are / Is / Am,There be 의문문은 be동사를 앞으로. 뒤의 명사에 맞춰 Are
+470,2,There were three pens in my bag yesterday.,어제 내 가방 안에 펜 세 자루가 있었다.,were,were / are / was,yesterday → 과거. 뒤의 명사(three pens)에 맞춰 were
+471,1,The girl is ready.,그 소녀는 준비되어 있다.,is,is / am / are,주어 The girl에는 be동사 is를 써요.
+472,1,We are kind.,우리는 친절하다.,are,are / am / is,주어 We에는 be동사 are를 써요.
+473,1,I am a doctor.,나는 의사이다.,am,am / is / are,주어 I에는 be동사 am를 써요.
+474,2,My uncle was at the clinic yesterday.,삼촌은 어제 진료소에 있었다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+475,2,My sister was busy last night.,내 여동생은 어젯밤에 바빴다.,was,was / were / is,last night는 지난 시점 → 과거형 was
+476,2,Is the teacher late for school?,선생님은 학교에 늦니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. The teacher에는 Is
+477,1,My parents are sleepy.,부모님은 졸리다.,are,are / am / is,주어 My parents에는 be동사 are를 써요.
+478,3,Was my brother absent yesterday?,내 남동생은 어제 결석이었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+479,3,Was he ready last week?,그는 지난주에 준비되어 있었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+480,2,We were good at math yesterday.,우리는 어제 수학을 잘했다.,were,were / was / is,yesterday는 지난 시점 → 과거형 were
+481,3,Was my sister late for school last night?,내 여동생은 어젯밤에 학교에 늦었니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+482,3,Was Tom at the clinic last week?,톰은 지난주에 진료소에 있었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+483,2,We were at home yesterday.,우리는 어제 집에 있었다.,were,were / was / is,yesterday는 지난 시점 → 과거형 were
+484,2,Are the boys students?,소년들은 학생이니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. The boys에는 Are
+485,1,The students are good singers.,학생들은 노래를 잘 부른다.,are,are / am / is,주어 The students에는 be동사 are를 써요.
+486,1,They are late for school.,그들은 학교에 늦다.,are,are / am / is,주어 They에는 be동사 are를 써요.
+487,1,He is absent today.,그는 오늘 결석이다.,is,is / am / are,주어 He에는 be동사 is를 써요.
+488,3,Was my uncle at the clinic yesterday?,삼촌은 어제 진료소에 있었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+489,3,Was he in the library last night?,그는 어젯밤에 도서관에 있었니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+490,3,Were my parents absent yesterday?,부모님은 어제 결석이었니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+491,1,The girl is in the park.,그 소녀는 공원에 있다.,is,is / am / are,주어 The girl에는 be동사 is를 써요.
+492,3,Was my sister hungry last night?,내 여동생은 어젯밤에 배고팠니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+493,3,Was I tired yesterday?,나는 어제 피곤했니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+494,3,Was the teacher late for school last week?,선생님은 지난주에 학교에 늦었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+495,3,Were the students in class yesterday?,학생들은 어제 수업 중였니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+496,2,Our class was afraid of dogs last week.,우리 반은 지난주에 개를 무서워했다.,was,was / were / is,last week는 지난 시점 → 과거형 was
+497,2,My friends were ready last night.,내 친구들은 어젯밤에 준비되어 있었다.,were,were / was / is,last night는 지난 시점 → 과거형 were
+498,2,Is the teacher afraid of dogs?,선생님은 개를 무서워하니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. The teacher에는 Is
+499,2,My brother was afraid of dogs last night.,내 남동생은 어젯밤에 개를 무서워했다.,was,was / were / is,last night는 지난 시점 → 과거형 was
+500,2,The teacher was good at math yesterday.,선생님은 어제 수학을 잘했다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+501,1,Mina is a good singer.,미나는 노래를 잘 부른다.,is,is / am / are,주어 Mina에는 be동사 is를 써요.
+502,2,The boys were at home yesterday.,소년들은 어제 집에 있었다.,were,were / was / is,yesterday는 지난 시점 → 과거형 were
+503,1,The teacher is hungry.,선생님은 배고프다.,is,is / am / are,주어 The teacher에는 be동사 is를 써요.
+504,1,The teacher is ready.,선생님은 준비되어 있다.,is,is / am / are,주어 The teacher에는 be동사 is를 써요.
+505,2,Is Mr. Kim sleepy?,김 선생님은 졸리니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. Mr. Kim에는 Is
+506,2,The boys were absent last night.,소년들은 어젯밤에 결석이었다.,were,were / was / is,last night는 지난 시점 → 과거형 were
+507,1,The teacher is tired.,선생님은 피곤하다.,is,is / am / are,주어 The teacher에는 be동사 is를 써요.
+508,3,Was Tom happy yesterday?,톰은 어제 행복했니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+509,1,He is a doctor.,그는 의사이다.,is,is / am / are,주어 He에는 be동사 is를 써요.
+510,2,My sister was angry last night.,내 여동생은 어젯밤에 화가 나 있었다.,was,was / were / is,last night는 지난 시점 → 과거형 was
+511,2,Are you a good singer?,너는 노래를 잘 부르니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. You에는 Are
+512,2,I was sleepy yesterday.,나는 어제 졸렸다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+513,1,He is a good singer.,그는 노래를 잘 부른다.,is,is / am / are,주어 He에는 be동사 is를 써요.
+514,3,Was Tom sleepy last week?,톰은 지난주에 졸렸니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+515,2,Tom was from Korea yesterday.,톰은 어제 한국 출신이었다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+516,1,The children are happy.,아이들은 행복하다.,are,are / am / is,주어 The children에는 be동사 are를 써요.
+517,1,The twins are absent today.,쌍둥이는 오늘 결석이다.,are,are / am / is,주어 The twins에는 be동사 are를 써요.
+518,1,The children are absent today.,아이들은 오늘 결석이다.,are,are / am / is,주어 The children에는 be동사 are를 써요.
+519,1,The teacher is busy.,선생님은 바쁘다.,is,is / am / are,주어 The teacher에는 be동사 is를 써요.
+520,3,Was Tom good at math last night?,톰은 어젯밤에 수학을 잘했니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+521,2,Is Mr. Kim hungry?,김 선생님은 배고프니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. Mr. Kim에는 Is
+522,3,Were you in the library yesterday?,너는 어제 도서관에 있었니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+523,1,He is late for school.,그는 학교에 늦다.,is,is / am / are,주어 He에는 be동사 is를 써요.
+524,3,Was Mr. Kim sleepy last week?,김 선생님은 지난주에 졸렸니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+525,2,The girl was at home last week.,그 소녀는 지난주에 집에 있었다.,was,was / were / is,last week는 지난 시점 → 과거형 was
+526,1,My sister is good at math.,내 여동생은 수학을 잘한다.,is,is / am / are,주어 My sister에는 be동사 is를 써요.
+527,2,The boys were in class last week.,소년들은 지난주에 수업 중이었다.,were,were / was / is,last week는 지난 시점 → 과거형 were
+528,2,We were kind last night.,우리는 어젯밤에 친절했다.,were,were / was / is,last night는 지난 시점 → 과거형 were
+529,2,Are the students afraid of dogs?,학생들은 개를 무서워하니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. The students에는 Are
+530,2,He was late for school yesterday.,그는 어제 학교에 늦었다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+531,3,Were the twins at home last night?,쌍둥이는 어젯밤에 집에 있었니?,Were,Were / Was / Is,과거 의문문: last night → Were + 주어
+532,1,Mina is good at math.,미나는 수학을 잘한다.,is,is / am / are,주어 Mina에는 be동사 is를 써요.
+533,1,We are sleepy.,우리는 졸리다.,are,are / am / is,주어 We에는 be동사 are를 써요.
+534,1,Mr. Kim is tired.,김 선생님은 피곤하다.,is,is / am / are,주어 Mr. Kim에는 be동사 is를 써요.
+535,2,We were afraid of dogs yesterday.,우리는 어제 개를 무서워했다.,were,were / was / is,yesterday는 지난 시점 → 과거형 were
+536,2,The boys were in the classroom last week.,소년들은 지난주에 교실에 있었다.,were,were / was / is,last week는 지난 시점 → 과거형 were
+537,2,We were at the hospital last night.,우리는 어젯밤에 병원에 있었다.,were,were / was / is,last night는 지난 시점 → 과거형 were
+538,2,The twins were at school last week.,쌍둥이는 지난주에 학교에 있었다.,were,were / was / is,last week는 지난 시점 → 과거형 were
+539,2,My sister was at home last week.,내 여동생은 지난주에 집에 있었다.,was,was / were / is,last week는 지난 시점 → 과거형 was
+540,2,Is my brother busy?,내 남동생은 바쁘니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. My brother에는 Is
+541,1,I am from Korea.,나는 한국 출신이다.,am,am / is / are,주어 I에는 be동사 am를 써요.
+542,1,The teacher is from Korea.,선생님은 한국 출신이다.,is,is / am / are,주어 The teacher에는 be동사 is를 써요.
+543,3,Was Jisu happy yesterday?,지수는 어제 행복했니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+544,2,My uncle was angry last week.,삼촌은 지난주에 화가 나 있었다.,was,was / were / is,last week는 지난 시점 → 과거형 was
+545,2,Are the boys ready?,소년들은 준비되어 있니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. The boys에는 Are
+546,2,Are the children students?,아이들은 학생이니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. The children에는 Are
+547,2,Are we doctors?,우리는 의사이니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. We에는 Are
+548,2,Is Tom a doctor?,톰은 의사이니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. Tom에는 Is
+549,3,Were my friends busy last week?,내 친구들은 지난주에 바빴니?,Were,Were / Was / Is,과거 의문문: last week → Were + 주어
+550,3,Was the girl from Korea yesterday?,그 소녀는 어제 한국 출신이었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+551,1,The children are good at math.,아이들은 수학을 잘한다.,are,are / am / is,주어 The children에는 be동사 are를 써요.
+552,2,Mr. Kim was from Korea yesterday.,김 선생님은 어제 한국 출신이었다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+553,2,Our class was in the park last night.,우리 반은 어젯밤에 공원에 있었다.,was,was / were / is,last night는 지난 시점 → 과거형 was
+554,3,Were my friends in the classroom yesterday?,내 친구들은 어제 교실에 있었니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+555,2,Is my uncle in the park?,삼촌은 공원에 있니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. My uncle에는 Is
+556,2,Mr. Kim was late for school last week.,김 선생님은 지난주에 학교에 늦었다.,was,was / were / is,last week는 지난 시점 → 과거형 was
+557,3,Were the children in the classroom yesterday?,아이들은 어제 교실에 있었니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+558,1,Mr. Kim is late for school.,김 선생님은 학교에 늦다.,is,is / am / are,주어 Mr. Kim에는 be동사 is를 써요.
+559,3,Was our class at home last week?,우리 반은 지난주에 집에 있었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+560,1,Mina is a student.,미나는 학생이다.,is,is / am / are,주어 Mina에는 be동사 is를 써요.
+561,1,My brother is late for school.,내 남동생은 학교에 늦다.,is,is / am / are,주어 My brother에는 be동사 is를 써요.
+562,2,He was from Korea yesterday.,그는 어제 한국 출신이었다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+563,3,Were my friends absent yesterday?,내 친구들은 어제 결석이었니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+564,3,Were the students happy yesterday?,학생들은 어제 행복했니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+565,3,Were the students angry last night?,학생들은 어젯밤에 화가 나 있었니?,Were,Were / Was / Is,과거 의문문: last night → Were + 주어
+566,1,She is ready.,그녀는 준비되어 있다.,is,is / am / are,주어 She에는 be동사 is를 써요.
+567,2,We were late for school yesterday.,우리는 어제 학교에 늦었다.,were,were / was / is,yesterday는 지난 시점 → 과거형 were
+568,3,Was he sleepy last week?,그는 지난주에 졸렸니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+569,2,My sister was at the hospital last night.,내 여동생은 어젯밤에 병원에 있었다.,was,was / were / is,last night는 지난 시점 → 과거형 was
+570,1,Mr. Kim is in the library.,김 선생님은 도서관에 있다.,is,is / am / are,주어 Mr. Kim에는 be동사 is를 써요.
+571,3,Was Jisu kind last night?,지수는 어젯밤에 친절했니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+572,3,Was Mina at home last night?,미나는 어젯밤에 집에 있었니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+573,2,Is my sister afraid of dogs?,내 여동생은 개를 무서워하니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. My sister에는 Is
+574,1,Tom is kind.,톰은 친절하다.,is,is / am / are,주어 Tom에는 be동사 is를 써요.
+575,3,Were you absent last night?,너는 어젯밤에 결석이었니?,Were,Were / Was / Is,과거 의문문: last night → Were + 주어
+576,2,He was at the school concert last week.,그는 지난주에 학교 음악회에 있었다.,was,was / were / is,last week는 지난 시점 → 과거형 was
+577,3,Was the teacher in the library last week?,선생님은 지난주에 도서관에 있었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+578,3,Was Mr. Kim absent last week?,김 선생님은 지난주에 결석이었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+579,3,Were you happy last week?,너는 지난주에 행복했니?,Were,Were / Was / Is,과거 의문문: last week → Were + 주어
+580,2,The twins were in the park yesterday.,쌍둥이는 어제 공원에 있었다.,were,were / was / is,yesterday는 지난 시점 → 과거형 were
+581,2,Tom was kind yesterday.,톰은 어제 친절했다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+582,1,Our class is at home.,우리 반은 집에 있다.,is,is / am / are,주어 Our class에는 be동사 is를 써요.
+583,2,My parents were in the park yesterday.,부모님은 어제 공원에 있었다.,were,were / was / is,yesterday는 지난 시점 → 과거형 were
+584,2,The twins were sleepy last week.,쌍둥이는 지난주에 졸렸다.,were,were / was / is,last week는 지난 시점 → 과거형 were
+585,3,Was our class in the park last night?,우리 반은 어젯밤에 공원에 있었니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+586,2,My friends were in the park last week.,내 친구들은 지난주에 공원에 있었다.,were,were / was / is,last week는 지난 시점 → 과거형 were
+587,2,Are my parents good at math?,부모님은 수학을 잘하니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. My parents에는 Are
+588,3,Were the students in the park yesterday?,학생들은 어제 공원에 있었니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+589,3,Were my parents in the park yesterday?,부모님은 어제 공원에 있었니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+590,2,Jisu was at the school concert last week.,지수는 지난주에 학교 음악회에 있었다.,was,was / were / is,last week는 지난 시점 → 과거형 was
+591,1,She is good at math.,그녀는 수학을 잘한다.,is,is / am / are,주어 She에는 be동사 is를 써요.
+592,3,Was Tom at the school concert yesterday?,톰은 어제 학교 음악회에 있었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+593,2,Are the students in the library?,학생들은 도서관에 있니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. The students에는 Are
+594,3,Was our class ready last week?,우리 반은 지난주에 준비되어 있었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+595,2,The boys were angry yesterday.,소년들은 어제 화가 나 있었다.,were,were / was / is,yesterday는 지난 시점 → 과거형 were
+596,1,My sister is kind.,내 여동생은 친절하다.,is,is / am / are,주어 My sister에는 be동사 is를 써요.
+597,1,The twins are doctors.,쌍둥이는 의사이다.,are,are / am / is,주어 The twins에는 be동사 are를 써요.
+598,1,Our class is afraid of dogs.,우리 반은 개를 무서워한다.,is,is / am / are,주어 Our class에는 be동사 is를 써요.
+599,2,Are the students in the park?,학생들은 공원에 있니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. The students에는 Are
+600,3,Was Jisu hungry last night?,지수는 어젯밤에 배고팠니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+601,1,They are angry.,그들은 화가 나 있다.,are,are / am / is,주어 They에는 be동사 are를 써요.
+602,1,You are a doctor.,너는 의사이다.,are,are / am / is,주어 You에는 be동사 are를 써요.
+603,1,Tom is busy.,톰은 바쁘다.,is,is / am / are,주어 Tom에는 be동사 is를 써요.
+604,1,We are students.,우리는 학생이다.,are,are / am / is,주어 We에는 be동사 are를 써요.
+605,3,Were the children in class yesterday?,아이들은 어제 수업 중였니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+606,3,Was Jisu afraid of dogs last week?,지수는 지난주에 개를 무서워했니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+607,2,Is Jisu a student?,지수는 학생이니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. Jisu에는 Is
+608,1,She is a good singer.,그녀는 노래를 잘 부른다.,is,is / am / are,주어 She에는 be동사 is를 써요.
+609,3,Were the boys tired last night?,소년들은 어젯밤에 피곤했니?,Were,Were / Was / Is,과거 의문문: last night → Were + 주어
+610,3,Were we angry last week?,우리는 지난주에 화가 나 있었니?,Were,Were / Was / Is,과거 의문문: last week → Were + 주어
+611,3,Was Jisu at the school concert last week?,지수는 지난주에 학교 음악회에 있었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+612,1,My uncle is in the classroom.,삼촌은 교실에 있다.,is,is / am / are,주어 My uncle에는 be동사 is를 써요.
+613,3,Was my brother afraid of dogs last night?,내 남동생은 어젯밤에 개를 무서워했니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+614,1,Mina is in the classroom.,미나는 교실에 있다.,is,is / am / are,주어 Mina에는 be동사 is를 써요.
+615,2,Our class was on a field trip yesterday.,우리 반은 어제 현장 학습 중이었다.,was,was / were / is,last night는 지난 시점 → 과거형 was
+616,3,Were the children good at math yesterday?,아이들은 어제 수학을 잘했니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+617,1,She is kind.,그녀는 친절하다.,is,is / am / are,주어 She에는 be동사 is를 써요.
+618,1,The boys are tired.,소년들은 피곤하다.,are,are / am / is,주어 The boys에는 be동사 are를 써요.
+619,2,Are they good singers?,그들은 노래를 잘 부르니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. They에는 Are
+620,1,The teacher is good at math.,선생님은 수학을 잘한다.,is,is / am / are,주어 The teacher에는 be동사 is를 써요.
+621,2,My brother was in the classroom last week.,내 남동생은 지난주에 교실에 있었다.,was,was / were / is,last week는 지난 시점 → 과거형 was
+622,1,The teacher is kind.,선생님은 친절하다.,is,is / am / are,주어 The teacher에는 be동사 is를 써요.
+623,3,Were we absent last week?,우리는 지난주에 결석이었니?,Were,Were / Was / Is,과거 의문문: last week → Were + 주어
+624,3,Was Tom tired yesterday?,톰은 어제 피곤했니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+625,3,Was Mr. Kim late for school last week?,김 선생님은 지난주에 학교에 늦었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+626,1,I am in the park.,나는 공원에 있다.,am,am / is / are,주어 I에는 be동사 am를 써요.
+627,3,Was Mr. Kim happy last night?,김 선생님은 어젯밤에 행복했니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+628,2,Mr. Kim was at the school concert last week.,김 선생님은 지난주에 학교 음악회에 있었다.,was,was / were / is,last week는 지난 시점 → 과거형 was
+629,1,My parents are doctors.,부모님은 의사이다.,are,are / am / is,주어 My parents에는 be동사 are를 써요.
+630,3,Were the twins sleepy last week?,쌍둥이는 지난주에 졸렸니?,Were,Were / Was / Is,과거 의문문: last week → Were + 주어
+631,3,Was my sister ready last night?,내 여동생은 어젯밤에 준비되어 있었니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+632,2,Tom was in the park last night.,톰은 어젯밤에 공원에 있었다.,was,was / were / is,last night는 지난 시점 → 과거형 was
+633,3,Were they hungry last week?,그들은 지난주에 배고팠니?,Were,Were / Was / Is,과거 의문문: last week → Were + 주어
+634,3,Was Mina at school yesterday?,미나는 어제 학교에 있었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+635,3,Were my parents ready for the concert yesterday?,부모님은 어제 공연 준비가 되었니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+636,2,Are the twins students?,쌍둥이는 학생이니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. The twins에는 Are
+637,3,Was our class on a field trip yesterday?,우리 반은 어제 현장 학습 중이었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+638,1,My brother is angry.,내 남동생은 화가 나 있다.,is,is / am / are,주어 My brother에는 be동사 is를 써요.
+639,2,Our class was sleepy last night.,우리 반은 어젯밤에 졸렸다.,was,was / were / is,last night는 지난 시점 → 과거형 was
+640,3,Was she sleepy last night?,그녀는 어젯밤에 졸렸니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+641,3,Was Mr. Kim angry last week?,김 선생님은 지난주에 화가 나 있었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+642,1,My friends are absent today.,내 친구들은 오늘 결석이다.,are,are / am / is,주어 My friends에는 be동사 are를 써요.
+643,1,Jisu is hungry.,지수는 배고프다.,is,is / am / are,주어 Jisu에는 be동사 is를 써요.
+644,1,Tom is tired.,톰은 피곤하다.,is,is / am / are,주어 Tom에는 be동사 is를 써요.
+645,3,Was I busy last week?,나는 지난주에 바빴니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+646,2,Tom was late for school yesterday.,톰은 어제 학교에 늦었다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+647,3,Were you afraid of dogs yesterday?,너는 어제 개를 무서워했니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+648,1,The twins are angry.,쌍둥이는 화가 나 있다.,are,are / am / is,주어 The twins에는 be동사 are를 써요.
+649,2,The children were busy last night.,아이들은 어젯밤에 바빴다.,were,were / was / is,last night는 지난 시점 → 과거형 were
+650,1,My parents are in the park.,부모님은 공원에 있다.,are,are / am / is,주어 My parents에는 be동사 are를 써요.
+651,1,My uncle is kind.,삼촌은 친절하다.,is,is / am / are,주어 My uncle에는 be동사 is를 써요.
+652,2,Are my friends afraid of dogs?,내 친구들은 개를 무서워하니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. My friends에는 Are
+653,2,Tom was sleepy last week.,톰은 지난주에 졸렸다.,was,was / were / is,last week는 지난 시점 → 과거형 was
+654,1,The girl is a student.,그 소녀는 학생이다.,is,is / am / are,주어 The girl에는 be동사 is를 써요.
+655,1,My friends are at home.,내 친구들은 집에 있다.,are,are / am / is,주어 My friends에는 be동사 are를 써요.
+656,1,My uncle is absent today.,삼촌은 오늘 결석이다.,is,is / am / are,주어 My uncle에는 be동사 is를 써요.
+657,3,Were my friends from Korea last week?,내 친구들은 지난주에 한국 출신이었니?,Were,Were / Was / Is,과거 의문문: last week → Were + 주어
+658,1,The boys are kind.,소년들은 친절하다.,are,are / am / is,주어 The boys에는 be동사 are를 써요.
+659,1,My parents are in the classroom.,부모님은 교실에 있다.,are,are / am / is,주어 My parents에는 be동사 are를 써요.
+660,2,My uncle was ready last week.,삼촌은 지난주에 준비되어 있었다.,was,was / were / is,last week는 지난 시점 → 과거형 was
+661,1,Jisu is busy.,지수는 바쁘다.,is,is / am / are,주어 Jisu에는 be동사 is를 써요.
+662,1,You are at home.,너는 집에 있다.,are,are / am / is,주어 You에는 be동사 are를 써요.
+663,1,Jisu is in the classroom.,지수는 교실에 있다.,is,is / am / are,주어 Jisu에는 be동사 is를 써요.
+664,2,Is the teacher in the classroom?,선생님은 교실에 있니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. The teacher에는 Is
+665,3,Was my sister in the library last night?,내 여동생은 어젯밤에 도서관에 있었니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+666,2,The students were angry last night.,학생들은 어젯밤에 화가 나 있었다.,were,were / was / is,last night는 지난 시점 → 과거형 were
+667,3,Were the boys in the library yesterday?,소년들은 어제 도서관에 있었니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+668,3,Were we at the school concert yesterday?,우리는 어제 학교 음악회에 있었니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+669,3,Is there some milk in the fridge?,냉장고 안에 우유가 조금 있니?,Is,Is / Are / Am,There be 의문문은 be동사를 앞으로. 뒤의 명사에 맞춰 Is
+670,2,Our class was from Korea last week.,우리 반은 지난주에 한국 출신이었다.,was,was / were / is,last week는 지난 시점 → 과거형 was
+671,1,You are late for school.,너는 학교에 늦다.,are,are / am / is,주어 You에는 be동사 are를 써요.
+672,1,My parents are happy.,부모님은 행복하다.,are,are / am / is,주어 My parents에는 be동사 are를 써요.
+673,3,Were my friends afraid of dogs yesterday?,내 친구들은 어제 개를 무서워했니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+674,1,We are hungry.,우리는 배고프다.,are,are / am / is,주어 We에는 be동사 are를 써요.
+675,2,The teacher was absent yesterday.,선생님은 어제 결석이었다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+676,1,The twins are happy.,쌍둥이는 행복하다.,are,are / am / is,주어 The twins에는 be동사 are를 써요.
+677,2,They were in the park last night.,그들은 어젯밤에 공원에 있었다.,were,were / was / is,last night는 지난 시점 → 과거형 were
+678,2,Are the students from Korea?,학생들은 한국 출신이니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. The students에는 Are
+679,1,The girl is busy.,그 소녀는 바쁘다.,is,is / am / are,주어 The girl에는 be동사 is를 써요.
+680,3,Was I late for school yesterday?,나는 어제 학교에 늦었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+681,3,Was my brother busy last night?,내 남동생은 어젯밤에 바빴니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+682,3,Were they sleepy last night?,그들은 어젯밤에 졸렸니?,Were,Were / Was / Is,과거 의문문: last night → Were + 주어
+683,3,Was I absent yesterday?,나는 어제 결석이었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+684,2,Is Mina good at math?,미나는 수학을 잘하니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. Mina에는 Is
+685,2,The twins were afraid of dogs last week.,쌍둥이는 지난주에 개를 무서워했다.,were,were / was / is,last week는 지난 시점 → 과거형 were
+686,3,Was our class kind yesterday?,우리 반은 어제 친절했니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+687,1,We are in the park.,우리는 공원에 있다.,are,are / am / is,주어 We에는 be동사 are를 써요.
+688,2,Mr. Kim was ready yesterday.,김 선생님은 어제 준비되어 있었다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+689,1,The children are good singers.,아이들은 노래를 잘 부른다.,are,are / am / is,주어 The children에는 be동사 are를 써요.
+690,3,Was I at the school concert yesterday?,나는 어제 학교 음악회에 있었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+691,2,Are my parents in the park?,부모님은 공원에 있니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. My parents에는 Are
+692,1,Our class is tired.,우리 반은 피곤하다.,is,is / am / are,주어 Our class에는 be동사 is를 써요.
+693,2,My brother was kind last week.,내 남동생은 지난주에 친절했다.,was,was / were / is,last week는 지난 시점 → 과거형 was
+694,1,They are happy.,그들은 행복하다.,are,are / am / is,주어 They에는 be동사 are를 써요.
+695,1,The students are kind.,학생들은 친절하다.,are,are / am / is,주어 The students에는 be동사 are를 써요.
+696,3,Were my friends angry last night?,내 친구들은 어젯밤에 화가 나 있었니?,Were,Were / Was / Is,과거 의문문: last night → Were + 주어
+697,3,Were my friends at home last night?,내 친구들은 어젯밤에 집에 있었니?,Were,Were / Was / Is,과거 의문문: last night → Were + 주어
+698,1,The children are hungry.,아이들은 배고프다.,are,are / am / is,주어 The children에는 be동사 are를 써요.
+699,2,The students were ready yesterday.,학생들은 어제 준비되어 있었다.,were,were / was / is,yesterday는 지난 시점 → 과거형 were
+700,2,The twins were in the classroom yesterday.,쌍둥이는 어제 교실에 있었다.,were,were / was / is,yesterday는 지난 시점 → 과거형 were
+701,3,Was the teacher absent yesterday?,선생님은 어제 결석이었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+702,2,My uncle was kind yesterday.,삼촌은 어제 친절했다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+703,2,Tom was in the library yesterday.,톰은 어제 도서관에 있었다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+704,1,My sister is happy.,내 여동생은 행복하다.,is,is / am / are,주어 My sister에는 be동사 is를 써요.
+705,3,Was Mr. Kim at home last night?,김 선생님은 어젯밤에 집에 있었니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+706,2,Are you late for school?,너는 학교에 늦니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. You에는 Are
+707,1,She is in the park.,그녀는 공원에 있다.,is,is / am / are,주어 She에는 be동사 is를 써요.
+708,3,Was he happy yesterday?,그는 어제 행복했니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+709,1,The boys are students.,소년들은 학생이다.,are,are / am / is,주어 The boys에는 be동사 are를 써요.
+710,2,Are my friends late for school?,내 친구들은 학교에 늦니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. My friends에는 Are
+711,1,There is an old clock on the wall.,벽에 낡은 시계가 있다.,is,is / are / am,There be 구문은 뒤의 명사(an old clock)에 맞춰요. → is
+712,1,Mina is a doctor.,미나는 의사이다.,is,is / am / are,주어 Mina에는 be동사 is를 써요.
+713,1,My uncle is tired.,삼촌은 피곤하다.,is,is / am / are,주어 My uncle에는 be동사 is를 써요.
+714,1,The children are in the park.,아이들은 공원에 있다.,are,are / am / is,주어 The children에는 be동사 are를 써요.
+715,1,My brother is absent today.,내 남동생은 오늘 결석이다.,is,is / am / are,주어 My brother에는 be동사 is를 써요.
+716,3,Were the students late for school last night?,학생들은 어젯밤에 학교에 늦었니?,Were,Were / Was / Is,과거 의문문: last night → Were + 주어
+717,3,Was Tom afraid of dogs last night?,톰은 어젯밤에 개를 무서워했니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+718,2,Are the students sleepy?,학생들은 졸리니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. The students에는 Are
+719,3,Was the teacher good at math yesterday?,선생님은 어제 수학을 잘했니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+720,3,Was my sister good at math last night?,내 여동생은 어젯밤에 수학을 잘했니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+721,3,Was the girl at home last week?,그 소녀는 지난주에 집에 있었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+722,1,He is ready.,그는 준비되어 있다.,is,is / am / are,주어 He에는 be동사 is를 써요.
+723,1,Our class is in the library.,우리 반은 도서관에 있다.,is,is / am / are,주어 Our class에는 be동사 is를 써요.
+724,2,Are my friends from Korea?,내 친구들은 한국 출신이니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. My friends에는 Are
+725,3,Was Mina in the park last week?,미나는 지난주에 공원에 있었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+726,2,The boys were busy last night.,소년들은 어젯밤에 바빴다.,were,were / was / is,last night는 지난 시점 → 과거형 were
+727,1,Tom is sleepy.,톰은 졸리다.,is,is / am / are,주어 Tom에는 be동사 is를 써요.
+728,1,The twins are late for school.,쌍둥이는 학교에 늦다.,are,are / am / is,주어 The twins에는 be동사 are를 써요.
+729,1,Jisu is from Korea.,지수는 한국 출신이다.,is,is / am / are,주어 Jisu에는 be동사 is를 써요.
+730,1,The teacher is absent today.,선생님은 오늘 결석이다.,is,is / am / are,주어 The teacher에는 be동사 is를 써요.
+731,2,The teacher was sleepy last night.,선생님은 어젯밤에 졸렸다.,was,was / were / is,last night는 지난 시점 → 과거형 was
+732,1,He is a student.,그는 학생이다.,is,is / am / are,주어 He에는 be동사 is를 써요.
+733,1,The teacher is late for school.,선생님은 학교에 늦다.,is,is / am / are,주어 The teacher에는 be동사 is를 써요.
+734,3,Was she angry yesterday?,그녀는 어제 화가 나 있었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+735,2,Are they happy?,그들은 행복하니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. They에는 Are
+736,2,Are the twins in the classroom?,쌍둥이는 교실에 있니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. The twins에는 Are
+737,2,Mr. Kim was in the park last week.,김 선생님은 지난주에 공원에 있었다.,was,was / were / is,last week는 지난 시점 → 과거형 was
+738,1,Mr. Kim is a doctor.,김 선생님은 의사이다.,is,is / am / are,주어 Mr. Kim에는 be동사 is를 써요.
+739,2,Is Mina ready?,미나는 준비되어 있니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. Mina에는 Is
+740,3,Were we at home yesterday?,우리는 어제 집에 있었니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+741,1,The boys are from Korea.,소년들은 한국 출신이다.,are,are / am / is,주어 The boys에는 be동사 are를 써요.
+742,2,You were afraid of dogs yesterday.,너는 어제 개를 무서워했다.,were,were / was / is,yesterday는 지난 시점 → 과거형 were
+743,3,Were the boys kind yesterday?,소년들은 어제 친절했니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+744,3,Was the girl in the library last week?,그 소녀는 지난주에 도서관에 있었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+745,1,The students are tired.,학생들은 피곤하다.,are,are / am / is,주어 The students에는 be동사 are를 써요.
+746,3,Was she at home yesterday?,그녀는 어제 집에 있었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+747,2,Are the boys in the park?,소년들은 공원에 있니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. The boys에는 Are
+748,1,Mina is hungry.,미나는 배고프다.,is,is / am / are,주어 Mina에는 be동사 is를 써요.
+749,1,The children are in the classroom.,아이들은 교실에 있다.,are,are / am / is,주어 The children에는 be동사 are를 써요.
+750,2,Is Jisu in the classroom?,지수는 교실에 있니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. Jisu에는 Is
+751,1,My brother is busy.,내 남동생은 바쁘다.,is,is / am / are,주어 My brother에는 be동사 is를 써요.
+752,3,Were the children sleepy last week?,아이들은 지난주에 졸렸니?,Were,Were / Was / Is,과거 의문문: last week → Were + 주어
+753,1,The twins are tired.,쌍둥이는 피곤하다.,are,are / am / is,주어 The twins에는 be동사 are를 써요.
+754,3,Was my brother at school yesterday?,내 남동생은 어제 학교에 있었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+755,1,Mina is absent today.,미나는 오늘 결석이다.,is,is / am / are,주어 Mina에는 be동사 is를 써요.
+756,2,Is she busy?,그녀는 바쁘니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. She에는 Is
+757,2,My parents were angry last night.,부모님은 어젯밤에 화가 나 있었다.,were,were / was / is,last night는 지난 시점 → 과거형 were
+758,2,Is Jisu absent today?,지수는 오늘 결석이니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. Jisu에는 Is
+759,1,We are ready.,우리는 준비되어 있다.,are,are / am / is,주어 We에는 be동사 are를 써요.
+760,1,The children are kind.,아이들은 친절하다.,are,are / am / is,주어 The children에는 be동사 are를 써요.
+761,2,Is my uncle a good singer?,삼촌은 노래를 잘 부르니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. My uncle에는 Is
+762,2,Are the students angry?,학생들은 화가 나 있니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. The students에는 Are
+763,1,The children are students.,아이들은 학생이다.,are,are / am / is,주어 The children에는 be동사 are를 써요.
+764,1,I am busy.,나는 바쁘다.,am,am / is / are,주어 I에는 be동사 am를 써요.
+765,2,Are my parents at home?,부모님은 집에 있니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. My parents에는 Are
+766,3,Was my uncle at home yesterday?,삼촌은 어제 집에 있었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+767,1,My brother is in the classroom.,내 남동생은 교실에 있다.,is,is / am / are,주어 My brother에는 be동사 is를 써요.
+768,3,Was Mr. Kim at school last night?,김 선생님은 어젯밤에 학교에 있었니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+769,3,Were the twins kind last week?,쌍둥이는 지난주에 친절했니?,Were,Were / Was / Is,과거 의문문: last week → Were + 주어
+770,1,My parents are angry.,부모님은 화가 나 있다.,are,are / am / is,주어 My parents에는 be동사 are를 써요.
+771,3,Was our class in the classroom last night?,우리 반은 어젯밤에 교실에 있었니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+772,2,Are the students good at math?,학생들은 수학을 잘하니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. The students에는 Are
+773,3,Was he kind last night?,그는 어젯밤에 친절했니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+774,3,Were we afraid of dogs yesterday?,우리는 어제 개를 무서워했니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+775,1,Our class is sleepy.,우리 반은 졸리다.,is,is / am / are,주어 Our class에는 be동사 is를 써요.
+776,2,Is Jisu sleepy?,지수는 졸리니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. Jisu에는 Is
+777,1,My uncle is afraid of dogs.,삼촌은 개를 무서워한다.,is,is / am / are,주어 My uncle에는 be동사 is를 써요.
+778,2,Is my uncle hungry?,삼촌은 배고프니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. My uncle에는 Is
+779,3,Were they late for school last night?,그들은 어젯밤에 학교에 늦었니?,Were,Were / Was / Is,과거 의문문: last night → Were + 주어
+780,3,Were the students at home last week?,학생들은 지난주에 집에 있었니?,Were,Were / Was / Is,과거 의문문: last week → Were + 주어
+781,1,There is some milk in the fridge.,냉장고 안에 우유가 조금 있다.,is,is / are / am,There be 구문은 뒤의 명사(some milk)에 맞춰요. → is
+782,1,Mr. Kim is a student.,김 선생님은 학생이다.,is,is / am / are,주어 Mr. Kim에는 be동사 is를 써요.
+783,2,The children were tired last night.,아이들은 어젯밤에 피곤했다.,were,were / was / is,last night는 지난 시점 → 과거형 were
+784,3,Were they happy last night?,그들은 어젯밤에 행복했니?,Were,Were / Was / Is,과거 의문문: last night → Were + 주어
+785,3,Was Mina ready last week?,미나는 지난주에 준비되어 있었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+786,3,Was I angry last night?,나는 어젯밤에 화가 나 있었니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+787,2,The twins were busy last week.,쌍둥이는 지난주에 바빴다.,were,were / was / is,last week는 지난 시점 → 과거형 were
+788,2,Our class was busy last night.,우리 반은 어젯밤에 바빴다.,was,was / were / is,last night는 지난 시점 → 과거형 was
+789,3,Was my sister kind yesterday?,내 여동생은 어제 친절했니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+790,3,Was my brother ready last week?,내 남동생은 지난주에 준비되어 있었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+792,2,Is the girl busy?,그 소녀는 바쁘니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. The girl에는 Is
+793,2,Are my parents doctors?,부모님은 의사이니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. My parents에는 Are
+794,3,Was Mina absent last week?,미나는 지난주에 결석이었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+795,3,Was Mina tired yesterday?,미나는 어제 피곤했니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+796,1,The girl is a good singer.,그 소녀는 노래를 잘 부른다.,is,is / am / are,주어 The girl에는 be동사 is를 써요.
+797,3,Were you busy last week?,너는 지난주에 바빴니?,Were,Were / Was / Is,과거 의문문: last week → Were + 주어
+798,3,Was she from Korea last week?,그녀는 지난주에 한국 출신이었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+799,1,Mr. Kim is busy.,김 선생님은 바쁘다.,is,is / am / are,주어 Mr. Kim에는 be동사 is를 써요.
+800,3,Were the students ready yesterday?,학생들은 어제 준비되어 있었니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+801,1,My parents are in the library.,부모님은 도서관에 있다.,are,are / am / is,주어 My parents에는 be동사 are를 써요.
+802,3,Was Mina at the school concert last week?,미나는 지난주에 학교 음악회에 있었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+803,3,Were the children students yesterday?,아이들은 어제 학생이었니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+804,2,My brother was happy last week.,내 남동생은 지난주에 행복했다.,was,was / were / is,last week는 지난 시점 → 과거형 was
+805,1,Tom is at home.,톰은 집에 있다.,is,is / am / are,주어 Tom에는 be동사 is를 써요.
+806,1,My sister is angry.,내 여동생은 화가 나 있다.,is,is / am / are,주어 My sister에는 be동사 is를 써요.
+807,3,Were the twins happy yesterday?,쌍둥이는 어제 행복했니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+808,2,I was afraid of dogs yesterday.,나는 어제 개를 무서워했다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+809,2,My parents were ready last night.,부모님은 어젯밤에 준비되어 있었다.,were,were / was / is,last night는 지난 시점 → 과거형 were
+810,2,Are we afraid of dogs?,우리는 개를 무서워하니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. We에는 Are
+811,2,The boys were tired last night.,소년들은 어젯밤에 피곤했다.,were,were / was / is,last night는 지난 시점 → 과거형 were
+812,1,My sister is absent today.,내 여동생은 오늘 결석이다.,is,is / am / are,주어 My sister에는 be동사 is를 써요.
+813,3,Were the children ready for the concert last week?,아이들은 지난주에 공연 준비가 되었니?,Were,Were / Was / Is,과거 의문문: last week → Were + 주어
+814,1,The boys are afraid of dogs.,소년들은 개를 무서워한다.,are,are / am / is,주어 The boys에는 be동사 are를 써요.
+815,2,The teacher was kind yesterday.,선생님은 어제 친절했다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+816,1,My parents are kind.,부모님은 친절하다.,are,are / am / is,주어 My parents에는 be동사 are를 써요.
+817,1,My sister is a student.,내 여동생은 학생이다.,is,is / am / are,주어 My sister에는 be동사 is를 써요.
+818,1,My friends are students.,내 친구들은 학생이다.,are,are / am / is,주어 My friends에는 be동사 are를 써요.
+819,3,Were the twins at school last week?,쌍둥이는 지난주에 학교에 있었니?,Were,Were / Was / Is,과거 의문문: last week → Were + 주어
+820,1,The girl is in the classroom.,그 소녀는 교실에 있다.,is,is / am / are,주어 The girl에는 be동사 is를 써요.
+821,3,Was Mina good at math last night?,미나는 어젯밤에 수학을 잘했니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+822,3,Was the girl good at math last week?,그 소녀는 지난주에 수학을 잘했니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+823,3,Was the girl tired last week?,그 소녀는 지난주에 피곤했니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+824,3,Was he hungry yesterday?,그는 어제 배고팠니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+825,1,Mina is late for school.,미나는 학교에 늦다.,is,is / am / are,주어 Mina에는 be동사 is를 써요.
+826,3,Were my friends students last night?,내 친구들은 어젯밤에 학생이었니?,Were,Were / Was / Is,과거 의문문: last night → Were + 주어
+827,3,Was Mina in the classroom last night?,미나는 어젯밤에 교실에 있었니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+828,1,He is kind.,그는 친절하다.,is,is / am / are,주어 He에는 be동사 is를 써요.
+829,1,They are sleepy.,그들은 졸리다.,are,are / am / is,주어 They에는 be동사 are를 써요.
+830,2,Is my brother good at math?,내 남동생은 수학을 잘하니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. My brother에는 Is
+831,3,Was my uncle in the classroom last week?,삼촌은 지난주에 교실에 있었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+832,1,My friends are good singers.,내 친구들은 노래를 잘 부른다.,are,are / am / is,주어 My friends에는 be동사 are를 써요.
+833,3,Was the girl absent last night?,그 소녀는 어젯밤에 결석이었니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+834,1,The teacher is at home.,선생님은 집에 있다.,is,is / am / are,주어 The teacher에는 be동사 is를 써요.
+835,3,Was my brother good at math yesterday?,내 남동생은 어제 수학을 잘했니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+836,3,Was he at school yesterday?,그는 어제 학교에 있었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+837,2,Is Mina late for school?,미나는 학교에 늦니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. Mina에는 Is
+839,1,I am good at math.,나는 수학을 잘한다.,am,am / is / are,주어 I에는 be동사 am를 써요.
+840,2,Is Tom from Korea?,톰은 한국 출신이니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. Tom에는 Is
+841,3,Are there two boys under the bridge?,다리 아래에 소년 두 명이 있니?,Are,Are / Is / Am,There be 의문문은 be동사를 앞으로. 뒤의 명사에 맞춰 Are
+842,1,The twins are busy.,쌍둥이는 바쁘다.,are,are / am / is,주어 The twins에는 be동사 are를 써요.
+843,1,You are good at math.,너는 수학을 잘한다.,are,are / am / is,주어 You에는 be동사 are를 써요.
+844,2,Our class was happy yesterday.,우리 반은 어제 행복했다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+845,3,Was Tom absent last week?,톰은 지난주에 결석이었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+846,2,The twins were happy yesterday.,쌍둥이는 어제 행복했다.,were,were / was / is,yesterday는 지난 시점 → 과거형 were
+847,3,Was Tom kind yesterday?,톰은 어제 친절했니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+848,2,He was absent last week.,그는 지난주에 결석이었다.,was,was / were / is,last week는 지난 시점 → 과거형 was
+849,2,Is the girl ready?,그 소녀는 준비되어 있니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. The girl에는 Is
+850,2,Is the teacher a good singer?,선생님은 노래를 잘 부르니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. The teacher에는 Is
+851,1,My brother is at home.,내 남동생은 집에 있다.,is,is / am / are,주어 My brother에는 be동사 is를 써요.
+852,3,Was I at the clinic last week?,나는 지난주에 진료소에 있었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+853,3,Were we busy last night?,우리는 어젯밤에 바빴니?,Were,Were / Was / Is,과거 의문문: last night → Were + 주어
+854,3,Was my brother in the park yesterday?,내 남동생은 어제 공원에 있었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+855,3,Were the students hungry yesterday?,학생들은 어제 배고팠니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+856,3,Was my brother angry yesterday?,내 남동생은 어제 화가 나 있었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+857,1,The children are ready.,아이들은 준비되어 있다.,are,are / am / is,주어 The children에는 be동사 are를 써요.
+858,1,We are afraid of dogs.,우리는 개를 무서워한다.,are,are / am / is,주어 We에는 be동사 are를 써요.
+859,1,He is happy.,그는 행복하다.,is,is / am / are,주어 He에는 be동사 is를 써요.
+860,2,The twins were at the school concert yesterday.,쌍둥이는 어제 학교 음악회에 있었다.,were,were / was / is,yesterday는 지난 시점 → 과거형 were
+861,2,Are the boys happy?,소년들은 행복하니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. The boys에는 Are
+862,1,My brother is ready.,내 남동생은 준비되어 있다.,is,is / am / are,주어 My brother에는 be동사 is를 써요.
+863,2,You were happy last week.,너는 지난주에 행복했다.,were,were / was / is,last week는 지난 시점 → 과거형 were
+864,3,Was the teacher ready yesterday?,선생님은 어제 준비되어 있었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+865,1,The girl is from Korea.,그 소녀는 한국 출신이다.,is,is / am / are,주어 The girl에는 be동사 is를 써요.
+866,1,My parents are students.,부모님은 학생이다.,are,are / am / is,주어 My parents에는 be동사 are를 써요.
+867,3,Was my sister at the hospital last night?,내 여동생은 어젯밤에 병원에 있었니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+868,2,Are the boys in the library?,소년들은 도서관에 있니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. The boys에는 Are
+869,3,Was our class absent yesterday?,우리 반은 어제 결석이었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+870,2,Is the girl in the classroom?,그 소녀는 교실에 있니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. The girl에는 Is
+871,1,I am kind.,나는 친절하다.,am,am / is / are,주어 I에는 be동사 am를 써요.
+872,1,Our class is from Korea.,우리 반은 한국 출신이다.,is,is / am / are,주어 Our class에는 be동사 is를 써요.
+873,3,Were my parents at home last night?,부모님은 어젯밤에 집에 있었니?,Were,Were / Was / Is,과거 의문문: last night → Were + 주어
+874,3,Were we hungry last week?,우리는 지난주에 배고팠니?,Were,Were / Was / Is,과거 의문문: last week → Were + 주어
+875,3,Was my sister angry last night?,내 여동생은 어젯밤에 화가 나 있었니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+876,2,Is Jisu a good singer?,지수는 노래를 잘 부르니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. Jisu에는 Is
+877,3,Was she ready last night?,그녀는 어젯밤에 준비되어 있었니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+878,2,They were sleepy last night.,그들은 어젯밤에 졸렸다.,were,were / was / is,last night는 지난 시점 → 과거형 were
+879,1,We are absent today.,우리는 오늘 결석이다.,are,are / am / is,주어 We에는 be동사 are를 써요.
+880,1,We are at home.,우리는 집에 있다.,are,are / am / is,주어 We에는 be동사 are를 써요.
+881,2,Is my uncle in the library?,삼촌은 도서관에 있니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. My uncle에는 Is
+882,3,Were the children at home yesterday?,아이들은 어제 집에 있었니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+883,1,My uncle is at home.,삼촌은 집에 있다.,is,is / am / are,주어 My uncle에는 be동사 is를 써요.
+884,3,Was he at home yesterday?,그는 어제 집에 있었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+885,3,Was Mina busy last week?,미나는 지난주에 바빴니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+886,1,The boys are hungry.,소년들은 배고프다.,are,are / am / is,주어 The boys에는 be동사 are를 써요.
+887,1,My brother is good at math.,내 남동생은 수학을 잘한다.,is,is / am / are,주어 My brother에는 be동사 is를 써요.
+888,3,Was Mr. Kim at the hospital last night?,김 선생님은 어젯밤에 병원에 있었니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+889,2,Is my uncle kind?,삼촌은 친절하니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. My uncle에는 Is
+890,2,You were from Korea yesterday.,너는 어제 한국 출신이었다.,were,were / was / is,yesterday는 지난 시점 → 과거형 were
+891,3,Was my brother from Korea last night?,내 남동생은 어젯밤에 한국 출신이었니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+892,2,Our class was at home last week.,우리 반은 지난주에 집에 있었다.,was,was / were / is,last week는 지난 시점 → 과거형 was
+893,2,My friends were in the classroom yesterday.,내 친구들은 어제 교실에 있었다.,were,were / was / is,yesterday는 지난 시점 → 과거형 were
+894,3,Was the girl afraid of dogs yesterday?,그 소녀는 어제 개를 무서워했니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+895,3,Was the teacher happy last week?,선생님은 지난주에 행복했니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+896,3,Was the girl at the school concert yesterday?,그 소녀는 어제 학교 음악회에 있었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+897,3,Were the students absent yesterday?,학생들은 어제 결석이었니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+898,3,Was my sister at home last week?,내 여동생은 지난주에 집에 있었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+899,2,Is the girl absent today?,그 소녀는 오늘 결석이니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. The girl에는 Is
+900,2,You were kind yesterday.,너는 어제 친절했다.,were,were / was / is,yesterday는 지난 시점 → 과거형 were
+901,2,The students were afraid of dogs last week.,학생들은 지난주에 개를 무서워했다.,were,were / was / is,last week는 지난 시점 → 과거형 were
+902,2,Is the girl a good singer?,그 소녀는 노래를 잘 부르니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. The girl에는 Is
+903,1,The girl is afraid of dogs.,그 소녀는 개를 무서워한다.,is,is / am / are,주어 The girl에는 be동사 is를 써요.
+904,2,My friends were angry last night.,내 친구들은 어젯밤에 화가 나 있었다.,were,were / was / is,last night는 지난 시점 → 과거형 were
+905,2,She was from Korea last week.,그녀는 지난주에 한국 출신이었다.,was,was / were / is,last week는 지난 시점 → 과거형 was
+906,3,Was my uncle at school last night?,삼촌은 어젯밤에 학교에 있었니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+907,1,The twins are students.,쌍둥이는 학생이다.,are,are / am / is,주어 The twins에는 be동사 are를 써요.
+908,1,I am tired.,나는 피곤하다.,am,am / is / are,주어 I에는 be동사 am를 써요.
+909,2,Is the girl kind?,그 소녀는 친절하니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. The girl에는 Is
+910,3,Were they good at math yesterday?,그들은 어제 수학을 잘했니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+911,1,I am a good singer.,나는 노래를 잘 부른다.,am,am / is / are,주어 I에는 be동사 am를 써요.
+912,2,The children were at the school concert last week.,아이들은 지난주에 학교 음악회에 있었다.,were,were / was / is,last week는 지난 시점 → 과거형 were
+913,3,Were the children hungry last week?,아이들은 지난주에 배고팠니?,Were,Were / Was / Is,과거 의문문: last week → Were + 주어
+914,3,Were my parents late for school last week?,부모님은 지난주에 학교에 늦었니?,Were,Were / Was / Is,과거 의문문: last week → Were + 주어
+915,1,Tom is good at math.,톰은 수학을 잘한다.,is,is / am / are,주어 Tom에는 be동사 is를 써요.
+916,2,Is our class from Korea?,우리 반은 한국 출신이니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. Our class에는 Is
+917,3,Was Tom in the classroom last week?,톰은 지난주에 교실에 있었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+918,1,My friends are afraid of dogs.,내 친구들은 개를 무서워한다.,are,are / am / is,주어 My friends에는 be동사 are를 써요.
+919,1,Jisu is at home.,지수는 집에 있다.,is,is / am / are,주어 Jisu에는 be동사 is를 써요.
+920,1,My uncle is a good singer.,삼촌은 노래를 잘 부른다.,is,is / am / are,주어 My uncle에는 be동사 is를 써요.
+921,3,Were you sleepy yesterday?,너는 어제 졸렸니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+922,3,Were the boys at home yesterday?,소년들은 어제 집에 있었니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+923,3,Was Jisu absent last week?,지수는 지난주에 결석이었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+924,2,Is the girl a student?,그 소녀는 학생이니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. The girl에는 Is
+925,3,Was Mina afraid of dogs last night?,미나는 어젯밤에 개를 무서워했니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+926,3,Was the teacher from Korea yesterday?,선생님은 어제 한국 출신이었니?,Was,Was / Were / Is,과거 의문문: yesterday → Was + 주어
+927,3,Was our class on a field trip last week?,우리 반은 지난주에 현장 학습 중이었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+928,1,My uncle is busy.,삼촌은 바쁘다.,is,is / am / are,주어 My uncle에는 be동사 is를 써요.
+929,1,My uncle is happy.,삼촌은 행복하다.,is,is / am / are,주어 My uncle에는 be동사 is를 써요.
+930,3,Were my friends tired last night?,내 친구들은 어젯밤에 피곤했니?,Were,Were / Was / Is,과거 의문문: last night → Were + 주어
+931,1,We are good at math.,우리는 수학을 잘한다.,are,are / am / is,주어 We에는 be동사 are를 써요.
+932,2,My brother was at school yesterday.,내 남동생은 어제 학교에 있었다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+933,3,Was Tom in the park last night?,톰은 어젯밤에 공원에 있었니?,Was,Was / Were / Is,과거 의문문: last night → Was + 주어
+934,1,They are good at math.,그들은 수학을 잘한다.,are,are / am / is,주어 They에는 be동사 are를 써요.
+935,2,Mr. Kim was angry last week.,김 선생님은 지난주에 화가 나 있었다.,was,was / were / is,last week는 지난 시점 → 과거형 was
+936,2,The children were in class yesterday.,아이들은 어제 수업 중이었다.,were,were / was / is,yesterday는 지난 시점 → 과거형 were
+937,2,Are the boys tired?,소년들은 피곤하니?,Are,Are / Is / Am,be동사 의문문은 be동사를 주어 앞으로. The boys에는 Are
+938,2,Is Mina a student?,미나는 학생이니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. Mina에는 Is
+939,1,My sister is in the park.,내 여동생은 공원에 있다.,is,is / am / are,주어 My sister에는 be동사 is를 써요.
+940,2,He was busy last week.,그는 지난주에 바빴다.,was,was / were / is,last week는 지난 시점 → 과거형 was
+941,2,They were afraid of dogs last week.,그들은 지난주에 개를 무서워했다.,were,were / was / is,last week는 지난 시점 → 과거형 were
+942,2,Is my sister a student?,내 여동생은 학생이니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. My sister에는 Is
+943,3,Were the students kind last night?,학생들은 어젯밤에 친절했니?,Were,Were / Was / Is,과거 의문문: last night → Were + 주어
+944,2,My sister was ready last night.,내 여동생은 어젯밤에 준비되어 있었다.,was,was / were / is,last night는 지난 시점 → 과거형 was
+945,1,Our class is kind.,우리 반은 친절하다.,is,is / am / are,주어 Our class에는 be동사 is를 써요.
+946,3,Were my parents afraid of dogs yesterday?,부모님은 어제 개를 무서워했니?,Were,Were / Was / Is,과거 의문문: yesterday → Were + 주어
+947,2,The teacher was ready yesterday.,선생님은 어제 준비되어 있었다.,was,was / were / is,yesterday는 지난 시점 → 과거형 was
+948,3,Were you at the school concert last week?,너는 지난주에 학교 음악회에 있었니?,Were,Were / Was / Is,과거 의문문: last week → Were + 주어
+949,3,Were the twins afraid of dogs last week?,쌍둥이는 지난주에 개를 무서워했니?,Were,Were / Was / Is,과거 의문문: last week → Were + 주어
+950,2,The students were kind last night.,학생들은 어젯밤에 친절했다.,were,were / was / is,last night는 지난 시점 → 과거형 were
+951,3,Was Mr. Kim in the library last week?,김 선생님은 지난주에 도서관에 있었니?,Was,Was / Were / Is,과거 의문문: last week → Was + 주어
+952,2,Is my brother a student?,내 남동생은 학생이니?,Is,Is / Are / Am,be동사 의문문은 be동사를 주어 앞으로. My brother에는 Is

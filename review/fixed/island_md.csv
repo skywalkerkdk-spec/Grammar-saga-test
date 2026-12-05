@@ -1,0 +1,886 @@
+﻿번호,난이도(1쉬움~3어려움),완성문장(정답 채움),해석,정답,보기,해설
+1,1,He can play the piano well.,그는 피아노를 잘 친다.,play,play / plays / played,조동사 뒤에는 동사원형
+2,1,"Would you open the window, please?",창문 좀 열어 주시겠어요?,open,open / opening / opened,Would you + 동사원형
+3,2,You have to pay for the ticket.,너는 표값을 내야 한다.,have,have / must / can,to가 있으므로 have to (must to는 틀림)
+4,2,He must be tired. He worked all night.,그는 피곤한 게 틀림없다. 밤새 일했다.,must,must / can / will,강한 추측 → must be
+5,3,You had better see a doctor.,너는 병원에 가 보는 게 좋겠다.,better,better / best / good,had better + 동사원형 (~하는 게 좋겠다)
+6,1,We must draw pictures.,우리는 그림을 그려야 한다.,draw,draw / drew / drawing,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+7,2,She should go to school.,그녀는 학교에 가는 게 좋다.,go,go / went / going,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+8,1,He will visit grandparents.,그는 조부모님을 방문할 것이다.,visit,visit / visits / visited,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+9,2,The students may walk to work.,학생들은 직장에 걸어가도 된다.,walk,walk / walks / walked,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+10,1,She will drink milk.,그녀는 우유를 마실 것이다.,drink,drink / drank / drinking,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+11,1,He will buy snacks.,그는 간식을 살 것이다.,buy,buy / buys / bought,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+12,2,You may play soccer.,너는 축구를 해도 된다.,play,play / played / playing,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+13,1,My brother must catch the bus.,내 형은 버스를 타야 한다.,catch,catch / catches / caught,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+14,1,We can study English.,우리는 영어를 공부할 수 있다.,study,study / studied / studying,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+15,1,My brother will draw pictures.,내 형은 그림을 그릴 것이다.,draw,draw / draws / drew,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+16,2,The students should cook dinner.,학생들은 저녁을 요리하는 게 좋다.,cook,cook / cooked / cooking,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+17,2,My brother should play soccer.,내 형은 축구를 하는 게 좋다.,play,play / plays / played,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+18,1,He will go to school.,그는 학교에 갈 것이다.,go,go / goes / went,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+19,1,Mina can watch TV.,미나는 TV를 볼 수 있다.,watch,watch / watched / watching,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+20,2,You may buy snacks.,너는 간식을 사도 된다.,buy,buy / bought / buying,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+21,2,You may draw pictures.,너는 그림을 그려도 된다.,draw,draw / drew / drawing,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+22,1,Mina will listen to music.,미나는 음악을 들 것이다.,listen,listen / listens / listened,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+23,2,We may watch TV.,우리는 TV를 봐도 된다.,watch,watch / watches / watched,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+24,1,The students must speak English.,학생들은 영어를 말해야 한다.,speak,speak / speaks / spoke,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+25,2,They should open the window.,그들은 창문을 열는 게 좋다.,open,open / opened / opening,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+26,2,He should walk to work.,그는 직장에 걸어가는 게 좋다.,walk,walk / walked / walking,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+27,2,He may wash the dishes.,그는 설거지를 해도 된다.,wash,wash / washed / washing,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+28,1,I must clean the room.,나는 방을 청소해야 한다.,clean,clean / cleans / cleaned,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+29,2,Mina may learn Chinese.,미나는 중국어를 배워도 된다.,learn,learn / learns / learned,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+30,1,You will go to school.,너는 학교에 갈 것이다.,go,go / goes / went,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+31,1,We must use a computer.,우리는 컴퓨터를 사용해야 한다.,use,use / used / using,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+32,1,We can watch TV.,우리는 TV를 볼 수 있다.,watch,watch / watches / watched,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+33,2,They should listen to music.,그들은 음악을 듣는 게 좋다.,listen,listen / listened / listening,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+34,2,I should play soccer.,나는 축구를 하는 게 좋다.,play,play / plays / played,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+35,2,My brother should eat breakfast.,내 형은 아침을 먹는 게 좋다.,eat,eat / eats / ate,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+36,1,They can study English.,그들은 영어를 공부할 수 있다.,study,study / studies / studied,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+37,1,Mina will write letters.,미나는 편지를 쓸 것이다.,write,write / writes / wrote,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+38,2,We should drink milk.,우리는 우유를 마시는 게 좋다.,drink,drink / drinks / drank,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+39,2,The students may buy snacks.,학생들은 간식을 사도 된다.,buy,buy / buys / bought,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+40,1,My brother must learn Chinese.,내 형은 중국어를 배워야 한다.,learn,learn / learns / learned,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+41,1,My brother will catch the bus.,내 형은 버스를 탈 것이다.,catch,catch / catches / caught,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+42,1,Mina will swim in the sea.,미나는 바다에서 수영할 것이다.,swim,swim / swam / swimming,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+43,1,We must swim in the sea.,우리는 바다에서 수영해야 한다.,swim,swim / swam / swimming,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+44,1,Mina can swim in the sea.,미나는 바다에서 수영할 수 있다.,swim,swim / swam / swimming,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+45,1,Mina can walk to work.,미나는 직장에 걸어갈 수 있다.,walk,walk / walks / walked,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+46,1,She can sing songs.,그녀는 노래를 부를 수 있다.,sing,sing / sang / singing,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+47,1,You can clean the room.,너는 방을 청소할 수 있다.,clean,clean / cleans / cleaned,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+48,1,I can watch TV.,나는 TV를 볼 수 있다.,watch,watch / watched / watching,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+49,1,The students can drink milk.,학생들은 우유를 마실 수 있다.,drink,drink / drinks / drank,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+50,2,Mina may sing songs.,미나는 노래를 불러도 된다.,sing,sing / sings / sang,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+51,1,They will catch the bus.,그들은 버스를 탈 것이다.,catch,catch / caught / catching,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+52,2,I should drink milk.,나는 우유를 마시는 게 좋다.,drink,drink / drank / drinking,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+53,1,The students must go to school.,학생들은 학교에 가야 한다.,go,go / goes / went,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+54,2,We may visit grandparents.,우리는 조부모님을 방문해도 된다.,visit,visit / visits / visited,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+55,2,She should draw pictures.,그녀는 그림을 그리는 게 좋다.,draw,draw / draws / drew,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+56,2,We should speak English.,우리는 영어를 말하는 게 좋다.,speak,speak / spoke / speaking,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+57,1,You will play soccer.,너는 축구를 할 것이다.,play,play / plays / played,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+58,2,The students should open the window.,학생들은 창문을 열는 게 좋다.,open,open / opened / opening,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+59,1,The students will cook dinner.,학생들은 저녁을 요리할 것이다.,cook,cook / cooks / cooked,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+60,2,I may study English.,나는 영어를 공부해도 된다.,study,study / studied / studying,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+61,2,You may visit grandparents.,너는 조부모님을 방문해도 된다.,visit,visit / visits / visited,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+62,1,Mina will study English.,미나는 영어를 공부할 것이다.,study,study / studies / studied,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+63,1,The students will play the guitar.,학생들은 기타를 칠 것이다.,play,play / plays / played,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+64,2,She should eat breakfast.,그녀는 아침을 먹는 게 좋다.,eat,eat / ate / eating,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+65,2,She may study English.,그녀는 영어를 공부해도 된다.,study,study / studies / studied,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+66,1,I must catch the bus.,나는 버스를 타야 한다.,catch,catch / catches / caught,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+67,1,The students will drink milk.,학생들은 우유를 마실 것이다.,drink,drink / drank / drinking,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+68,2,He should learn Chinese.,그는 중국어를 배우는 게 좋다.,learn,learn / learns / learned,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+69,1,We must drink milk.,우리는 우유를 마셔야 한다.,drink,drink / drank / drinking,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+70,2,The students should drink milk.,학생들은 우유를 마시는 게 좋다.,drink,drink / drinks / drank,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+71,2,Mina should take a shower.,미나는 샤워를 하는 게 좋다.,take,take / takes / took,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+72,2,He should buy snacks.,그는 간식을 사는 게 좋다.,buy,buy / buys / bought,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+73,1,He must call a friend.,그는 친구에게 전화해야 한다.,call,call / calls / called,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+74,2,She should take a shower.,그녀는 샤워를 하는 게 좋다.,take,take / took / taking,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+75,1,They will play soccer.,그들은 축구를 할 것이다.,play,play / played / playing,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+76,2,We should write letters.,우리는 편지를 쓰는 게 좋다.,write,write / wrote / writing,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+77,1,She will learn Chinese.,그녀는 중국어를 배울 것이다.,learn,learn / learned / learning,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+78,1,He will speak English.,그는 영어를 말할 것이다.,speak,speak / speaks / spoke,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+79,1,We must listen to music.,우리는 음악을 들어야 한다.,listen,listen / listened / listening,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+80,1,He will learn Chinese.,그는 중국어를 배울 것이다.,learn,learn / learns / learned,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+81,1,My brother will clean the room.,내 형은 방을 청소할 것이다.,clean,clean / cleaned / cleaning,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+82,2,She may ride a bike.,그녀는 자전거를 타도 된다.,ride,ride / rode / riding,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+83,2,You may walk to work.,너는 직장에 걸어가도 된다.,walk,walk / walked / walking,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+84,2,My brother should learn Chinese.,내 형은 중국어를 배우는 게 좋다.,learn,learn / learned / learning,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+85,2,You may drink milk.,너는 우유를 마셔도 된다.,drink,drink / drank / drinking,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+86,2,They should catch the bus.,그들은 버스를 타는 게 좋다.,catch,catch / caught / catching,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+87,2,He may make cookies.,그는 쿠키를 만들어도 된다.,make,make / made / making,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+88,1,She will call a friend.,그녀는 친구에게 전화할 것이다.,call,call / calls / called,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+89,2,My brother should write letters.,내 형은 편지를 쓰는 게 좋다.,write,write / writes / wrote,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+90,1,She must write letters.,그녀는 편지를 써야 한다.,write,write / writes / wrote,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+91,1,My brother must drink milk.,내 형은 우유를 마셔야 한다.,drink,drink / drinks / drank,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+92,2,I may swim in the sea.,나는 바다에서 수영해도 된다.,swim,swim / swam / swimming,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+93,2,You should take a shower.,너는 샤워를 하는 게 좋다.,take,take / takes / took,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+94,2,The students may use a computer.,학생들은 컴퓨터를 사용해도 된다.,use,use / used / using,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+95,2,She may play soccer.,그녀는 축구를 해도 된다.,play,play / plays / played,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+96,1,You will cook dinner.,너는 저녁을 요리할 것이다.,cook,cook / cooked / cooking,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+97,1,She can go to school.,그녀는 학교에 갈 수 있다.,go,go / goes / went,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+98,2,She should cook dinner.,그녀는 저녁을 요리하는 게 좋다.,cook,cook / cooked / cooking,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+99,1,My brother will cook dinner.,내 형은 저녁을 요리할 것이다.,cook,cook / cooks / cooked,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+100,1,Mina will use a computer.,미나는 컴퓨터를 사용할 것이다.,use,use / uses / used,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+101,1,We will cook dinner.,우리는 저녁을 요리할 것이다.,cook,cook / cooked / cooking,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+102,1,They can clean the room.,그들은 방을 청소할 수 있다.,clean,clean / cleaned / cleaning,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+103,2,He should listen to music.,그는 음악을 듣는 게 좋다.,listen,listen / listens / listened,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+104,1,My brother must study English.,내 형은 영어를 공부해야 한다.,study,study / studies / studied,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+105,2,My brother may use a computer.,내 형은 컴퓨터를 사용해도 된다.,use,use / used / using,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+106,2,They may walk to work.,그들은 직장에 걸어가도 된다.,walk,walk / walked / walking,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+107,1,We must buy snacks.,우리는 간식을 사야 한다.,buy,buy / bought / buying,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+108,2,I should buy snacks.,나는 간식을 사는 게 좋다.,buy,buy / bought / buying,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+109,1,You must study English.,너는 영어를 공부해야 한다.,study,study / studied / studying,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+110,1,She must make cookies.,그녀는 쿠키를 만들어야 한다.,make,make / made / making,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+111,1,They can open the window.,그들은 창문을 열 수 있다.,open,open / opens / opened,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+112,2,The students may clean the room.,학생들은 방을 청소해도 된다.,clean,clean / cleaned / cleaning,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+113,2,He may play soccer.,그는 축구를 해도 된다.,play,play / plays / played,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+114,1,The students will call a friend.,학생들은 친구에게 전화할 것이다.,call,call / called / calling,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+115,1,Mina can eat breakfast.,미나는 아침을 먹을 수 있다.,eat,eat / eats / ate,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+116,1,You can write letters.,너는 편지를 쓸 수 있다.,write,write / writes / wrote,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+117,2,We may learn Chinese.,우리는 중국어를 배워도 된다.,learn,learn / learned / learning,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+118,2,You may make cookies.,너는 쿠키를 만들어도 된다.,make,make / made / making,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+119,2,My brother may learn Chinese.,내 형은 중국어를 배워도 된다.,learn,learn / learns / learned,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+120,1,I can go to school.,나는 학교에 갈 수 있다.,go,go / went / going,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+121,1,He must eat breakfast.,그는 아침을 먹어야 한다.,eat,eat / ate / eating,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+122,1,My brother can go to school.,내 형은 학교에 갈 수 있다.,go,go / went / going,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+123,2,Mina should watch TV.,미나는 TV를 보는 게 좋다.,watch,watch / watches / watched,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+124,2,The students may take a shower.,학생들은 샤워를 해도 된다.,take,take / took / taking,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+125,2,I may buy snacks.,나는 간식을 사도 된다.,buy,buy / bought / buying,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+126,2,My brother may play the guitar.,내 형은 기타를 쳐도 된다.,play,play / plays / played,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+127,1,We must cook dinner.,우리는 저녁을 요리해야 한다.,cook,cook / cooked / cooking,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+128,1,They can drink milk.,그들은 우유를 마실 수 있다.,drink,drink / drinks / drank,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+129,2,She may clean the room.,그녀는 방을 청소해도 된다.,clean,clean / cleans / cleaned,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+130,1,We must sing songs.,우리는 노래를 불러야 한다.,sing,sing / sang / singing,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+131,2,You may open the window.,너는 창문을 열어도 된다.,open,open / opens / opened,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+132,2,They may learn Chinese.,그들은 중국어를 배워도 된다.,learn,learn / learns / learned,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+133,1,They will take a shower.,그들은 샤워를 할 것이다.,take,take / takes / took,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+134,2,The students may swim in the sea.,학생들은 바다에서 수영해도 된다.,swim,swim / swims / swam,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+135,1,We must clean the room.,우리는 방을 청소해야 한다.,clean,clean / cleans / cleaned,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+136,1,They must draw pictures.,그들은 그림을 그려야 한다.,draw,draw / draws / drew,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+137,1,He can take a shower.,그는 샤워를 할 수 있다.,take,take / took / taking,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+138,1,They can take a shower.,그들은 샤워를 할 수 있다.,take,take / took / taking,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+139,1,You can listen to music.,너는 음악을 들 수 있다.,listen,listen / listened / listening,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+140,1,I must study English.,나는 영어를 공부해야 한다.,study,study / studied / studying,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+141,1,The students will swim in the sea.,학생들은 바다에서 수영할 것이다.,swim,swim / swims / swam,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+142,2,I may clean the room.,나는 방을 청소해도 된다.,clean,clean / cleans / cleaned,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+143,2,He should ride a bike.,그는 자전거를 타는 게 좋다.,ride,ride / rode / riding,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+144,1,You must play the guitar.,너는 기타를 쳐야 한다.,play,play / played / playing,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+145,1,Mina will clean the room.,미나는 방을 청소할 것이다.,clean,clean / cleans / cleaned,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+146,1,The students will clean the room.,학생들은 방을 청소할 것이다.,clean,clean / cleans / cleaned,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+147,2,He may open the window.,그는 창문을 열어도 된다.,open,open / opened / opening,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+148,1,We will drink milk.,우리는 우유를 마실 것이다.,drink,drink / drinks / drank,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+149,2,Mina should open the window.,미나는 창문을 열는 게 좋다.,open,open / opened / opening,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+150,2,He may walk to work.,그는 직장에 걸어가도 된다.,walk,walk / walked / walking,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+151,1,She can watch TV.,그녀는 TV를 볼 수 있다.,watch,watch / watched / watching,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+152,1,She can draw pictures.,그녀는 그림을 그릴 수 있다.,draw,draw / drew / drawing,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+153,1,They must cook dinner.,그들은 저녁을 요리해야 한다.,cook,cook / cooks / cooked,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+154,1,Mina can go to school.,미나는 학교에 갈 수 있다.,go,go / went / going,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+155,2,He should drink milk.,그는 우유를 마시는 게 좋다.,drink,drink / drinks / drank,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+156,1,She must take a shower.,그녀는 샤워를 해야 한다.,take,take / took / taking,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+157,2,Mina should eat breakfast.,미나는 아침을 먹는 게 좋다.,eat,eat / eats / ate,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+158,2,She may write letters.,그녀는 편지를 써도 된다.,write,write / writes / wrote,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+159,1,You can go to school.,너는 학교에 갈 수 있다.,go,go / goes / went,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+160,2,They should swim in the sea.,그들은 바다에서 수영하는 게 좋다.,swim,swim / swims / swam,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+161,2,Mina may study English.,미나는 영어를 공부해도 된다.,study,study / studies / studied,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+162,1,I will catch the bus.,나는 버스를 탈 것이다.,catch,catch / caught / catching,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+163,2,We may take a shower.,우리는 샤워를 해도 된다.,take,take / took / taking,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+164,1,My brother will go to school.,내 형은 학교에 갈 것이다.,go,go / went / going,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+165,1,You must use a computer.,너는 컴퓨터를 사용해야 한다.,use,use / uses / used,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+166,1,He must write letters.,그는 편지를 써야 한다.,write,write / writes / wrote,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+167,2,I should draw pictures.,나는 그림을 그리는 게 좋다.,draw,draw / drew / drawing,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+168,2,You may clean the room.,너는 방을 청소해도 된다.,clean,clean / cleans / cleaned,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+169,1,The students can catch the bus.,학생들은 버스를 탈 수 있다.,catch,catch / catches / caught,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+170,1,We can ride a bike.,우리는 자전거를 탈 수 있다.,ride,ride / rides / rode,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+171,2,The students may play the guitar.,학생들은 기타를 쳐도 된다.,play,play / plays / played,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+172,1,We can listen to music.,우리는 음악을 들 수 있다.,listen,listen / listens / listened,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+173,1,They can make cookies.,그들은 쿠키를 만들 수 있다.,make,make / made / making,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+174,1,Mina will watch TV.,미나는 TV를 볼 것이다.,watch,watch / watched / watching,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+175,1,I can speak English.,나는 영어를 말할 수 있다.,speak,speak / spoke / speaking,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+176,2,Mina should listen to music.,미나는 음악을 듣는 게 좋다.,listen,listen / listens / listened,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+177,1,He can go to school.,그는 학교에 갈 수 있다.,go,go / goes / went,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+178,2,The students should walk to work.,학생들은 직장에 걸어가는 게 좋다.,walk,walk / walked / walking,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+179,2,I should watch TV.,나는 TV를 보는 게 좋다.,watch,watch / watched / watching,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+180,1,She must buy snacks.,그녀는 간식을 사야 한다.,buy,buy / buys / bought,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+181,1,You will play the guitar.,너는 기타를 칠 것이다.,play,play / plays / played,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+182,2,My brother should study English.,내 형은 영어를 공부하는 게 좋다.,study,study / studies / studied,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+183,2,We may walk to work.,우리는 직장에 걸어가도 된다.,walk,walk / walks / walked,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+184,2,You may use a computer.,너는 컴퓨터를 사용해도 된다.,use,use / uses / used,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+185,1,He must play the guitar.,그는 기타를 쳐야 한다.,play,play / plays / played,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+186,1,You must play soccer.,너는 축구를 해야 한다.,play,play / plays / played,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+187,1,I can cook dinner.,나는 저녁을 요리할 수 있다.,cook,cook / cooked / cooking,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+188,2,They may draw pictures.,그들은 그림을 그려도 된다.,draw,draw / drew / drawing,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+189,1,He will walk to work.,그는 직장에 걸어갈 것이다.,walk,walk / walked / walking,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+190,2,She should clean the room.,그녀는 방을 청소하는 게 좋다.,clean,clean / cleans / cleaned,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+191,1,I can draw pictures.,나는 그림을 그릴 수 있다.,draw,draw / drew / drawing,조동사 can 뒤에는 주어와 상관없이 항상 동사원형
+192,2,Mina should speak English.,미나는 영어를 말하는 게 좋다.,speak,speak / speaks / spoke,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+193,2,I may open the window.,나는 창문을 열어도 된다.,open,open / opens / opened,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+194,1,We must take a shower.,우리는 샤워를 해야 한다.,take,take / took / taking,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+195,1,The students must walk to work.,학생들은 직장에 걸어가야 한다.,walk,walk / walked / walking,조동사 must 뒤에는 주어와 상관없이 항상 동사원형
+196,1,He will call a friend.,그는 친구에게 전화할 것이다.,call,call / calls / called,조동사 will 뒤에는 주어와 상관없이 항상 동사원형
+197,2,I may eat breakfast.,나는 아침을 먹어도 된다.,eat,eat / ate / eating,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+198,2,She should drink milk.,그녀는 우유를 마시는 게 좋다.,drink,drink / drank / drinking,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+199,2,We should learn Chinese.,우리는 중국어를 배우는 게 좋다.,learn,learn / learns / learned,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+200,2,He should study English.,그는 영어를 공부하는 게 좋다.,study,study / studies / studied,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+201,2,I may write letters.,나는 편지를 써도 된다.,write,write / wrote / writing,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+202,2,My brother may play soccer.,내 형은 축구를 해도 된다.,play,play / played / playing,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+203,2,My brother may make cookies.,내 형은 쿠키를 만들어도 된다.,make,make / made / making,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+204,2,He should visit grandparents.,그는 조부모님을 방문하는 게 좋다.,visit,visit / visits / visited,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+205,2,We may use a computer.,우리는 컴퓨터를 사용해도 된다.,use,use / uses / used,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+206,2,He should play the guitar.,그는 기타를 치는 게 좋다.,play,play / plays / played,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+207,2,They should use a computer.,그들은 컴퓨터를 사용하는 게 좋다.,use,use / used / using,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+208,2,They should walk to work.,그들은 직장에 걸어가는 게 좋다.,walk,walk / walked / walking,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+209,2,We should use a computer.,우리는 컴퓨터를 사용하는 게 좋다.,use,use / used / using,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+210,2,Mina may swim in the sea.,미나는 바다에서 수영해도 된다.,swim,swim / swam / swimming,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+211,2,The students may call a friend.,학생들은 친구에게 전화해도 된다.,call,call / calls / called,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+212,2,You should use a computer.,너는 컴퓨터를 사용하는 게 좋다.,use,use / used / using,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+213,2,The students should take a shower.,학생들은 샤워를 하는 게 좋다.,take,take / took / taking,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+214,2,I should learn Chinese.,나는 중국어를 배우는 게 좋다.,learn,learn / learns / learned,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+215,2,She should write letters.,그녀는 편지를 쓰는 게 좋다.,write,write / writes / wrote,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+216,2,He should go to school.,그는 학교에 가는 게 좋다.,go,go / went / going,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+217,2,Mina may play the guitar.,미나는 기타를 쳐도 된다.,play,play / plays / played,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+218,2,I should cook dinner.,나는 저녁을 요리하는 게 좋다.,cook,cook / cooks / cooked,조동사 should 뒤에는 주어와 상관없이 항상 동사원형
+219,2,We may drink milk.,우리는 우유를 마셔도 된다.,drink,drink / drank / drinking,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+220,2,The students may play soccer.,학생들은 축구를 해도 된다.,play,play / played / playing,조동사 may 뒤에는 주어와 상관없이 항상 동사원형
+222,3,She must be tired. She worked all night.,그녀는 피곤한 게 틀림없다. 밤새 일했다.,must,must / can / will,강한 추측 → must be (~임에 틀림없다)
+223,3,They must be tired. They worked all night.,그들은 피곤한 게 틀림없다. 밤새 일했다.,must,must / can / will,강한 추측 → must be (~임에 틀림없다)
+224,3,We must be tired. We worked all night.,우리는 피곤한 게 틀림없다. 밤새 일했다.,must,must / can / will,강한 추측 → must be (~임에 틀림없다)
+225,3,My brother must be tired. He worked all night.,내 형은 피곤한 게 틀림없다. 밤새 일했다.,must,must / can / will,강한 추측 → must be (~임에 틀림없다)
+226,3,The students must be tired. They worked all night.,학생들은 피곤한 게 틀림없다. 밤새 일했다.,must,must / can / will,강한 추측 → must be (~임에 틀림없다)
+227,3,Mina must be tired. She worked all night.,미나는 피곤한 게 틀림없다. 밤새 일했다.,must,must / can / will,강한 추측 → must be (~임에 틀림없다)
+228,3,He can't be a doctor. He is only ten years old.,그는 의사일 리가 없다. 겨우 열 살이다.,can't,can't / must / should,강한 부정 추측 → can’t be (~일 리 없다)
+229,3,She can't be a doctor. She is only ten years old.,그녀는 의사일 리가 없다. 겨우 열 살이다.,can't,can't / must / should,강한 부정 추측 → can’t be (~일 리 없다)
+230,3,They can't be a doctor. They are only ten years old.,그들은 의사일 리가 없다. 겨우 열 살이다.,can't,can't / must / should,강한 부정 추측 → can’t be (~일 리 없다)
+231,3,We can't be a doctor. We are only ten years old.,우리는 의사일 리가 없다. 겨우 열 살이다.,can't,can't / must / should,강한 부정 추측 → can’t be (~일 리 없다)
+232,3,My brother can't be a doctor. He is only ten years old.,내 형은 의사일 리가 없다. 겨우 열 살이다.,can't,can't / must / should,강한 부정 추측 → can’t be (~일 리 없다)
+233,3,The students can't be a doctor. They are only ten years old.,학생들은 의사일 리가 없다. 겨우 열 살이다.,can't,can't / must / should,강한 부정 추측 → can’t be (~일 리 없다)
+234,3,Mina can't be a doctor. She is only ten years old.,미나는 의사일 리가 없다. 겨우 열 살이다.,can't,can't / must / should,강한 부정 추측 → can’t be (~일 리 없다)
+235,3,You may come to the party. I'm not sure.,너는 파티에 올지도 모른다. 확실하진 않다.,may,may / must / can't,약한 추측 → may (~일지도 모른다)
+236,3,He may come to the party. I'm not sure.,그는 파티에 올지도 모른다. 확실하진 않다.,may,may / must / can't,약한 추측 → may (~일지도 모른다)
+237,3,She may come to the party. I'm not sure.,그녀는 파티에 올지도 모른다. 확실하진 않다.,may,may / must / can't,약한 추측 → may (~일지도 모른다)
+238,3,They may come to the party. I'm not sure.,그들은 파티에 올지도 모른다. 확실하진 않다.,may,may / must / can't,약한 추측 → may (~일지도 모른다)
+239,3,We may come to the party. I'm not sure.,우리는 파티에 올지도 모른다. 확실하진 않다.,may,may / must / can't,약한 추측 → may (~일지도 모른다)
+240,3,My brother may come to the party. I'm not sure.,내 형은 파티에 올지도 모른다. 확실하진 않다.,may,may / must / can't,약한 추측 → may (~일지도 모른다)
+241,3,The students may come to the party. I'm not sure.,학생들은 파티에 올지도 모른다. 확실하진 않다.,may,may / must / can't,약한 추측 → may (~일지도 모른다)
+242,3,Mina may come to the party. I'm not sure.,미나는 파티에 올지도 모른다. 확실하진 않다.,may,may / must / can't,약한 추측 → may (~일지도 모른다)
+243,3,You must not lose the pen. It is very expensive.,그 펜을 잃어버리면 안 된다. 매우 비싸다.,must,must / does / has,강한 금지 → must not
+244,3,You must not lose the umbrella. It is very expensive.,그 우산을 잃어버리면 안 된다. 매우 비싸다.,must,must / does / has,강한 금지 → must not
+245,3,You must not lose the phone. It is very expensive.,그 휴대전화를 잃어버리면 안 된다. 매우 비싸다.,must,must / does / has,강한 금지 → must not
+246,3,You must not lose the dictionary. It is very expensive.,그 사전을 잃어버리면 안 된다. 매우 비싸다.,must,must / does / has,강한 금지 → must not
+247,3,You must not lose the bike. It is very expensive.,그 자전거를 잃어버리면 안 된다. 매우 비싸다.,must,must / does / has,강한 금지 → must not
+248,3,You must not lose the book. It is very expensive.,그 책을 잃어버리면 안 된다. 매우 비싸다.,must,must / does / has,강한 금지 → must not
+249,3,You must not lose the eraser. It is very expensive.,그 지우개를 잃어버리면 안 된다. 매우 비싸다.,must,must / does / has,강한 금지 → must not
+250,3,You must not lose the notebook. It is very expensive.,그 공책을 잃어버리면 안 된다. 매우 비싸다.,must,must / does / has,강한 금지 → must not
+251,3,You must not lose the charger. It is very expensive.,그 충전기를 잃어버리면 안 된다. 매우 비싸다.,must,must / does / has,강한 금지 → must not
+252,3,You must not lose the camera. It is very expensive.,그 카메라를 잃어버리면 안 된다. 매우 비싸다.,must,must / does / has,강한 금지 → must not
+253,3,You had better open the door right now.,너는 지금 바로 그것을 하는 게 좋겠다.,better,better / best / good,had better + 동사원형 (~하는 게 좋겠다)
+254,3,You had better close the window right now.,너는 지금 바로 그것을 하는 게 좋겠다.,better,better / best / good,had better + 동사원형 (~하는 게 좋겠다)
+255,3,You had better pass the salt right now.,너는 지금 바로 그것을 하는 게 좋겠다.,better,better / best / good,had better + 동사원형 (~하는 게 좋겠다)
+256,3,You had better help me right now.,너는 지금 바로 그것을 하는 게 좋겠다.,better,better / best / good,had better + 동사원형 (~하는 게 좋겠다)
+257,3,You had better turn off the light right now.,너는 지금 바로 그것을 하는 게 좋겠다.,better,better / best / good,had better + 동사원형 (~하는 게 좋겠다)
+258,3,You had better speak slowly right now.,너는 지금 바로 그것을 하는 게 좋겠다.,better,better / best / good,had better + 동사원형 (~하는 게 좋겠다)
+259,3,You had better call a taxi right now.,너는 지금 바로 그것을 하는 게 좋겠다.,better,better / best / good,had better + 동사원형 (~하는 게 좋겠다)
+260,3,You had better repeat that right now.,너는 지금 바로 그것을 하는 게 좋겠다.,better,better / best / good,had better + 동사원형 (~하는 게 좋겠다)
+261,3,You had better lend me a pen right now.,너는 지금 바로 그것을 하는 게 좋겠다.,better,better / best / good,had better + 동사원형 (~하는 게 좋겠다)
+262,3,You had better wait a moment right now.,너는 지금 바로 그것을 하는 게 좋겠다.,better,better / best / good,had better + 동사원형 (~하는 게 좋겠다)
+263,3,You ought to drink more water.,너는 물을 더 마시는 게 좋다.,to,to / for / by,ought to + 동사원형 (~해야 한다)
+264,3,You ought to go to bed early.,너는 일찍 자는 게 좋다.,to,to / for / by,ought to + 동사원형 (~해야 한다)
+265,3,You ought to exercise regularly.,너는 규칙적으로 운동하는 게 좋다.,to,to / for / by,ought to + 동사원형 (~해야 한다)
+266,3,You ought to see a dentist.,너는 치과에 가는 게 좋다.,to,to / for / by,ought to + 동사원형 (~해야 한다)
+267,3,You ought to eat more vegetables.,너는 채소를 더 먹는 게 좋다.,to,to / for / by,ought to + 동사원형 (~해야 한다)
+268,3,You ought to take a rest.,너는 좀 쉬는 게 좋다.,to,to / for / by,ought to + 동사원형 (~해야 한다)
+269,3,You ought to study harder.,너는 더 열심히 공부하는 게 좋다.,to,to / for / by,ought to + 동사원형 (~해야 한다)
+270,3,You ought to wear a coat.,너는 외투를 입는 게 좋다.,to,to / for / by,ought to + 동사원형 (~해야 한다)
+271,3,You ought to save money.,너는 돈을 모으는 게 좋다.,to,to / for / by,ought to + 동사원형 (~해야 한다)
+272,3,You ought to listen to your teacher.,너는 선생님 말씀을 듣는 게 좋다.,to,to / for / by,ought to + 동사원형 (~해야 한다)
+273,3,She will be able to swim now.,그녀는 이제 그것을 할 수 있게 될 것이다.,will,will / must / used to,will be able to = 앞으로 ~할 수 있을 것이다
+274,3,"He could swim when he was young, but he can't now.",그는 젊었을 때는 그것을 할 수 있었지만 지금은 못 한다.,could,could / can / may,과거의 능력 → could
+275,3,She will be able to run fast now.,그녀는 이제 그것을 할 수 있게 될 것이다.,will,will / must / used to,will be able to = 앞으로 ~할 수 있을 것이다
+276,3,"He could run fast when he was young, but he can't now.",그는 젊었을 때는 그것을 할 수 있었지만 지금은 못 한다.,could,could / can / may,과거의 능력 → could
+277,3,She will be able to play the piano now.,그녀는 이제 그것을 할 수 있게 될 것이다.,will,will / must / used to,will be able to = 앞으로 ~할 수 있을 것이다
+278,3,"He could play the piano when he was young, but he can't now.",그는 젊었을 때는 그것을 할 수 있었지만 지금은 못 한다.,could,could / can / may,과거의 능력 → could
+279,3,She will be able to speak French now.,그녀는 이제 그것을 할 수 있게 될 것이다.,will,will / must / used to,will be able to = 앞으로 ~할 수 있을 것이다
+280,3,"He could speak French when he was young, but he can't now.",그는 젊었을 때는 그것을 할 수 있었지만 지금은 못 한다.,could,could / can / may,과거의 능력 → could
+281,3,She will be able to ride a bike now.,그녀는 이제 그것을 할 수 있게 될 것이다.,will,will / must / used to,will be able to = 앞으로 ~할 수 있을 것이다
+282,3,"He could ride a bike when he was young, but he can't now.",그는 젊었을 때는 그것을 할 수 있었지만 지금은 못 한다.,could,could / can / may,과거의 능력 → could
+283,3,She will be able to climb trees now.,그녀는 이제 그것을 할 수 있게 될 것이다.,will,will / must / used to,will be able to = 앞으로 ~할 수 있을 것이다
+284,3,"He could climb trees when he was young, but he can't now.",그는 젊었을 때는 그것을 할 수 있었지만 지금은 못 한다.,could,could / can / may,과거의 능력 → could
+285,3,She will be able to sing well now.,그녀는 이제 그것을 할 수 있게 될 것이다.,will,will / must / used to,will be able to = 앞으로 ~할 수 있을 것이다
+286,3,"He could sing well when he was young, but he can't now.",그는 젊었을 때는 그것을 할 수 있었지만 지금은 못 한다.,could,could / can / may,과거의 능력 → could
+287,3,She will be able to draw well now.,그녀는 이제 그것을 할 수 있게 될 것이다.,will,will / must / used to,will be able to = 앞으로 ~할 수 있을 것이다
+288,3,"He could draw well when he was young, but he can't now.",그는 젊었을 때는 그것을 할 수 있었지만 지금은 못 한다.,could,could / can / may,과거의 능력 → could
+289,3,You had better see a doctor.,너는 병원에 가는 게 좋겠다.,see,see / to see / seeing,had better 뒤에는 to 없이 동사원형
+290,3,You had better not see a doctor.,너는 병원에 가지 않는 게 좋겠다.,see,see / to see / seeing,had better not + 동사원형 (~하지 않는 게 좋겠다)
+291,3,You had better drink more water.,너는 물을 더 마시는 게 좋겠다.,drink,drink / to drink / drinking,had better 뒤에는 to 없이 동사원형
+292,3,You had better not drink more water.,너는 물을 더 마시지 않는 게 좋겠다.,drink,drink / to drink / drinking,had better not + 동사원형 (~하지 않는 게 좋겠다)
+293,3,You had better go to bed early.,너는 일찍 자는 게 좋겠다.,go,go / to go / going,had better 뒤에는 to 없이 동사원형
+294,3,You had better not go to bed early.,너는 일찍 자지 않는 게 좋겠다.,go,go / to go / going,had better not + 동사원형 (~하지 않는 게 좋겠다)
+295,3,You had better take a rest.,너는 좀 쉬는 게 좋겠다.,take,take / to take / taking,had better 뒤에는 to 없이 동사원형
+296,3,You had better not take a rest.,너는 좀 쉬지 않는 게 좋겠다.,take,take / to take / taking,had better not + 동사원형 (~하지 않는 게 좋겠다)
+297,3,You had better save money.,너는 돈을 모으는 게 좋겠다.,save,save / to save / saving,had better 뒤에는 to 없이 동사원형
+298,3,You had better not save money.,너는 돈을 모으지 않는 게 좋겠다.,save,save / to save / saving,had better not + 동사원형 (~하지 않는 게 좋겠다)
+299,3,You had better study harder.,너는 더 열심히 공부하는 게 좋겠다.,study,study / to study / studying,had better 뒤에는 to 없이 동사원형
+300,3,You had better not study harder.,너는 더 열심히 공부하지 않는 게 좋겠다.,study,study / to study / studying,had better not + 동사원형 (~하지 않는 게 좋겠다)
+301,3,You had better wear a coat.,너는 외투를 입는 게 좋겠다.,wear,wear / to wear / wearing,had better 뒤에는 to 없이 동사원형
+302,3,You had better not wear a coat.,너는 외투를 입지 않는 게 좋겠다.,wear,wear / to wear / wearing,had better not + 동사원형 (~하지 않는 게 좋겠다)
+303,3,You had better eat more vegetables.,너는 채소를 더 먹는 게 좋겠다.,eat,eat / to eat / eating,had better 뒤에는 to 없이 동사원형
+304,3,You had better not eat more vegetables.,너는 채소를 더 먹지 않는 게 좋겠다.,eat,eat / to eat / eating,had better not + 동사원형 (~하지 않는 게 좋겠다)
+305,3,You had better call your mother.,너는 어머니께 전화하는 게 좋겠다.,call,call / to call / calling,had better 뒤에는 to 없이 동사원형
+306,3,You had better not call your mother.,너는 어머니께 전화하지 않는 게 좋겠다.,call,call / to call / calling,had better not + 동사원형 (~하지 않는 게 좋겠다)
+307,3,You had better finish your homework.,너는 숙제를 끝내는 게 좋겠다.,finish,finish / to finish / finishing,had better 뒤에는 to 없이 동사원형
+308,3,You had better not finish your homework.,너는 숙제를 끝내지 않는 게 좋겠다.,finish,finish / to finish / finishing,had better not + 동사원형 (~하지 않는 게 좋겠다)
+309,3,He had better see a doctor.,그는 병원에 가는 게 좋겠다.,see,see / to see / seeing,had better 뒤에는 to 없이 동사원형
+310,3,He had better not see a doctor.,그는 병원에 가지 않는 게 좋겠다.,see,see / to see / seeing,had better not + 동사원형 (~하지 않는 게 좋겠다)
+311,1,I would like to try this on.,이것을 입어 보고 싶어요.,would,would / am / do,would like to V: ~하고 싶다 (정중한 표현)
+312,2,She may have missed the bus; she is late.,그녀는 버스를 놓쳤을지도 모른다. 늦는다.,may have missed,may have missed / may miss / may has missed,may have p.p.: ~했을지도 모른다 (과거에 대한 추측)
+313,2,You had better take an umbrella.,우산을 가져가는 게 좋겠다.,better,better / best / good,had better + 동사원형: ~하는 게 좋겠다
+314,2,We have to finish it by tomorrow.,우리는 내일까지 그것을 끝내야 한다.,have to,have to / has to / having to,have to V: ~해야 한다 (주어 we → have)
+315,3,You should have called me earlier; I was waiting for hours.,더 일찍 전화했어야지. 몇 시간이나 기다렸어.,should have called,should have called / should call / should had called,should have p.p.: ~했어야 했는데 (하지 않았다)
+316,3,He must have been very tired; he fell asleep at once.,그는 매우 피곤했던 게 틀림없다. 바로 잠들었다.,must have,must have / must / can have,must have p.p.: ~했음에 틀림없다
+317,3,She cannot have known the truth; she looked surprised.,그녀가 사실을 알았을 리 없다. 놀란 표정이었다.,have known,have known / know have / known,cannot have p.p.: ~했을 리가 없다
+318,3,It can't be true! I don't believe it.,그럴 리가 없어! 믿을 수 없어.,can't,can't / mustn't / needn't,can't be: ~일 리가 없다 (강한 부정적 추측)
+319,3,The boys don't have to play computer games.,소년들은 컴퓨터 게임을 할 필요가 없다.,play,play / plays / played,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+320,2,My sister must build a house.,내 여동생은 집을 지어야 한다.,build,build / builds / building,의무를 나타내는 must 뒤에는 동사원형
+321,3,My sister must have swum in the river.,내 여동생은 강에서 수영했음에 틀림없다.,swum,swum / swam / swim,must have + p.p.: ~했음에 틀림없다
+322,1,My friends cannot watch TV.,내 친구들은 TV를 보지 못한다.,watch,watch / watches / watched,조동사 부정 cannot 뒤에도 동사원형
+323,2,My friends must send an email.,내 친구들은 이메일을 보내야 한다.,send,send / sends / sending,의무를 나타내는 must 뒤에는 동사원형
+324,1,They can paint the wall.,그들은 벽을 칠할 수 있다.,paint,paint / paints / painting,조동사 can 뒤에는 동사원형
+325,3,Jisu must have played soccer.,지수는 축구를 했음에 틀림없다.,played,played / play / playing,must have + p.p.: ~했음에 틀림없다
+326,2,They had to paint the wall yesterday.,그들은 어제 벽을 칠해야 했다.,had to,had to / have to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+327,1,Our class will fix the computer tomorrow.,우리 반은 내일 컴퓨터를 고칠 것이다.,fix,fix / fixes / fixed,will 뒤에는 동사원형
+328,1,He cannot play computer games.,그는 컴퓨터 게임을 하지 못한다.,play,play / plays / played,조동사 부정 cannot 뒤에도 동사원형
+329,1,The students can fix the computer.,학생들은 컴퓨터를 고칠 수 있다.,fix,fix / fixes / fixing,조동사 can 뒤에는 동사원형
+330,1,My brother will build a house tomorrow.,내 남동생은 내일 집을 짓을 것이다.,build,build / builds / built,will 뒤에는 동사원형
+331,2,The teacher must eat lunch.,선생님은 점심을 먹어야 한다.,eat,eat / eats / eating,의무를 나타내는 must 뒤에는 동사원형
+332,2,The twins had to ride a bike yesterday.,쌍둥이는 어제 자전거를 타야 했다.,had to,had to / have to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+333,2,Mr. Kim has to carry the bag today.,김 선생님은 오늘 가방을 들어야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+334,3,The twins may have found a wallet.,쌍둥이는 지갑을 찾았을지도 모른다.,found,found / find / finding,may have + p.p.: ~했을지도 모른다
+335,2,My brother has to sell old books today.,내 남동생은 오늘 헌책을 팔아야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+336,2,He must teach English.,그는 영어를 가르쳐야 한다.,teach,teach / teaches / teaching,의무를 나타내는 must 뒤에는 동사원형
+337,3,The children cannot have watched TV.,아이들은 TV를 봤을 리가 없다.,watched,watched / watch / watching,cannot have + p.p.: ~했을 리가 없다
+338,2,The students had to sing a song yesterday.,학생들은 어제 노래를 불러야 했다.,had to,had to / have to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+339,2,He has to help my mother today.,그는 오늘 어머니를 도와드려야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+340,3,I must have drawn a picture.,나는 그림을 그렸음에 틀림없다.,drawn,drawn / drew / draw,must have + p.p.: ~했음에 틀림없다
+341,2,Our class has to play the piano today.,우리 반은 오늘 피아노를 쳐야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+342,1,My uncle will paint the wall tomorrow.,삼촌은 내일 벽을 칠할 것이다.,paint,paint / paints / painted,will 뒤에는 동사원형
+343,2,The boys had to sing a song yesterday.,소년들은 어제 노래를 불러야 했다.,had to,had to / have to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+344,1,The boys will play computer games tomorrow.,소년들은 내일 컴퓨터 게임을 할 것이다.,play,play / plays / played,will 뒤에는 동사원형
+345,2,She has to ride a bike today.,그녀는 오늘 자전거를 타야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+346,3,She cannot have visited my uncle.,그녀는 삼촌을 방문했을 리가 없다.,visited,visited / visit / visiting,cannot have + p.p.: ~했을 리가 없다
+347,3,The students may have walked to school.,학생들은 학교까지 걸었을지도 모른다.,walked,walked / walk / walking,may have + p.p.: ~했을지도 모른다
+348,3,Our class doesn't have to clean the room.,우리 반은 방을 청소할 필요가 없다.,clean,clean / cleans / cleaned,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+349,2,I would like to drink milk.,나는 우유를 마시고 싶다.,drink,drink / drinks / drinking,would like to + 동사원형: ~하고 싶다
+350,2,My uncle has to go to school today.,삼촌은 오늘 학교에 가야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+351,1,My parents cannot study at the library.,부모님은 도서관에서 공부하지 못한다.,study,study / studies / studied,조동사 부정 cannot 뒤에도 동사원형
+352,2,Tom had to help my mother yesterday.,톰은 어제 어머니를 도와드려야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+353,2,He must play the piano.,그는 피아노를 쳐야 한다.,play,play / plays / playing,의무를 나타내는 must 뒤에는 동사원형
+354,2,The boys had to watch a movie yesterday.,소년들은 어제 영화를 봐야 했다.,had to,had to / have to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+355,3,Tom cannot have played soccer.,톰은 축구를 했을 리가 없다.,played,played / play / playing,cannot have + p.p.: ~했을 리가 없다
+356,1,My sister can cook dinner.,내 여동생은 저녁을 요리할 수 있다.,cook,cook / cooks / cooking,조동사 can 뒤에는 동사원형
+357,1,Our class cannot play soccer.,우리 반은 축구를 하지 못한다.,play,play / plays / played,조동사 부정 cannot 뒤에도 동사원형
+358,1,They cannot call my grandmother.,그들은 할머니께 전화를 하지 못한다.,call,call / calls / called,조동사 부정 cannot 뒤에도 동사원형
+359,3,The girl cannot have gone to the market.,그 소녀는 시장에 갔을 리가 없다.,gone,gone / went / go,cannot have + p.p.: ~했을 리가 없다
+360,1,Mina cannot invite some friends.,미나는 친구들을 초대하지 못한다.,invite,invite / invites / invited,조동사 부정 cannot 뒤에도 동사원형
+361,3,The children must have learned Chinese.,아이들은 중국어를 배웠음에 틀림없다.,learned,learned / learn / learning,must have + p.p.: ~했음에 틀림없다
+362,3,The twins must have written a letter.,쌍둥이는 편지를 썼음에 틀림없다.,written,written / wrote / write,must have + p.p.: ~했음에 틀림없다
+363,3,Jisu may have studied English.,지수는 영어를 공부했을지도 모른다.,studied,studied / study / studying,may have + p.p.: ~했을지도 모른다
+364,1,The girl can run in the park.,그 소녀는 공원에서 달릴 수 있다.,run,run / runs / running,조동사 can 뒤에는 동사원형
+365,1,The children can ride a bike.,아이들은 자전거를 탈 수 있다.,ride,ride / rides / riding,조동사 can 뒤에는 동사원형
+366,3,My brother may have studied English.,내 남동생은 영어를 공부했을지도 모른다.,studied,studied / study / studying,may have + p.p.: ~했을지도 모른다
+367,1,My sister can read a book.,내 여동생은 책을 읽을 수 있다.,read,read / reads / reading,조동사 can 뒤에는 동사원형
+368,1,The teacher will learn Chinese tomorrow.,선생님은 내일 중국어를 배울 것이다.,learn,learn / learns / learned,will 뒤에는 동사원형
+369,3,Jisu cannot have studied math.,지수는 수학을 공부했을 리가 없다.,studied,studied / study / studying,cannot have + p.p.: ~했을 리가 없다
+370,2,My parents must love music.,부모님은 음악을 사랑해야 한다.,love,love / loves / loving,의무를 나타내는 must 뒤에는 동사원형
+371,2,She had to go to bed yesterday.,그녀는 어제 잠자리에 들어야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+372,3,Jisu doesn't have to study English.,지수는 영어를 공부할 필요가 없다.,study,study / studies / studied,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+373,3,My sister doesn't have to study at the library.,내 여동생은 도서관에서 공부할 필요가 없다.,study,study / studies / studied,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+374,2,They should not use a smartphone.,그들은 스마트폰을 사용하지 않는 게 좋다.,use,use / uses / used,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+375,1,The students will write a diary tomorrow.,학생들은 내일 일기를 쓸 것이다.,write,write / writes / wrote,will 뒤에는 동사원형
+376,1,The girl cannot go to the market.,그 소녀는 시장에 가지 못한다.,go,go / goes / went,조동사 부정 cannot 뒤에도 동사원형
+377,2,The children had to read a book yesterday.,아이들은 어제 책을 읽어야 했다.,had to,had to / have to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+378,2,Mina has to go to bed today.,미나는 오늘 잠자리에 들어야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+379,1,My sister will study at the library tomorrow.,내 여동생은 내일 도서관에서 공부할 것이다.,study,study / studies / studied,will 뒤에는 동사원형
+380,2,My sister has to build a house today.,내 여동생은 오늘 집을 지어야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+381,1,May I drink milk?,제가 우유를 마셔도 될까요?,drink,drink / drinks / drinking,May I + 동사원형 ~?: ~해도 될까요?
+382,3,The girl should have visited my uncle.,그 소녀는 삼촌을 방문해야 했다. (하지 않았다),visited,visited / visit / visiting,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+383,2,My parents should not buy a new bag.,부모님은 새 가방을 사지 않는 게 좋다.,buy,buy / buys / bought,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+384,1,Jisu can sell old books.,지수는 헌책을 팔 수 있다.,sell,sell / sells / selling,조동사 can 뒤에는 동사원형
+385,2,Jisu should not study math.,지수는 수학을 공부하지 않는 게 좋다.,study,study / studies / studied,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+386,3,My brother should have used a smartphone.,내 남동생은 스마트폰을 사용해야 했다. (하지 않았다),used,used / use / using,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+387,1,The children cannot ride a bike.,아이들은 자전거를 타지 못한다.,ride,ride / rides / rode,조동사 부정 cannot 뒤에도 동사원형
+388,3,My parents must have studied at the library.,부모님은 도서관에서 공부했음에 틀림없다.,studied,studied / study / studying,must have + p.p.: ~했음에 틀림없다
+389,3,My parents should have bought a new bag.,부모님은 새 가방을 사야 했다. (하지 않았다),bought,bought / buy / buying,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+390,2,Our class should not call my grandmother.,우리 반은 할머니께 전화를 하지 않는 게 좋다.,call,call / calls / called,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+391,1,May I swim in the river?,제가 강에서 수영해도 될까요?,swim,swim / swims / swimming,May I + 동사원형 ~?: ~해도 될까요?
+392,1,Our class cannot play the piano.,우리 반은 피아노를 치지 못한다.,play,play / plays / played,조동사 부정 cannot 뒤에도 동사원형
+393,3,The twins cannot have drunk milk.,쌍둥이는 우유를 마셨을 리가 없다.,drunk,drunk / drank / drink,cannot have + p.p.: ~했을 리가 없다
+394,1,The girl can swim in the river.,그 소녀는 강에서 수영할 수 있다.,swim,swim / swims / swimming,조동사 can 뒤에는 동사원형
+395,3,My uncle doesn't have to go to the park.,삼촌은 공원에 갈 필요가 없다.,go,go / goes / went,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+396,3,The children cannot have learned Chinese.,아이들은 중국어를 배웠을 리가 없다.,learned,learned / learn / learning,cannot have + p.p.: ~했을 리가 없다
+397,3,The girl should have made a cake.,그 소녀는 케이크를 만들어야 했다. (하지 않았다),made,made / make / making,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+398,3,The twins cannot have ridden a bike.,쌍둥이는 자전거를 탔을 리가 없다.,ridden,ridden / rode / ride,cannot have + p.p.: ~했을 리가 없다
+399,2,They must study at the library.,그들은 도서관에서 공부해야 한다.,study,study / studies / studying,의무를 나타내는 must 뒤에는 동사원형
+400,3,The twins must have sung a song.,쌍둥이는 노래를 불렀음에 틀림없다.,sung,sung / sang / sing,must have + p.p.: ~했음에 틀림없다
+401,2,My parents should not go to the park.,부모님은 공원에 가지 않는 게 좋다.,go,go / goes / went,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+402,2,The twins should not ride a bike.,쌍둥이는 자전거를 타지 않는 게 좋다.,ride,ride / rides / rode,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+403,1,Tom will study English tomorrow.,톰은 내일 영어를 공부할 것이다.,study,study / studies / studied,will 뒤에는 동사원형
+404,3,My brother cannot have gone to the library.,내 남동생은 도서관에 갔을 리가 없다.,gone,gone / went / go,cannot have + p.p.: ~했을 리가 없다
+405,2,Our class had to run in the park yesterday.,우리 반은 어제 공원에서 달려야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+406,3,They cannot have learned Chinese.,그들은 중국어를 배웠을 리가 없다.,learned,learned / learn / learning,cannot have + p.p.: ~했을 리가 없다
+407,2,Jisu has to open the window today.,지수는 오늘 창문을 열어야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+408,2,Jisu should not study English.,지수는 영어를 공부하지 않는 게 좋다.,study,study / studies / studied,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+409,1,She can use a smartphone.,그녀는 스마트폰을 사용할 수 있다.,use,use / uses / using,조동사 can 뒤에는 동사원형
+410,1,The teacher will find a wallet tomorrow.,선생님은 내일 지갑을 찾을 것이다.,find,find / finds / found,will 뒤에는 동사원형
+411,3,I may have played the piano.,나는 피아노를 쳤을지도 모른다.,played,played / play / playing,may have + p.p.: ~했을지도 모른다
+412,1,Our class can fix the computer.,우리 반은 컴퓨터를 고칠 수 있다.,fix,fix / fixes / fixing,조동사 can 뒤에는 동사원형
+413,3,My brother should have gone to bed.,내 남동생은 잠자리에 들어야 했다. (하지 않았다),gone,gone / went / go,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+414,2,We have to buy a new bag today.,우리는 오늘 새 가방을 사야 한다.,have to,have to / has to / had to,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+415,1,You will run in the park tomorrow.,너는 내일 공원에서 달릴 것이다.,run,run / runs / ran,will 뒤에는 동사원형
+416,3,The students must have washed the dishes.,학생들은 설거지를 했음에 틀림없다.,washed,washed / wash / washing,must have + p.p.: ~했음에 틀림없다
+417,3,The children don't have to clean the room.,아이들은 방을 청소할 필요가 없다.,clean,clean / cleans / cleaned,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+418,2,Tom must go to the library.,톰은 도서관에 가야 한다.,go,go / goes / going,의무를 나타내는 must 뒤에는 동사원형
+419,2,Our class has to play soccer today.,우리 반은 오늘 축구를 해야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+420,2,The students should not watch a movie.,학생들은 영화를 보지 않는 게 좋다.,watch,watch / watches / watched,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+421,2,Mr. Kim must sing a song.,김 선생님은 노래를 불러야 한다.,sing,sing / sings / singing,의무를 나타내는 must 뒤에는 동사원형
+422,3,We cannot have bought some bread.,우리는 빵을 샀을 리가 없다.,bought,bought / buy / buying,cannot have + p.p.: ~했을 리가 없다
+423,3,Our class should have written a letter.,우리 반은 편지를 써야 했다. (하지 않았다),written,written / wrote / write,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+424,2,They must love music.,그들은 음악을 사랑해야 한다.,love,love / loves / loving,의무를 나타내는 must 뒤에는 동사원형
+425,3,They cannot have called my grandmother.,그들은 할머니께 전화를 했을 리가 없다.,called,called / call / calling,cannot have + p.p.: ~했을 리가 없다
+426,2,You had better cook dinner.,너는 저녁을 요리하는 게 좋겠다.,cook,cook / cooks / cooking,had better + 동사원형: ~하는 게 좋겠다
+427,1,Mr. Kim can carry the bag.,김 선생님은 가방을 들 수 있다.,carry,carry / carries / carrying,조동사 can 뒤에는 동사원형
+428,1,My brother cannot go to bed.,내 남동생은 잠자리에 들지 못한다.,go,go / goes / went,조동사 부정 cannot 뒤에도 동사원형
+429,2,Jisu has to find a wallet today.,지수는 오늘 지갑을 찾아야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+430,1,We will sing a song tomorrow.,우리는 내일 노래를 부를 것이다.,sing,sing / sings / sang,will 뒤에는 동사원형
+431,1,Tom will watch TV tomorrow.,톰은 내일 TV를 볼 것이다.,watch,watch / watches / watched,will 뒤에는 동사원형
+432,3,You don't have to send an email.,너는 이메일을 보낼 필요가 없다.,send,send / sends / sent,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+433,3,My uncle cannot have gone to the park.,삼촌은 공원에 갔을 리가 없다.,gone,gone / went / go,cannot have + p.p.: ~했을 리가 없다
+434,1,My brother cannot go to the market.,내 남동생은 시장에 가지 못한다.,go,go / goes / went,조동사 부정 cannot 뒤에도 동사원형
+435,2,The boys must bring my lunch.,소년들은 도시락을 가져와야 한다.,bring,bring / brings / bringing,의무를 나타내는 must 뒤에는 동사원형
+436,3,My brother must have gone to the market.,내 남동생은 시장에 갔음에 틀림없다.,gone,gone / went / go,must have + p.p.: ~했음에 틀림없다
+437,1,The boys can study math.,소년들은 수학을 공부할 수 있다.,study,study / studies / studying,조동사 can 뒤에는 동사원형
+438,3,My uncle may have fixed the computer.,삼촌은 컴퓨터를 고쳤을지도 모른다.,fixed,fixed / fix / fixing,may have + p.p.: ~했을지도 모른다
+439,1,Jisu cannot find a wallet.,지수는 지갑을 찾지 못한다.,find,find / finds / found,조동사 부정 cannot 뒤에도 동사원형
+440,1,They will run in the park tomorrow.,그들은 내일 공원에서 달릴 것이다.,run,run / runs / ran,will 뒤에는 동사원형
+441,2,I would like to ride a bike.,나는 자전거를 타고 싶다.,ride,ride / rides / riding,would like to + 동사원형: ~하고 싶다
+442,2,We had to buy some bread yesterday.,우리는 어제 빵을 사야 했다.,had to,had to / have to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+443,2,I must draw a picture.,나는 그림을 그려야 한다.,draw,draw / draws / drawing,의무를 나타내는 must 뒤에는 동사원형
+444,1,Mina can write a letter.,미나는 편지를 쓸 수 있다.,write,write / writes / writing,조동사 can 뒤에는 동사원형
+445,3,My friends cannot have bought a new bag.,내 친구들은 새 가방을 샀을 리가 없다.,bought,bought / buy / buying,cannot have + p.p.: ~했을 리가 없다
+446,3,The boys don't have to study math.,소년들은 수학을 공부할 필요가 없다.,study,study / studies / studied,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+447,1,The boys can go to the library.,소년들은 도서관에 갈 수 있다.,go,go / goes / going,조동사 can 뒤에는 동사원형
+448,2,Mr. Kim must paint the wall.,김 선생님은 벽을 칠해야 한다.,paint,paint / paints / painting,의무를 나타내는 must 뒤에는 동사원형
+449,1,May I call my grandmother?,제가 할머니께 전화를 해도 될까요?,call,call / calls / calling,May I + 동사원형 ~?: ~해도 될까요?
+450,3,Mr. Kim should have played computer games.,김 선생님은 컴퓨터 게임을 해야 했다. (하지 않았다),played,played / play / playing,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+451,2,Mina has to sing a song today.,미나는 오늘 노래를 불러야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+452,1,He cannot teach English.,그는 영어를 가르치지 못한다.,teach,teach / teaches / taught,조동사 부정 cannot 뒤에도 동사원형
+453,2,My friends should not watch TV.,내 친구들은 TV를 보지 않는 게 좋다.,watch,watch / watches / watched,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+454,1,You can build a house.,너는 집을 짓을 수 있다.,build,build / builds / building,조동사 can 뒤에는 동사원형
+455,1,You can write a letter.,너는 편지를 쓸 수 있다.,write,write / writes / writing,조동사 can 뒤에는 동사원형
+456,2,I should not play the piano.,나는 피아노를 치지 않는 게 좋다.,play,play / plays / played,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+457,2,The children should not make a cake.,아이들은 케이크를 만들지 않는 게 좋다.,make,make / makes / made,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+458,3,My brother doesn't have to build a house.,내 남동생은 집을 짓을 필요가 없다.,build,build / builds / built,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+459,3,My parents cannot have brought my lunch.,부모님은 도시락을 가져왔을 리가 없다.,brought,brought / bring / bringing,cannot have + p.p.: ~했을 리가 없다
+460,3,My sister must have built a house.,내 여동생은 집을 지었음에 틀림없다.,built,built / build / building,must have + p.p.: ~했음에 틀림없다
+461,3,They don't have to eat lunch.,그들은 점심을 먹을 필요가 없다.,eat,eat / eats / ate,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+462,2,The teacher must learn Chinese.,선생님은 중국어를 배워야 한다.,learn,learn / learns / learning,의무를 나타내는 must 뒤에는 동사원형
+463,2,She had to drink milk yesterday.,그녀는 어제 우유를 마셔야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+464,3,The twins should have bought a new bag.,쌍둥이는 새 가방을 사야 했다. (하지 않았다),bought,bought / buy / buying,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+465,3,We may have built a house.,우리는 집을 지었을지도 모른다.,built,built / build / building,may have + p.p.: ~했을지도 모른다
+466,2,He must sing a song.,그는 노래를 불러야 한다.,sing,sing / sings / singing,의무를 나타내는 must 뒤에는 동사원형
+467,1,The twins will play soccer tomorrow.,쌍둥이는 내일 축구를 할 것이다.,play,play / plays / played,will 뒤에는 동사원형
+468,2,They must call my grandmother.,그들은 할머니께 전화를 해야 한다.,call,call / calls / calling,의무를 나타내는 must 뒤에는 동사원형
+469,2,The children must teach English.,아이들은 영어를 가르쳐야 한다.,teach,teach / teaches / teaching,의무를 나타내는 must 뒤에는 동사원형
+470,3,My brother may have opened the window.,내 남동생은 창문을 열었을지도 모른다.,opened,opened / open / opening,may have + p.p.: ~했을지도 모른다
+471,3,Mr. Kim must have gone to school.,김 선생님은 학교에 갔음에 틀림없다.,gone,gone / went / go,must have + p.p.: ~했음에 틀림없다
+472,1,The teacher cannot call my grandmother.,선생님은 할머니께 전화를 하지 못한다.,call,call / calls / called,조동사 부정 cannot 뒤에도 동사원형
+473,1,The boys can write a letter.,소년들은 편지를 쓸 수 있다.,write,write / writes / writing,조동사 can 뒤에는 동사원형
+474,3,The teacher doesn't have to fix the computer.,선생님은 컴퓨터를 고칠 필요가 없다.,fix,fix / fixes / fixed,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+475,2,The children must make a cake.,아이들은 케이크를 만들어야 한다.,make,make / makes / making,의무를 나타내는 must 뒤에는 동사원형
+476,1,They can use a smartphone.,그들은 스마트폰을 사용할 수 있다.,use,use / uses / using,조동사 can 뒤에는 동사원형
+477,1,The children cannot teach English.,아이들은 영어를 가르치지 못한다.,teach,teach / teaches / taught,조동사 부정 cannot 뒤에도 동사원형
+478,3,My parents should have made a cake.,부모님은 케이크를 만들어야 했다. (하지 않았다),made,made / make / making,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+479,3,Mina doesn't have to write a letter.,미나는 편지를 쓸 필요가 없다.,write,write / writes / wrote,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+480,1,He cannot drink milk.,그는 우유를 마시지 못한다.,drink,drink / drinks / drank,조동사 부정 cannot 뒤에도 동사원형
+481,1,They cannot eat lunch.,그들은 점심을 먹지 못한다.,eat,eat / eats / ate,조동사 부정 cannot 뒤에도 동사원형
+482,3,You should have written a letter.,너는 편지를 써야 했다. (하지 않았다),written,written / wrote / write,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+483,2,My friends have to eat lunch today.,내 친구들은 오늘 점심을 먹어야 한다.,have to,have to / has to / had to,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+484,1,I will play computer games tomorrow.,나는 내일 컴퓨터 게임을 할 것이다.,play,play / plays / played,will 뒤에는 동사원형
+485,3,She cannot have ridden a bike.,그녀는 자전거를 탔을 리가 없다.,ridden,ridden / rode / ride,cannot have + p.p.: ~했을 리가 없다
+486,3,She may have used a smartphone.,그녀는 스마트폰을 사용했을지도 모른다.,used,used / use / using,may have + p.p.: ~했을지도 모른다
+487,3,My friends cannot have brought my lunch.,내 친구들은 도시락을 가져왔을 리가 없다.,brought,brought / bring / bringing,cannot have + p.p.: ~했을 리가 없다
+488,1,They will paint the wall tomorrow.,그들은 내일 벽을 칠할 것이다.,paint,paint / paints / painted,will 뒤에는 동사원형
+489,1,The twins cannot learn Chinese.,쌍둥이는 중국어를 배우지 못한다.,learn,learn / learns / learned,조동사 부정 cannot 뒤에도 동사원형
+490,3,Mina doesn't have to invite some friends.,미나는 친구들을 초대할 필요가 없다.,invite,invite / invites / invited,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+491,3,Tom may have studied English.,톰은 영어를 공부했을지도 모른다.,studied,studied / study / studying,may have + p.p.: ~했을지도 모른다
+492,2,You had better eat lunch.,너는 점심을 먹는 게 좋겠다.,eat,eat / eats / eating,had better + 동사원형: ~하는 게 좋겠다
+493,3,You should have played computer games.,너는 컴퓨터 게임을 해야 했다. (하지 않았다),played,played / play / playing,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+494,3,The boys should have sent an email.,소년들은 이메일을 보내야 했다. (하지 않았다),sent,sent / send / sending,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+495,2,Mr. Kim should not build a house.,김 선생님은 집을 짓지 않는 게 좋다.,build,build / builds / built,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+496,3,You should have drawn a picture.,너는 그림을 그려야 했다. (하지 않았다),drawn,drawn / drew / draw,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+497,3,The boys cannot have walked to school.,소년들은 학교까지 걸었을 리가 없다.,walked,walked / walk / walking,cannot have + p.p.: ~했을 리가 없다
+498,3,The girl must have studied English.,그 소녀는 영어를 공부했음에 틀림없다.,studied,studied / study / studying,must have + p.p.: ~했음에 틀림없다
+499,3,The girl may have drawn a picture.,그 소녀는 그림을 그렸을지도 모른다.,drawn,drawn / drew / draw,may have + p.p.: ~했을지도 모른다
+500,2,The twins have to buy a new bag today.,쌍둥이는 오늘 새 가방을 사야 한다.,have to,have to / has to / had to,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+501,3,We should have sung a song.,우리는 노래를 불러야 했다. (하지 않았다),sung,sung / sang / sing,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+502,3,You must have studied English.,너는 영어를 공부했음에 틀림없다.,studied,studied / study / studying,must have + p.p.: ~했음에 틀림없다
+503,2,Jisu had to study math yesterday.,지수는 어제 수학을 공부해야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+504,2,I had to teach English yesterday.,나는 어제 영어를 가르쳐야 했다.,had to,had to / have to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+505,3,You may have washed the dishes.,너는 설거지를 했을지도 모른다.,washed,washed / wash / washing,may have + p.p.: ~했을지도 모른다
+506,1,You will draw a picture tomorrow.,너는 내일 그림을 그릴 것이다.,draw,draw / draws / drew,will 뒤에는 동사원형
+507,3,He may have taught English.,그는 영어를 가르쳤을지도 모른다.,taught,taught / teach / teaching,may have + p.p.: ~했을지도 모른다
+508,3,My brother may have held a meeting.,내 남동생은 회의를 열었을지도 모른다.,held,held / hold / holding,may have + p.p.: ~했을지도 모른다
+509,1,The twins will watch a movie tomorrow.,쌍둥이는 내일 영화를 볼 것이다.,watch,watch / watches / watched,will 뒤에는 동사원형
+510,3,My friends should have sent an email.,내 친구들은 이메일을 보내야 했다. (하지 않았다),sent,sent / send / sending,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+511,2,My brother must go to the library.,내 남동생은 도서관에 가야 한다.,go,go / goes / going,의무를 나타내는 must 뒤에는 동사원형
+512,3,She must have used a smartphone.,그녀는 스마트폰을 사용했음에 틀림없다.,used,used / use / using,must have + p.p.: ~했음에 틀림없다
+513,3,Mina doesn't have to meet my friends.,미나는 친구들을 만날 필요가 없다.,meet,meet / meets / met,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+514,2,You must make a cake.,너는 케이크를 만들어야 한다.,make,make / makes / making,의무를 나타내는 must 뒤에는 동사원형
+515,2,I have to read a book today.,나는 오늘 책을 읽어야 한다.,have to,have to / has to / had to,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+516,2,The girl should not go to the library.,그 소녀는 도서관에 가지 않는 게 좋다.,go,go / goes / went,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+517,1,My brother will hold a meeting tomorrow.,내 남동생은 내일 회의를 열 것이다.,hold,hold / holds / held,will 뒤에는 동사원형
+518,1,Tom will hold a meeting tomorrow.,톰은 내일 회의를 열 것이다.,hold,hold / holds / held,will 뒤에는 동사원형
+519,2,The students should not cook dinner.,학생들은 저녁을 요리하지 않는 게 좋다.,cook,cook / cooks / cooked,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+520,1,Mr. Kim cannot paint the wall.,김 선생님은 벽을 칠하지 못한다.,paint,paint / paints / painted,조동사 부정 cannot 뒤에도 동사원형
+521,2,Jisu has to sell old books today.,지수는 오늘 헌책을 팔아야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+522,3,I must have studied math.,나는 수학을 공부했음에 틀림없다.,studied,studied / study / studying,must have + p.p.: ~했음에 틀림없다
+523,2,I had to sell old books yesterday.,나는 어제 헌책을 팔아야 했다.,had to,had to / have to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+524,2,They had to study at the library yesterday.,그들은 어제 도서관에서 공부해야 했다.,had to,had to / have to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+525,2,My sister should not sing a song.,내 여동생은 노래를 부르지 않는 게 좋다.,sing,sing / sings / sang,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+526,3,My sister may have cooked dinner.,내 여동생은 저녁을 요리했을지도 모른다.,cooked,cooked / cook / cooking,may have + p.p.: ~했을지도 모른다
+527,1,Mr. Kim cannot sing a song.,김 선생님은 노래를 부르지 못한다.,sing,sing / sings / sang,조동사 부정 cannot 뒤에도 동사원형
+528,1,They will learn Chinese tomorrow.,그들은 내일 중국어를 배울 것이다.,learn,learn / learns / learned,will 뒤에는 동사원형
+529,2,Tom had to write a diary yesterday.,톰은 어제 일기를 써야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+530,2,My uncle should not study at the library.,삼촌은 도서관에서 공부하지 않는 게 좋다.,study,study / studies / studied,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+531,2,The girl should not go to the market.,그 소녀는 시장에 가지 않는 게 좋다.,go,go / goes / went,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+532,1,They cannot go to the library.,그들은 도서관에 가지 못한다.,go,go / goes / went,조동사 부정 cannot 뒤에도 동사원형
+533,2,I have to buy some bread today.,나는 오늘 빵을 사야 한다.,have to,have to / has to / had to,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+534,1,Jisu can study math.,지수는 수학을 공부할 수 있다.,study,study / studies / studying,조동사 can 뒤에는 동사원형
+535,2,Mr. Kim had to build a house yesterday.,김 선생님은 어제 집을 지어야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+536,1,The teacher can learn Chinese.,선생님은 중국어를 배울 수 있다.,learn,learn / learns / learning,조동사 can 뒤에는 동사원형
+537,1,Mina cannot sing a song.,미나는 노래를 부르지 못한다.,sing,sing / sings / sang,조동사 부정 cannot 뒤에도 동사원형
+538,2,The children should not wash the dishes.,아이들은 설거지를 하지 않는 게 좋다.,wash,wash / washes / washed,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+539,1,My sister cannot go to bed.,내 여동생은 잠자리에 들지 못한다.,go,go / goes / went,조동사 부정 cannot 뒤에도 동사원형
+540,3,My sister may have built a house.,내 여동생은 집을 지었을지도 모른다.,built,built / build / building,may have + p.p.: ~했을지도 모른다
+541,1,You will build a house tomorrow.,너는 내일 집을 짓을 것이다.,build,build / builds / built,will 뒤에는 동사원형
+542,3,Mina must have met my friends.,미나는 친구들을 만났음에 틀림없다.,met,met / meet / meeting,must have + p.p.: ~했음에 틀림없다
+543,3,The children may have made a cake.,아이들은 케이크를 만들었을지도 모른다.,made,made / make / making,may have + p.p.: ~했을지도 모른다
+544,2,Jisu should not eat an apple.,지수는 사과를 먹지 않는 게 좋다.,eat,eat / eats / ate,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+545,3,They may have played the piano.,그들은 피아노를 쳤을지도 모른다.,played,played / play / playing,may have + p.p.: ~했을지도 모른다
+546,1,The girl cannot drink milk.,그 소녀는 우유를 마시지 못한다.,drink,drink / drinks / drank,조동사 부정 cannot 뒤에도 동사원형
+547,1,May I watch a movie?,제가 영화를 봐도 될까요?,watch,watch / watches / watching,May I + 동사원형 ~?: ~해도 될까요?
+548,2,I must go to bed.,나는 잠자리에 들어야 한다.,go,go / goes / going,의무를 나타내는 must 뒤에는 동사원형
+549,2,You should not wash the dishes.,너는 설거지를 하지 않는 게 좋다.,wash,wash / washes / washed,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+550,1,My friends can buy a new bag.,내 친구들은 새 가방을 살 수 있다.,buy,buy / buys / buying,조동사 can 뒤에는 동사원형
+551,2,My sister must watch TV.,내 여동생은 TV를 봐야 한다.,watch,watch / watches / watching,의무를 나타내는 must 뒤에는 동사원형
+552,2,My friends had to read a book yesterday.,내 친구들은 어제 책을 읽어야 했다.,had to,had to / have to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+553,3,The boys may have brought my lunch.,소년들은 도시락을 가져왔을지도 모른다.,brought,brought / bring / bringing,may have + p.p.: ~했을지도 모른다
+554,3,Mr. Kim must have played soccer.,김 선생님은 축구를 했음에 틀림없다.,played,played / play / playing,must have + p.p.: ~했음에 틀림없다
+555,3,Our class may have cleaned the room.,우리 반은 방을 청소했을지도 모른다.,cleaned,cleaned / clean / cleaning,may have + p.p.: ~했을지도 모른다
+556,2,We had to build a house yesterday.,우리는 어제 집을 지어야 했다.,had to,had to / have to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+557,3,He must have sung a song.,그는 노래를 불렀음에 틀림없다.,sung,sung / sang / sing,must have + p.p.: ~했음에 틀림없다
+558,1,You cannot run in the park.,너는 공원에서 달리지 못한다.,run,run / runs / ran,조동사 부정 cannot 뒤에도 동사원형
+559,2,They should not play the piano.,그들은 피아노를 치지 않는 게 좋다.,play,play / plays / played,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+560,1,My friends cannot clean the room.,내 친구들은 방을 청소하지 못한다.,clean,clean / cleans / cleaned,조동사 부정 cannot 뒤에도 동사원형
+561,2,You had better ride a bike.,너는 자전거를 타는 게 좋겠다.,ride,ride / rides / riding,had better + 동사원형: ~하는 게 좋겠다
+562,2,The children had to buy some bread yesterday.,아이들은 어제 빵을 사야 했다.,had to,had to / have to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+563,2,I should not carry the bag.,나는 가방을 들지 않는 게 좋다.,carry,carry / carries / carried,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+564,2,The boys have to walk to school today.,소년들은 오늘 학교까지 걸어야 한다.,have to,have to / has to / had to,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+565,3,We must have played computer games.,우리는 컴퓨터 게임을 했음에 틀림없다.,played,played / play / playing,must have + p.p.: ~했음에 틀림없다
+566,3,The girl doesn't have to go to the library.,그 소녀는 도서관에 갈 필요가 없다.,go,go / goes / went,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+567,1,My uncle cannot go to the park.,삼촌은 공원에 가지 못한다.,go,go / goes / went,조동사 부정 cannot 뒤에도 동사원형
+568,1,My parents can buy a new bag.,부모님은 새 가방을 살 수 있다.,buy,buy / buys / buying,조동사 can 뒤에는 동사원형
+569,1,My friends can clean the room.,내 친구들은 방을 청소할 수 있다.,clean,clean / cleans / cleaning,조동사 can 뒤에는 동사원형
+570,1,Jisu can fix the computer.,지수는 컴퓨터를 고칠 수 있다.,fix,fix / fixes / fixing,조동사 can 뒤에는 동사원형
+571,1,The boys cannot sing a song.,소년들은 노래를 부르지 못한다.,sing,sing / sings / sang,조동사 부정 cannot 뒤에도 동사원형
+572,1,The twins cannot write a letter.,쌍둥이는 편지를 쓰지 못한다.,write,write / writes / wrote,조동사 부정 cannot 뒤에도 동사원형
+573,2,Mina has to fix the computer today.,미나는 오늘 컴퓨터를 고쳐야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+574,1,I cannot play the piano.,나는 피아노를 치지 못한다.,play,play / plays / played,조동사 부정 cannot 뒤에도 동사원형
+575,3,You should have studied English.,너는 영어를 공부해야 했다. (하지 않았다),studied,studied / study / studying,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+576,1,I can buy some bread.,나는 빵을 살 수 있다.,buy,buy / buys / buying,조동사 can 뒤에는 동사원형
+577,3,Mr. Kim doesn't have to draw a picture.,김 선생님은 그림을 그릴 필요가 없다.,draw,draw / draws / drew,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+578,3,The twins don't have to drink milk.,쌍둥이는 우유를 마실 필요가 없다.,drink,drink / drinks / drank,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+579,3,The teacher cannot have found a wallet.,선생님은 지갑을 찾았을 리가 없다.,found,found / find / finding,cannot have + p.p.: ~했을 리가 없다
+580,1,I cannot play computer games.,나는 컴퓨터 게임을 하지 못한다.,play,play / plays / played,조동사 부정 cannot 뒤에도 동사원형
+581,2,The students must watch a movie.,학생들은 영화를 봐야 한다.,watch,watch / watches / watching,의무를 나타내는 must 뒤에는 동사원형
+582,3,They don't have to use a smartphone.,그들은 스마트폰을 사용할 필요가 없다.,use,use / uses / used,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+583,3,My parents don't have to buy a new bag.,부모님은 새 가방을 살 필요가 없다.,buy,buy / buys / bought,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+584,1,The children will make a cake tomorrow.,아이들은 내일 케이크를 만들 것이다.,make,make / makes / made,will 뒤에는 동사원형
+585,2,Mr. Kim must eat an apple.,김 선생님은 사과를 먹어야 한다.,eat,eat / eats / eating,의무를 나타내는 must 뒤에는 동사원형
+586,2,The children must ride a bike.,아이들은 자전거를 타야 한다.,ride,ride / rides / riding,의무를 나타내는 must 뒤에는 동사원형
+587,2,We should not play computer games.,우리는 컴퓨터 게임을 하지 않는 게 좋다.,play,play / plays / played,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+588,1,My sister will go to bed tomorrow.,내 여동생은 내일 잠자리에 들 것이다.,go,go / goes / went,will 뒤에는 동사원형
+589,1,May I carry the bag?,제가 가방을 들어도 될까요?,carry,carry / carries / carrying,May I + 동사원형 ~?: ~해도 될까요?
+590,3,The girl may have gone to the market.,그 소녀는 시장에 갔을지도 모른다.,gone,gone / went / go,may have + p.p.: ~했을지도 모른다
+591,2,My parents must swim in the river.,부모님은 강에서 수영해야 한다.,swim,swim / swims / swimming,의무를 나타내는 must 뒤에는 동사원형
+592,2,My uncle had to wash the dishes yesterday.,삼촌은 어제 설거지를 해야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+593,2,The boys had to carry the bag yesterday.,소년들은 어제 가방을 들어야 했다.,had to,had to / have to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+594,1,The students cannot learn Chinese.,학생들은 중국어를 배우지 못한다.,learn,learn / learns / learned,조동사 부정 cannot 뒤에도 동사원형
+595,2,Mina must invite some friends.,미나는 친구들을 초대해야 한다.,invite,invite / invites / inviting,의무를 나타내는 must 뒤에는 동사원형
+596,3,The girl cannot have gone to the library.,그 소녀는 도서관에 갔을 리가 없다.,gone,gone / went / go,cannot have + p.p.: ~했을 리가 없다
+597,1,He will love music tomorrow.,그는 내일 음악을 사랑할 것이다.,love,love / loves / loved,will 뒤에는 동사원형
+598,1,May I go to school?,제가 학교에 가도 될까요?,go,go / goes / going,May I + 동사원형 ~?: ~해도 될까요?
+599,3,He should have played computer games.,그는 컴퓨터 게임을 해야 했다. (하지 않았다),played,played / play / playing,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+600,1,Our class can build a model house.,우리 반은 모형 집을 만들 수 있다.,build,build / builds / building,조동사 can 뒤에는 동사원형
+601,2,The children must buy some bread.,아이들은 빵을 사야 한다.,buy,buy / buys / buying,의무를 나타내는 must 뒤에는 동사원형
+602,3,The students cannot have eaten lunch.,학생들은 점심을 먹었을 리가 없다.,eaten,eaten / ate / eat,cannot have + p.p.: ~했을 리가 없다
+603,2,My friends have to sing a song today.,내 친구들은 오늘 노래를 불러야 한다.,have to,have to / has to / had to,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+604,2,The twins must play soccer.,쌍둥이는 축구를 해야 한다.,play,play / plays / playing,의무를 나타내는 must 뒤에는 동사원형
+605,2,I would like to study at the library.,나는 도서관에서 공부하고 싶다.,study,study / studies / studying,would like to + 동사원형: ~하고 싶다
+606,3,My uncle may have brought my lunch.,삼촌은 도시락을 가져왔을지도 모른다.,brought,brought / bring / bringing,may have + p.p.: ~했을지도 모른다
+607,1,My brother cannot use a smartphone.,내 남동생은 스마트폰을 사용하지 못한다.,use,use / uses / used,조동사 부정 cannot 뒤에도 동사원형
+608,3,My parents cannot have bought a new bag.,부모님은 새 가방을 샀을 리가 없다.,bought,bought / buy / buying,cannot have + p.p.: ~했을 리가 없다
+609,2,She should not cook dinner.,그녀는 저녁을 요리하지 않는 게 좋다.,cook,cook / cooks / cooked,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+610,3,Tom doesn't have to help my mother.,톰은 어머니를 도와드릴 필요가 없다.,help,help / helps / helped,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+611,2,They had to buy some bread yesterday.,그들은 어제 빵을 사야 했다.,had to,had to / have to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+612,1,She cannot buy some bread.,그녀는 빵을 사지 못한다.,buy,buy / buys / bought,조동사 부정 cannot 뒤에도 동사원형
+613,1,The girl will go to the library tomorrow.,그 소녀는 내일 도서관에 갈 것이다.,go,go / goes / went,will 뒤에는 동사원형
+614,2,Our class must clean the room.,우리 반은 방을 청소해야 한다.,clean,clean / cleans / cleaning,의무를 나타내는 must 뒤에는 동사원형
+615,3,My uncle doesn't have to go to school.,삼촌은 학교에 갈 필요가 없다.,go,go / goes / went,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+616,1,Our class can carry the bag.,우리 반은 가방을 들 수 있다.,carry,carry / carries / carrying,조동사 can 뒤에는 동사원형
+617,1,Mina can run in the park.,미나는 공원에서 달릴 수 있다.,run,run / runs / running,조동사 can 뒤에는 동사원형
+618,2,My sister must read a book.,내 여동생은 책을 읽어야 한다.,read,read / reads / reading,의무를 나타내는 must 뒤에는 동사원형
+619,3,You may have drawn a picture.,너는 그림을 그렸을지도 모른다.,drawn,drawn / drew / draw,may have + p.p.: ~했을지도 모른다
+620,2,They must buy some bread.,그들은 빵을 사야 한다.,buy,buy / buys / buying,의무를 나타내는 must 뒤에는 동사원형
+621,2,Our class has to fix the computer today.,우리 반은 오늘 컴퓨터를 고쳐야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+622,3,Mr. Kim may have drawn a picture.,김 선생님은 그림을 그렸을지도 모른다.,drawn,drawn / drew / draw,may have + p.p.: ~했을지도 모른다
+623,1,You will send an email tomorrow.,너는 내일 이메일을 보낼 것이다.,send,send / sends / sent,will 뒤에는 동사원형
+624,2,Jisu has to go to the library today.,지수는 오늘 도서관에 가야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+625,1,Our class will write a letter tomorrow.,우리 반은 내일 편지를 쓸 것이다.,write,write / writes / wrote,will 뒤에는 동사원형
+626,1,May I buy some bread?,제가 빵을 사도 될까요?,buy,buy / buys / buying,May I + 동사원형 ~?: ~해도 될까요?
+627,3,My brother should have built a house.,내 남동생은 집을 지어야 했다. (하지 않았다),built,built / build / building,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+628,2,My parents have to love music today.,부모님은 오늘 음악을 사랑해야 한다.,have to,have to / has to / had to,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+629,2,The teacher must love music.,선생님은 음악을 사랑해야 한다.,love,love / loves / loving,의무를 나타내는 must 뒤에는 동사원형
+630,2,Mr. Kim should not eat an apple.,김 선생님은 사과를 먹지 않는 게 좋다.,eat,eat / eats / ate,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+631,3,They should have played the piano.,그들은 피아노를 쳐야 했다. (하지 않았다),played,played / play / playing,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+632,1,The students can write a diary.,학생들은 일기를 쓸 수 있다.,write,write / writes / writing,조동사 can 뒤에는 동사원형
+633,2,My parents should not study at the library.,부모님은 도서관에서 공부하지 않는 게 좋다.,study,study / studies / studied,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+634,3,He should have helped my mother.,그는 어머니를 도와드려야 했다. (하지 않았다),helped,helped / help / helping,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+635,2,The teacher had to eat lunch yesterday.,선생님은 어제 점심을 먹어야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+636,1,Mina will go to bed tomorrow.,미나는 내일 잠자리에 들 것이다.,go,go / goes / went,will 뒤에는 동사원형
+637,3,The boys may have ridden a bike.,소년들은 자전거를 탔을지도 모른다.,ridden,ridden / rode / ride,may have + p.p.: ~했을지도 모른다
+638,3,My sister doesn't have to watch TV.,내 여동생은 TV를 볼 필요가 없다.,watch,watch / watches / watched,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+639,1,I will teach English tomorrow.,나는 내일 영어를 가르칠 것이다.,teach,teach / teaches / taught,will 뒤에는 동사원형
+640,1,The girl can study English.,그 소녀는 영어를 공부할 수 있다.,study,study / studies / studying,조동사 can 뒤에는 동사원형
+641,1,We cannot call my grandmother.,우리는 할머니께 전화를 하지 못한다.,call,call / calls / called,조동사 부정 cannot 뒤에도 동사원형
+642,1,Tom can visit my uncle.,톰은 삼촌을 방문할 수 있다.,visit,visit / visits / visiting,조동사 can 뒤에는 동사원형
+643,3,He doesn't have to meet my friends.,그는 친구들을 만날 필요가 없다.,meet,meet / meets / met,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+644,1,Tom can study English.,톰은 영어를 공부할 수 있다.,study,study / studies / studying,조동사 can 뒤에는 동사원형
+645,1,You will study English tomorrow.,너는 내일 영어를 공부할 것이다.,study,study / studies / studied,will 뒤에는 동사원형
+646,3,Mina should have played the piano.,미나는 피아노를 쳐야 했다. (하지 않았다),played,played / play / playing,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+647,3,My friends don't have to watch TV.,내 친구들은 TV를 볼 필요가 없다.,watch,watch / watches / watched,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+648,1,Jisu will sell old books tomorrow.,지수는 내일 헌책을 팔 것이다.,sell,sell / sells / sold,will 뒤에는 동사원형
+649,3,Tom should have swum in the pool.,톰은 수영장에서 수영해야 했다. (하지 않았다),swum,swum / swam / swim,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+650,2,Mr. Kim must play computer games.,김 선생님은 컴퓨터 게임을 해야 한다.,play,play / plays / playing,의무를 나타내는 must 뒤에는 동사원형
+651,1,The children will buy some bread tomorrow.,아이들은 내일 빵을 살 것이다.,buy,buy / buys / bought,will 뒤에는 동사원형
+652,1,The boys can walk to school.,소년들은 학교까지 걷을 수 있다.,walk,walk / walks / walking,조동사 can 뒤에는 동사원형
+653,1,May I find a wallet?,제가 지갑을 찾아도 될까요?,find,find / finds / finding,May I + 동사원형 ~?: ~해도 될까요?
+654,1,He can go to the library.,그는 도서관에 갈 수 있다.,go,go / goes / going,조동사 can 뒤에는 동사원형
+655,1,We can buy some bread.,우리는 빵을 살 수 있다.,buy,buy / buys / buying,조동사 can 뒤에는 동사원형
+656,2,My sister had to learn Chinese yesterday.,내 여동생은 어제 중국어를 배워야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+657,1,The twins cannot make a cake.,쌍둥이는 케이크를 만들지 못한다.,make,make / makes / made,조동사 부정 cannot 뒤에도 동사원형
+658,3,Jisu may have eaten an apple.,지수는 사과를 먹었을지도 모른다.,eaten,eaten / ate / eat,may have + p.p.: ~했을지도 모른다
+659,1,My sister can study at the library.,내 여동생은 도서관에서 공부할 수 있다.,study,study / studies / studying,조동사 can 뒤에는 동사원형
+660,3,She must have fixed the computer.,그녀는 컴퓨터를 고쳤음에 틀림없다.,fixed,fixed / fix / fixing,must have + p.p.: ~했음에 틀림없다
+661,1,He will drink milk tomorrow.,그는 내일 우유를 마실 것이다.,drink,drink / drinks / drank,will 뒤에는 동사원형
+662,3,The students should have walked to school.,학생들은 학교까지 걸어야 했다. (하지 않았다),walked,walked / walk / walking,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+663,1,The girl can visit my uncle.,그 소녀는 삼촌을 방문할 수 있다.,visit,visit / visits / visiting,조동사 can 뒤에는 동사원형
+664,1,May I help my mother?,제가 어머니를 도와드려도 될까요?,help,help / helps / helping,May I + 동사원형 ~?: ~해도 될까요?
+665,1,My brother will use a smartphone tomorrow.,내 남동생은 내일 스마트폰을 사용할 것이다.,use,use / uses / used,will 뒤에는 동사원형
+666,1,She can fix the computer.,그녀는 컴퓨터를 고칠 수 있다.,fix,fix / fixes / fixing,조동사 can 뒤에는 동사원형
+667,3,Our class cannot have played the piano.,우리 반은 피아노를 쳤을 리가 없다.,played,played / play / playing,cannot have + p.p.: ~했을 리가 없다
+668,1,My friends can swim in the river.,내 친구들은 강에서 수영할 수 있다.,swim,swim / swims / swimming,조동사 can 뒤에는 동사원형
+669,3,My sister cannot have bought some bread.,내 여동생은 빵을 샀을 리가 없다.,bought,bought / buy / buying,cannot have + p.p.: ~했을 리가 없다
+670,2,You had better fix the computer.,너는 컴퓨터를 고치는 게 좋겠다.,fix,fix / fixes / fixing,had better + 동사원형: ~하는 게 좋겠다
+671,3,You must have built a house.,너는 집을 지었음에 틀림없다.,built,built / build / building,must have + p.p.: ~했음에 틀림없다
+672,3,The boys cannot have sung a song.,소년들은 노래를 불렀을 리가 없다.,sung,sung / sang / sing,cannot have + p.p.: ~했을 리가 없다
+673,2,The girl must run in the park.,그 소녀는 공원에서 달려야 한다.,run,run / runs / running,의무를 나타내는 must 뒤에는 동사원형
+674,3,Mr. Kim may have eaten an apple.,김 선생님은 사과를 먹었을지도 모른다.,eaten,eaten / ate / eat,may have + p.p.: ~했을지도 모른다
+675,3,The girl should have gone to the library.,그 소녀는 도서관에 가야 했다. (하지 않았다),gone,gone / went / go,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+676,3,She should have ridden a bike.,그녀는 자전거를 타야 했다. (하지 않았다),ridden,ridden / rode / ride,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+677,2,The twins must write a letter.,쌍둥이는 편지를 써야 한다.,write,write / writes / writing,의무를 나타내는 must 뒤에는 동사원형
+678,1,My sister can swim in the river.,내 여동생은 강에서 수영할 수 있다.,swim,swim / swims / swimming,조동사 can 뒤에는 동사원형
+679,3,Mina may have played the piano.,미나는 피아노를 쳤을지도 모른다.,played,played / play / playing,may have + p.p.: ~했을지도 모른다
+680,3,I must have played computer games.,나는 컴퓨터 게임을 했음에 틀림없다.,played,played / play / playing,must have + p.p.: ~했음에 틀림없다
+681,3,My brother must have used a smartphone.,내 남동생은 스마트폰을 사용했음에 틀림없다.,used,used / use / using,must have + p.p.: ~했음에 틀림없다
+682,1,The girl can go to the market.,그 소녀는 시장에 갈 수 있다.,go,go / goes / going,조동사 can 뒤에는 동사원형
+683,3,They don't have to run in the park.,그들은 공원에서 달릴 필요가 없다.,run,run / runs / ran,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+684,3,My brother should have studied English.,내 남동생은 영어를 공부해야 했다. (하지 않았다),studied,studied / study / studying,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+685,2,The girl should not go to bed.,그 소녀는 잠자리에 들지 않는 게 좋다.,go,go / goes / went,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+686,1,Jisu can study English.,지수는 영어를 공부할 수 있다.,study,study / studies / studying,조동사 can 뒤에는 동사원형
+687,1,Mr. Kim cannot play soccer.,김 선생님은 축구를 하지 못한다.,play,play / plays / played,조동사 부정 cannot 뒤에도 동사원형
+688,1,My uncle will fix the computer tomorrow.,삼촌은 내일 컴퓨터를 고칠 것이다.,fix,fix / fixes / fixed,will 뒤에는 동사원형
+689,3,My brother should have sold old books.,내 남동생은 헌책을 팔아야 했다. (하지 않았다),sold,sold / sell / selling,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+690,3,The girl cannot have studied English.,그 소녀는 영어를 공부했을 리가 없다.,studied,studied / study / studying,cannot have + p.p.: ~했을 리가 없다
+691,2,My friends have to go to the park today.,내 친구들은 오늘 공원에 가야 한다.,have to,have to / has to / had to,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+692,1,We cannot build a house.,우리는 집을 짓지 못한다.,build,build / builds / built,조동사 부정 cannot 뒤에도 동사원형
+693,2,I had to draw a picture yesterday.,나는 어제 그림을 그려야 했다.,had to,had to / have to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+694,3,The boys don't have to carry the bag.,소년들은 가방을 들 필요가 없다.,carry,carry / carries / carried,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+695,3,You may have written a letter.,너는 편지를 썼을지도 모른다.,written,written / wrote / write,may have + p.p.: ~했을지도 모른다
+696,3,The boys cannot have made a cake.,소년들은 케이크를 만들었을 리가 없다.,made,made / make / making,cannot have + p.p.: ~했을 리가 없다
+697,3,My uncle should have eaten lunch.,삼촌은 점심을 먹어야 했다. (하지 않았다),eaten,eaten / ate / eat,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+698,2,I should not buy some bread.,나는 빵을 사지 않는 게 좋다.,buy,buy / buys / bought,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+699,1,My uncle will go to school tomorrow.,삼촌은 내일 학교에 갈 것이다.,go,go / goes / went,will 뒤에는 동사원형
+700,1,You cannot sell old books.,너는 헌책을 팔지 못한다.,sell,sell / sells / sold,조동사 부정 cannot 뒤에도 동사원형
+701,1,The children cannot make a cake.,아이들은 케이크를 만들지 못한다.,make,make / makes / made,조동사 부정 cannot 뒤에도 동사원형
+702,2,We must buy a new bag.,우리는 새 가방을 사야 한다.,buy,buy / buys / buying,의무를 나타내는 must 뒤에는 동사원형
+703,2,My uncle had to study at the library yesterday.,삼촌은 어제 도서관에서 공부해야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+704,2,The teacher has to fix the computer today.,선생님은 오늘 컴퓨터를 고쳐야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+705,2,Mr. Kim should not play computer games.,김 선생님은 컴퓨터 게임을 하지 않는 게 좋다.,play,play / plays / played,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+706,1,They will eat lunch tomorrow.,그들은 내일 점심을 먹을 것이다.,eat,eat / eats / ate,will 뒤에는 동사원형
+707,3,She doesn't have to go to the library.,그녀는 도서관에 갈 필요가 없다.,go,go / goes / went,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+708,2,Mr. Kim had to eat an apple yesterday.,김 선생님은 어제 사과를 먹어야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+709,1,I cannot go to the market.,나는 시장에 가지 못한다.,go,go / goes / went,조동사 부정 cannot 뒤에도 동사원형
+710,2,Mr. Kim should not sing a song.,김 선생님은 노래를 부르지 않는 게 좋다.,sing,sing / sings / sang,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+711,2,You must draw a picture.,너는 그림을 그려야 한다.,draw,draw / draws / drawing,의무를 나타내는 must 뒤에는 동사원형
+712,3,The students don't have to swim in the pool.,학생들은 수영장에서 수영할 필요가 없다.,swim,swim / swims / swam,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+713,3,Mina should have gone to the market.,미나는 시장에 가야 했다. (하지 않았다),gone,gone / went / go,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+714,3,He should have played the piano.,그는 피아노를 쳐야 했다. (하지 않았다),played,played / play / playing,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+715,1,They will play the piano tomorrow.,그들은 내일 피아노를 칠 것이다.,play,play / plays / played,will 뒤에는 동사원형
+716,3,The twins must have made a cake.,쌍둥이는 케이크를 만들었음에 틀림없다.,made,made / make / making,must have + p.p.: ~했음에 틀림없다
+717,2,He should not help my mother.,그는 어머니를 도와드리지 않는 게 좋다.,help,help / helps / helped,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+718,1,My parents will build a house tomorrow.,부모님은 내일 집을 짓을 것이다.,build,build / builds / built,will 뒤에는 동사원형
+719,3,My parents must have loved music.,부모님은 음악을 사랑했음에 틀림없다.,loved,loved / love / loving,must have + p.p.: ~했음에 틀림없다
+720,1,The girl will run in the park tomorrow.,그 소녀는 내일 공원에서 달릴 것이다.,run,run / runs / ran,will 뒤에는 동사원형
+721,3,My parents don't have to study at the library.,부모님은 도서관에서 공부할 필요가 없다.,study,study / studies / studied,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+722,2,Tom has to hold a meeting today.,톰은 오늘 회의를 열어야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+723,1,My uncle will teach English tomorrow.,삼촌은 내일 영어를 가르칠 것이다.,teach,teach / teaches / taught,will 뒤에는 동사원형
+724,1,Tom cannot buy a new bag.,톰은 새 가방을 사지 못한다.,buy,buy / buys / bought,조동사 부정 cannot 뒤에도 동사원형
+725,3,Tom should have helped my mother.,톰은 어머니를 도와드려야 했다. (하지 않았다),helped,helped / help / helping,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+726,3,Jisu should have gone to the market.,지수는 시장에 가야 했다. (하지 않았다),gone,gone / went / go,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+727,2,The teacher should not write a diary.,선생님은 일기를 쓰지 않는 게 좋다.,write,write / writes / wrote,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+728,2,I have to teach English today.,나는 오늘 영어를 가르쳐야 한다.,have to,have to / has to / had to,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+729,3,I cannot have ridden a bike.,나는 자전거를 탔을 리가 없다.,ridden,ridden / rode / ride,cannot have + p.p.: ~했을 리가 없다
+730,2,I must ride a bike.,나는 자전거를 타야 한다.,ride,ride / rides / riding,의무를 나타내는 must 뒤에는 동사원형
+731,1,Mina will meet my friends tomorrow.,미나는 내일 친구들을 만날 것이다.,meet,meet / meets / met,will 뒤에는 동사원형
+732,1,The boys will walk to school tomorrow.,소년들은 내일 학교까지 걷을 것이다.,walk,walk / walks / walked,will 뒤에는 동사원형
+733,3,You don't have to make a cake.,너는 케이크를 만들 필요가 없다.,make,make / makes / made,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+734,3,My uncle may have painted the wall.,삼촌은 벽을 칠했을지도 모른다.,painted,painted / paint / painting,may have + p.p.: ~했을지도 모른다
+735,1,The twins can ride a bike.,쌍둥이는 자전거를 탈 수 있다.,ride,ride / rides / riding,조동사 can 뒤에는 동사원형
+736,3,Mr. Kim must have ridden a bike.,김 선생님은 자전거를 탔음에 틀림없다.,ridden,ridden / rode / ride,must have + p.p.: ~했음에 틀림없다
+737,2,Jisu must study math.,지수는 수학을 공부해야 한다.,study,study / studies / studying,의무를 나타내는 must 뒤에는 동사원형
+738,2,The teacher should not love music.,선생님은 음악을 사랑하지 않는 게 좋다.,love,love / loves / loved,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+739,3,Jisu cannot have invited some friends.,지수는 친구들을 초대했을 리가 없다.,invited,invited / invite / inviting,cannot have + p.p.: ~했을 리가 없다
+740,1,Mr. Kim cannot go to the library.,김 선생님은 도서관에 가지 못한다.,go,go / goes / went,조동사 부정 cannot 뒤에도 동사원형
+741,3,She should have drunk milk.,그녀는 우유를 마셔야 했다. (하지 않았다),drunk,drunk / drank / drink,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+742,3,My brother may have cooked dinner.,내 남동생은 저녁을 요리했을지도 모른다.,cooked,cooked / cook / cooking,may have + p.p.: ~했을지도 모른다
+743,1,The teacher will study math tomorrow.,선생님은 내일 수학을 공부할 것이다.,study,study / studies / studied,will 뒤에는 동사원형
+744,3,My uncle should have washed the dishes.,삼촌은 설거지를 해야 했다. (하지 않았다),washed,washed / wash / washing,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+745,1,My sister will swim in the river tomorrow.,내 여동생은 내일 강에서 수영할 것이다.,swim,swim / swims / swam,will 뒤에는 동사원형
+746,2,Our class had to fix the computer yesterday.,우리 반은 어제 컴퓨터를 고쳐야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+747,3,She should have bought some bread.,그녀는 빵을 사야 했다. (하지 않았다),bought,bought / buy / buying,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+748,1,They cannot learn Chinese.,그들은 중국어를 배우지 못한다.,learn,learn / learns / learned,조동사 부정 cannot 뒤에도 동사원형
+749,1,My sister will sing a song tomorrow.,내 여동생은 내일 노래를 부를 것이다.,sing,sing / sings / sang,will 뒤에는 동사원형
+750,3,They should have bought some bread.,그들은 빵을 사야 했다. (하지 않았다),bought,bought / buy / buying,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+751,1,We cannot find a wallet.,우리는 지갑을 찾지 못한다.,find,find / finds / found,조동사 부정 cannot 뒤에도 동사원형
+752,2,My parents should not write a diary.,부모님은 일기를 쓰지 않는 게 좋다.,write,write / writes / wrote,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+753,3,We should have taken a shower.,우리는 샤워를 해야 했다. (하지 않았다),taken,taken / took / take,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+754,1,The children can cook dinner.,아이들은 저녁을 요리할 수 있다.,cook,cook / cooks / cooking,조동사 can 뒤에는 동사원형
+755,1,The twins can make a cake.,쌍둥이는 케이크를 만들 수 있다.,make,make / makes / making,조동사 can 뒤에는 동사원형
+756,2,My uncle had to go to the park yesterday.,삼촌은 어제 공원에 가야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+757,3,Jisu should have studied math.,지수는 수학을 공부해야 했다. (하지 않았다),studied,studied / study / studying,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+758,3,Jisu doesn't have to open the window.,지수는 창문을 열 필요가 없다.,open,open / opens / opened,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+759,2,You had better finish the work.,너는 일을 끝내는 게 좋겠다.,finish,finish / finishes / finishing,had better + 동사원형: ~하는 게 좋겠다
+760,3,She cannot have taken a shower.,그녀는 샤워를 했을 리가 없다.,taken,taken / took / take,cannot have + p.p.: ~했을 리가 없다
+761,3,The children may have helped my mother.,아이들은 어머니를 도와드렸을지도 모른다.,helped,helped / help / helping,may have + p.p.: ~했을지도 모른다
+762,2,You had better take a shower.,너는 샤워를 하는 게 좋겠다.,take,take / takes / taking,had better + 동사원형: ~하는 게 좋겠다
+763,1,The boys can send an email.,소년들은 이메일을 보낼 수 있다.,send,send / sends / sending,조동사 can 뒤에는 동사원형
+764,3,My parents don't have to play the piano.,부모님은 피아노를 칠 필요가 없다.,play,play / plays / played,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+765,2,He has to meet my friends today.,그는 오늘 친구들을 만나야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+766,1,Our class will call my grandmother tomorrow.,우리 반은 내일 할머니께 전화를 할 것이다.,call,call / calls / called,will 뒤에는 동사원형
+767,1,You will buy some bread tomorrow.,너는 내일 빵을 살 것이다.,buy,buy / buys / bought,will 뒤에는 동사원형
+768,2,They must go to the library.,그들은 도서관에 가야 한다.,go,go / goes / going,의무를 나타내는 must 뒤에는 동사원형
+769,1,They cannot buy some bread.,그들은 빵을 사지 못한다.,buy,buy / buys / bought,조동사 부정 cannot 뒤에도 동사원형
+770,1,Jisu cannot eat an apple.,지수는 사과를 먹지 못한다.,eat,eat / eats / ate,조동사 부정 cannot 뒤에도 동사원형
+771,2,The girl had to draw a picture yesterday.,그 소녀는 어제 그림을 그려야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+772,3,Tom may have played computer games.,톰은 컴퓨터 게임을 했을지도 모른다.,played,played / play / playing,may have + p.p.: ~했을지도 모른다
+773,2,She had to take a shower yesterday.,그녀는 어제 샤워를 해야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+774,1,My uncle will wash the dishes tomorrow.,삼촌은 내일 설거지를 할 것이다.,wash,wash / washes / washed,will 뒤에는 동사원형
+775,2,We had to find a wallet yesterday.,우리는 어제 지갑을 찾아야 했다.,had to,had to / have to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+776,1,The boys can sing a song.,소년들은 노래를 부를 수 있다.,sing,sing / sings / singing,조동사 can 뒤에는 동사원형
+777,3,Mr. Kim should have played soccer.,김 선생님은 축구를 해야 했다. (하지 않았다),played,played / play / playing,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+778,2,The boys had to play computer games yesterday.,소년들은 어제 컴퓨터 게임을 해야 했다.,had to,had to / have to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+779,3,My uncle doesn't have to bring my lunch.,삼촌은 도시락을 가져올 필요가 없다.,bring,bring / brings / brought,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+780,3,My uncle cannot have eaten lunch.,삼촌은 점심을 먹었을 리가 없다.,eaten,eaten / ate / eat,cannot have + p.p.: ~했을 리가 없다
+781,1,The boys will sing a song tomorrow.,소년들은 내일 노래를 부를 것이다.,sing,sing / sings / sang,will 뒤에는 동사원형
+782,1,Mina cannot play the piano.,미나는 피아노를 치지 못한다.,play,play / plays / played,조동사 부정 cannot 뒤에도 동사원형
+783,3,Mr. Kim must have painted the wall.,김 선생님은 벽을 칠했음에 틀림없다.,painted,painted / paint / painting,must have + p.p.: ~했음에 틀림없다
+784,3,The twins don't have to write a letter.,쌍둥이는 편지를 쓸 필요가 없다.,write,write / writes / wrote,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+785,1,You can make a cake.,너는 케이크를 만들 수 있다.,make,make / makes / making,조동사 can 뒤에는 동사원형
+786,1,The girl cannot go to bed.,그 소녀는 잠자리에 들지 못한다.,go,go / goes / went,조동사 부정 cannot 뒤에도 동사원형
+787,3,They may have eaten lunch.,그들은 점심을 먹었을지도 모른다.,eaten,eaten / ate / eat,may have + p.p.: ~했을지도 모른다
+788,2,My uncle must bring my lunch.,삼촌은 도시락을 가져와야 한다.,bring,bring / brings / bringing,의무를 나타내는 must 뒤에는 동사원형
+789,1,The students can read the newspaper.,학생들은 신문을 읽을 수 있다.,read,read / reads / reading,조동사 can 뒤에는 동사원형
+790,2,The boys had to write a letter yesterday.,소년들은 어제 편지를 써야 했다.,had to,had to / have to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+791,3,The students may have sung a song.,학생들은 노래를 불렀을지도 모른다.,sung,sung / sang / sing,may have + p.p.: ~했을지도 모른다
+792,2,The children must wash the dishes.,아이들은 설거지를 해야 한다.,wash,wash / washes / washing,의무를 나타내는 must 뒤에는 동사원형
+793,3,My brother cannot have opened the window.,내 남동생은 창문을 열었을 리가 없다.,opened,opened / open / opening,cannot have + p.p.: ~했을 리가 없다
+794,2,The teacher had to buy some bread yesterday.,선생님은 어제 빵을 사야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+795,3,Jisu should have eaten an apple.,지수는 사과를 먹어야 했다. (하지 않았다),eaten,eaten / ate / eat,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+796,2,Mina had to fix the computer yesterday.,미나는 어제 컴퓨터를 고쳐야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+797,3,My sister cannot have learned Chinese.,내 여동생은 중국어를 배웠을 리가 없다.,learned,learned / learn / learning,cannot have + p.p.: ~했을 리가 없다
+798,2,We have to watch a movie today.,우리는 오늘 영화를 봐야 한다.,have to,have to / has to / had to,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+799,1,You can draw a picture.,너는 그림을 그릴 수 있다.,draw,draw / draws / drawing,조동사 can 뒤에는 동사원형
+800,3,Mr. Kim cannot have sung a song.,김 선생님은 노래를 불렀을 리가 없다.,sung,sung / sang / sing,cannot have + p.p.: ~했을 리가 없다
+801,1,The twins can go to bed.,쌍둥이는 잠자리에 들 수 있다.,go,go / goes / going,조동사 can 뒤에는 동사원형
+802,1,I can study math.,나는 수학을 공부할 수 있다.,study,study / studies / studying,조동사 can 뒤에는 동사원형
+803,3,We should have swum in the river.,우리는 강에서 수영해야 했다. (하지 않았다),swum,swum / swam / swim,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+804,2,Tom has to watch TV today.,톰은 오늘 TV를 봐야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+805,3,The teacher must have eaten lunch.,선생님은 점심을 먹었음에 틀림없다.,eaten,eaten / ate / eat,must have + p.p.: ~했음에 틀림없다
+806,2,The boys have to send an email today.,소년들은 오늘 이메일을 보내야 한다.,have to,have to / has to / had to,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+807,1,The teacher can call my grandmother.,선생님은 할머니께 전화를 할 수 있다.,call,call / calls / calling,조동사 can 뒤에는 동사원형
+808,2,The girl should not draw a picture.,그 소녀는 그림을 그리지 않는 게 좋다.,draw,draw / draws / drew,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+809,3,The students cannot have walked to school.,학생들은 학교까지 걸었을 리가 없다.,walked,walked / walk / walking,cannot have + p.p.: ~했을 리가 없다
+810,1,The children can read a book.,아이들은 책을 읽을 수 있다.,read,read / reads / reading,조동사 can 뒤에는 동사원형
+811,2,My uncle has to bring my lunch today.,삼촌은 오늘 도시락을 가져와야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+812,1,Mina can eat an apple.,미나는 사과를 먹을 수 있다.,eat,eat / eats / eating,조동사 can 뒤에는 동사원형
+813,1,Mina will eat an apple tomorrow.,미나는 내일 사과를 먹을 것이다.,eat,eat / eats / ate,will 뒤에는 동사원형
+814,2,She should not use a smartphone.,그녀는 스마트폰을 사용하지 않는 게 좋다.,use,use / uses / used,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+815,1,The children can read the newspaper.,아이들은 신문을 읽을 수 있다.,read,read / reads / reading,조동사 can 뒤에는 동사원형
+816,1,Mina will invite some friends tomorrow.,미나는 내일 친구들을 초대할 것이다.,invite,invite / invites / invited,will 뒤에는 동사원형
+817,1,My uncle will swim in the pool tomorrow.,삼촌은 내일 수영장에서 수영할 것이다.,swim,swim / swims / swam,will 뒤에는 동사원형
+818,1,I cannot study math.,나는 수학을 공부하지 못한다.,study,study / studies / studied,조동사 부정 cannot 뒤에도 동사원형
+819,1,The girl cannot study English.,그 소녀는 영어를 공부하지 못한다.,study,study / studies / studied,조동사 부정 cannot 뒤에도 동사원형
+820,2,Mr. Kim had to sing a song yesterday.,김 선생님은 어제 노래를 불러야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+821,2,They have to play the piano today.,그들은 오늘 피아노를 쳐야 한다.,have to,have to / has to / had to,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+822,2,We have to find a wallet today.,우리는 오늘 지갑을 찾아야 한다.,have to,have to / has to / had to,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+823,3,Our class cannot have written a letter.,우리 반은 편지를 썼을 리가 없다.,written,written / wrote / write,cannot have + p.p.: ~했을 리가 없다
+824,2,My brother had to hold a meeting yesterday.,내 남동생은 어제 회의를 열어야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+825,3,He doesn't have to help my mother.,그는 어머니를 도와드릴 필요가 없다.,help,help / helps / helped,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+826,3,The girl cannot have swum in the river.,그 소녀는 강에서 수영했을 리가 없다.,swum,swum / swam / swim,cannot have + p.p.: ~했을 리가 없다
+827,1,She will drink milk tomorrow.,그녀는 내일 우유를 마실 것이다.,drink,drink / drinks / drank,will 뒤에는 동사원형
+828,2,Tom had to go to the library yesterday.,톰은 어제 도서관에 가야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+829,3,Mr. Kim may have sung a song.,김 선생님은 노래를 불렀을지도 모른다.,sung,sung / sang / sing,may have + p.p.: ~했을지도 모른다
+830,3,My brother cannot have studied English.,내 남동생은 영어를 공부했을 리가 없다.,studied,studied / study / studying,cannot have + p.p.: ~했을 리가 없다
+831,2,I would like to send an email.,나는 이메일을 보내고 싶다.,send,send / sends / sending,would like to + 동사원형: ~하고 싶다
+832,2,The students had to fix the computer yesterday.,학생들은 어제 컴퓨터를 고쳐야 했다.,had to,had to / have to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+833,2,I would like to clean the room.,나는 방을 청소하고 싶다.,clean,clean / cleans / cleaning,would like to + 동사원형: ~하고 싶다
+834,1,She cannot ride a bike.,그녀는 자전거를 타지 못한다.,ride,ride / rides / rode,조동사 부정 cannot 뒤에도 동사원형
+835,2,I should not go to bed.,나는 잠자리에 들지 않는 게 좋다.,go,go / goes / went,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+836,1,You can play computer games.,너는 컴퓨터 게임을 할 수 있다.,play,play / plays / playing,조동사 can 뒤에는 동사원형
+837,1,They can read a book.,그들은 책을 읽을 수 있다.,read,read / reads / reading,조동사 can 뒤에는 동사원형
+838,1,Mr. Kim can sing a song.,김 선생님은 노래를 부를 수 있다.,sing,sing / sings / singing,조동사 can 뒤에는 동사원형
+839,2,The twins have to write a letter today.,쌍둥이는 오늘 편지를 써야 한다.,have to,have to / has to / had to,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+840,2,He had to play computer games yesterday.,그는 어제 컴퓨터 게임을 해야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+841,3,The twins should have brought my lunch.,쌍둥이는 도시락을 가져와야 했다. (하지 않았다),brought,brought / bring / bringing,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+842,3,Mr. Kim may have gone to school.,김 선생님은 학교에 갔을지도 모른다.,gone,gone / went / go,may have + p.p.: ~했을지도 모른다
+843,1,I can play the piano.,나는 피아노를 칠 수 있다.,play,play / plays / playing,조동사 can 뒤에는 동사원형
+844,1,My parents can bring my lunch.,부모님은 도시락을 가져올 수 있다.,bring,bring / brings / bringing,조동사 can 뒤에는 동사원형
+845,2,Jisu had to fix the computer yesterday.,지수는 어제 컴퓨터를 고쳐야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+846,1,Our class will wash the dishes tomorrow.,우리 반은 내일 설거지를 할 것이다.,wash,wash / washes / washed,will 뒤에는 동사원형
+847,1,May I draw a picture?,제가 그림을 그려도 될까요?,draw,draw / draws / drawing,May I + 동사원형 ~?: ~해도 될까요?
+848,2,You had better go to the library.,너는 도서관에 가는 게 좋겠다.,go,go / goes / going,had better + 동사원형: ~하는 게 좋겠다
+849,3,The teacher may have called my grandmother.,선생님은 할머니께 전화를 했을지도 모른다.,called,called / call / calling,may have + p.p.: ~했을지도 모른다
+850,3,You should have washed the dishes.,너는 설거지를 해야 했다. (하지 않았다),washed,washed / wash / washing,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+851,3,The students should have fixed the computer.,학생들은 컴퓨터를 고쳐야 했다. (하지 않았다),fixed,fixed / fix / fixing,should have + p.p.: ~했어야 했다 (하지 않아서 후회·비난)
+852,1,The teacher cannot find a wallet.,선생님은 지갑을 찾지 못한다.,find,find / finds / found,조동사 부정 cannot 뒤에도 동사원형
+853,2,The teacher had to love music yesterday.,선생님은 어제 음악을 사랑해야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+854,2,We have to sing a song today.,우리는 오늘 노래를 불러야 한다.,have to,have to / has to / had to,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+855,1,My sister cannot cook dinner.,내 여동생은 저녁을 요리하지 못한다.,cook,cook / cooks / cooked,조동사 부정 cannot 뒤에도 동사원형
+856,3,My friends must have bought a new bag.,내 친구들은 새 가방을 샀음에 틀림없다.,bought,bought / buy / buying,must have + p.p.: ~했음에 틀림없다
+857,2,He must drink milk.,그는 우유를 마셔야 한다.,drink,drink / drinks / drinking,의무를 나타내는 must 뒤에는 동사원형
+858,2,The twins should not find a wallet.,쌍둥이는 지갑을 찾지 않는 게 좋다.,find,find / finds / found,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+859,1,May I visit my uncle?,제가 삼촌을 방문해도 될까요?,visit,visit / visits / visiting,May I + 동사원형 ~?: ~해도 될까요?
+860,3,Jisu doesn't have to find a wallet.,지수는 지갑을 찾을 필요가 없다.,find,find / finds / found,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+861,2,My friends should not buy a new bag.,내 친구들은 새 가방을 사지 않는 게 좋다.,buy,buy / buys / bought,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+862,2,The twins have to bring my lunch today.,쌍둥이는 오늘 도시락을 가져와야 한다.,have to,have to / has to / had to,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+863,1,May I take a shower?,제가 샤워를 해도 될까요?,take,take / takes / taking,May I + 동사원형 ~?: ~해도 될까요?
+864,2,He has to eat an apple today.,그는 오늘 사과를 먹어야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+865,2,My sister has to go to bed today.,내 여동생은 오늘 잠자리에 들어야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+866,2,My uncle had to go to school yesterday.,삼촌은 어제 학교에 가야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+867,3,Our class doesn't have to call my grandmother.,우리 반은 할머니께 전화를 할 필요가 없다.,call,call / calls / called,don't have to: ~할 필요가 없다 (뒤에는 동사원형)
+868,3,Tom cannot have watched TV.,톰은 TV를 봤을 리가 없다.,watched,watched / watch / watching,cannot have + p.p.: ~했을 리가 없다
+869,1,My parents will play the piano tomorrow.,부모님은 내일 피아노를 칠 것이다.,play,play / plays / played,will 뒤에는 동사원형
+870,2,Jisu had to sell old books yesterday.,지수는 어제 헌책을 팔아야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+871,1,My uncle cannot wash the dishes.,삼촌은 설거지를 하지 못한다.,wash,wash / washes / washed,조동사 부정 cannot 뒤에도 동사원형
+872,2,My uncle must carry the bag.,삼촌은 가방을 들어야 한다.,carry,carry / carries / carrying,의무를 나타내는 must 뒤에는 동사원형
+873,2,I would like to carry the bag.,나는 가방을 들고 싶다.,carry,carry / carries / carrying,would like to + 동사원형: ~하고 싶다
+874,1,The girl will visit my uncle tomorrow.,그 소녀는 내일 삼촌을 방문할 것이다.,visit,visit / visits / visited,will 뒤에는 동사원형
+875,2,They had to play the piano yesterday.,그들은 어제 피아노를 쳐야 했다.,had to,had to / have to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+876,2,The students should not learn Chinese.,학생들은 중국어를 배우지 않는 게 좋다.,learn,learn / learns / learned,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+877,2,My brother should not sell old books.,내 남동생은 헌책을 팔지 않는 게 좋다.,sell,sell / sells / sold,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+878,3,Mr. Kim must have sung a song.,김 선생님은 노래를 불렀음에 틀림없다.,sung,sung / sang / sing,must have + p.p.: ~했음에 틀림없다
+879,2,He has to go to the library today.,그는 오늘 도서관에 가야 한다.,has to,has to / have to / has,"have to + 동사원형 (3인칭 단수 → has to, 현재 → had to 아님)"
+880,1,My sister will meet my friends tomorrow.,내 여동생은 내일 친구들을 만날 것이다.,meet,meet / meets / met,will 뒤에는 동사원형
+881,1,The girl cannot watch a movie.,그 소녀는 영화를 보지 못한다.,watch,watch / watches / watched,조동사 부정 cannot 뒤에도 동사원형
+882,2,My brother should not hold a meeting.,내 남동생은 회의를 열지 않는 게 좋다.,hold,hold / holds / held,should not 뒤에는 동사원형 (~하지 않는 게 좋다)
+883,1,My friends cannot send an email.,내 친구들은 이메일을 보내지 못한다.,send,send / sends / sent,조동사 부정 cannot 뒤에도 동사원형
+884,2,Tom had to watch TV yesterday.,톰은 어제 TV를 봐야 했다.,had to,had to / has to / must,과거의 의무는 had to (must에는 과거형이 없어요)
+885,1,Mr. Kim will play computer games tomorrow.,김 선생님은 내일 컴퓨터 게임을 할 것이다.,play,play / plays / played,will 뒤에는 동사원형
+886,3,My brother doesn't have to write a diary.,내 남동생은 일기를 쓸 필요가 없다.,write,write / writes / wrote,don't have to: ~할 필요가 없다 (뒤에는 동사원형)

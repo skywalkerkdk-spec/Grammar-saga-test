@@ -1,0 +1,118 @@
+﻿번호,난이도(1쉬움~3어려움),완성문장(정답 채움),해석,정답,보기,해설
+1,1,There are two cats in the room.,방에 고양이 두 마리가 있다.,are,are / is / am,There + be동사는 뒤의 명사에 수를 일치시켜요. (two cats → are)
+2,1,There is a book on the desk.,책상 위에 책이 한 권 있다.,is,is / are / be,단수 명사(a book) → There is
+3,1,I have three boxes.,나는 상자가 세 개 있다.,boxes,boxes / box / boxs,-x로 끝나는 명사의 복수형은 -es
+4,1,She has two babies.,그녀에게는 아기가 둘 있다.,babies,babies / babys / babyes,자음 + y로 끝나면 y를 i로 바꾸고 -es
+5,1,There are many children in the zoo.,동물원에는 아이들이 많다.,children,children / childs / childrens,child의 복수형은 불규칙형 children
+6,1,I need some water.,나는 물이 좀 필요하다.,water,water / waters / a water,water는 셀 수 없는 명사라 복수형·a를 쓰지 않아요.
+7,1,Be quiet in the library.,도서관에서는 조용히 해라.,Be,Be / Are / Is,명령문은 동사원형으로 시작해요. Be quiet.
+8,1,Don't run in the hallway.,복도에서 뛰지 마라.,Don't,Don't / Not / Doesn't,부정 명령문은 Don't + 동사원형
+9,1,What a nice day it is!,정말 좋은 날이구나!,What,What / How / Which,What + (a) + 형용사 + 명사 + 주어 + 동사!
+10,1,How beautiful this flower is!,이 꽃은 정말 아름답구나!,How,How / What / Such,How + 형용사 + 주어 + 동사!
+11,1,Let's go to the park.,공원에 가자.,go,go / going / to go,Let's + 동사원형 (제안)
+12,1,There are five men in the picture.,그림 속에 남자가 다섯 명 있다.,men,men / mans / mens,man의 복수형은 불규칙형 men
+13,2,What a tall boy he is!,그는 정말 키 큰 소년이구나!,he is,he is / is he / he does,감탄문의 어순은 주어 + 동사 (의문문 어순 아님)
+14,2,How fast he runs!,그는 정말 빨리 달리는구나!,he runs,he runs / does he run / runs he,How + 부사 + 주어 + 동사!
+15,2,She gave me some advice.,그녀는 내게 조언을 해 주었다.,some,some / an / many,"advice는 셀 수 없는 명사 → some, a piece of"
+16,2,I need two pieces of paper.,나는 종이 두 장이 필요하다.,pieces,pieces / papers / piece,셀 수 없는 명사는 a piece of ~ 로 세요. 복수는 pieces
+17,2,There is a lot of milk in the fridge.,냉장고에 우유가 많이 있다.,is,is / are / were,milk는 셀 수 없는 명사 → 단수 취급
+18,2,There are some students in the classroom now.,지금 교실에 학생들이 몇 명 있다.,are,are / is / was,students가 복수 + now(현재) → are
+19,2,Please pass me the salt.,소금 좀 건네주세요.,pass,pass / passing / to pass,Please + 동사원형 (공손한 명령문)
+20,2,"Be careful, or you will get hurt.","조심해라, 그렇지 않으면 다칠 것이다.",Be,Be / Are / To be,"형용사 앞 명령문은 Be ~ / 「명령문, or ~」: ~하라, 그렇지 않으면"
+21,2,"Study hard, and you will succeed.","열심히 공부해라, 그러면 성공할 것이다.",Study,Study / Studying / To study,"「명령문, and ~」: ~하라, 그러면"
+22,2,"Hurry up, or you'll miss the bus.","서둘러라, 안 그러면 버스를 놓칠 거야.",or,or / and / but,"「명령문, or ~」: 그렇지 않으면"
+23,2,My knives are very sharp.,내 칼들은 매우 날카롭다.,knives,knives / knifes / knife,-fe로 끝나는 명사는 f를 v로 바꾸고 -ves (knife → knives)
+24,2,There is no money in my wallet.,내 지갑에는 돈이 없다.,is,is / are / have,money는 셀 수 없는 명사 → is
+25,2,I want some bread for breakfast.,나는 아침으로 빵을 좀 먹고 싶다.,some,some / a / many,bread는 셀 수 없는 명사 → some
+26,2,How much water do you drink a day?,하루에 물을 얼마나 마시니?,much,much / many / few,셀 수 없는 명사에는 How much
+27,3,What interesting stories they are!,그것들은 정말 재미있는 이야기구나!,interesting,interesting / an interesting / how interesting,복수 명사 앞에는 관사 a(n)를 쓰지 않아요.
+28,3,There is a book and two pens on the desk.,책상 위에 책 한 권과 펜 두 자루가 있다.,is,is / are / were,There be 구문은 가장 가까운 주어(a book)에 수를 일치시켜요.
+29,3,There are two pens and a book on the desk.,책상 위에 펜 두 자루와 책 한 권이 있다.,are,are / is / was,가장 가까운 주어(two pens)에 일치 → are
+30,3,There seems to be a mistake.,실수가 있는 것 같다.,seems,seems / seem / seeming,There seems to be ~: 단수 주어(a mistake) → seems
+31,3,The news is true.,그 소식은 사실이다.,is,is / are / were,news는 -s로 끝나지만 단수 취급하는 명사
+32,3,Mathematics is my favorite subject.,수학은 내가 가장 좋아하는 과목이다.,is,is / are / were,학문명(-ics)은 단수 취급
+33,3,Ten dollars is not much money.,10달러는 큰돈이 아니다.,is,is / are / were,금액·시간·거리는 하나의 덩어리로 보아 단수 취급
+34,3,The police are looking for him.,경찰이 그를 찾고 있다.,are,are / is / was,the police는 복수 취급
+35,3,These scissors are sharp.,이 가위는 날카롭다.,are,are / is / was,"scissors, glasses, pants처럼 짝을 이루는 명사는 복수 취급"
+36,3,She gave me two pieces of advice.,그녀는 내게 두 가지 조언을 해 주었다.,pieces,pieces / advices / piece,advice는 셀 수 없는 명사 → two pieces of advice
+37,3,"Take the bus, or you will be late.","버스를 타라, 그렇지 않으면 늦을 것이다.",or,or / and / so,"「명령문, or ~」는 그렇지 않으면"
+38,3,Don't leave the door open.,문을 열어 두지 마라.,leave,leave / leaves / to leave,부정 명령문 Don't + 동사원형
+39,1,There is an apple in the bag.,가방 안에 사과 한 개가 있다.,is,is / are / am,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+40,1,There is a lot of water near the school.,학교 근처에 물이 많이 있다.,is,is / are / were,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+41,2,There are two boxes in the garden.,정원에 상자가 있다.,boxes,boxes / box / boxies,there are + 복수 명사. 복수형: box → boxes
+42,3,There is a lot of news on the school website.,학교 웹사이트에 소식이 많이 올라와 있다.,is,is / are / were,셀 수 없는 명사는 단수 취급 → There is
+43,1,There is a pen and two pencils on the desk.,책상 위에 펜 하나와 연필 두 자루가 있다.,is,is / are / be,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+44,1,There are three students under the tree.,나무 아래에 학생 세 명이 있다.,are,are / is / be,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+45,3,There is a lot of milk in the box.,상자에 우유가 많이 있다.,is,is / are / were,셀 수 없는 명사는 단수 취급 → There is
+46,1,There is a pen and two pencils in the bag.,가방 안에 펜 하나와 연필 두 자루가 있다.,is,is / are / be,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+47,3,There is a lot of homework to do tonight.,오늘 밤에 할 숙제가 많다.,is,is / are / were,셀 수 없는 명사는 단수 취급 → There is
+48,3,There is a lot of useful advice in this book.,이 책에는 유용한 조언이 많이 담겨 있다.,is,is / are / were,셀 수 없는 명사는 단수 취급 → There is
+49,2,There are three boxes in the garden.,정원에 상자가 있다.,boxes,boxes / box / boxies,there are + 복수 명사. 복수형: box → boxes
+50,1,There are three students in my room.,내 방에 학생 세 명이 있다.,are,are / is / be,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+51,1,There is a pen and two pencils near the school.,학교 근처에 펜 하나와 연필 두 자루가 있다.,is,is / are / be,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+52,1,There is a lot of water under the tree.,나무 아래에 물이 많이 있다.,is,is / are / were,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+53,1,There are two dogs near the school.,학교 근처에 개 두 마리가 있다.,are,are / is / am,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+54,1,There are many books on the desk.,책상 위에 책이 많이 있다.,are,are / is / was,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+55,3,Can you give me a piece of bread?,빵 하나만 줄 수 있니?,bread,bread / breads / a bread,a piece of + 셀 수 없는 명사
+56,3,There is a lot of money in the box.,상자에 돈이 많이 있다.,is,is / are / were,셀 수 없는 명사는 단수 취급 → There is
+57,3,How fast he runs!,그는 정말 빠르게 달리는구나!,runs,runs / run / is runs,감탄문: What + (a/an) + 형용사 + 명사 / How + 형용사(부사)
+58,1,There is a cat in my room.,내 방에 고양이 한 마리가 있다.,is,is / are / be,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+59,3,There is a lot of information on the website.,그 웹사이트에는 정보가 많이 있다.,is,is / are / were,셀 수 없는 명사는 단수 취급 → There is
+60,1,There is a pen and two pencils in my room.,내 방에 펜 하나와 연필 두 자루가 있다.,is,is / are / be,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+61,1,There is a lot of water on the desk.,책상 위에 물이 많이 있다.,is,is / are / were,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+62,3,There is a lot of bread in the box.,상자에 빵이 많이 있다.,is,is / are / were,셀 수 없는 명사는 단수 취급 → There is
+63,3,There is a lot of luggage in the car.,자동차 안에 짐이 많이 있다.,is,is / are / were,셀 수 없는 명사는 단수 취급 → There is
+64,1,There are two dogs in my room.,내 방에 개 두 마리가 있다.,are,are / is / am,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+65,1,I have five boxes.,나는 상자가 있다.,boxes,boxes / box / boxies,"복수 표현(three, many 등) 뒤에는 복수형 명사를 써요. (box → boxes)"
+66,3,What an interesting story!,정말 흥미로운 이야기구나!,an,an / a / the,감탄문: What + (a/an) + 형용사 + 명사 / How + 형용사(부사)
+67,2,There are some boxes in the garden.,정원에 상자가 있다.,boxes,boxes / box / boxies,there are + 복수 명사. 복수형: box → boxes
+68,1,Let me know when you arrive.,도착하면 알려 줘.,Let,Let / Make / Do,"명령문은 동사원형으로 시작. 부정은 Don't + 동사원형, 제안은 Let's + 동사원형"
+69,1,I have many boxes.,나는 상자가 있다.,boxes,boxes / box / boxies,"복수 표현(three, many 등) 뒤에는 복수형 명사를 써요. (box → boxes)"
+70,1,There are two dogs under the table.,탁자 아래에 개 두 마리가 있다.,are,are / is / am,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+71,1,There is an apple in my room.,내 방에 사과 한 개가 있다.,is,is / are / am,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+72,1,There are many books near the school.,학교 근처에 책이 많이 있다.,are,are / is / was,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+73,3,There is a lot of water in the box.,상자에 물이 많이 있다.,is,is / are / were,셀 수 없는 명사는 단수 취급 → There is
+74,1,There is a cat on the desk.,책상 위에 고양이 한 마리가 있다.,is,is / are / be,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+75,1,There is some milk in the bag.,가방 안에 우유가 조금 있다.,is,is / are / were,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+76,1,There is some milk in the school fridge.,학교 냉장고에 우유가 좀 있다.,is,is / are / were,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+77,1,There is a pen and two pencils under the tree.,나무 아래에 펜 하나와 연필 두 자루가 있다.,is,is / are / be,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+78,1,There is an apple near the school.,학교 근처에 사과 한 개가 있다.,is,is / are / am,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+79,1,There is an apple under the tree.,나무 아래에 사과 한 개가 있다.,is,is / are / am,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+80,1,There are two dogs under the tree.,나무 아래에 개 두 마리가 있다.,are,are / is / am,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+81,3,How tall the boy is!,그 소년은 정말 키가 크구나!,tall,tall / a tall / tallest,감탄문: What + (a/an) + 형용사 + 명사 / How + 형용사(부사)
+82,1,Don't be late again!,또 늦지 마라!,Don't be,Don't be / Not be / Be not,"명령문은 동사원형으로 시작. 부정은 Don't + 동사원형, 제안은 Let's + 동사원형"
+83,1,I have two boxes.,나는 상자가 있다.,boxes,boxes / box / boxies,"복수 표현(three, many 등) 뒤에는 복수형 명사를 써요. (box → boxes)"
+84,2,There are five boxes in the garden.,정원에 상자가 있다.,boxes,boxes / box / boxies,there are + 복수 명사. 복수형: box → boxes
+85,1,Please open the window.,창문을 열어 주세요.,open,open / opens / opening,"명령문은 동사원형으로 시작. 부정은 Don't + 동사원형, 제안은 Let's + 동사원형"
+86,1,There is a cat in the bag.,가방 안에 고양이 한 마리가 있다.,is,is / are / be,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+87,1,There is some milk on the desk.,책상 위에 우유가 조금 있다.,is,is / are / were,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+88,1,There are two dogs in the yard.,마당에 개 두 마리가 있다.,are,are / is / am,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+89,3,How delicious this soup is!,이 수프는 정말 맛있구나!,delicious,delicious / a delicious / deliciously,감탄문: What + (a/an) + 형용사 + 명사 / How + 형용사(부사)
+90,3,How kind you are!,너는 정말 친절하구나!,kind,kind / a kind / kindly,감탄문: What + (a/an) + 형용사 + 명사 / How + 형용사(부사)
+91,1,There is a cat near the school.,학교 근처에 고양이 한 마리가 있다.,is,is / are / be,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+92,1,Let us have lunch together.,우리 함께 점심 먹자.,Let,Let / Make / Do,"명령문은 동사원형으로 시작. 부정은 Don't + 동사원형, 제안은 Let's + 동사원형"
+93,3,There is a lot of furniture in the room.,방 안에 가구가 많이 있다.,is,is / are / were,셀 수 없는 명사는 단수 취급 → There is
+94,2,There are many boxes in the garden.,정원에 상자가 있다.,boxes,boxes / box / boxies,there are + 복수 명사. 복수형: box → boxes
+95,3,There is a lot of rice in the box.,상자에 쌀이 많이 있다.,is,is / are / were,셀 수 없는 명사는 단수 취급 → There is
+96,1,Let's go to the park.,공원에 가자.,Let's,Let's / Let / Lets,"명령문은 동사원형으로 시작. 부정은 Don't + 동사원형, 제안은 Let's + 동사원형"
+97,1,Be careful with the knife!,칼을 조심해라!,Be,Be / Are / Do,"명령문은 동사원형으로 시작. 부정은 Don't + 동사원형, 제안은 Let's + 동사원형"
+98,3,What a good idea!,정말 좋은 생각이구나!,good,good / well / goodly,감탄문: What + (a/an) + 형용사 + 명사 / How + 형용사(부사)
+99,1,There is a cat under the tree.,나무 아래에 고양이 한 마리가 있다.,is,is / are / be,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+100,1,I have some boxes.,나는 상자가 있다.,boxes,boxes / box / boxies,"복수 표현(three, many 등) 뒤에는 복수형 명사를 써요. (box → boxes)"
+101,1,There are three students near the school.,학교 근처에 학생 세 명이 있다.,are,are / is / be,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+102,1,There is a lot of water in my room.,내 방에 물이 많이 있다.,is,is / are / were,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+103,3,There is a lot of music on this playlist.,이 재생 목록에는 음악이 많이 들어 있다.,is,is / are / were,셀 수 없는 명사는 단수 취급 → There is
+104,2,How much water do you have?,물이 얼마나 있니?,water,water / waters / wateres,how much + 셀 수 없는 명사
+105,1,There are many books in my room.,내 방에 책이 많이 있다.,are,are / is / was,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+106,1,There are many books under the tree.,나무 아래에 책이 많이 있다.,are,are / is / was,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+107,1,There are many books in the bag.,가방 안에 책이 많이 있다.,are,are / is / was,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+108,1,There is some milk in my room.,내 방에 우유가 조금 있다.,is,is / are / were,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+109,1,There is a lot of water in the tank.,탱크에 물이 많이 들어 있다.,is,is / are / were,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+110,1,There is an apple on the desk.,책상 위에 사과 한 개가 있다.,is,is / are / am,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+111,2,The water is on the table.,물이 탁자 위에 있다.,water,water / waters / a water,셀 수 없는 명사는 단수 취급 (is)
+112,1,Be quiet in the library!,도서관에서는 조용히 해라!,Be,Be / Are / Is,"명령문은 동사원형으로 시작. 부정은 Don't + 동사원형, 제안은 Let's + 동사원형"
+113,1,There are three students by the desk.,책상 옆에 학생 세 명이 있다.,are,are / is / be,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+114,3,What a clever boy he is!,그는 정말 영리한 소년이구나!,clever,clever / cleverly / cleverness,감탄문: What + (a/an) + 형용사 + 명사 / How + 형용사(부사)
+115,3,How beautifully she sings!,그녀는 정말 아름답게 노래하는구나!,sings,sings / sing / singing,감탄문: What + (a/an) + 형용사 + 명사 / How + 형용사(부사)
+116,1,There is some milk in the glass.,컵에 우유가 좀 있다.,is,is / are / were,There + be동사는 뒤에 오는 명사의 수에 일치시켜요.
+117,1,Let's not be late.,늦지 말자.,be,be / are / being,"명령문은 동사원형으로 시작. 부정은 Don't + 동사원형, 제안은 Let's + 동사원형"

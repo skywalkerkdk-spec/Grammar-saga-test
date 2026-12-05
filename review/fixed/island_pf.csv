@@ -1,0 +1,881 @@
+﻿번호,난이도(1쉬움~3어려움),완성문장(정답 채움),해석,정답,보기,해설
+1,1,I have finished my homework.,나는 숙제를 끝냈다.,finished,finished / finish / finishing,have + 과거분사
+2,1,She has lived here since 2010.,그녀는 2010년부터 여기 살고 있다.,has,has / have / is,주어 she + since → has lived
+3,2,I have never seen a whale.,나는 고래를 본 적이 없다.,have,have / am / did,경험 → have + never + 과거분사
+4,2,How long have you been here?,여기 얼마나 오래 있었니?,been,been / be / was,have been (계속)
+5,3,"By the time I arrived, the train had left.",내가 도착했을 때 기차는 이미 떠났다.,had left,had left / has left / leaves,도착한 시점보다 앞선 일 → 과거완료 had left
+6,1,My sister has already learned Chinese.,내 여동생은 이미 중국어를 배웠다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 My sister에 맞는 has
+7,2,My sister has already learned Chinese.,내 여동생은 이미 중국어를 배웠다.,learned,learned / learn / learning,현재완료는 have/has + 과거분사 → learned (learn-learned-learned)
+8,2,My sister has just learned Chinese.,내 여동생은 방금 중국어를 배웠다.,learned,learned / learn / learning,현재완료 just + 과거분사 (learn-learned-learned)
+9,2,My sister hasn't learned Chinese yet.,내 여동생은 아직 중국어를 배우지 않았다.,learned,learned / learn / learning,not ~ yet: 아직 ~하지 않았다 (현재완료 부정)
+10,2,Has my sister learned Chinese yet?,내 여동생은 벌써 중국어를 배웠니?,Has,Has / Did / Is,현재완료 의문문 → Have/Has + 주어 + 과거분사
+11,2,My sister has never learned Chinese.,내 여동생은 중국어를 배운 적이 없다.,learned,learned / learn / learning,경험: never + 현재완료 (~한 적이 없다)
+12,2,Has my sister ever learned Chinese?,내 여동생은 중국어를 배운 적이 있니?,learned,learned / learn / learning,경험을 묻는 ever + 현재완료
+13,3,My sister has learned Chinese three times.,내 여동생은 중국어를 세 번 배운 적이 있다.,learned,learned / learn / learning,횟수 + 현재완료 → 경험
+14,3,"By the time we arrived, my sister had already learned Chinese.",우리가 도착했을 때 내 여동생은 이미 중국어를 배워 버렸다.,learned,learned / learn / learning,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+15,1,You have already drunk milk.,너는 이미 우유를 마셨다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 You에 맞는 have
+16,2,You have already drunk milk.,너는 이미 우유를 마셨다.,drunk,drunk / drank / drink,현재완료는 have/has + 과거분사 → drunk (drink-drank-drunk)
+17,2,You have just drunk milk.,너는 방금 우유를 마셨다.,drunk,drunk / drank / drink,현재완료 just + 과거분사 (drink-drank-drunk)
+18,2,You haven't drunk milk yet.,너는 아직 우유를 마시지 않았다.,drunk,drunk / drank / drink,not ~ yet: 아직 ~하지 않았다 (현재완료 부정)
+19,2,Have you drunk milk yet?,너는 벌써 우유를 마셨니?,Have,Have / Did / Is,현재완료 의문문 → Have/Has + 주어 + 과거분사
+20,2,You have never drunk milk.,너는 우유를 마신 적이 없다.,drunk,drunk / drank / drink,경험: never + 현재완료 (~한 적이 없다)
+21,2,Have you ever drunk milk?,너는 우유를 마신 적이 있니?,drunk,drunk / drank / drink,경험을 묻는 ever + 현재완료
+22,3,You have drunk milk three times.,너는 우유를 세 번 마신 적이 있다.,drunk,drunk / drank / drink,횟수 + 현재완료 → 경험
+23,3,"By the time we arrived, you had already drunk milk.",우리가 도착했을 때 너는 이미 우유를 마셔 버렸다.,drunk,drunk / drank / drink,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+24,1,He has already opened the window.,그는 이미 창문을 열었다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 He에 맞는 has
+25,2,He has already opened the window.,그는 이미 창문을 열었다.,opened,opened / open / opening,현재완료는 have/has + 과거분사 → opened (open-opened-opened)
+26,2,He has just opened the window.,그는 방금 창문을 열었다.,opened,opened / open / opening,현재완료 just + 과거분사 (open-opened-opened)
+27,2,He hasn't opened the window yet.,그는 아직 창문을 열지 않았다.,opened,opened / open / opening,not ~ yet: 아직 ~하지 않았다 (현재완료 부정)
+28,2,Has he opened the window yet?,그는 벌써 창문을 열었니?,Has,Has / Did / Is,현재완료 의문문 → Have/Has + 주어 + 과거분사
+29,2,He has never opened the window.,그는 창문을 연 적이 없다.,opened,opened / open / opening,경험: never + 현재완료 (~한 적이 없다)
+30,2,Has he ever opened the window?,그는 창문을 연 적이 있니?,opened,opened / open / opening,경험을 묻는 ever + 현재완료
+31,3,He has opened the window three times.,그는 창문을 세 번 연 적이 있다.,opened,opened / open / opening,횟수 + 현재완료 → 경험
+32,3,"By the time we arrived, he had already opened the window.",우리가 도착했을 때 그는 이미 창문을 열어 버렸다.,opened,opened / open / opening,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+33,1,We have already visited our grandparents.,우리는 이미 조부모님을 방문했다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 We에 맞는 have
+34,2,We have already visited our grandparents.,우리는 이미 조부모님을 방문했다.,visited,visited / visit / visiting,현재완료는 have/has + 과거분사 → visited (visit-visited-visited)
+35,2,We have just visited our grandparents.,우리는 방금 조부모님을 방문했다.,visited,visited / visit / visiting,현재완료 just + 과거분사 (visit-visited-visited)
+36,2,We haven't visited our grandparents yet.,우리는 아직 조부모님을 방문하지 않았다.,visited,visited / visit / visiting,not ~ yet: 아직 ~하지 않았다 (현재완료 부정)
+37,2,Have we visited our grandparents yet?,우리는 벌써 조부모님을 방문했니?,Have,Have / Did / Is,현재완료 의문문 → Have/Has + 주어 + 과거분사
+38,2,We have never visited our grandparents.,우리는 조부모님을 방문한 적이 없다.,visited,visited / visit / visiting,경험: never + 현재완료 (~한 적이 없다)
+39,2,Have we ever visited our grandparents?,우리는 조부모님을 방문한 적이 있니?,visited,visited / visit / visiting,경험을 묻는 ever + 현재완료
+40,3,We have visited our grandparents three times.,우리는 조부모님을 세 번 방문한 적이 있다.,visited,visited / visit / visiting,횟수 + 현재완료 → 경험
+41,3,"By the time we arrived, we had already visited our grandparents.",우리가 도착했을 때 우리는 이미 조부모님을 방문해 버렸다.,visited,visited / visit / visiting,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+42,1,My parents have already written letters.,부모님은 이미 편지를 썼다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 My parents에 맞는 have
+43,2,My parents have already written letters.,부모님은 이미 편지를 썼다.,written,written / wrote / write,현재완료는 have/has + 과거분사 → written (write-wrote-written)
+44,2,My parents have just written letters.,부모님은 방금 편지를 썼다.,written,written / wrote / write,현재완료 just + 과거분사 (write-wrote-written)
+45,2,My parents haven't written letters yet.,부모님은 아직 편지를 쓰지 않았다.,written,written / wrote / write,not ~ yet: 아직 ~하지 않았다 (현재완료 부정)
+46,2,Have my parents written letters yet?,부모님은 벌써 편지를 썼니?,Have,Have / Did / Is,현재완료 의문문 → Have/Has + 주어 + 과거분사
+47,2,My parents have never written letters.,부모님은 편지를 쓴 적이 없다.,written,written / wrote / write,경험: never + 현재완료 (~한 적이 없다)
+48,2,Have my parents ever written letters?,부모님은 편지를 쓴 적이 있니?,written,written / wrote / write,경험을 묻는 ever + 현재완료
+49,3,My parents have written letters three times.,부모님은 편지를 세 번 쓴 적이 있다.,written,written / wrote / write,횟수 + 현재완료 → 경험
+50,3,"By the time we arrived, my parents had already written letters.",우리가 도착했을 때 부모님은 이미 편지를 써 버렸다.,written,written / wrote / write,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+51,1,The students have already made cookies.,학생들은 이미 쿠키를 만들었다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 The students에 맞는 have
+52,2,The students have already made cookies.,학생들은 이미 쿠키를 만들었다.,made,made / make / making,현재완료는 have/has + 과거분사 → made (make-made-made)
+53,2,The students have just made cookies.,학생들은 방금 쿠키를 만들었다.,made,made / make / making,현재완료 just + 과거분사 (make-made-made)
+54,2,The students haven't made cookies yet.,학생들은 아직 쿠키를 만들지 않았다.,made,made / make / making,not ~ yet: 아직 ~하지 않았다 (현재완료 부정)
+55,2,Have the students made cookies yet?,학생들은 벌써 쿠키를 만들었니?,Have,Have / Did / Is,현재완료 의문문 → Have/Has + 주어 + 과거분사
+56,2,The students have never made cookies.,학생들은 쿠키를 만든 적이 없다.,made,made / make / making,경험: never + 현재완료 (~한 적이 없다)
+57,2,Have the students ever made cookies?,학생들은 쿠키를 만든 적이 있니?,made,made / make / making,경험을 묻는 ever + 현재완료
+58,3,The students have made cookies three times.,학생들은 쿠키를 세 번 만든 적이 있다.,made,made / make / making,횟수 + 현재완료 → 경험
+59,3,"By the time we arrived, the students had already made cookies.",우리가 도착했을 때 학생들은 이미 쿠키를 만들어 버렸다.,made,made / make / making,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+60,1,They have already sung songs.,그들은 이미 노래를 불렀다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 They에 맞는 have
+61,2,They have already sung songs.,그들은 이미 노래를 불렀다.,sung,sung / sang / sing,현재완료는 have/has + 과거분사 → sung (sing-sang-sung)
+62,2,They have just sung songs.,그들은 방금 노래를 불렀다.,sung,sung / sang / sing,현재완료 just + 과거분사 (sing-sang-sung)
+63,2,They haven't sung songs yet.,그들은 아직 노래를 부르지 않았다.,sung,sung / sang / sing,not ~ yet: 아직 ~하지 않았다 (현재완료 부정)
+64,2,Have they sung songs yet?,그들은 벌써 노래를 불렀니?,Have,Have / Did / Is,현재완료 의문문 → Have/Has + 주어 + 과거분사
+65,2,They have never sung songs.,그들은 노래를 부른 적이 없다.,sung,sung / sang / sing,경험: never + 현재완료 (~한 적이 없다)
+66,2,Have they ever sung songs?,그들은 노래를 부른 적이 있니?,sung,sung / sang / sing,경험을 묻는 ever + 현재완료
+67,3,They have sung songs three times.,그들은 노래를 세 번 부른 적이 있다.,sung,sung / sang / sing,횟수 + 현재완료 → 경험
+68,3,"By the time we arrived, they had already sung songs.",우리가 도착했을 때 그들은 이미 노래를 불러 버렸다.,sung,sung / sang / sing,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+69,1,She has already drawn pictures.,그녀는 이미 그림을 그렸다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 She에 맞는 has
+70,2,She has already drawn pictures.,그녀는 이미 그림을 그렸다.,drawn,drawn / drew / draw,현재완료는 have/has + 과거분사 → drawn (draw-drew-drawn)
+71,2,She has just drawn pictures.,그녀는 방금 그림을 그렸다.,drawn,drawn / drew / draw,현재완료 just + 과거분사 (draw-drew-drawn)
+72,2,She hasn't drawn pictures yet.,그녀는 아직 그림을 그리지 않았다.,drawn,drawn / drew / draw,not ~ yet: 아직 ~하지 않았다 (현재완료 부정)
+73,2,Has she drawn pictures yet?,그녀는 벌써 그림을 그렸니?,Has,Has / Did / Is,현재완료 의문문 → Have/Has + 주어 + 과거분사
+74,2,She has never drawn pictures.,그녀는 그림을 그린 적이 없다.,drawn,drawn / drew / draw,경험: never + 현재완료 (~한 적이 없다)
+75,2,Has she ever drawn pictures?,그녀는 그림을 그린 적이 있니?,drawn,drawn / drew / draw,경험을 묻는 ever + 현재완료
+76,3,She has drawn pictures three times.,그녀는 그림을 세 번 그린 적이 있다.,drawn,drawn / drew / draw,횟수 + 현재완료 → 경험
+77,3,"By the time we arrived, she had already drawn pictures.",우리가 도착했을 때 그녀는 이미 그림을 그려 버렸다.,drawn,drawn / drew / draw,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+78,1,She has already bought snacks.,그녀는 이미 간식을 샀다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 She에 맞는 has
+79,2,She has already bought snacks.,그녀는 이미 간식을 샀다.,bought,bought / buy / buying,현재완료는 have/has + 과거분사 → bought (buy-bought-bought)
+80,2,She has just bought snacks.,그녀는 방금 간식을 샀다.,bought,bought / buy / buying,현재완료 just + 과거분사 (buy-bought-bought)
+81,2,She hasn't bought snacks yet.,그녀는 아직 간식을 사지 않았다.,bought,bought / buy / buying,not ~ yet: 아직 ~하지 않았다 (현재완료 부정)
+82,2,Has she bought snacks yet?,그녀는 벌써 간식을 샀니?,Has,Has / Did / Is,현재완료 의문문 → Have/Has + 주어 + 과거분사
+83,2,She has never bought snacks.,그녀는 간식을 산 적이 없다.,bought,bought / buy / buying,경험: never + 현재완료 (~한 적이 없다)
+84,2,Has she ever bought snacks?,그녀는 간식을 산 적이 있니?,bought,bought / buy / buying,경험을 묻는 ever + 현재완료
+85,3,She has bought snacks three times.,그녀는 간식을 세 번 산 적이 있다.,bought,bought / buy / buying,횟수 + 현재완료 → 경험
+86,3,"By the time we arrived, she had already bought snacks.",우리가 도착했을 때 그녀는 이미 간식을 사 버렸다.,bought,bought / buy / buying,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+87,1,We have already spoken English.,우리는 이미 영어를 말했다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 We에 맞는 have
+88,2,We have already spoken English.,우리는 이미 영어를 말했다.,spoken,spoken / spoke / speak,현재완료는 have/has + 과거분사 → spoken (speak-spoke-spoken)
+89,2,We have just spoken English.,우리는 방금 영어를 말했다.,spoken,spoken / spoke / speak,현재완료 just + 과거분사 (speak-spoke-spoken)
+90,2,We haven't spoken English yet.,우리는 아직 영어를 말하지 않았다.,spoken,spoken / spoke / speak,not ~ yet: 아직 ~하지 않았다 (현재완료 부정)
+91,2,Have we spoken English yet?,우리는 벌써 영어를 말했니?,Have,Have / Did / Is,현재완료 의문문 → Have/Has + 주어 + 과거분사
+92,2,We have never spoken English.,우리는 영어를 말한 적이 없다.,spoken,spoken / spoke / speak,경험: never + 현재완료 (~한 적이 없다)
+93,2,Have we ever spoken English?,우리는 영어를 말한 적이 있니?,spoken,spoken / spoke / speak,경험을 묻는 ever + 현재완료
+94,3,We have spoken English three times.,우리는 영어를 세 번 말한 적이 있다.,spoken,spoken / spoke / speak,횟수 + 현재완료 → 경험
+95,3,"By the time we arrived, we had already spoken English.",우리가 도착했을 때 우리는 이미 영어를 말해 버렸다.,spoken,spoken / spoke / speak,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+96,1,My brother has already cleaned the room.,내 형은 이미 방을 청소했다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 My brother에 맞는 has
+97,2,My brother has already cleaned the room.,내 형은 이미 방을 청소했다.,cleaned,cleaned / clean / cleaning,현재완료는 have/has + 과거분사 → cleaned (clean-cleaned-cleaned)
+98,2,My brother has just cleaned the room.,내 형은 방금 방을 청소했다.,cleaned,cleaned / clean / cleaning,현재완료 just + 과거분사 (clean-cleaned-cleaned)
+99,2,My brother hasn't cleaned the room yet.,내 형은 아직 방을 청소하지 않았다.,cleaned,cleaned / clean / cleaning,not ~ yet: 아직 ~하지 않았다 (현재완료 부정)
+100,2,Has my brother cleaned the room yet?,내 형은 벌써 방을 청소했니?,Has,Has / Did / Is,현재완료 의문문 → Have/Has + 주어 + 과거분사
+101,2,My brother has never cleaned the room.,내 형은 방을 청소한 적이 없다.,cleaned,cleaned / clean / cleaning,경험: never + 현재완료 (~한 적이 없다)
+102,2,Has my brother ever cleaned the room?,내 형은 방을 청소한 적이 있니?,cleaned,cleaned / clean / cleaning,경험을 묻는 ever + 현재완료
+103,3,My brother has cleaned the room three times.,내 형은 방을 세 번 청소한 적이 있다.,cleaned,cleaned / clean / cleaning,횟수 + 현재완료 → 경험
+104,3,"By the time we arrived, my brother had already cleaned the room.",우리가 도착했을 때 내 형은 이미 방을 청소해 버렸다.,cleaned,cleaned / clean / cleaning,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+105,1,Her friends have already listened to music.,그녀의 친구들은 이미 음악을 들었다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 Her friends에 맞는 have
+106,2,Her friends have already listened to music.,그녀의 친구들은 이미 음악을 들었다.,listened,listened / listen / listening,현재완료는 have/has + 과거분사 → listened (listen-listened-listened)
+107,2,Her friends have just listened to music.,그녀의 친구들은 방금 음악을 들었다.,listened,listened / listen / listening,현재완료 just + 과거분사 (listen-listened-listened)
+108,2,Her friends haven't listened to music yet.,그녀의 친구들은 아직 음악을 듣지 않았다.,listened,listened / listen / listening,not ~ yet: 아직 ~하지 않았다 (현재완료 부정)
+109,2,Have her friends listened to music yet?,그녀의 친구들은 벌써 음악을 들었니?,Have,Have / Did / Is,현재완료 의문문 → Have/Has + 주어 + 과거분사
+110,2,Her friends have never listened to music.,그녀의 친구들은 음악을 들은 적이 없다.,listened,listened / listen / listening,경험: never + 현재완료 (~한 적이 없다)
+111,2,Have her friends ever listened to music?,그녀의 친구들은 음악을 들은 적이 있니?,listened,listened / listen / listening,경험을 묻는 ever + 현재완료
+112,3,Her friends have listened to music three times.,그녀의 친구들은 음악을 세 번 들은 적이 있다.,listened,listened / listen / listening,횟수 + 현재완료 → 경험
+113,3,"By the time we arrived, her friends had already listened to music.",우리가 도착했을 때 그녀의 친구들은 이미 음악을 들어 버렸다.,listened,listened / listen / listening,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+114,1,He has already visited our grandparents.,그는 이미 조부모님을 방문했다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 He에 맞는 has
+115,2,He has already visited our grandparents.,그는 이미 조부모님을 방문했다.,visited,visited / visit / visiting,현재완료는 have/has + 과거분사 → visited (visit-visited-visited)
+116,2,He has just visited our grandparents.,그는 방금 조부모님을 방문했다.,visited,visited / visit / visiting,현재완료 just + 과거분사 (visit-visited-visited)
+117,2,He hasn't visited our grandparents yet.,그는 아직 조부모님을 방문하지 않았다.,visited,visited / visit / visiting,not ~ yet: 아직 ~하지 않았다 (현재완료 부정)
+118,2,Has he visited our grandparents yet?,그는 벌써 조부모님을 방문했니?,Has,Has / Did / Is,현재완료 의문문 → Have/Has + 주어 + 과거분사
+119,2,He has never visited our grandparents.,그는 조부모님을 방문한 적이 없다.,visited,visited / visit / visiting,경험: never + 현재완료 (~한 적이 없다)
+120,2,Has he ever visited our grandparents?,그는 조부모님을 방문한 적이 있니?,visited,visited / visit / visiting,경험을 묻는 ever + 현재완료
+121,3,He has visited our grandparents three times.,그는 조부모님을 세 번 방문한 적이 있다.,visited,visited / visit / visiting,횟수 + 현재완료 → 경험
+122,3,"By the time we arrived, he had already visited our grandparents.",우리가 도착했을 때 그는 이미 조부모님을 방문해 버렸다.,visited,visited / visit / visiting,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+123,1,The boy has already sung songs.,그 소년은 이미 노래를 불렀다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 The boy에 맞는 has
+124,2,The boy has already sung songs.,그 소년은 이미 노래를 불렀다.,sung,sung / sang / sing,현재완료는 have/has + 과거분사 → sung (sing-sang-sung)
+125,2,The boy has just sung songs.,그 소년은 방금 노래를 불렀다.,sung,sung / sang / sing,현재완료 just + 과거분사 (sing-sang-sung)
+126,2,The boy hasn't sung songs yet.,그 소년은 아직 노래를 부르지 않았다.,sung,sung / sang / sing,not ~ yet: 아직 ~하지 않았다 (현재완료 부정)
+127,2,Has the boy sung songs yet?,그 소년은 벌써 노래를 불렀니?,Has,Has / Did / Is,현재완료 의문문 → Have/Has + 주어 + 과거분사
+128,2,The boy has never sung songs.,그 소년은 노래를 부른 적이 없다.,sung,sung / sang / sing,경험: never + 현재완료 (~한 적이 없다)
+129,2,Has the boy ever sung songs?,그 소년은 노래를 부른 적이 있니?,sung,sung / sang / sing,경험을 묻는 ever + 현재완료
+130,3,The boy has sung songs three times.,그 소년은 노래를 세 번 부른 적이 있다.,sung,sung / sang / sing,횟수 + 현재완료 → 경험
+131,3,"By the time we arrived, the boy had already sung songs.",우리가 도착했을 때 그 소년은 이미 노래를 불러 버렸다.,sung,sung / sang / sing,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+132,1,Mina has already eaten breakfast.,미나는 이미 아침을 먹었다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 Mina에 맞는 has
+133,2,Mina has already eaten breakfast.,미나는 이미 아침을 먹었다.,eaten,eaten / ate / eat,현재완료는 have/has + 과거분사 → eaten (eat-ate-eaten)
+134,2,Mina has just eaten breakfast.,미나는 방금 아침을 먹었다.,eaten,eaten / ate / eat,현재완료 just + 과거분사 (eat-ate-eaten)
+135,2,Mina hasn't eaten breakfast yet.,미나는 아직 아침을 먹지 않았다.,eaten,eaten / ate / eat,not ~ yet: 아직 ~하지 않았다 (현재완료 부정)
+136,2,Has Mina eaten breakfast yet?,미나는 벌써 아침을 먹었니?,Has,Has / Did / Is,현재완료 의문문 → Have/Has + 주어 + 과거분사
+137,2,Mina has never eaten breakfast.,미나는 아침을 먹은 적이 없다.,eaten,eaten / ate / eat,경험: never + 현재완료 (~한 적이 없다)
+138,2,Has Mina ever eaten breakfast?,미나는 아침을 먹은 적이 있니?,eaten,eaten / ate / eat,경험을 묻는 ever + 현재완료
+139,3,Mina has eaten breakfast three times.,미나는 아침을 세 번 먹은 적이 있다.,eaten,eaten / ate / eat,횟수 + 현재완료 → 경험
+140,3,"By the time we arrived, Mina had already eaten breakfast.",우리가 도착했을 때 미나는 이미 아침을 먹어 버렸다.,eaten,eaten / ate / eat,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+141,1,I have already walked to work.,나는 이미 직장에 걸어갔다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 I에 맞는 have
+142,2,I have already walked to work.,나는 이미 직장에 걸어갔다.,walked,walked / walk / walking,현재완료는 have/has + 과거분사 → walked (walk-walked-walked)
+143,2,I have just walked to work.,나는 방금 직장에 걸어갔다.,walked,walked / walk / walking,현재완료 just + 과거분사 (walk-walked-walked)
+144,2,I haven't walked to work yet.,나는 아직 직장에 걸어가지 않았다.,walked,walked / walk / walking,not ~ yet: 아직 ~하지 않았다 (현재완료 부정)
+145,2,Have I walked to work yet?,나는 벌써 직장에 걸어갔니?,Have,Have / Did / Is,현재완료 의문문 → Have/Has + 주어 + 과거분사
+146,2,I have never walked to work.,나는 직장에 걸어간 적이 없다.,walked,walked / walk / walking,경험: never + 현재완료 (~한 적이 없다)
+147,2,Have I ever walked to work?,나는 직장에 걸어간 적이 있니?,walked,walked / walk / walking,경험을 묻는 ever + 현재완료
+148,3,I have walked to work three times.,나는 직장에 세 번 걸어간 적이 있다.,walked,walked / walk / walking,횟수 + 현재완료 → 경험
+149,1,They have already walked to work.,그들은 이미 직장에 걸어갔다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 They에 맞는 have
+150,2,They have already walked to work.,그들은 이미 직장에 걸어갔다.,walked,walked / walk / walking,현재완료는 have/has + 과거분사 → walked (walk-walked-walked)
+151,2,They have just walked to work.,그들은 방금 직장에 걸어갔다.,walked,walked / walk / walking,현재완료 just + 과거분사 (walk-walked-walked)
+152,2,They haven't walked to work yet.,그들은 아직 직장에 걸어가지 않았다.,walked,walked / walk / walking,not ~ yet: 아직 ~하지 않았다 (현재완료 부정)
+153,2,Have they walked to work yet?,그들은 벌써 직장에 걸어갔니?,Have,Have / Did / Is,현재완료 의문문 → Have/Has + 주어 + 과거분사
+154,2,They have never walked to work.,그들은 직장에 걸어간 적이 없다.,walked,walked / walk / walking,경험: never + 현재완료 (~한 적이 없다)
+155,2,Have they ever walked to work?,그들은 직장에 걸어간 적이 있니?,walked,walked / walk / walking,경험을 묻는 ever + 현재완료
+156,3,They have walked to work three times.,그들은 직장에 세 번 걸어간 적이 있다.,walked,walked / walk / walking,횟수 + 현재완료 → 경험
+157,3,"By the time we arrived, they had already walked to work.",우리가 도착했을 때 그들은 이미 직장에 걸어가 버렸다.,walked,walked / walk / walking,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+158,1,You have already gone to school.,너는 이미 학교에 갔다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 You에 맞는 have
+159,2,You have already gone to school.,너는 이미 학교에 갔다.,gone,gone / went / go,현재완료는 have/has + 과거분사 → gone (go-went-gone)
+160,2,You have just gone to school.,너는 방금 학교에 갔다.,gone,gone / went / go,현재완료 just + 과거분사 (go-went-gone)
+161,2,You haven't gone to school yet.,너는 아직 학교에 가지 않았다.,gone,gone / went / go,not ~ yet: 아직 ~하지 않았다 (현재완료 부정)
+162,2,Have you gone to school yet?,너는 벌써 학교에 갔니?,Have,Have / Did / Is,현재완료 의문문 → Have/Has + 주어 + 과거분사
+163,2,You have never gone to school.,너는 학교에 간 적이 없다.,gone,gone / went / go,경험: never + 현재완료 (~한 적이 없다)
+164,2,Have you ever gone to school?,너는 학교에 간 적이 있니?,gone,gone / went / go,경험을 묻는 ever + 현재완료
+165,3,"By the time we arrived, you had already gone to school.",우리가 도착했을 때 너는 이미 학교에 가 버렸다.,gone,gone / went / go,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+166,1,We have already read books.,우리는 이미 책을 읽었다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 We에 맞는 have
+167,2,Have we read books yet?,우리는 벌써 책을 읽었니?,Have,Have / Did / Is,현재완료 의문문 → Have/Has + 주어 + 과거분사
+168,1,My brother has already played soccer.,내 형은 이미 축구를 했다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 My brother에 맞는 has
+169,2,My brother has already played soccer.,내 형은 이미 축구를 했다.,played,played / play / playing,현재완료는 have/has + 과거분사 → played (play-played-played)
+170,3,My brother has played soccer three times.,내 형은 축구를 세 번 한 적이 있다.,played,played / play / playing,횟수 + 현재완료 → 경험
+171,3,"By the time we arrived, my brother had already played soccer.",우리가 도착했을 때 내 형은 이미 축구를 해 버렸다.,played,played / play / playing,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+172,1,Mina has already read books.,미나는 이미 책을 읽었다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 Mina에 맞는 has
+173,1,My sister has already swum in the sea.,내 여동생은 이미 바다에서 수영했다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 My sister에 맞는 has
+174,3,My sister has swum in the sea three times.,내 여동생은 바다에서 세 번 수영한 적이 있다.,swum,swum / swam / swim,횟수 + 현재완료 → 경험
+175,3,"By the time we arrived, my sister had already swum in the sea.",우리가 도착했을 때 내 여동생은 이미 바다에서 수영해 버렸다.,swum,swum / swam / swim,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+176,1,The boy has already listened to music.,그 소년은 이미 음악을 들었다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 The boy에 맞는 has
+177,3,The boy has listened to music three times.,그 소년은 음악을 세 번 들은 적이 있다.,listened,listened / listen / listening,횟수 + 현재완료 → 경험
+178,3,"By the time we arrived, the boy had already listened to music.",우리가 도착했을 때 그 소년은 이미 음악을 들어 버렸다.,listened,listened / listen / listening,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+179,1,The boy has already drunk milk.,그 소년은 이미 우유를 마셨다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 The boy에 맞는 has
+180,3,The boy has drunk milk three times.,그 소년은 우유를 세 번 마신 적이 있다.,drunk,drunk / drank / drink,횟수 + 현재완료 → 경험
+181,3,"By the time we arrived, the boy had already drunk milk.",우리가 도착했을 때 그 소년은 이미 우유를 마셔 버렸다.,drunk,drunk / drank / drink,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+182,1,We have already ridden a bike.,우리는 이미 자전거를 탔다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 We에 맞는 have
+183,3,We have ridden a bike three times.,우리는 자전거를 세 번 탄 적이 있다.,ridden,ridden / rode / ride,횟수 + 현재완료 → 경험
+184,3,"By the time we arrived, we had already ridden a bike.",우리가 도착했을 때 우리는 이미 자전거를 타 버렸다.,ridden,ridden / rode / ride,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+185,1,My sister has already called a friend.,내 여동생은 이미 친구에게 전화했다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 My sister에 맞는 has
+186,3,My sister has called a friend three times.,내 여동생은 친구에게 세 번 전화한 적이 있다.,called,called / call / calling,횟수 + 현재완료 → 경험
+187,3,"By the time we arrived, my sister had already called a friend.",우리가 도착했을 때 내 여동생은 이미 친구에게 전화해 버렸다.,called,called / call / calling,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+188,1,The students have already bought snacks.,학생들은 이미 간식을 샀다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 The students에 맞는 have
+189,3,The students have bought snacks three times.,학생들은 간식을 세 번 산 적이 있다.,bought,bought / buy / buying,횟수 + 현재완료 → 경험
+190,3,"By the time we arrived, the students had already bought snacks.",우리가 도착했을 때 학생들은 이미 간식을 사 버렸다.,bought,bought / buy / buying,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+191,1,The students have already played the guitar.,학생들은 이미 기타를 쳤다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 The students에 맞는 have
+192,3,The students have played the guitar three times.,학생들은 기타를 세 번 친 적이 있다.,played,played / play / playing,횟수 + 현재완료 → 경험
+193,3,"By the time we arrived, the students had already played the guitar.",우리가 도착했을 때 학생들은 이미 기타를 쳐 버렸다.,played,played / play / playing,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+194,1,The girls have already swum in the sea.,그 소녀들은 이미 바다에서 수영했다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 The girls에 맞는 have
+195,3,The girls have swum in the sea three times.,그 소녀들은 바다에서 세 번 수영한 적이 있다.,swum,swum / swam / swim,횟수 + 현재완료 → 경험
+196,3,"By the time we arrived, the girls had already swum in the sea.",우리가 도착했을 때 그 소녀들은 이미 바다에서 수영해 버렸다.,swum,swum / swam / swim,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+197,1,Mina has already drunk milk.,미나는 이미 우유를 마셨다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 Mina에 맞는 has
+198,3,Mina has drunk milk three times.,미나는 우유를 세 번 마신 적이 있다.,drunk,drunk / drank / drink,횟수 + 현재완료 → 경험
+199,3,"By the time we arrived, Mina had already drunk milk.",우리가 도착했을 때 미나는 이미 우유를 마셔 버렸다.,drunk,drunk / drank / drink,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+200,1,She has already listened to music.,그녀는 이미 음악을 들었다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 She에 맞는 has
+201,3,She has listened to music three times.,그녀는 음악을 세 번 들은 적이 있다.,listened,listened / listen / listening,횟수 + 현재완료 → 경험
+202,3,"By the time we arrived, she had already listened to music.",우리가 도착했을 때 그녀는 이미 음악을 들어 버렸다.,listened,listened / listen / listening,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+203,1,Mina has already gone to school.,미나는 이미 학교에 갔다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 Mina에 맞는 has
+204,3,"By the time we arrived, Mina had already gone to school.",우리가 도착했을 때 미나는 이미 학교에 가 버렸다.,gone,gone / went / go,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+205,1,We have already cleaned the room.,우리는 이미 방을 청소했다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 We에 맞는 have
+206,3,We have cleaned the room three times.,우리는 방을 세 번 청소한 적이 있다.,cleaned,cleaned / clean / cleaning,횟수 + 현재완료 → 경험
+207,3,"By the time we arrived, we had already cleaned the room.",우리가 도착했을 때 우리는 이미 방을 청소해 버렸다.,cleaned,cleaned / clean / cleaning,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+208,1,We have already used a computer.,우리는 이미 컴퓨터를 사용했다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 We에 맞는 have
+209,3,We have used a computer three times.,우리는 컴퓨터를 세 번 사용한 적이 있다.,used,used / use / using,횟수 + 현재완료 → 경험
+210,3,"By the time we arrived, we had already used a computer.",우리가 도착했을 때 우리는 이미 컴퓨터를 사용해 버렸다.,used,used / use / using,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+211,1,Mina has already watched TV.,미나는 이미 TV를 봤다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 Mina에 맞는 has
+212,3,Mina has watched TV three times.,미나는 TV를 세 번 본 적이 있다.,watched,watched / watch / watching,횟수 + 현재완료 → 경험
+213,3,"By the time we arrived, Mina had already watched TV.",우리가 도착했을 때 미나는 이미 TV를 봐 버렸다.,watched,watched / watch / watching,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+214,1,They have already learned Chinese.,그들은 이미 중국어를 배웠다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 They에 맞는 have
+215,3,They have learned Chinese three times.,그들은 중국어를 세 번 배운 적이 있다.,learned,learned / learn / learning,횟수 + 현재완료 → 경험
+216,3,"By the time we arrived, they had already learned Chinese.",우리가 도착했을 때 그들은 이미 중국어를 배워 버렸다.,learned,learned / learn / learning,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+217,1,My brother has already drunk milk.,내 형은 이미 우유를 마셨다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 My brother에 맞는 has
+218,3,My brother has drunk milk three times.,내 형은 우유를 세 번 마신 적이 있다.,drunk,drunk / drank / drink,횟수 + 현재완료 → 경험
+219,3,"By the time we arrived, my brother had already drunk milk.",우리가 도착했을 때 내 형은 이미 우유를 마셔 버렸다.,drunk,drunk / drank / drink,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+220,1,She has already read books.,그녀는 이미 책을 읽었다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 She에 맞는 has
+221,1,She has already sung songs.,그녀는 이미 노래를 불렀다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 She에 맞는 has
+222,3,She has sung songs three times.,그녀는 노래를 세 번 부른 적이 있다.,sung,sung / sang / sing,횟수 + 현재완료 → 경험
+223,3,"By the time we arrived, she had already sung songs.",우리가 도착했을 때 그녀는 이미 노래를 불러 버렸다.,sung,sung / sang / sing,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+224,1,My parents have already bought snacks.,부모님은 이미 간식을 샀다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 My parents에 맞는 have
+225,3,My parents have bought snacks three times.,부모님은 간식을 세 번 산 적이 있다.,bought,bought / buy / buying,횟수 + 현재완료 → 경험
+226,3,"By the time we arrived, my parents had already bought snacks.",우리가 도착했을 때 부모님은 이미 간식을 사 버렸다.,bought,bought / buy / buying,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+227,1,Tom has already washed the dishes.,톰은 이미 설거지를 했다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 Tom에 맞는 has
+228,3,Tom has washed the dishes three times.,톰은 설거지를 세 번 한 적이 있다.,washed,washed / wash / washing,횟수 + 현재완료 → 경험
+229,3,"By the time we arrived, Tom had already washed the dishes.",우리가 도착했을 때 톰은 이미 설거지를 해 버렸다.,washed,washed / wash / washing,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+230,1,Tom has already read books.,톰은 이미 책을 읽었다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 Tom에 맞는 has
+231,1,Tom has already cleaned the room.,톰은 이미 방을 청소했다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 Tom에 맞는 has
+232,3,Tom has cleaned the room three times.,톰은 방을 세 번 청소한 적이 있다.,cleaned,cleaned / clean / cleaning,횟수 + 현재완료 → 경험
+233,3,"By the time we arrived, Tom had already cleaned the room.",우리가 도착했을 때 톰은 이미 방을 청소해 버렸다.,cleaned,cleaned / clean / cleaning,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+234,1,We have already eaten breakfast.,우리는 이미 아침을 먹었다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 We에 맞는 have
+235,3,We have eaten breakfast three times.,우리는 아침을 세 번 먹은 적이 있다.,eaten,eaten / ate / eat,횟수 + 현재완료 → 경험
+236,3,"By the time we arrived, we had already eaten breakfast.",우리가 도착했을 때 우리는 이미 아침을 먹어 버렸다.,eaten,eaten / ate / eat,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+237,1,The students have already cleaned the room.,학생들은 이미 방을 청소했다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 The students에 맞는 have
+238,3,The students have cleaned the room three times.,학생들은 방을 세 번 청소한 적이 있다.,cleaned,cleaned / clean / cleaning,횟수 + 현재완료 → 경험
+239,3,"By the time we arrived, the students had already cleaned the room.",우리가 도착했을 때 학생들은 이미 방을 청소해 버렸다.,cleaned,cleaned / clean / cleaning,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+240,1,He has already ridden a bike.,그는 이미 자전거를 탔다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 He에 맞는 has
+241,3,He has ridden a bike three times.,그는 자전거를 세 번 탄 적이 있다.,ridden,ridden / rode / ride,횟수 + 현재완료 → 경험
+242,3,"By the time we arrived, he had already ridden a bike.",우리가 도착했을 때 그는 이미 자전거를 타 버렸다.,ridden,ridden / rode / ride,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+243,1,Her friends have already cleaned the room.,그녀의 친구들은 이미 방을 청소했다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 Her friends에 맞는 have
+244,3,Her friends have cleaned the room three times.,그녀의 친구들은 방을 세 번 청소한 적이 있다.,cleaned,cleaned / clean / cleaning,횟수 + 현재완료 → 경험
+245,3,"By the time we arrived, her friends had already cleaned the room.",우리가 도착했을 때 그녀의 친구들은 이미 방을 청소해 버렸다.,cleaned,cleaned / clean / cleaning,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+246,1,You have already drawn pictures.,너는 이미 그림을 그렸다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 You에 맞는 have
+247,3,You have drawn pictures three times.,너는 그림을 세 번 그린 적이 있다.,drawn,drawn / drew / draw,횟수 + 현재완료 → 경험
+248,3,"By the time we arrived, you had already drawn pictures.",우리가 도착했을 때 너는 이미 그림을 그려 버렸다.,drawn,drawn / drew / draw,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+249,1,Her friends have already read books.,그녀의 친구들은 이미 책을 읽었다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 Her friends에 맞는 have
+250,1,Our teacher has already sung songs.,우리 선생님은 이미 노래를 불렀다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 Our teacher에 맞는 has
+251,3,Our teacher has sung songs three times.,우리 선생님은 노래를 세 번 부른 적이 있다.,sung,sung / sang / sing,횟수 + 현재완료 → 경험
+252,3,"By the time we arrived, our teacher had already sung songs.",우리가 도착했을 때 우리 선생님은 이미 노래를 불러 버렸다.,sung,sung / sang / sing,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+253,1,She has already written letters.,그녀는 이미 편지를 썼다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 She에 맞는 has
+254,3,She has written letters three times.,그녀는 편지를 세 번 쓴 적이 있다.,written,written / wrote / write,횟수 + 현재완료 → 경험
+255,3,"By the time we arrived, she had already written letters.",우리가 도착했을 때 그녀는 이미 편지를 써 버렸다.,written,written / wrote / write,도착한 과거 시점보다 앞선 일 → 과거완료 had + 과거분사
+256,1,My brother has already written letters.,내 형은 이미 편지를 썼다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 My brother에 맞는 has
+257,3,My brother has written letters three times.,내 형은 편지를 세 번 쓴 적이 있다.,written,written / wrote / write,횟수 + 현재완료 → 경험
+258,1,We have already walked to work.,우리는 이미 직장에 걸어갔다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 We에 맞는 have
+259,1,The boy has already made cookies.,그 소년은 이미 쿠키를 만들었다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 The boy에 맞는 has
+260,1,Her friends have already walked to work.,그녀의 친구들은 이미 직장에 걸어갔다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 Her friends에 맞는 have
+261,1,Mina has already played soccer.,미나는 이미 축구를 했다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 Mina에 맞는 has
+262,1,Her friends have already eaten breakfast.,그녀의 친구들은 이미 아침을 먹었다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 Her friends에 맞는 have
+263,1,My parents have already called a friend.,부모님은 이미 친구에게 전화했다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 My parents에 맞는 have
+264,1,Her friends have already watched TV.,그녀의 친구들은 이미 TV를 봤다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 Her friends에 맞는 have
+265,1,He has already listened to music.,그는 이미 음악을 들었다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 He에 맞는 has
+266,1,They have already studied English.,그들은 이미 영어를 공부했다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 They에 맞는 have
+267,1,The boy has already caught the bus.,그 소년은 이미 버스를 탔다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 The boy에 맞는 has
+268,1,Tom has already ridden a bike.,톰은 이미 자전거를 탔다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 Tom에 맞는 has
+269,1,Mina has already caught the bus.,미나는 이미 버스를 탔다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 Mina에 맞는 has
+270,1,Mina has already walked to work.,미나는 이미 직장에 걸어갔다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 Mina에 맞는 has
+271,1,You have already listened to music.,너는 이미 음악을 들었다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 You에 맞는 have
+272,1,We have already washed the dishes.,우리는 이미 설거지를 했다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 We에 맞는 have
+273,1,The girls have already gone to school.,그 소녀들은 이미 학교에 갔다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 The girls에 맞는 have
+274,1,I have already drawn pictures.,나는 이미 그림을 그렸다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 I에 맞는 have
+275,1,The students have already studied English.,학생들은 이미 영어를 공부했다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 The students에 맞는 have
+276,1,Our teacher has already spoken English.,우리 선생님은 이미 영어를 말했다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 Our teacher에 맞는 has
+277,1,My parents have already made cookies.,부모님은 이미 쿠키를 만들었다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 My parents에 맞는 have
+278,1,She has already taken a shower.,그녀는 이미 샤워를 했다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 She에 맞는 has
+279,1,We have already drunk milk.,우리는 이미 우유를 마셨다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 We에 맞는 have
+280,1,They have already spoken English.,그들은 이미 영어를 말했다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 They에 맞는 have
+281,1,We have already cooked dinner.,우리는 이미 저녁을 요리했다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 We에 맞는 have
+282,1,My brother has already gone to school.,내 형은 이미 학교에 갔다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 My brother에 맞는 has
+283,1,The girls have already drunk milk.,그 소녀들은 이미 우유를 마셨다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 The girls에 맞는 have
+284,1,Our teacher has already written letters.,우리 선생님은 이미 편지를 썼다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 Our teacher에 맞는 has
+285,1,Mina has already used a computer.,미나는 이미 컴퓨터를 사용했다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 Mina에 맞는 has
+286,1,Mina has already washed the dishes.,미나는 이미 설거지를 했다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 Mina에 맞는 has
+287,1,My sister has already played soccer.,내 여동생은 이미 축구를 했다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 My sister에 맞는 has
+288,1,The girls have already written letters.,그 소녀들은 이미 편지를 썼다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 The girls에 맞는 have
+289,1,You have already cleaned the room.,너는 이미 방을 청소했다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 You에 맞는 have
+290,1,The girls have already made cookies.,그 소녀들은 이미 쿠키를 만들었다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 The girls에 맞는 have
+291,1,My parents have already studied English.,부모님은 이미 영어를 공부했다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 My parents에 맞는 have
+292,1,My sister has already washed the dishes.,내 여동생은 이미 설거지를 했다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 My sister에 맞는 has
+293,1,They have already cooked dinner.,그들은 이미 저녁을 요리했다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 They에 맞는 have
+294,1,They have already played soccer.,그들은 이미 축구를 했다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 They에 맞는 have
+295,1,Mina has already ridden a bike.,미나는 이미 자전거를 탔다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 Mina에 맞는 has
+296,1,You have already used a computer.,너는 이미 컴퓨터를 사용했다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 You에 맞는 have
+297,1,My parents have already caught the bus.,부모님은 이미 버스를 탔다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 My parents에 맞는 have
+298,1,My sister has already visited our grandparents.,내 여동생은 이미 조부모님을 방문했다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 My sister에 맞는 has
+299,1,They have already taken a shower.,그들은 이미 샤워를 했다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 They에 맞는 have
+300,1,My parents have already opened the window.,부모님은 이미 창문을 열었다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 My parents에 맞는 have
+301,1,My sister has already read books.,내 여동생은 이미 책을 읽었다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 My sister에 맞는 has
+302,1,He has already spoken English.,그는 이미 영어를 말했다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 He에 맞는 has
+303,1,You have already ridden a bike.,너는 이미 자전거를 탔다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 You에 맞는 have
+304,1,They have already gone to school.,그들은 이미 학교에 갔다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 They에 맞는 have
+305,1,My parents have already cooked dinner.,부모님은 이미 저녁을 요리했다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 My parents에 맞는 have
+306,1,Mina has already learned Chinese.,미나는 이미 중국어를 배웠다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 Mina에 맞는 has
+307,1,They have already ridden a bike.,그들은 이미 자전거를 탔다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 They에 맞는 have
+308,1,The girls have already played soccer.,그 소녀들은 이미 축구를 했다.,have,have / has / did,현재완료 have/has + 과거분사. 주어 The girls에 맞는 have
+309,1,She has already caught the bus.,그녀는 이미 버스를 탔다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 She에 맞는 has
+310,1,My brother has already read books.,내 형은 이미 책을 읽었다.,has,has / have / did,현재완료 have/has + 과거분사. 주어 My brother에 맞는 has
+311,1,He has painted the wall for two weeks.,그는 2주 동안 벽을 칠해 왔다.,has painted,has painted / has paint / have painted,for two weeks: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+312,2,Mina hasn't opened the window yet.,미나는 아직 창문을 열지 않았다.,opened,opened / open / opening,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+313,3,Jisu had met my friends before I came.,내가 오기 전에 지수는 친구들을 만났다.,met,met / meet / meeting,과거완료는 had + 과거분사
+314,3,He read the newspaper yesterday.,그는 어제 신문을 읽었다.,read,read / has read / had read,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+315,2,The boys have never ridden a bike.,소년들은 자전거를 탄 적이 없다.,ridden,ridden / rode / ride,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+316,2,Have we ever learned Chinese?,우리는 중국어를 배운 적이 있니?,learned,learned / learn / learning,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+317,3,She called my grandmother yesterday.,그녀는 어제 할머니께 전화를 했다.,called,called / has called / had called,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+318,2,My brother has never built a house.,내 남동생은 집을 짓은 적이 없다.,built,built / build / building,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+319,1,The twins have already drunk milk.,쌍둥이는 이미 우유를 마셨다.,drunk,drunk / drank / drink,already와 함께 쓰는 현재완료: have/has + p.p.
+320,1,Tom has written a diary since last year.,톰은 작년부터 일기를 써 왔다.,has written,has written / wrote / have written,since last year: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+321,2,The students haven't studied math yet.,학생들은 아직 수학을 공부하지 않았다.,studied,studied / study / studying,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+322,2,My uncle has bought some bread before.,삼촌은 전에 빵을 산 적이 있다.,has bought,has bought / has buy / will buy,before: 경험을 나타내는 현재완료
+323,3,The teacher called my grandmother yesterday.,선생님은 어제 할머니께 전화를 했다.,called,called / has called / had called,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+324,1,My parents have sent an email since morning.,부모님은 아침부터 이메일을 보내 왔다.,have sent,have sent / have send / has sent,since morning: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+325,1,The girl has eaten lunch since last year.,그 소녀는 작년부터 점심을 먹어 왔다.,has eaten,has eaten / ate / have eaten,since last year: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+326,3,We had played the piano before I came.,내가 오기 전에 우리는 피아노를 쳤다.,played,played / play / playing,과거완료는 had + 과거분사
+327,3,Jisu had eaten an apple when I arrived.,내가 도착했을 때 지수는 이미 사과를 먹었다.,had eaten,had eaten / has eaten / ate,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+328,3,The children had sung a song before I came.,내가 오기 전에 아이들은 노래를 불렀다.,sung,sung / sang / sing,과거완료는 had + 과거분사
+329,3,The teacher had sung a song when I arrived.,내가 도착했을 때 선생님은 이미 노래를 불렀다.,had sung,had sung / has sung / sang,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+330,3,My friends had ridden a bike when I arrived.,내가 도착했을 때 내 친구들은 이미 자전거를 탔다.,had ridden,had ridden / have ridden / rode,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+331,1,She has already made a cake.,그녀는 이미 케이크를 만들었다.,made,made / make / making,already와 함께 쓰는 현재완료: have/has + p.p.
+332,2,He hasn't watched TV yet.,그는 아직 TV를 보지 않았다.,watched,watched / watch / watching,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+333,3,The teacher had eaten an apple when I arrived.,내가 도착했을 때 선생님은 이미 사과를 먹었다.,had eaten,had eaten / has eaten / ate,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+334,2,Jisu has played the piano before.,지수는 전에 피아노를 친 적이 있다.,has played,has played / has play / will play,before: 경험을 나타내는 현재완료
+335,2,The twins have never watched TV.,쌍둥이는 TV를 본 적이 없다.,watched,watched / watch / watching,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+336,2,Has Jisu ever taken a shower?,지수는 샤워를 한 적이 있니?,taken,taken / took / take,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+337,2,Has the girl ever sent an email?,그 소녀는 이메일을 보낸 적이 있니?,sent,sent / send / sending,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+338,3,I read a book yesterday.,나는 어제 책을 읽었다.,read,read / have read / had read,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+339,2,Have they ever studied math?,그들은 수학을 공부한 적이 있니?,studied,studied / study / studying,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+340,3,Our class had gone to the library before I came.,내가 오기 전에 우리 반은 도서관에 갔다.,gone,gone / went / go,과거완료는 had + 과거분사
+341,2,The children have ridden a bike before.,아이들은 전에 자전거를 탄 적이 있다.,have ridden,have ridden / rode / will ride,before: 경험을 나타내는 현재완료
+342,3,He had played computer games when I arrived.,내가 도착했을 때 그는 이미 컴퓨터 게임을 했다.,had played,had played / has played / have played,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+343,2,The children have used a smartphone before.,아이들은 전에 스마트폰을 사용한 적이 있다.,have used,have used / have use / will use,before: 경험을 나타내는 현재완료
+344,2,Our class has loved music before.,우리 반은 전에 음악을 사랑한 적이 있다.,has loved,has loved / has love / will love,before: 경험을 나타내는 현재완료
+345,3,She had made a cake when I arrived.,내가 도착했을 때 그녀는 이미 케이크를 만들었다.,had made,had made / has made / have made,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+346,3,My brother held a meeting yesterday.,내 남동생은 어제 회의를 열었다.,held,held / has held / had held,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+347,2,Jisu has never played the piano.,지수는 피아노를 친 적이 없다.,played,played / play / playing,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+348,1,The twins have already met my friends.,쌍둥이는 이미 친구들을 만났다.,met,met / meet / meeting,already와 함께 쓰는 현재완료: have/has + p.p.
+349,2,I have never carried the bag.,나는 가방을 든 적이 없다.,carried,carried / carry / carrying,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+350,3,My uncle had bought some bread before I came.,내가 오기 전에 삼촌은 빵을 샀다.,bought,bought / buy / buying,과거완료는 had + 과거분사
+351,3,He had opened the window when I arrived.,내가 도착했을 때 그는 이미 창문을 열었다.,had opened,had opened / has opened / have opened,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+352,1,My parents have already gone to the park.,부모님은 이미 공원에 갔다.,gone,gone / went / go,already와 함께 쓰는 현재완료: have/has + p.p.
+353,3,The girl had eaten lunch before I came.,내가 오기 전에 그 소녀는 점심을 먹었다.,eaten,eaten / ate / eat,과거완료는 had + 과거분사
+354,1,Mina has already cooked dinner.,미나는 이미 저녁을 요리했다.,cooked,cooked / cook / cooking,already와 함께 쓰는 현재완료: have/has + p.p.
+355,3,My brother studied at the library yesterday.,내 남동생은 어제 도서관에서 공부했다.,studied,studied / has studied / had studied,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+356,1,Mr. Kim has taken a shower since 2020.,김 선생님은 2020년부터 샤워를 해 왔다.,has taken,has taken / took / have taken,since 2020: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+357,2,They haven't painted the wall yet.,그들은 아직 벽을 칠하지 않았다.,painted,painted / paint / painting,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+358,1,The girl has studied at the library since last year.,그 소녀는 작년부터 도서관에서 공부해 왔다.,has studied,has studied / has study / have studied,since last year: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+359,3,Mr. Kim had washed the dishes before I came.,내가 오기 전에 김 선생님은 설거지를 했다.,washed,washed / wash / washing,과거완료는 had + 과거분사
+360,1,The children have walked to school for three years.,아이들은 3년 동안 학교까지 걸어 왔다.,have walked,have walked / have walk / has walked,for three years: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+361,1,The children have taken a shower for two weeks.,아이들은 2주 동안 샤워를 해 왔다.,have taken,have taken / took / has taken,for two weeks: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+362,3,We had helped my mother before I came.,내가 오기 전에 우리는 어머니를 도와드렸다.,helped,helped / help / helping,과거완료는 had + 과거분사
+363,3,The students had drawn a picture when I arrived.,내가 도착했을 때 학생들은 이미 그림을 그렸다.,had drawn,had drawn / have drawn / drew,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+364,1,We have learned Chinese since 2020.,우리는 2020년부터 중국어를 배워 왔다.,have learned,have learned / have learn / has learned,since 2020: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+365,2,The boys haven't ridden a bike yet.,소년들은 아직 자전거를 타지 않았다.,ridden,ridden / rode / ride,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+366,3,The boys had ridden a bike when I arrived.,내가 도착했을 때 소년들은 이미 자전거를 탔다.,had ridden,had ridden / have ridden / rode,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+367,2,My brother has never gone to the market.,내 남동생은 시장에 간 적이 없다.,gone,gone / went / go,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+368,3,Mina met my friends yesterday.,미나는 어제 친구들을 만났다.,met,met / has met / had met,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+369,2,He has cleaned the room before.,그는 전에 방을 청소한 적이 있다.,has cleaned,has cleaned / has clean / will clean,before: 경험을 나타내는 현재완료
+370,3,Jisu had studied English before I came.,내가 오기 전에 지수는 영어를 공부했다.,studied,studied / study / studying,과거완료는 had + 과거분사
+371,3,Tom wrote a diary yesterday.,톰은 어제 일기를 썼다.,wrote,wrote / has written / had written,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+372,2,Has she ever made a cake?,그녀는 케이크를 만든 적이 있니?,made,made / make / making,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+373,1,The twins have met my friends since 2020.,쌍둥이는 2020년부터 친구들을 만나 왔다.,have met,have met / have meet / has met,since 2020: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+374,1,The teacher has studied at the library for two weeks.,선생님은 2주 동안 도서관에서 공부해 왔다.,has studied,has studied / has study / have studied,for two weeks: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+375,1,Jisu has played the piano for a long time.,지수는 오랫동안 피아노를 쳐 왔다.,has played,has played / has play / have played,for a long time: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+376,1,My sister has invited some friends since morning.,내 여동생은 아침부터 친구들을 초대해 왔다.,has invited,has invited / has invite / have invited,since morning: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+377,2,Tom has met my friends before.,톰은 전에 친구들을 만난 적이 있다.,has met,has met / has meet / will meet,before: 경험을 나타내는 현재완료
+378,2,He hasn't painted the wall yet.,그는 아직 벽을 칠하지 않았다.,painted,painted / paint / painting,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+379,3,Our class opened the window yesterday.,우리 반은 어제 창문을 열었다.,opened,opened / has opened / had opened,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+380,2,The boys have carried the bag before.,소년들은 전에 가방을 든 적이 있다.,have carried,have carried / have carry / will carry,before: 경험을 나타내는 현재완료
+381,1,We have already gone to the library.,우리는 이미 도서관에 갔다.,gone,gone / went / go,already와 함께 쓰는 현재완료: have/has + p.p.
+382,3,My parents had played computer games before I came.,내가 오기 전에 부모님은 컴퓨터 게임을 했다.,played,played / play / playing,과거완료는 had + 과거분사
+383,2,Tom has never written a diary.,톰은 일기를 쓴 적이 없다.,written,written / wrote / write,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+384,1,Mr. Kim has already met my friends.,김 선생님은 이미 친구들을 만났다.,met,met / meet / meeting,already와 함께 쓰는 현재완료: have/has + p.p.
+385,1,She has ridden a bike for two weeks.,그녀는 2주 동안 자전거를 타 왔다.,has ridden,has ridden / rode / have ridden,for two weeks: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+386,3,My uncle had cooked dinner when I arrived.,내가 도착했을 때 삼촌은 이미 저녁을 요리했다.,had cooked,had cooked / has cooked / have cooked,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+387,2,You haven't played computer games yet.,너는 아직 컴퓨터 게임을 하지 않았다.,played,played / play / playing,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+388,3,He opened the window yesterday.,그는 어제 창문을 열었다.,opened,opened / has opened / had opened,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+389,3,My parents walked to school yesterday.,부모님은 어제 학교까지 걸었다.,walked,walked / have walked / had walked,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+390,2,Mina has never played soccer.,미나는 축구를 한 적이 없다.,played,played / play / playing,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+391,2,Has Tom ever made a cake?,톰은 케이크를 만든 적이 있니?,made,made / make / making,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+392,3,We had gone to the library before I came.,내가 오기 전에 우리는 도서관에 갔다.,gone,gone / went / go,과거완료는 had + 과거분사
+393,2,You have swum in the pool before.,너는 전에 수영장에서 수영한 적이 있다.,have swum,have swum / swam / will swim,before: 경험을 나타내는 현재완료
+394,3,The girl studied at the library yesterday.,그 소녀는 어제 도서관에서 공부했다.,studied,studied / has studied / had studied,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+395,3,My brother had held a meeting before I came.,내가 오기 전에 내 남동생은 회의를 열었다.,held,held / hold / holding,과거완료는 had + 과거분사
+396,3,You held a meeting yesterday.,너는 어제 회의를 열었다.,held,held / have held / had held,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+397,1,The teacher has already called my grandmother.,선생님은 이미 할머니께 전화를 했다.,called,called / call / calling,already와 함께 쓰는 현재완료: have/has + p.p.
+398,2,Mina has never built a house.,미나는 집을 짓은 적이 없다.,built,built / build / building,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+399,2,Has Tom ever ridden a bike?,톰은 자전거를 탄 적이 있니?,ridden,ridden / rode / ride,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+400,2,My uncle has never helped my mother.,삼촌은 어머니를 도와드린 적이 없다.,helped,helped / help / helping,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+401,3,The students had played soccer before I came.,내가 오기 전에 학생들은 축구를 했다.,played,played / play / playing,과거완료는 had + 과거분사
+402,2,She has written a letter before.,그녀는 전에 편지를 쓴 적이 있다.,has written,has written / wrote / will write,before: 경험을 나타내는 현재완료
+403,2,The boys have studied at the library before.,소년들은 전에 도서관에서 공부한 적이 있다.,have studied,have studied / have study / will study,before: 경험을 나타내는 현재완료
+404,3,Mr. Kim had bought a new bag when I arrived.,내가 도착했을 때 김 선생님은 이미 새 가방을 샀다.,had bought,had bought / has bought / have bought,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+405,3,The children rode a bike yesterday.,아이들은 어제 자전거를 탔다.,rode,rode / have ridden / had ridden,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+406,1,The twins have taught English since last year.,쌍둥이는 작년부터 영어를 가르쳐 왔다.,have taught,have taught / have teach / has taught,since last year: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+407,3,The teacher had used a smartphone before I came.,내가 오기 전에 선생님은 스마트폰을 사용했다.,used,used / use / using,과거완료는 had + 과거분사
+408,3,I found a wallet yesterday.,나는 어제 지갑을 찾았다.,found,found / have found / had found,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+409,2,Have my parents ever met my friends?,부모님은 친구들을 만난 적이 있니?,met,met / meet / meeting,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+410,1,My brother has already held a meeting.,내 남동생은 이미 회의를 열었다.,held,held / hold / holding,already와 함께 쓰는 현재완료: have/has + p.p.
+411,3,She had bought a new bag before I came.,내가 오기 전에 그녀는 새 가방을 샀다.,bought,bought / buy / buying,과거완료는 had + 과거분사
+412,2,They have cooked dinner before.,그들은 전에 저녁을 요리한 적이 있다.,have cooked,have cooked / have cook / will cook,before: 경험을 나타내는 현재완료
+413,1,She has already written a letter.,그녀는 이미 편지를 썼다.,written,written / wrote / write,already와 함께 쓰는 현재완료: have/has + p.p.
+414,1,The children have written a diary for two weeks.,아이들은 2주 동안 일기를 써 왔다.,have written,have written / wrote / has written,for two weeks: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+415,1,I have already played soccer.,나는 이미 축구를 했다.,played,played / play / playing,already와 함께 쓰는 현재완료: have/has + p.p.
+416,2,Jisu hasn't studied English yet.,지수는 아직 영어를 공부하지 않았다.,studied,studied / study / studying,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+417,3,Our class had sold old books when I arrived.,내가 도착했을 때 우리 반은 이미 헌책을 팔았다.,had sold,had sold / has sold / have sold,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+418,1,My sister has gone to the market for three years.,내 여동생은 3년 동안 시장에 가 왔다.,has gone,has gone / went / have gone,for three years: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+419,3,Tom had drawn a picture before I came.,내가 오기 전에 톰은 그림을 그렸다.,drawn,drawn / drew / draw,과거완료는 had + 과거분사
+420,1,The teacher has already studied at the library.,선생님은 이미 도서관에서 공부했다.,studied,studied / study / studying,already와 함께 쓰는 현재완료: have/has + p.p.
+421,2,You have never invited some friends.,너는 친구들을 초대한 적이 없다.,invited,invited / invite / inviting,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+422,1,The teacher has cooked dinner since last year.,선생님은 작년부터 저녁을 요리해 왔다.,has cooked,has cooked / has cook / have cooked,since last year: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+423,2,My sister has never studied at the library.,내 여동생은 도서관에서 공부한 적이 없다.,studied,studied / study / studying,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+424,2,Have we ever sung a song?,우리는 노래를 부른 적이 있니?,sung,sung / sang / sing,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+425,1,My sister has already gone to the market.,내 여동생은 이미 시장에 갔다.,gone,gone / went / go,already와 함께 쓰는 현재완료: have/has + p.p.
+426,2,Have my friends ever eaten lunch?,내 친구들은 점심을 먹은 적이 있니?,eaten,eaten / ate / eat,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+427,1,Jisu has already eaten an apple.,지수는 이미 사과를 먹었다.,eaten,eaten / ate / eat,already와 함께 쓰는 현재완료: have/has + p.p.
+428,3,The students had swum in the pool when I arrived.,내가 도착했을 때 학생들은 이미 수영장에서 수영했다.,had swum,had swum / have swum / swam,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+429,1,I have already watched a movie.,나는 이미 영화를 봤다.,watched,watched / watch / watching,already와 함께 쓰는 현재완료: have/has + p.p.
+430,2,Jisu has never studied English.,지수는 영어를 공부한 적이 없다.,studied,studied / study / studying,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+431,3,We learned Chinese yesterday.,우리는 어제 중국어를 배웠다.,learned,learned / have learned / had learned,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+432,2,Has he ever used a smartphone?,그는 스마트폰을 사용한 적이 있니?,used,used / use / using,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+433,1,My parents have already met my friends.,부모님은 이미 친구들을 만났다.,met,met / meet / meeting,already와 함께 쓰는 현재완료: have/has + p.p.
+434,3,Tom had brought my lunch when I arrived.,내가 도착했을 때 톰은 이미 도시락을 가져왔다.,had brought,had brought / has brought / have brought,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+435,3,The girl had written a diary when I arrived.,내가 도착했을 때 그 소녀는 이미 일기를 썼다.,had written,had written / has written / wrote,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+436,2,Tom has built a house before.,톰은 전에 집을 짓은 적이 있다.,has built,has built / has build / will build,before: 경험을 나타내는 현재완료
+437,3,Mr. Kim had eaten an apple before I came.,내가 오기 전에 김 선생님은 사과를 먹었다.,eaten,eaten / ate / eat,과거완료는 had + 과거분사
+438,3,Our class had played soccer before I came.,내가 오기 전에 우리 반은 축구를 했다.,played,played / play / playing,과거완료는 had + 과거분사
+439,2,The twins have gone to the library before.,쌍둥이는 전에 도서관에 간 적이 있다.,have gone,have gone / went / will go,before: 경험을 나타내는 현재완료
+440,1,He has already cleaned the room.,그는 이미 방을 청소했다.,cleaned,cleaned / clean / cleaning,already와 함께 쓰는 현재완료: have/has + p.p.
+441,1,Our class has already gone to the library.,우리 반은 이미 도서관에 갔다.,gone,gone / went / go,already와 함께 쓰는 현재완료: have/has + p.p.
+442,1,You have already studied at the library.,너는 이미 도서관에서 공부했다.,studied,studied / study / studying,already와 함께 쓰는 현재완료: have/has + p.p.
+443,1,She has already called my grandmother.,그녀는 이미 할머니께 전화를 했다.,called,called / call / calling,already와 함께 쓰는 현재완료: have/has + p.p.
+444,3,They painted the wall yesterday.,그들은 어제 벽을 칠했다.,painted,painted / have painted / had painted,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+445,2,My parents have never played computer games.,부모님은 컴퓨터 게임을 한 적이 없다.,played,played / play / playing,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+446,1,My brother has eaten lunch since morning.,내 남동생은 아침부터 점심을 먹어 왔다.,has eaten,has eaten / ate / have eaten,since morning: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+447,3,You walked to school yesterday.,너는 어제 학교까지 걸었다.,walked,walked / have walked / had walked,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+448,2,The children have never ridden a bike.,아이들은 자전거를 탄 적이 없다.,ridden,ridden / rode / ride,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+449,1,The twins have bought a new bag for two weeks.,쌍둥이는 2주 동안 새 가방을 사 왔다.,have bought,have bought / have buy / has bought,for two weeks: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+450,2,The teacher has watched TV before.,선생님은 전에 TV를 본 적이 있다.,has watched,has watched / has watch / will watch,before: 경험을 나타내는 현재완료
+451,1,My parents have already played computer games.,부모님은 이미 컴퓨터 게임을 했다.,played,played / play / playing,already와 함께 쓰는 현재완료: have/has + p.p.
+452,2,My sister has learned Chinese before.,내 여동생은 전에 중국어를 배운 적이 있다.,has learned,has learned / has learn / will learn,before: 경험을 나타내는 현재완료
+453,1,The boys have already carried the bag.,소년들은 이미 가방을 들었다.,carried,carried / carry / carrying,already와 함께 쓰는 현재완료: have/has + p.p.
+454,3,The students sent an email yesterday.,학생들은 어제 이메일을 보냈다.,sent,sent / have sent / had sent,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+455,2,The girl has never sold old books.,그 소녀는 헌책을 판 적이 없다.,sold,sold / sell / selling,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+456,2,Have my parents ever held a meeting?,부모님은 회의를 연 적이 있니?,held,held / hold / holding,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+457,2,Has Mina ever built a house?,미나는 집을 짓은 적이 있니?,built,built / build / building,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+458,2,I haven't found a wallet yet.,나는 아직 지갑을 찾지 않았다.,found,found / find / finding,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+459,3,The teacher had read the newspaper when I arrived.,내가 도착했을 때 선생님은 이미 신문을 읽었다.,had read,had read / has read / have read,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+460,3,The twins taught English yesterday.,쌍둥이는 어제 영어를 가르쳤다.,taught,taught / have taught / had taught,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+461,1,She has already finished the work.,그녀는 이미 일을 끝냈다.,finished,finished / finish / finishing,already와 함께 쓰는 현재완료: have/has + p.p.
+462,3,They had cleaned the room before I came.,내가 오기 전에 그들은 방을 청소했다.,cleaned,cleaned / clean / cleaning,과거완료는 had + 과거분사
+463,3,We had sung a song when I arrived.,내가 도착했을 때 우리는 이미 노래를 불렀다.,had sung,had sung / have sung / sang,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+464,1,The teacher has already watched TV.,선생님은 이미 TV를 봤다.,watched,watched / watch / watching,already와 함께 쓰는 현재완료: have/has + p.p.
+465,3,Mr. Kim had eaten an apple when I arrived.,내가 도착했을 때 김 선생님은 이미 사과를 먹었다.,had eaten,had eaten / has eaten / ate,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+466,2,The girl hasn't eaten lunch yet.,그 소녀는 아직 점심을 먹지 않았다.,eaten,eaten / ate / eat,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+467,1,He has opened the window since 2020.,그는 2020년부터 창문을 열어 왔다.,has opened,has opened / has open / have opened,since 2020: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+468,1,We have invited some friends for two weeks.,우리는 2주 동안 친구들을 초대해 왔다.,have invited,have invited / have invite / has invited,for two weeks: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+469,1,Jisu has eaten an apple for two weeks.,지수는 2주 동안 사과를 먹어 왔다.,has eaten,has eaten / ate / have eaten,for two weeks: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+470,1,My friends have fixed the computer since morning.,내 친구들은 아침부터 컴퓨터를 고쳐 왔다.,have fixed,have fixed / have fix / has fixed,since morning: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+471,2,Mina has never met my friends.,미나는 친구들을 만난 적이 없다.,met,met / meet / meeting,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+472,1,I have already cooked dinner.,나는 이미 저녁을 요리했다.,cooked,cooked / cook / cooking,already와 함께 쓰는 현재완료: have/has + p.p.
+473,2,Have the twins ever taught English?,쌍둥이는 영어를 가르친 적이 있니?,taught,taught / teach / teaching,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+474,1,He has already used a smartphone.,그는 이미 스마트폰을 사용했다.,used,used / use / using,already와 함께 쓰는 현재완료: have/has + p.p.
+475,2,Mr. Kim has never taken a shower.,김 선생님은 샤워를 한 적이 없다.,taken,taken / took / take,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+476,2,My sister has made a cake before.,내 여동생은 전에 케이크를 만든 적이 있다.,has made,has made / has make / will make,before: 경험을 나타내는 현재완료
+477,3,You had invited some friends before I came.,내가 오기 전에 너는 친구들을 초대했다.,invited,invited / invite / inviting,과거완료는 had + 과거분사
+478,3,The twins went to the library yesterday.,쌍둥이는 어제 도서관에 갔다.,went,went / have gone / had gone,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+479,3,Our class had gone to school when I arrived.,내가 도착했을 때 우리 반은 이미 학교에 갔다.,had gone,had gone / has gone / went,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+480,2,Have the boys ever studied at the library?,소년들은 도서관에서 공부한 적이 있니?,studied,studied / study / studying,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+481,1,My uncle has already watched a movie.,삼촌은 이미 영화를 봤다.,watched,watched / watch / watching,already와 함께 쓰는 현재완료: have/has + p.p.
+482,2,We have never sung a song.,우리는 노래를 부른 적이 없다.,sung,sung / sang / sing,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+483,3,I carried the bag yesterday.,나는 어제 가방을 들었다.,carried,carried / have carried / had carried,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+484,2,My parents haven't helped my mother yet.,부모님은 아직 어머니를 도와드리지 않았다.,helped,helped / help / helping,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+485,2,The girl hasn't swum in the pool yet.,그 소녀는 아직 수영장에서 수영하지 않았다.,swum,swum / swam / swim,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+486,3,The twins had drunk milk when I arrived.,내가 도착했을 때 쌍둥이는 이미 우유를 마셨다.,had drunk,had drunk / have drunk / drank,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+487,2,Have the students ever drawn a picture?,학생들은 그림을 그린 적이 있니?,drawn,drawn / drew / draw,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+488,3,My sister had studied at the library before I came.,내가 오기 전에 내 여동생은 도서관에서 공부했다.,studied,studied / study / studying,과거완료는 had + 과거분사
+489,2,You have studied at the library before.,너는 전에 도서관에서 공부한 적이 있다.,have studied,have studied / have study / will study,before: 경험을 나타내는 현재완료
+490,2,Have the students ever swum in the pool?,학생들은 수영장에서 수영한 적이 있니?,swum,swum / swam / swim,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+491,2,My uncle hasn't bought some bread yet.,삼촌은 아직 빵을 사지 않았다.,bought,bought / buy / buying,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+492,2,Jisu has invited some friends before.,지수는 전에 친구들을 초대한 적이 있다.,has invited,has invited / has invite / will invite,before: 경험을 나타내는 현재완료
+493,2,My parents haven't sent an email yet.,부모님은 아직 이메일을 보내지 않았다.,sent,sent / send / sending,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+494,1,Jisu has already taken a shower.,지수는 이미 샤워를 했다.,taken,taken / took / take,already와 함께 쓰는 현재완료: have/has + p.p.
+495,1,The girl has already sold old books.,그 소녀는 이미 헌책을 팔았다.,sold,sold / sell / selling,already와 함께 쓰는 현재완료: have/has + p.p.
+496,3,I had carried the bag before I came.,내가 오기 전에 나는 가방을 들었다.,carried,carried / carry / carrying,과거완료는 had + 과거분사
+497,1,You have walked to school for three years.,너는 3년 동안 학교까지 걸어 왔다.,have walked,have walked / have walk / has walked,for three years: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+498,3,He had read the newspaper when I arrived.,내가 도착했을 때 그는 이미 신문을 읽었다.,had read,had read / has read / have read,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+499,1,We have already loved music.,우리는 이미 음악을 사랑했다.,loved,loved / love / loving,already와 함께 쓰는 현재완료: have/has + p.p.
+500,3,Tom had ridden a bike before I came.,내가 오기 전에 톰은 자전거를 탔다.,ridden,ridden / rode / ride,과거완료는 had + 과거분사
+501,1,Mina has met my friends for two weeks.,미나는 2주 동안 친구들을 만나 왔다.,has met,has met / has meet / have met,for two weeks: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+502,3,Our class had loved music when I arrived.,내가 도착했을 때 우리 반은 이미 음악을 사랑했다.,had loved,had loved / has loved / have loved,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+503,3,The students drew a picture yesterday.,학생들은 어제 그림을 그렸다.,drew,drew / have drawn / had drawn,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+504,2,They have never made a cake.,그들은 케이크를 만든 적이 없다.,made,made / make / making,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+505,1,Jisu has studied English since 2020.,지수는 2020년부터 영어를 공부해 왔다.,has studied,has studied / has study / have studied,since 2020: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+506,2,We haven't sung a song yet.,우리는 아직 노래를 부르지 않았다.,sung,sung / sang / sing,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+507,2,Mina hasn't drawn a picture yet.,미나는 아직 그림을 그리지 않았다.,drawn,drawn / drew / draw,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+508,2,The students have never washed the dishes.,학생들은 설거지를 한 적이 없다.,washed,washed / wash / washing,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+509,2,Have they ever cooked dinner?,그들은 저녁을 요리한 적이 있니?,cooked,cooked / cook / cooking,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+510,3,She had called my grandmother when I arrived.,내가 도착했을 때 그녀는 이미 할머니께 전화를 했다.,had called,had called / has called / have called,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+511,2,The teacher hasn't eaten an apple yet.,선생님은 아직 사과를 먹지 않았다.,eaten,eaten / ate / eat,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+512,1,Mr. Kim has already washed the dishes.,김 선생님은 이미 설거지를 했다.,washed,washed / wash / washing,already와 함께 쓰는 현재완료: have/has + p.p.
+513,2,The students haven't played soccer yet.,학생들은 아직 축구를 하지 않았다.,played,played / play / playing,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+514,2,Jisu has never eaten lunch.,지수는 점심을 먹은 적이 없다.,eaten,eaten / ate / eat,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+515,1,My brother has already gone to the market.,내 남동생은 이미 시장에 갔다.,gone,gone / went / go,already와 함께 쓰는 현재완료: have/has + p.p.
+516,1,Jisu has already built a house.,지수는 이미 집을 지었다.,built,built / build / building,already와 함께 쓰는 현재완료: have/has + p.p.
+517,3,Mr. Kim had taken a shower before I came.,내가 오기 전에 김 선생님은 샤워를 했다.,taken,taken / took / take,과거완료는 had + 과거분사
+518,2,You have never swum in the pool.,너는 수영장에서 수영한 적이 없다.,swum,swum / swam / swim,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+519,2,My parents have never met my friends.,부모님은 친구들을 만난 적이 없다.,met,met / meet / meeting,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+520,2,Have my parents ever sent an email?,부모님은 이메일을 보낸 적이 있니?,sent,sent / send / sending,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+521,3,The twins had taught English before I came.,내가 오기 전에 쌍둥이는 영어를 가르쳤다.,taught,taught / teach / teaching,과거완료는 had + 과거분사
+522,1,My sister has already gone to the library.,내 여동생은 이미 도서관에 갔다.,gone,gone / went / go,already와 함께 쓰는 현재완료: have/has + p.p.
+523,3,My uncle had opened the window before I came.,내가 오기 전에 삼촌은 창문을 열었다.,opened,opened / open / opening,과거완료는 had + 과거분사
+524,3,My parents had carried the bag before I came.,내가 오기 전에 부모님은 가방을 들었다.,carried,carried / carry / carrying,과거완료는 had + 과거분사
+525,1,She has already drunk milk.,그녀는 이미 우유를 마셨다.,drunk,drunk / drank / drink,already와 함께 쓰는 현재완료: have/has + p.p.
+526,2,My friends have studied math before.,내 친구들은 전에 수학을 공부한 적이 있다.,have studied,have studied / have study / will study,before: 경험을 나타내는 현재완료
+527,1,He has used a smartphone for two weeks.,그는 2주 동안 스마트폰을 사용해 왔다.,has used,has used / has use / have used,for two weeks: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+528,1,The children have already written a diary.,아이들은 이미 일기를 썼다.,written,written / wrote / write,already와 함께 쓰는 현재완료: have/has + p.p.
+529,3,The twins had bought a new bag before I came.,내가 오기 전에 쌍둥이는 새 가방을 샀다.,bought,bought / buy / buying,과거완료는 had + 과거분사
+530,1,My uncle has already opened the window.,삼촌은 이미 창문을 열었다.,opened,opened / open / opening,already와 함께 쓰는 현재완료: have/has + p.p.
+531,1,Mina has already built a house.,미나는 이미 집을 지었다.,built,built / build / building,already와 함께 쓰는 현재완료: have/has + p.p.
+532,3,Our class had opened the window when I arrived.,내가 도착했을 때 우리 반은 이미 창문을 열었다.,had opened,had opened / has opened / have opened,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+533,1,The teacher has called my grandmother for a long time.,선생님은 오랫동안 할머니께 전화를 해 왔다.,has called,has called / has call / have called,for a long time: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+534,1,She has called my grandmother since last year.,그녀는 작년부터 할머니께 전화를 해 왔다.,has called,has called / has call / have called,since last year: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+535,3,We went to the library yesterday.,우리는 어제 도서관에 갔다.,went,went / have gone / had gone,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+536,2,She has never made a cake.,그녀는 케이크를 만든 적이 없다.,made,made / make / making,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+537,1,My brother has already met my friends.,내 남동생은 이미 친구들을 만났다.,met,met / meet / meeting,already와 함께 쓰는 현재완료: have/has + p.p.
+538,2,My friends have studied English before.,내 친구들은 전에 영어를 공부한 적이 있다.,have studied,have studied / have study / will study,before: 경험을 나타내는 현재완료
+539,1,My friends have already brought my lunch.,내 친구들은 이미 도시락을 가져왔다.,brought,brought / bring / bringing,already와 함께 쓰는 현재완료: have/has + p.p.
+540,3,The girl had swum in the pool before I came.,내가 오기 전에 그 소녀는 수영장에서 수영했다.,swum,swum / swam / swim,과거완료는 had + 과거분사
+541,3,Mina had cooked dinner when I arrived.,내가 도착했을 때 미나는 이미 저녁을 요리했다.,had cooked,had cooked / has cooked / have cooked,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+542,2,The students have swum in the pool before.,학생들은 전에 수영장에서 수영한 적이 있다.,have swum,have swum / swam / will swim,before: 경험을 나타내는 현재완료
+543,1,My parents have already walked to school.,부모님은 이미 학교까지 걸었다.,walked,walked / walk / walking,already와 함께 쓰는 현재완료: have/has + p.p.
+544,2,The girl hasn't sent an email yet.,그 소녀는 아직 이메일을 보내지 않았다.,sent,sent / send / sending,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+545,3,I had sent an email before I came.,내가 오기 전에 나는 이메일을 보냈다.,sent,sent / send / sending,과거완료는 had + 과거분사
+546,1,The twins have drunk milk since last year.,쌍둥이는 작년부터 우유를 마셔 왔다.,have drunk,have drunk / drank / has drunk,since last year: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+547,2,Jisu has eaten lunch before.,지수는 전에 점심을 먹은 적이 있다.,has eaten,has eaten / ate / will eat,before: 경험을 나타내는 현재완료
+548,3,Mina had met my friends before I came.,내가 오기 전에 미나는 친구들을 만났다.,met,met / meet / meeting,과거완료는 had + 과거분사
+549,2,I haven't fixed the computer yet.,나는 아직 컴퓨터를 고치지 않았다.,fixed,fixed / fix / fixing,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+550,2,My friends have fixed the computer before.,내 친구들은 전에 컴퓨터를 고친 적이 있다.,have fixed,have fixed / have fix / will fix,before: 경험을 나타내는 현재완료
+551,2,Mr. Kim has never eaten a dragon fruit.,김 선생님은 용과를 먹은 적이 없다.,eaten,eaten / ate / eat,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+552,2,Mr. Kim has never loved music.,김 선생님은 음악을 사랑한 적이 없다.,loved,loved / love / loving,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+553,1,We have already invited some friends.,우리는 이미 친구들을 초대했다.,invited,invited / invite / inviting,already와 함께 쓰는 현재완료: have/has + p.p.
+554,1,The students have already washed the dishes.,학생들은 이미 설거지를 했다.,washed,washed / wash / washing,already와 함께 쓰는 현재완료: have/has + p.p.
+555,1,We have gone to the library for a long time.,우리는 오랫동안 도서관에 가 왔다.,have gone,have gone / went / has gone,for a long time: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+556,3,The twins bought a new bag yesterday.,쌍둥이는 어제 새 가방을 샀다.,bought,bought / have bought / had bought,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+557,3,The boys wrote a diary yesterday.,소년들은 어제 일기를 썼다.,wrote,wrote / have written / had written,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+558,3,You used a smartphone yesterday.,너는 어제 스마트폰을 사용했다.,used,used / have used / had used,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+559,2,Has the teacher ever cooked dinner?,선생님은 저녁을 요리한 적이 있니?,cooked,cooked / cook / cooking,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+560,3,My uncle had watched a movie before I came.,내가 오기 전에 삼촌은 영화를 봤다.,watched,watched / watch / watching,과거완료는 had + 과거분사
+561,3,Jisu studied English yesterday.,지수는 어제 영어를 공부했다.,studied,studied / has studied / had studied,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+562,1,You have already used a smartphone.,너는 이미 스마트폰을 사용했다.,used,used / use / using,already와 함께 쓰는 현재완료: have/has + p.p.
+563,3,The girl had sent an email before I came.,내가 오기 전에 그 소녀는 이메일을 보냈다.,sent,sent / send / sending,과거완료는 had + 과거분사
+564,1,The boys have called my grandmother for two weeks.,소년들은 2주 동안 할머니께 전화를 해 왔다.,have called,have called / have call / has called,for two weeks: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+565,1,Mina has gone to the market for two weeks.,미나는 2주 동안 시장에 가 왔다.,has gone,has gone / went / have gone,for two weeks: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+566,1,Our class has already played soccer.,우리 반은 이미 축구를 했다.,played,played / play / playing,already와 함께 쓰는 현재완료: have/has + p.p.
+567,3,She had swum in the pool before I came.,내가 오기 전에 그녀는 수영장에서 수영했다.,swum,swum / swam / swim,과거완료는 had + 과거분사
+568,3,The children had sung a song when I arrived.,내가 도착했을 때 아이들은 이미 노래를 불렀다.,had sung,had sung / have sung / sang,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+569,1,My friends have already watched a movie.,내 친구들은 이미 영화를 봤다.,watched,watched / watch / watching,already와 함께 쓰는 현재완료: have/has + p.p.
+570,1,Tom has already met my friends.,톰은 이미 친구들을 만났다.,met,met / meet / meeting,already와 함께 쓰는 현재완료: have/has + p.p.
+571,1,My sister has learned Chinese for two weeks.,내 여동생은 2주 동안 중국어를 배워 왔다.,has learned,has learned / has learn / have learned,for two weeks: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+572,2,Has the girl ever played soccer?,그 소녀는 축구를 한 적이 있니?,played,played / play / playing,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+573,1,My uncle has opened the window since morning.,삼촌은 아침부터 창문을 열어 왔다.,has opened,has opened / has open / have opened,since morning: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+574,2,You have gone to the market before.,너는 전에 시장에 간 적이 있다.,have gone,have gone / went / will go,before: 경험을 나타내는 현재완료
+575,3,Mina had played soccer when I arrived.,내가 도착했을 때 미나는 이미 축구를 했다.,had played,had played / has played / have played,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+576,3,Mina had taught English when I arrived.,내가 도착했을 때 미나는 이미 영어를 가르쳤다.,had taught,had taught / has taught / have taught,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+577,1,The students have swum in the pool for two weeks.,학생들은 2주 동안 수영장에서 수영해 왔다.,have swum,have swum / swam / has swum,for two weeks: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+578,1,Tom has drawn a picture since last year.,톰은 작년부터 그림을 그려 왔다.,has drawn,has drawn / drew / have drawn,since last year: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+579,3,Mina had played soccer before I came.,내가 오기 전에 미나는 축구를 했다.,played,played / play / playing,과거완료는 had + 과거분사
+580,1,My uncle has already helped my mother.,삼촌은 이미 어머니를 도와드렸다.,helped,helped / help / helping,already와 함께 쓰는 현재완료: have/has + p.p.
+581,1,She has drunk milk for a long time.,그녀는 오랫동안 우유를 마셔 왔다.,has drunk,has drunk / drank / have drunk,for a long time: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+582,1,You have swum in the pool for two weeks.,너는 2주 동안 수영장에서 수영해 왔다.,have swum,have swum / swam / has swum,for two weeks: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+583,2,Tom has ridden a bike before.,톰은 전에 자전거를 탄 적이 있다.,has ridden,has ridden / rode / will ride,before: 경험을 나타내는 현재완료
+584,2,Jisu has taken a shower before.,지수는 전에 샤워를 한 적이 있다.,has taken,has taken / took / will take,before: 경험을 나타내는 현재완료
+585,3,You went to bed yesterday.,너는 어제 잠자리에 들었다.,went,went / have gone / had gone,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+586,1,The children have brought my lunch since 2020.,아이들은 2020년부터 도시락을 가져와 왔다.,have brought,have brought / have bring / has brought,since 2020: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+587,2,Have they ever swum in the river?,그들은 강에서 수영한 적이 있니?,swum,swum / swam / swim,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+588,1,Mr. Kim has painted the wall for three years.,김 선생님은 3년 동안 벽을 칠해 왔다.,has painted,has painted / has paint / have painted,for three years: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+589,2,Jisu hasn't built a house yet.,지수는 아직 집을 짓지 않았다.,built,built / build / building,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+590,1,I have sent an email since morning.,나는 아침부터 이메일을 보내 왔다.,have sent,have sent / have send / has sent,since morning: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+591,1,My brother has already studied at the library.,내 남동생은 이미 도서관에서 공부했다.,studied,studied / study / studying,already와 함께 쓰는 현재완료: have/has + p.p.
+592,3,Our class had taken a shower when I arrived.,내가 도착했을 때 우리 반은 이미 샤워를 했다.,had taken,had taken / has taken / took,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+593,3,Mina had built a house before I came.,내가 오기 전에 미나는 집을 지었다.,built,built / build / building,과거완료는 had + 과거분사
+594,3,My brother had carried the bag when I arrived.,내가 도착했을 때 내 남동생은 이미 가방을 들었다.,had carried,had carried / has carried / have carried,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+595,1,My brother has gone to the market since last year.,내 남동생은 작년부터 시장에 가 왔다.,has gone,has gone / went / have gone,since last year: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+596,3,My parents had studied at the library before I came.,내가 오기 전에 부모님은 도서관에서 공부했다.,studied,studied / study / studying,과거완료는 had + 과거분사
+597,1,We have already opened the window.,우리는 이미 창문을 열었다.,opened,opened / open / opening,already와 함께 쓰는 현재완료: have/has + p.p.
+598,2,She hasn't ridden a bike yet.,그녀는 아직 자전거를 타지 않았다.,ridden,ridden / rode / ride,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+599,1,I have played soccer since morning.,나는 아침부터 축구를 해 왔다.,have played,have played / have play / has played,since morning: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+600,3,He had painted the wall when I arrived.,내가 도착했을 때 그는 이미 벽을 칠했다.,had painted,had painted / has painted / have painted,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+601,2,Jisu has visited my uncle before.,지수는 전에 삼촌을 방문한 적이 있다.,has visited,has visited / has visit / will visit,before: 경험을 나타내는 현재완료
+602,3,He watched TV yesterday.,그는 어제 TV를 봤다.,watched,watched / has watched / had watched,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+603,3,We had learned Chinese before I came.,내가 오기 전에 우리는 중국어를 배웠다.,learned,learned / learn / learning,과거완료는 had + 과거분사
+604,2,The twins have never taught English.,쌍둥이는 영어를 가르친 적이 없다.,taught,taught / teach / teaching,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+605,3,The children had walked to school before I came.,내가 오기 전에 아이들은 학교까지 걸었다.,walked,walked / walk / walking,과거완료는 had + 과거분사
+606,2,Have the students ever cooked dinner?,학생들은 저녁을 요리한 적이 있니?,cooked,cooked / cook / cooking,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+607,3,The children had used a smartphone before I came.,내가 오기 전에 아이들은 스마트폰을 사용했다.,used,used / use / using,과거완료는 had + 과거분사
+608,1,The children have sung a song since 2020.,아이들은 2020년부터 노래를 불러 왔다.,have sung,have sung / sang / has sung,since 2020: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+609,3,My parents carried the bag yesterday.,부모님은 어제 가방을 들었다.,carried,carried / have carried / had carried,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+610,1,The girl has swum in the pool for a long time.,그 소녀는 오랫동안 수영장에서 수영해 왔다.,has swum,has swum / swam / have swum,for a long time: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+611,3,My parents held a meeting yesterday.,부모님은 어제 회의를 열었다.,held,held / have held / had held,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+612,2,Have the twins ever watched a movie?,쌍둥이는 영화를 본 적이 있니?,watched,watched / watch / watching,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+613,2,My parents have never painted the wall.,부모님은 벽을 칠한 적이 없다.,painted,painted / paint / painting,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+614,2,The children haven't used a smartphone yet.,아이들은 아직 스마트폰을 사용하지 않았다.,used,used / use / using,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+615,3,The teacher had watched a movie before I came.,내가 오기 전에 선생님은 영화를 봤다.,watched,watched / watch / watching,과거완료는 had + 과거분사
+616,3,They had painted the wall before I came.,내가 오기 전에 그들은 벽을 칠했다.,painted,painted / paint / painting,과거완료는 had + 과거분사
+617,3,The children had written a diary when I arrived.,내가 도착했을 때 아이들은 이미 일기를 썼다.,had written,had written / have written / wrote,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+618,3,Tom had written a diary when I arrived.,내가 도착했을 때 톰은 이미 일기를 썼다.,had written,had written / has written / wrote,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+619,3,He had used a smartphone when I arrived.,내가 도착했을 때 그는 이미 스마트폰을 사용했다.,had used,had used / has used / have used,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+620,1,He has bought a new bag for two weeks.,그는 2주 동안 새 가방을 사 왔다.,has bought,has bought / has buy / have bought,for two weeks: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+621,2,Tom has invited some friends before.,톰은 전에 친구들을 초대한 적이 있다.,has invited,has invited / has invite / will invite,before: 경험을 나타내는 현재완료
+622,2,Has Jisu ever invited some friends?,지수는 친구들을 초대한 적이 있니?,invited,invited / invite / inviting,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+623,2,Mina hasn't cooked dinner yet.,미나는 아직 저녁을 요리하지 않았다.,cooked,cooked / cook / cooking,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+624,2,Tom hasn't met my friends yet.,톰은 아직 친구들을 만나지 않았다.,met,met / meet / meeting,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+625,2,He has never played computer games.,그는 컴퓨터 게임을 한 적이 없다.,played,played / play / playing,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+626,2,Has my uncle ever opened the window?,삼촌은 창문을 연 적이 있니?,opened,opened / open / opening,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+627,3,The boys had watched TV before I came.,내가 오기 전에 소년들은 TV를 봤다.,watched,watched / watch / watching,과거완료는 had + 과거분사
+628,2,We haven't learned Chinese yet.,우리는 아직 중국어를 배우지 않았다.,learned,learned / learn / learning,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+629,3,You made a cake yesterday.,너는 어제 케이크를 만들었다.,made,made / have made / had made,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+630,1,Jisu has already met my friends.,지수는 이미 친구들을 만났다.,met,met / meet / meeting,already와 함께 쓰는 현재완료: have/has + p.p.
+631,1,The boys have studied English for three years.,소년들은 3년 동안 영어를 공부해 왔다.,have studied,have studied / have study / has studied,for three years: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+632,3,The teacher had opened the window when I arrived.,내가 도착했을 때 선생님은 이미 창문을 열었다.,had opened,had opened / has opened / have opened,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+633,1,The children have already called my grandmother.,아이들은 이미 할머니께 전화를 했다.,called,called / call / calling,already와 함께 쓰는 현재완료: have/has + p.p.
+634,2,Have the boys ever drawn a picture?,소년들은 그림을 그린 적이 있니?,drawn,drawn / drew / draw,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+635,3,You played computer games yesterday.,너는 어제 컴퓨터 게임을 했다.,played,played / have played / had played,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+636,2,We haven't played the piano yet.,우리는 아직 피아노를 치지 않았다.,played,played / play / playing,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+637,1,The students have washed the dishes since last year.,학생들은 작년부터 설거지를 해 왔다.,have washed,have washed / have wash / has washed,since last year: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+638,3,The girl had studied at the library when I arrived.,내가 도착했을 때 그 소녀는 이미 도서관에서 공부했다.,had studied,had studied / has studied / have studied,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+639,3,Mr. Kim read the newspaper yesterday.,김 선생님은 어제 신문을 읽었다.,read,read / has read / had read,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+640,3,I cooked dinner yesterday.,나는 어제 저녁을 요리했다.,cooked,cooked / have cooked / had cooked,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+641,3,We had run in the park when I arrived.,내가 도착했을 때 우리는 이미 공원에서 달렸다.,had run,had run / have run / ran,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+642,3,She had brought my lunch before I came.,내가 오기 전에 그녀는 도시락을 가져왔다.,brought,brought / bring / bringing,과거완료는 had + 과거분사
+643,1,He has already watched TV.,그는 이미 TV를 봤다.,watched,watched / watch / watching,already와 함께 쓰는 현재완료: have/has + p.p.
+644,2,We haven't opened the window yet.,우리는 아직 창문을 열지 않았다.,opened,opened / open / opening,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+645,1,He has cleaned the room since last year.,그는 작년부터 방을 청소해 왔다.,has cleaned,has cleaned / has clean / have cleaned,since last year: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+646,1,My parents have already painted the wall.,부모님은 이미 벽을 칠했다.,painted,painted / paint / painting,already와 함께 쓰는 현재완료: have/has + p.p.
+647,2,The teacher hasn't watched a movie yet.,선생님은 아직 영화를 보지 않았다.,watched,watched / watch / watching,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+648,1,My sister has already fixed the computer.,내 여동생은 이미 컴퓨터를 고쳤다.,fixed,fixed / fix / fixing,already와 함께 쓰는 현재완료: have/has + p.p.
+649,3,The children loved music yesterday.,아이들은 어제 음악을 사랑했다.,loved,loved / have loved / had loved,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+650,2,You haven't gone to the market yet.,너는 아직 시장에 가지 않았다.,gone,gone / went / go,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+651,3,The girl wrote a diary yesterday.,그 소녀는 어제 일기를 썼다.,wrote,wrote / has written / had written,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+652,1,The students have cooked dinner for two weeks.,학생들은 2주 동안 저녁을 요리해 왔다.,have cooked,have cooked / have cook / has cooked,for two weeks: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+653,1,The children have already taken a shower.,아이들은 이미 샤워를 했다.,taken,taken / took / take,already와 함께 쓰는 현재완료: have/has + p.p.
+654,3,The students had drawn a picture before I came.,내가 오기 전에 학생들은 그림을 그렸다.,drawn,drawn / drew / draw,과거완료는 had + 과거분사
+655,2,The children haven't sung a song yet.,아이들은 아직 노래를 부르지 않았다.,sung,sung / sang / sing,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+656,1,They have already watched TV.,그들은 이미 TV를 봤다.,watched,watched / watch / watching,already와 함께 쓰는 현재완료: have/has + p.p.
+657,1,They have already swum in the river.,그들은 이미 강에서 수영했다.,swum,swum / swam / swim,already와 함께 쓰는 현재완료: have/has + p.p.
+658,2,We have gone to the market before.,우리는 전에 시장에 간 적이 있다.,have gone,have gone / went / will go,before: 경험을 나타내는 현재완료
+659,1,Tom has invited some friends since last year.,톰은 작년부터 친구들을 초대해 왔다.,has invited,has invited / has invite / have invited,since last year: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+660,3,The boys had studied at the library before I came.,내가 오기 전에 소년들은 도서관에서 공부했다.,studied,studied / study / studying,과거완료는 had + 과거분사
+661,2,My brother hasn't met my friends yet.,내 남동생은 아직 친구들을 만나지 않았다.,met,met / meet / meeting,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+662,1,My parents have painted the wall for a long time.,부모님은 오랫동안 벽을 칠해 왔다.,have painted,have painted / have paint / has painted,for a long time: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+663,2,The twins haven't taken a shower yet.,쌍둥이는 아직 샤워를 하지 않았다.,taken,taken / took / take,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+664,2,Tom hasn't written a diary yet.,톰은 아직 일기를 쓰지 않았다.,written,written / wrote / write,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+665,2,Have you ever played computer games?,너는 컴퓨터 게임을 한 적이 있니?,played,played / play / playing,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+666,2,My sister has never fixed the computer.,내 여동생은 컴퓨터를 고친 적이 없다.,fixed,fixed / fix / fixing,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+667,3,My brother had held a meeting when I arrived.,내가 도착했을 때 내 남동생은 이미 회의를 열었다.,had held,had held / has held / have held,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+668,2,I have found a wallet before.,나는 전에 지갑을 찾은 적이 있다.,have found,have found / have find / will find,before: 경험을 나타내는 현재완료
+669,3,My brother had painted the wall when I arrived.,내가 도착했을 때 내 남동생은 이미 벽을 칠했다.,had painted,had painted / has painted / have painted,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+670,1,The boys have carried the bag for two weeks.,소년들은 2주 동안 가방을 들어 왔다.,have carried,have carried / have carry / has carried,for two weeks: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+671,2,My parents have held a meeting before.,부모님은 전에 회의를 연 적이 있다.,have held,have held / have hold / will hold,before: 경험을 나타내는 현재완료
+672,3,My brother visited my uncle yesterday.,내 남동생은 어제 삼촌을 방문했다.,visited,visited / has visited / had visited,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+673,2,Has my uncle ever helped my mother?,삼촌은 어머니를 도와드린 적이 있니?,helped,helped / help / helping,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+674,3,The teacher had opened the window before I came.,내가 오기 전에 선생님은 창문을 열었다.,opened,opened / open / opening,과거완료는 had + 과거분사
+675,1,My brother has painted the wall since morning.,내 남동생은 아침부터 벽을 칠해 왔다.,has painted,has painted / has paint / have painted,since morning: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+676,3,My brother had built a house when I arrived.,내가 도착했을 때 내 남동생은 이미 집을 지었다.,had built,had built / has built / have built,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+677,1,They have studied math since morning.,그들은 아침부터 수학을 공부해 왔다.,have studied,have studied / have study / has studied,since morning: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+678,3,My brother had built a house before I came.,내가 오기 전에 내 남동생은 집을 지었다.,built,built / build / building,과거완료는 had + 과거분사
+679,3,Tom had met my friends before I came.,내가 오기 전에 톰은 친구들을 만났다.,met,met / meet / meeting,과거완료는 had + 과거분사
+680,3,My uncle had watched a movie when I arrived.,내가 도착했을 때 삼촌은 이미 영화를 봤다.,had watched,had watched / has watched / have watched,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+681,1,You have already gone to bed.,너는 이미 잠자리에 들었다.,gone,gone / went / go,already와 함께 쓰는 현재완료: have/has + p.p.
+682,1,The children have already used a smartphone.,아이들은 이미 스마트폰을 사용했다.,used,used / use / using,already와 함께 쓰는 현재완료: have/has + p.p.
+683,2,I have never found a wallet.,나는 지갑을 찾은 적이 없다.,found,found / find / finding,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+684,1,Tom has already invited some friends.,톰은 이미 친구들을 초대했다.,invited,invited / invite / inviting,already와 함께 쓰는 현재완료: have/has + p.p.
+685,1,We have sung a song since last year.,우리는 작년부터 노래를 불러 왔다.,have sung,have sung / sang / has sung,since last year: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+686,1,My parents have already sent an email.,부모님은 이미 이메일을 보냈다.,sent,sent / send / sending,already와 함께 쓰는 현재완료: have/has + p.p.
+687,2,Tom has never made a cake.,톰은 케이크를 만든 적이 없다.,made,made / make / making,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+688,3,The children had called my grandmother before I came.,내가 오기 전에 아이들은 할머니께 전화를 했다.,called,called / call / calling,과거완료는 had + 과거분사
+689,2,They have studied math before.,그들은 전에 수학을 공부한 적이 있다.,have studied,have studied / have study / will study,before: 경험을 나타내는 현재완료
+690,2,My friends haven't brought my lunch yet.,내 친구들은 아직 도시락을 가져오지 않았다.,brought,brought / bring / bringing,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+691,1,Mina has already opened the window.,미나는 이미 창문을 열었다.,opened,opened / open / opening,already와 함께 쓰는 현재완료: have/has + p.p.
+692,3,He had played computer games before I came.,내가 오기 전에 그는 컴퓨터 게임을 했다.,played,played / play / playing,과거완료는 had + 과거분사
+693,1,They have cleaned the room since 2020.,그들은 2020년부터 방을 청소해 왔다.,have cleaned,have cleaned / have clean / has cleaned,since 2020: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+694,2,He has eaten lunch before.,그는 전에 점심을 먹은 적이 있다.,has eaten,has eaten / ate / will eat,before: 경험을 나타내는 현재완료
+695,1,My parents have held a meeting for three years.,부모님은 3년 동안 회의를 열어 왔다.,have held,have held / have hold / has held,for three years: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+696,3,The children had studied English before I came.,내가 오기 전에 아이들은 영어를 공부했다.,studied,studied / study / studying,과거완료는 had + 과거분사
+697,3,Tom took a shower yesterday.,톰은 어제 샤워를 했다.,took,took / has taken / had taken,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+698,3,My friends rode a bike yesterday.,내 친구들은 어제 자전거를 탔다.,rode,rode / have ridden / had ridden,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+699,2,Has Tom ever brought my lunch?,톰은 도시락을 가져온 적이 있니?,brought,brought / bring / bringing,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+700,3,They cooked dinner yesterday.,그들은 어제 저녁을 요리했다.,cooked,cooked / have cooked / had cooked,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+701,2,Have the children ever walked to school?,아이들은 학교까지 걷은 적이 있니?,walked,walked / walk / walking,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+702,3,My uncle had drawn a picture when I arrived.,내가 도착했을 때 삼촌은 이미 그림을 그렸다.,had drawn,had drawn / has drawn / drew,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+703,1,My friends have already called my grandmother.,내 친구들은 이미 할머니께 전화를 했다.,called,called / call / calling,already와 함께 쓰는 현재완료: have/has + p.p.
+704,3,I had fixed the computer before I came.,내가 오기 전에 나는 컴퓨터를 고쳤다.,fixed,fixed / fix / fixing,과거완료는 had + 과거분사
+705,2,Has the teacher ever eaten an apple?,선생님은 사과를 먹은 적이 있니?,eaten,eaten / ate / eat,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+706,1,Mina has already taught English.,미나는 이미 영어를 가르쳤다.,taught,taught / teach / teaching,already와 함께 쓰는 현재완료: have/has + p.p.
+707,1,They have painted the wall since last year.,그들은 작년부터 벽을 칠해 왔다.,have painted,have painted / have paint / has painted,since last year: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+708,1,The children have already walked to school.,아이들은 이미 학교까지 걸었다.,walked,walked / walk / walking,already와 함께 쓰는 현재완료: have/has + p.p.
+709,3,Tom brought my lunch yesterday.,톰은 어제 도시락을 가져왔다.,brought,brought / has brought / had brought,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+710,1,The girl has written a diary for two weeks.,그 소녀는 2주 동안 일기를 써 왔다.,has written,has written / wrote / have written,for two weeks: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+711,2,The students haven't washed the dishes yet.,학생들은 아직 설거지를 하지 않았다.,washed,washed / wash / washing,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+712,1,She has brought my lunch since morning.,그녀는 아침부터 도시락을 가져와 왔다.,has brought,has brought / has bring / have brought,since morning: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+713,2,Has she ever written a letter?,그녀는 편지를 쓴 적이 있니?,written,written / wrote / write,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+714,1,You have gone to the market since 2020.,너는 2020년부터 시장에 가 왔다.,have gone,have gone / went / has gone,since 2020: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+715,1,You have held a meeting for two weeks.,너는 2주 동안 회의를 열어 왔다.,have held,have held / have hold / has held,for two weeks: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+716,2,He hasn't used a smartphone yet.,그는 아직 스마트폰을 사용하지 않았다.,used,used / use / using,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+717,1,The teacher has opened the window since morning.,선생님은 아침부터 창문을 열어 왔다.,has opened,has opened / has open / have opened,since morning: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+718,1,My uncle has drawn a picture for a long time.,삼촌은 오랫동안 그림을 그려 왔다.,has drawn,has drawn / drew / have drawn,for a long time: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+719,1,The teacher has already sung a song.,선생님은 이미 노래를 불렀다.,sung,sung / sang / sing,already와 함께 쓰는 현재완료: have/has + p.p.
+720,1,The children have ridden a bike since morning.,아이들은 아침부터 자전거를 타 왔다.,have ridden,have ridden / rode / has ridden,since morning: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+721,1,The students have played soccer for two weeks.,학생들은 2주 동안 축구를 해 왔다.,have played,have played / have play / has played,for two weeks: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+722,3,Our class had sold old books before I came.,내가 오기 전에 우리 반은 헌책을 팔았다.,sold,sold / sell / selling,과거완료는 had + 과거분사
+723,1,My sister has studied at the library for two weeks.,내 여동생은 2주 동안 도서관에서 공부해 왔다.,has studied,has studied / has study / have studied,for two weeks: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+724,1,My uncle has already drawn a picture.,삼촌은 이미 그림을 그렸다.,drawn,drawn / drew / draw,already와 함께 쓰는 현재완료: have/has + p.p.
+725,2,My uncle has cooked dinner before.,삼촌은 전에 저녁을 요리한 적이 있다.,has cooked,has cooked / has cook / will cook,before: 경험을 나타내는 현재완료
+726,3,The children walked to school yesterday.,아이들은 어제 학교까지 걸었다.,walked,walked / have walked / had walked,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+727,1,The girl has used a smartphone for a long time.,그 소녀는 오랫동안 스마트폰을 사용해 왔다.,has used,has used / has use / have used,for a long time: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+728,2,Has my uncle ever sold old books?,삼촌은 헌책을 판 적이 있니?,sold,sold / sell / selling,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+729,1,Our class has already loved music.,우리 반은 이미 음악을 사랑했다.,loved,loved / love / loving,already와 함께 쓰는 현재완료: have/has + p.p.
+730,1,We have already gone to the market.,우리는 이미 시장에 갔다.,gone,gone / went / go,already와 함께 쓰는 현재완료: have/has + p.p.
+731,2,My brother has built a house before.,내 남동생은 전에 집을 짓은 적이 있다.,has built,has built / has build / will build,before: 경험을 나타내는 현재완료
+732,2,Have you ever used a smartphone?,너는 스마트폰을 사용한 적이 있니?,used,used / use / using,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+733,2,Has the girl ever swum in the pool?,그 소녀는 수영장에서 수영한 적이 있니?,swum,swum / swam / swim,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+734,2,He has never cleaned the room.,그는 방을 청소한 적이 없다.,cleaned,cleaned / clean / cleaning,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+735,3,The twins had gone to the library before I came.,내가 오기 전에 쌍둥이는 도서관에 갔다.,gone,gone / went / go,과거완료는 had + 과거분사
+736,1,My friends have already studied math.,내 친구들은 이미 수학을 공부했다.,studied,studied / study / studying,already와 함께 쓰는 현재완료: have/has + p.p.
+737,3,The teacher cooked dinner yesterday.,선생님은 어제 저녁을 요리했다.,cooked,cooked / has cooked / had cooked,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+738,1,My friends have already fixed the computer.,내 친구들은 이미 컴퓨터를 고쳤다.,fixed,fixed / fix / fixing,already와 함께 쓰는 현재완료: have/has + p.p.
+739,3,The teacher sang a song yesterday.,선생님은 어제 노래를 불렀다.,sang,sang / has sung / had sung,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+740,2,Have the twins ever bought a new bag?,쌍둥이는 새 가방을 산 적이 있니?,bought,bought / buy / buying,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+741,3,Mr. Kim sent an email yesterday.,김 선생님은 어제 이메일을 보냈다.,sent,sent / has sent / had sent,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+742,1,We have already played the piano.,우리는 이미 피아노를 쳤다.,played,played / play / playing,already와 함께 쓰는 현재완료: have/has + p.p.
+743,2,The teacher has never watched a movie.,선생님은 영화를 본 적이 없다.,watched,watched / watch / watching,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+744,3,We opened the window yesterday.,우리는 어제 창문을 열었다.,opened,opened / have opened / had opened,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+745,2,Mina has built a house before.,미나는 전에 집을 짓은 적이 있다.,has built,has built / has build / will build,before: 경험을 나타내는 현재완료
+746,2,Has my brother ever painted the wall?,내 남동생은 벽을 칠한 적이 있니?,painted,painted / paint / painting,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+747,1,The girl has already swum in the pool.,그 소녀는 이미 수영장에서 수영했다.,swum,swum / swam / swim,already와 함께 쓰는 현재완료: have/has + p.p.
+748,1,I have already sung a song.,나는 이미 노래를 불렀다.,sung,sung / sang / sing,already와 함께 쓰는 현재완료: have/has + p.p.
+749,1,The twins have taken a shower for a long time.,쌍둥이는 오랫동안 샤워를 해 왔다.,have taken,have taken / took / has taken,for a long time: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+750,2,The twins have met my friends before.,쌍둥이는 전에 친구들을 만난 적이 있다.,have met,have met / have meet / will meet,before: 경험을 나타내는 현재완료
+751,1,The boys have already watched TV.,소년들은 이미 TV를 봤다.,watched,watched / watch / watching,already와 함께 쓰는 현재완료: have/has + p.p.
+752,1,Mr. Kim has loved music since last year.,김 선생님은 작년부터 음악을 사랑해 왔다.,has loved,has loved / has love / have loved,since last year: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+753,2,Has the teacher ever studied at the library?,선생님은 도서관에서 공부한 적이 있니?,studied,studied / study / studying,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+754,2,My friends have drawn a picture before.,내 친구들은 전에 그림을 그린 적이 있다.,have drawn,have drawn / drew / will draw,before: 경험을 나타내는 현재완료
+755,3,He had bought a new bag before I came.,내가 오기 전에 그는 새 가방을 샀다.,bought,bought / buy / buying,과거완료는 had + 과거분사
+756,3,The boys brought my lunch yesterday.,소년들은 어제 도시락을 가져왔다.,brought,brought / have brought / had brought,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+757,1,Our class has sold old books since morning.,우리 반은 아침부터 헌책을 팔아 왔다.,has sold,has sold / has sell / have sold,since morning: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+758,3,Jisu invited some friends yesterday.,지수는 어제 친구들을 초대했다.,invited,invited / has invited / had invited,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+759,2,Jisu has studied English before.,지수는 전에 영어를 공부한 적이 있다.,has studied,has studied / has study / will study,before: 경험을 나타내는 현재완료
+760,3,They had watched TV before I came.,내가 오기 전에 그들은 TV를 봤다.,watched,watched / watch / watching,과거완료는 had + 과거분사
+761,3,Mina had studied at the library before I came.,내가 오기 전에 미나는 도서관에서 공부했다.,studied,studied / study / studying,과거완료는 had + 과거분사
+762,1,I have eaten an apple since 2020.,나는 2020년부터 사과를 먹어 왔다.,have eaten,have eaten / ate / has eaten,since 2020: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+763,1,The students have already sent an email.,학생들은 이미 이메일을 보냈다.,sent,sent / send / sending,already와 함께 쓰는 현재완료: have/has + p.p.
+764,3,Mina had built a house when I arrived.,내가 도착했을 때 미나는 이미 집을 지었다.,had built,had built / has built / have built,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+765,3,She swam in the pool yesterday.,그녀는 어제 수영장에서 수영했다.,swam,swam / has swum / had swum,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+766,3,Tom met my friends yesterday.,톰은 어제 친구들을 만났다.,met,met / has met / had met,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+767,1,Mr. Kim has already loved music.,김 선생님은 이미 음악을 사랑했다.,loved,loved / love / loving,already와 함께 쓰는 현재완료: have/has + p.p.
+768,2,Tom has brought my lunch before.,톰은 전에 도시락을 가져온 적이 있다.,has brought,has brought / has bring / will bring,before: 경험을 나타내는 현재완료
+769,3,He had used a smartphone before I came.,내가 오기 전에 그는 스마트폰을 사용했다.,used,used / use / using,과거완료는 had + 과거분사
+770,3,My sister made a cake yesterday.,내 여동생은 어제 케이크를 만들었다.,made,made / has made / had made,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+771,2,Have the children ever ridden a bike?,아이들은 자전거를 탄 적이 있니?,ridden,ridden / rode / ride,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+772,2,My uncle has never brought my lunch.,삼촌은 도시락을 가져온 적이 없다.,brought,brought / bring / bringing,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+773,2,We haven't loved music yet.,우리는 아직 음악을 사랑하지 않았다.,loved,loved / love / loving,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+774,1,My friends have watched a movie since morning.,내 친구들은 아침부터 영화를 봐 왔다.,have watched,have watched / have watch / has watched,since morning: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+775,2,Our class hasn't gone to school yet.,우리 반은 아직 학교에 가지 않았다.,gone,gone / went / go,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+776,1,The students have studied math since last year.,학생들은 작년부터 수학을 공부해 왔다.,have studied,have studied / have study / has studied,since last year: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+777,3,My sister studied at the library yesterday.,내 여동생은 어제 도서관에서 공부했다.,studied,studied / has studied / had studied,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+778,2,Jisu has never invited some friends.,지수는 친구들을 초대한 적이 없다.,invited,invited / invite / inviting,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+779,2,Tom has never taken a shower.,톰은 샤워를 한 적이 없다.,taken,taken / took / take,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+780,1,Jisu has already played the piano.,지수는 이미 피아노를 쳤다.,played,played / play / playing,already와 함께 쓰는 현재완료: have/has + p.p.
+781,1,Tom has already taken a shower.,톰은 이미 샤워를 했다.,taken,taken / took / take,already와 함께 쓰는 현재완료: have/has + p.p.
+782,2,The twins have never drunk milk.,쌍둥이는 우유를 마신 적이 없다.,drunk,drunk / drank / drink,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+783,3,My sister had gone to the market before I came.,내가 오기 전에 내 여동생은 시장에 갔다.,gone,gone / went / go,과거완료는 had + 과거분사
+784,1,The students have already cooked dinner.,학생들은 이미 저녁을 요리했다.,cooked,cooked / cook / cooking,already와 함께 쓰는 현재완료: have/has + p.p.
+785,2,He hasn't played computer games yet.,그는 아직 컴퓨터 게임을 하지 않았다.,played,played / play / playing,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+786,3,He used a smartphone yesterday.,그는 어제 스마트폰을 사용했다.,used,used / has used / had used,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+787,1,They have loved music for two weeks.,그들은 2주 동안 음악을 사랑해 왔다.,have loved,have loved / have love / has loved,for two weeks: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+788,2,Our class has opened the window before.,우리 반은 전에 창문을 연 적이 있다.,has opened,has opened / has open / will open,before: 경험을 나타내는 현재완료
+789,2,The girl hasn't written a diary yet.,그 소녀는 아직 일기를 쓰지 않았다.,written,written / wrote / write,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+790,1,My friends have already studied English.,내 친구들은 이미 영어를 공부했다.,studied,studied / study / studying,already와 함께 쓰는 현재완료: have/has + p.p.
+791,1,He has swum in the river since 2020.,그는 2020년부터 강에서 수영해 왔다.,has swum,has swum / swam / have swum,since 2020: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+792,3,Mr. Kim loved music yesterday.,김 선생님은 어제 음악을 사랑했다.,loved,loved / has loved / had loved,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+793,1,Tom has already made a cake.,톰은 이미 케이크를 만들었다.,made,made / make / making,already와 함께 쓰는 현재완료: have/has + p.p.
+794,1,You have already swum in the pool.,너는 이미 수영장에서 수영했다.,swum,swum / swam / swim,already와 함께 쓰는 현재완료: have/has + p.p.
+795,2,Mr. Kim has never met my friends.,김 선생님은 친구들을 만난 적이 없다.,met,met / meet / meeting,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+796,3,I played soccer yesterday.,나는 어제 축구를 했다.,played,played / have played / had played,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+797,3,They made a cake yesterday.,그들은 어제 케이크를 만들었다.,made,made / have made / had made,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+798,3,The girl played soccer yesterday.,그 소녀는 어제 축구를 했다.,played,played / has played / had played,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+799,2,My uncle has never taught English.,삼촌은 영어를 가르친 적이 없다.,taught,taught / teach / teaching,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+800,1,The boys have already brought my lunch.,소년들은 이미 도시락을 가져왔다.,brought,brought / bring / bringing,already와 함께 쓰는 현재완료: have/has + p.p.
+801,3,He had watched TV before I came.,내가 오기 전에 그는 TV를 봤다.,watched,watched / watch / watching,과거완료는 had + 과거분사
+802,1,You have studied at the library for two weeks.,너는 2주 동안 도서관에서 공부해 왔다.,have studied,have studied / have study / has studied,for two weeks: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+803,1,My uncle has already taught English.,삼촌은 이미 영어를 가르쳤다.,taught,taught / teach / teaching,already와 함께 쓰는 현재완료: have/has + p.p.
+804,1,My friends have studied math since last year.,내 친구들은 작년부터 수학을 공부해 왔다.,have studied,have studied / have study / has studied,since last year: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+805,3,Mr. Kim had used a smartphone before I came.,내가 오기 전에 김 선생님은 스마트폰을 사용했다.,used,used / use / using,과거완료는 had + 과거분사
+806,3,They had made a cake before I came.,내가 오기 전에 그들은 케이크를 만들었다.,made,made / make / making,과거완료는 had + 과거분사
+807,1,My brother has already visited my uncle.,내 남동생은 이미 삼촌을 방문했다.,visited,visited / visit / visiting,already와 함께 쓰는 현재완료: have/has + p.p.
+808,3,My sister fixed the computer yesterday.,내 여동생은 어제 컴퓨터를 고쳤다.,fixed,fixed / has fixed / had fixed,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+809,1,The boys have ridden a bike for three years.,소년들은 3년 동안 자전거를 타 왔다.,have ridden,have ridden / rode / has ridden,for three years: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+810,1,Mr. Kim has met my friends for three years.,김 선생님은 3년 동안 친구들을 만나 왔다.,has met,has met / has meet / have met,for three years: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+811,1,Mina has played soccer since 2020.,미나는 2020년부터 축구를 해 왔다.,has played,has played / has play / have played,since 2020: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+812,2,Has the teacher ever watched TV?,선생님은 TV를 본 적이 있니?,watched,watched / watch / watching,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+813,3,My uncle brought my lunch yesterday.,삼촌은 어제 도시락을 가져왔다.,brought,brought / has brought / had brought,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+814,2,My uncle hasn't taught English yet.,삼촌은 아직 영어를 가르치지 않았다.,taught,taught / teach / teaching,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+815,3,My friends read a book yesterday.,내 친구들은 어제 책을 읽었다.,read,read / have read / had read,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+816,1,She has already brought my lunch.,그녀는 이미 도시락을 가져왔다.,brought,brought / bring / bringing,already와 함께 쓰는 현재완료: have/has + p.p.
+817,1,My uncle has already brought my lunch.,삼촌은 이미 도시락을 가져왔다.,brought,brought / bring / bringing,already와 함께 쓰는 현재완료: have/has + p.p.
+818,2,Mr. Kim hasn't met my friends yet.,김 선생님은 아직 친구들을 만나지 않았다.,met,met / meet / meeting,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+819,2,Mr. Kim has never washed the dishes.,김 선생님은 설거지를 한 적이 없다.,washed,washed / wash / washing,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+820,2,Have the twins ever watched TV?,쌍둥이는 TV를 본 적이 있니?,watched,watched / watch / watching,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+821,3,He had swum in the river when I arrived.,내가 도착했을 때 그는 이미 강에서 수영했다.,had swum,had swum / has swum / swam,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+822,1,The twins have gone to the library for three years.,쌍둥이는 3년 동안 도서관에 가 왔다.,have gone,have gone / went / has gone,for three years: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+823,3,Jisu had played the piano before I came.,내가 오기 전에 지수는 피아노를 쳤다.,played,played / play / playing,과거완료는 had + 과거분사
+824,2,The teacher hasn't cooked dinner yet.,선생님은 아직 저녁을 요리하지 않았다.,cooked,cooked / cook / cooking,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+825,1,He has watched TV for a long time.,그는 오랫동안 TV를 봐 왔다.,has watched,has watched / has watch / have watched,for a long time: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+826,3,My sister had carried the bag before I came.,내가 오기 전에 내 여동생은 가방을 들었다.,carried,carried / carry / carrying,과거완료는 had + 과거분사
+827,3,The students washed the dishes yesterday.,학생들은 어제 설거지를 했다.,washed,washed / have washed / had washed,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+828,3,He had bought a new bag when I arrived.,내가 도착했을 때 그는 이미 새 가방을 샀다.,had bought,had bought / has bought / have bought,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+829,3,My uncle had played soccer before I came.,내가 오기 전에 삼촌은 축구를 했다.,played,played / play / playing,과거완료는 had + 과거분사
+830,3,The teacher had studied at the library when I arrived.,내가 도착했을 때 선생님은 이미 도서관에서 공부했다.,had studied,had studied / has studied / have studied,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+831,3,We played the piano yesterday.,우리는 어제 피아노를 쳤다.,played,played / have played / had played,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+832,3,Tom rode a bike yesterday.,톰은 어제 자전거를 탔다.,rode,rode / has ridden / had ridden,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+833,2,My brother hasn't held a meeting yet.,내 남동생은 아직 회의를 열지 않았다.,held,held / hold / holding,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+834,2,The girl has swum in the pool before.,그 소녀는 전에 수영장에서 수영한 적이 있다.,has swum,has swum / swam / will swim,before: 경험을 나타내는 현재완료
+835,1,I have already carried the bag.,나는 이미 가방을 들었다.,carried,carried / carry / carrying,already와 함께 쓰는 현재완료: have/has + p.p.
+836,2,Have my friends ever watched a movie?,내 친구들은 영화를 본 적이 있니?,watched,watched / watch / watching,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+837,3,The teacher watched TV yesterday.,선생님은 어제 TV를 봤다.,watched,watched / has watched / had watched,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+838,2,The twins have never gone to the library.,쌍둥이는 도서관에 간 적이 없다.,gone,gone / went / go,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+839,3,The students had cooked dinner before I came.,내가 오기 전에 학생들은 저녁을 요리했다.,cooked,cooked / cook / cooking,과거완료는 had + 과거분사
+840,2,My brother has never eaten lunch.,내 남동생은 점심을 먹은 적이 없다.,eaten,eaten / ate / eat,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+841,1,Our class has played soccer since 2020.,우리 반은 2020년부터 축구를 해 왔다.,has played,has played / has play / have played,since 2020: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+842,3,My friends brought my lunch yesterday.,내 친구들은 어제 도시락을 가져왔다.,brought,brought / have brought / had brought,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+843,1,Mr. Kim has sent an email since 2020.,김 선생님은 2020년부터 이메일을 보내 왔다.,has sent,has sent / has send / have sent,since 2020: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+844,3,The teacher had called my grandmother when I arrived.,내가 도착했을 때 선생님은 이미 할머니께 전화를 했다.,had called,had called / has called / have called,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+845,1,Our class has gone to the library for three years.,우리 반은 3년 동안 도서관에 가 왔다.,has gone,has gone / went / have gone,for three years: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+846,3,Tom invited some friends yesterday.,톰은 어제 친구들을 초대했다.,invited,invited / has invited / had invited,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+847,2,We have never played the piano.,우리는 피아노를 친 적이 없다.,played,played / play / playing,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+848,2,Tom has never drawn a picture.,톰은 그림을 그린 적이 없다.,drawn,drawn / drew / draw,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+849,1,Jisu has invited some friends for two weeks.,지수는 2주 동안 친구들을 초대해 왔다.,has invited,has invited / has invite / have invited,for two weeks: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+850,1,They have bought a new bag for three years.,그들은 3년 동안 새 가방을 사 왔다.,have bought,have bought / have buy / has bought,for three years: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+851,2,My friends have never fixed the computer.,내 친구들은 컴퓨터를 고친 적이 없다.,fixed,fixed / fix / fixing,never와 함께: 경험의 현재완료 (have/has + never + p.p.)
+852,2,Have they ever painted the wall?,그들은 벽을 칠한 적이 있니?,painted,painted / paint / painting,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+853,1,My parents have played computer games for three years.,부모님은 3년 동안 컴퓨터 게임을 해 왔다.,have played,have played / have play / has played,for three years: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+854,1,We have already sung a song.,우리는 이미 노래를 불렀다.,sung,sung / sang / sing,already와 함께 쓰는 현재완료: have/has + p.p.
+855,2,The boys haven't watched TV yet.,소년들은 아직 TV를 보지 않았다.,watched,watched / watch / watching,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+856,3,My sister had fixed the computer when I arrived.,내가 도착했을 때 내 여동생은 이미 컴퓨터를 고쳤다.,had fixed,had fixed / has fixed / have fixed,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+857,2,We haven't gone to the library yet.,우리는 아직 도서관에 가지 않았다.,gone,gone / went / go,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+858,3,My sister went to the library yesterday.,내 여동생은 어제 도서관에 갔다.,went,went / has gone / had gone,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+859,3,My sister had read a book when I arrived.,내가 도착했을 때 내 여동생은 이미 책을 읽었다.,had read,had read / has read / have read,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+860,2,The children haven't brought my lunch yet.,아이들은 아직 도시락을 가져오지 않았다.,brought,brought / bring / bringing,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+861,2,Have you ever swum in the pool?,너는 수영장에서 수영한 적이 있니?,swum,swum / swam / swim,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+862,3,Our class ran in the park yesterday.,우리 반은 어제 공원에서 달렸다.,ran,ran / has run / had run,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+863,1,She has already ridden a bike.,그녀는 이미 자전거를 탔다.,ridden,ridden / rode / ride,already와 함께 쓰는 현재완료: have/has + p.p.
+864,2,My friends haven't called my grandmother yet.,내 친구들은 아직 할머니께 전화를 하지 않았다.,called,called / call / calling,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+865,1,We have run in the park since 2020.,우리는 2020년부터 공원에서 달려 왔다.,have run,have run / ran / has run,since 2020: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+866,3,She had finished the work when I arrived.,내가 도착했을 때 그녀는 이미 일을 끝냈다.,had finished,had finished / has finished / have finished,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+867,2,The children have taken a shower before.,아이들은 전에 샤워를 한 적이 있다.,have taken,have taken / took / will take,before: 경험을 나타내는 현재완료
+868,2,The twins have painted the wall before.,쌍둥이는 전에 벽을 칠한 적이 있다.,have painted,have painted / have paint / will paint,before: 경험을 나타내는 현재완료
+869,2,Has our class ever taken a shower?,우리 반은 샤워를 한 적이 있니?,taken,taken / took / take,Have/Has + 주어 + ever + p.p. ~?: ~해 본 적 있니?
+870,1,Tom has ridden a bike since 2020.,톰은 2020년부터 자전거를 타 왔다.,has ridden,has ridden / rode / have ridden,since 2020: 과거부터 지금까지 계속 → 현재완료(has + p.p.)
+871,3,The students played soccer yesterday.,학생들은 어제 축구를 했다.,played,played / have played / had played,yesterday처럼 분명한 과거 시점은 현재완료와 함께 쓸 수 없어요 → 단순과거
+872,1,My sister has already studied at the library.,내 여동생은 이미 도서관에서 공부했다.,studied,studied / study / studying,already와 함께 쓰는 현재완료: have/has + p.p.
+873,1,The twins have already taken a shower.,쌍둥이는 이미 샤워를 했다.,taken,taken / took / take,already와 함께 쓰는 현재완료: have/has + p.p.
+874,1,The girl has already held a meeting.,그 소녀는 이미 회의를 열었다.,held,held / hold / holding,already와 함께 쓰는 현재완료: have/has + p.p.
+875,3,Mina had studied at the library when I arrived.,내가 도착했을 때 미나는 이미 도서관에서 공부했다.,had studied,had studied / has studied / have studied,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+876,2,The girl has played soccer before.,그 소녀는 전에 축구를 한 적이 있다.,has played,has played / has play / will play,before: 경험을 나타내는 현재완료
+877,1,My parents have studied at the library since morning.,부모님은 아침부터 도서관에서 공부해 왔다.,have studied,have studied / have study / has studied,since morning: 과거부터 지금까지 계속 → 현재완료(have + p.p.)
+878,3,Our class had played soccer when I arrived.,내가 도착했을 때 우리 반은 이미 축구를 했다.,had played,had played / has played / have played,도착한 과거 시점보다 앞선 일 → 과거완료(had + p.p.)
+879,2,I haven't cooked dinner yet.,나는 아직 저녁을 요리하지 않았다.,cooked,cooked / cook / cooking,yet이 쓰인 부정 현재완료: haven't/hasn't + p.p.
+880,2,My parents have never held a meeting.,부모님은 회의를 연 적이 없다.,held,held / hold / holding,never와 함께: 경험의 현재완료 (have/has + never + p.p.)

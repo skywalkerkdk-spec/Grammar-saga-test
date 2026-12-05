@@ -1,0 +1,601 @@
+﻿난이도,유형,문장,성분 표시[S=주어 O=목적어 C=보어 D=동사 M=수식어 등],해석,해설
+beginner,B,I love music,I[S] love[V] music[O],나는 음악을 사랑한다.,
+beginner,B,My friend bought a new bike yesterday,My friend[S] bought[V] a new bike[O] yesterday[M],내 친구는 어제 새 자전거를 샀다.,
+beginner,B,We reached the top at noon,We[S] reached[V] the top[O] at noon[M],우리는 정오에 꼭대기에 도착했다.,"우리말로는 ""꼭대기에""지만 영어에서는 <i>the top</i>이 목적어예요."
+beginner,B,She plays the piano very well,She[S] plays[V] the piano[O] very well[M],그녀는 피아노를 매우 잘 친다.,
+beginner,B,He answered the question quickly,He[S] answered[V] the question[O] quickly[M],그는 그 질문에 빠르게 대답했다.,"우리말로는 ""질문에""지만 <i>the question</i>이 목적어!"
+beginner,B,The cat caught a mouse,The cat[S] caught[V] a mouse[O],고양이가 쥐를 잡았다.,
+beginner,B,They discussed the plan after lunch,They[S] discussed[V] the plan[O] after lunch[M],그들은 점심 후에 그 계획에 대해 논의했다.,
+beginner,B,Our class visited the museum last Friday,Our class[S] visited[V] the museum[O] last Friday[M],우리 반은 지난 금요일에 박물관을 방문했다.,
+beginner,B,My mom cooks dinner every day,My mom[S] cooks[V] dinner[O] every day[M],엄마는 매일 저녁을 요리하신다.,
+beginner,B,He broke the window,He[S] broke[V] the window[O],그는 창문을 깼다.,
+beginner,B,We planted trees in the yard,We[S] planted[V] trees[O] in the yard[M],우리는 마당에 나무를 심었다.,
+beginner,B,She wrote a letter,She[S] wrote[V] a letter[O],그녀는 편지를 썼다.,
+beginner,B,I lost my umbrella,I[S] lost[V] my umbrella[O],나는 우산을 잃어버렸다.,
+beginner,B,The students cleaned the classroom,The students[S] cleaned[V] the classroom[O],학생들은 교실을 청소했다.,
+beginner,B,My brother likes soccer,My brother[S] likes[V] soccer[O],내 동생은 축구를 좋아한다.,
+beginner,B,The chef cut the onions carefully,The chef[S] cut[V] the onions[O] carefully[M],요리사는 양파를 조심스럽게 썰었다.,
+beginner,B,They won the game,They[S] won[V] the game[O],그들은 경기에서 이겼다.,"우리말로는 ""경기에서""지만 <i>the game</i>이 목적어!"
+beginner,B,He opened the door slowly,He[S] opened[V] the door[O] slowly[M],그는 문을 천천히 열었다.,
+beginner,B,I finished my homework,I[S] finished[V] my homework[O],나는 숙제를 끝냈다.,
+beginner,B,She speaks English fluently,She[S] speaks[V] English[O] fluently[M],그녀는 영어를 유창하게 한다.,
+beginner,B,We took many pictures,We[S] took[V] many pictures[O],우리는 사진을 많이 찍었다.,
+beginner,B,The farmer sells vegetables at the market,The farmer[S] sells[V] vegetables[O] at the market[M],농부는 시장에서 채소를 판다.,
+beginner,B,My dad fixed the bike,My dad[S] fixed[V] the bike[O],아빠는 자전거를 고치셨다.,
+beginner,B,He drinks milk every morning,He[S] drinks[V] milk[O] every morning[M],그는 매일 아침 우유를 마신다.,
+beginner,B,The dog chased the ball,The dog[S] chased[V] the ball[O],개가 공을 쫓았다.,
+beginner,B,They built a sandcastle on the beach,They[S] built[V] a sandcastle[O] on the beach[M],그들은 해변에 모래성을 지었다.,
+beginner,B,I remember his name,I[S] remember[V] his name[O],나는 그의 이름을 기억한다.,
+beginner,B,She entered the room quietly,She[S] entered[V] the room[O] quietly[M],그녀는 조용히 방에 들어갔다.,<i>enter into</i>(✗)! <i>enter</i> 뒤에 바로 목적어.
+beginner,B,We need more time,We[S] need[V] more time[O],우리는 더 많은 시간이 필요하다.,
+beginner,B,The teacher explained the rule,The teacher[S] explained[V] the rule[O],선생님은 규칙을 설명하셨다.,
+beginner,B,He married his classmate,He[S] married[V] his classmate[O],그는 동창과 결혼했다.,<i>marry with</i>(✗)!
+beginner,B,My sister studies history at university,My sister[S] studies[V] history[O] at university[M],내 언니는 대학에서 역사를 공부한다.,
+beginner,B,The kids ate pizza for lunch,The kids[S] ate[V] pizza[O] for lunch[M],아이들은 점심으로 피자를 먹었다.,
+beginner,B,I called my grandmother,I[S] called[V] my grandmother[O],나는 할머니께 전화했다.,"우리말 ""할머니께""에 속지 마세요. <i>call</i> 뒤 사람이 목적어!"
+beginner,B,She resembles her father,She[S] resembles[V] her father[O],그녀는 아버지를 닮았다.,
+beginner,B,We watched the stars at night,We[S] watched[V] the stars[O] at night[M],우리는 밤에 별을 보았다.,
+beginner,B,The boy kicked the ball hard,The boy[S] kicked[V] the ball[O] hard[M],그 소년은 공을 세게 찼다.,
+beginner,B,They sang a song together,They[S] sang[V] a song[O] together[M],그들은 함께 노래를 불렀다.,
+beginner,B,He told a lie,He[S] told[V] a lie[O],그는 거짓말을 했다.,
+beginner,B,I washed my hands,I[S] washed[V] my hands[O],나는 손을 씻었다.,
+beginner,B,My parents bought a new car,My parents[S] bought[V] a new car[O],부모님은 새 차를 사셨다.,
+beginner,B,She carried the box upstairs,She[S] carried[V] the box[O] upstairs[M],그녀는 상자를 위층으로 옮겼다.,
+beginner,B,We climbed the mountain last weekend,We[S] climbed[V] the mountain[O] last weekend[M],우리는 지난 주말에 산에 올랐다.,
+beginner,B,The man approached the door,The man[S] approached[V] the door[O],그 남자는 문에 다가갔다.,<i>approach to</i>(✗)! 바로 목적어.
+beginner,B,I read the book twice,I[S] read[V] the book[O] twice[M],나는 그 책을 두 번 읽었다.,
+beginner,B,He attended the meeting,He[S] attended[V] the meeting[O],그는 회의에 참석했다.,<i>attend to</i>(✗)! 바로 목적어.
+beginner,B,She feeds her cat,She[S] feeds[V] her cat[O],그녀는 고양이에게 먹이를 준다.,
+beginner,B,The workers repaired the road,The workers[S] repaired[V] the road[O],일꾼들이 도로를 수리했다.,
+beginner,B,We celebrated her birthday,We[S] celebrated[V] her birthday[O],우리는 그녀의 생일을 축하했다.,
+beginner,B,He plays baseball after school,He[S] plays[V] baseball[O] after school[M],그는 방과 후에 야구를 한다.,
+beginner,B,I heard a strange noise,I[S] heard[V] a strange noise[O],나는 이상한 소리를 들었다.,
+beginner,B,They sold their house,They[S] sold[V] their house[O],그들은 집을 팔았다.,
+beginner,B,The bird built a nest,The bird[S] built[V] a nest[O],새가 둥지를 지었다.,
+beginner,B,She loves her family,She[S] loves[V] her family[O],그녀는 가족을 사랑한다.,
+beginner,B,We crossed the river by boat,We[S] crossed[V] the river[O] by boat[M],우리는 배로 강을 건넜다.,
+beginner,J,He met a teacher,He[S] met[V] a teacher[O],그는 선생님을 만났다.,
+beginner,J,She married him last year,She[S] married[V] him[O] last year[M],그녀는 작년에 그와 결혼했다.,"우리말 ""와""에 속아 <i>marry with</i>라고 하면 안 돼요!"
+beginner,J,I need your help,I[S] need[V] your help[O],나는 네 도움이 필요하다.,
+beginner,J,We entered the room quietly,We[S] entered[V] the room[O] quietly[M],우리는 조용히 그 방에 들어갔다.,
+beginner,J,They built a new school,They[S] built[V] a new school[O],그들은 새 학교를 지었다.,
+beginner,J,She resembles her mother,She[S] resembles[V] her mother[O],그녀는 어머니를 닮았다.,
+beginner,J,I enjoy reading,I[S] enjoy[V] reading[O],나는 독서를 즐긴다.,
+beginner,J,He drives a truck,He[S] drives[V] a truck[O],그는 트럭을 운전한다.,
+beginner,J,The baby dropped the spoon,The baby[S] dropped[V] the spoon[O],아기가 숟가락을 떨어뜨렸다.,
+beginner,J,My friend invited me,My friend[S] invited[V] me[O],내 친구가 나를 초대했다.,
+beginner,J,We ordered chicken,We[S] ordered[V] chicken[O],우리는 치킨을 주문했다.,
+beginner,J,She smelled the roses,She[S] smelled[V] the roses[O],그녀는 장미 향기를 맡았다.,"이번 <i>smell</i>은 ""냄새를 맡다""라서 대상(목적어)을 불러요."
+beginner,J,He tasted the sauce,He[S] tasted[V] the sauce[O],그는 소스를 맛보았다.,
+beginner,J,I forgot her phone number,I[S] forgot[V] her phone number[O],나는 그녀의 전화번호를 잊어버렸다.,
+beginner,J,They discussed the problem,They[S] discussed[V] the problem[O],그들은 그 문제를 논의했다.,
+beginner,J,The police caught the thief,The police[S] caught[V] the thief[O],경찰이 도둑을 잡았다.,
+beginner,J,She answered the phone,She[S] answered[V] the phone[O],그녀는 전화를 받았다.,
+beginner,J,We reached the station,We[S] reached[V] the station[O],우리는 역에 도착했다.,
+beginner,J,He grows roses in his garden,He[S] grows[V] roses[O] in his garden[M],그는 정원에서 장미를 기른다.,
+beginner,J,I brushed my teeth,I[S] brushed[V] my teeth[O],나는 이를 닦았다.,
+beginner,J,The cat broke the vase,The cat[S] broke[V] the vase[O],고양이가 꽃병을 깼다.,
+beginner,J,My mom made kimchi,My mom[S] made[V] kimchi[O],엄마는 김치를 담그셨다.,
+beginner,J,He kept his promise,He[S] kept[V] his promise[O],그는 약속을 지켰다.,
+beginner,J,We played a game,We[S] played[V] a game[O],우리는 게임을 했다.,
+beginner,J,She teaches math,She[S] teaches[V] math[O],그녀는 수학을 가르친다.,
+beginner,J,The kids opened the presents,The kids[S] opened[V] the presents[O],아이들이 선물을 열었다.,
+beginner,J,I saw a rainbow,I[S] saw[V] a rainbow[O],나는 무지개를 보았다.,
+beginner,J,They painted the wall,They[S] painted[V] the wall[O],그들은 벽을 칠했다.,
+beginner,J,He lost the race,He[S] lost[V] the race[O],그는 경주에서 졌다.,
+beginner,J,We cleaned the beach,We[S] cleaned[V] the beach[O],우리는 해변을 청소했다.,
+beginner,J,He became a teacher,He[S] became[V] a teacher[C],그는 선생님이 되었다.,He = a teacher! 목표가 아니라 주어를 설명하는 말이에요.
+beginner,J,The news made me happy,The news[S] made[V] me[O] happy[OC],그 소식은 나를 행복하게 만들었다.,
+beginner,J,She looks tired,She[S] looks[V] tired[C],그녀는 피곤해 보인다.,
+beginner,J,He told me a secret,He[S] told[V] me[IO] a secret[DO],그는 나에게 비밀을 말해 주었다.,
+beginner,J,We call him Captain,We[S] call[V] him[O] Captain[OC],우리는 그를 캡틴이라고 부른다.,
+beginner,J,The soup tastes salty,The soup[S] tastes[V] salty[C],수프가 짜다.,"이번 <i>taste</i>는 ""맛이 나다""! 대상이 아니라 주어를 설명하는 말이 와요."
+beginner,J,The music sounds loud,The music[S] sounds[V] loud[C],음악이 시끄럽게 들린다.,
+beginner,J,My dad gave me some money,My dad[S] gave[V] me[IO] some money[DO],아빠가 나에게 용돈을 주셨다.,
+beginner,J,She kept her room clean,She[S] kept[V] her room[O] clean[OC],그녀는 방을 깨끗하게 유지했다.,
+beginner,J,The weather got warm,The weather[S] got[V] warm[C],날씨가 따뜻해졌다.,
+beginner,J,They named the baby Hope,They[S] named[V] the baby[O] Hope[OC],그들은 아기를 호프라고 이름 지었다.,
+beginner,J,The teacher showed us a video,The teacher[S] showed[V] us[IO] a video[DO],선생님은 우리에게 영상을 보여 주셨다.,
+beginner,J,He is a good cook,He[S] is[V] a good cook[C],그는 요리를 잘한다.,
+beginner,J,I found the movie boring,I[S] found[V] the movie[O] boring[OC],나는 그 영화가 지루하다고 생각했다.,
+beginner,J,My aunt cooked us dinner,My aunt[S] cooked[V] us[IO] dinner[DO],이모는 우리에게 저녁을 요리해 주셨다.,
+beginner,J,The leaves turned brown,The leaves[S] turned[V] brown[C],잎들이 갈색으로 변했다.,같은 <i>turn</i>이라도 이번엔 주어를 설명하는 말이 와요.
+beginner,J,The baby fell asleep,The baby[S] fell[V] asleep[C],아기가 잠들었다.,
+beginner,J,She made her son a doctor,She[S] made[V] her son[O] a doctor[OC],그녀는 아들을 의사로 키웠다.,
+beginner,J,He sent her flowers,He[S] sent[V] her[IO] flowers[DO],그는 그녀에게 꽃을 보냈다.,
+beginner,J,The room became dark,The room[S] became[V] dark[C],방이 어두워졌다.,
+beginner,C,We reached the top,We[S] reached[V] the top[O],우리는 꼭대기에 도착했다.,<i>reach</i>는 목표를 바로 쏘는 동사! 딜러 앞에 전치사를 붙이지 않아요.
+beginner,C,We discussed the plan,We[S] discussed[V] the plan[O],우리는 그 계획에 대해 논의했다.,"<i>discuss</i> 자체가 ""에 대해 논의하다"". <i>about</i>을 붙이지 마세요!"
+beginner,C,She resembles her mother,She[S] resembles[V] her mother[O],그녀는 어머니를 닮았다.,<i>resemble</i>도 목표를 바로 쏘는 동사!
+beginner,C,He married his classmate,He[S] married[V] his classmate[O],그는 동창과 결혼했다.,<i>marry with</i>(✗) → <i>marry</i> + 사람!
+beginner,C,They entered the classroom,They[S] entered[V] the classroom[O],그들은 교실에 들어갔다.,<i>enter</i> + 장소. <i>into</i>는 필요 없어요!
+beginner,C,He answered my question,He[S] answered[V] my question[O],그는 내 질문에 대답했다.,<i>answer</i> 뒤에 바로 목적어!
+beginner,C,We approached the castle,We[S] approached[V] the castle[O],우리는 성에 다가갔다.,<i>approach</i> 뒤에 바로 목적어! <i>approach to</i>(✗)
+beginner,C,She attended the meeting,She[S] attended[V] the meeting[O],그녀는 회의에 참석했다.,<i>attend</i>(참석하다) 뒤에 바로 목적어!
+beginner,C,The train reached Busan,The train[S] reached[V] Busan[O],기차가 부산에 도착했다.,<i>reach</i> + 장소. 전치사는 필요 없어요!
+beginner,C,I called my friend last night,I[S] called[V] my friend[O] last night[M],나는 어젯밤에 친구에게 전화했다.,<i>call</i>(전화하다) 뒤에 사람이 바로 목적어!
+beginner,C,They discussed the problem,They[S] discussed[V] the problem[O],그들은 그 문제를 논의했다.,<i>discuss about</i>(✗)!
+beginner,C,He entered the building,He[S] entered[V] the building[O],그는 건물에 들어갔다.,<i>enter into</i>(✗)!
+beginner,C,She married a pilot,She[S] married[V] a pilot[O],그녀는 조종사와 결혼했다.,<i>marry with</i>(✗)!
+beginner,C,The boy resembles his uncle,The boy[S] resembles[V] his uncle[O],그 소년은 삼촌을 닮았다.,<i>resemble</i> 뒤에 바로 목적어!
+beginner,C,We approached the old house slowly,We[S] approached[V] the old house[O] slowly[M],우리는 그 낡은 집에 천천히 다가갔다.,<i>approach</i> 뒤에 바로 목적어!
+beginner,C,I answered the email,I[S] answered[V] the email[O],나는 그 이메일에 답했다.,<i>answer</i> 뒤에 바로 목적어!
+beginner,C,The students attended the class,The students[S] attended[V] the class[O],학생들은 수업에 참석했다.,<i>attend</i> 뒤에 바로 목적어!
+beginner,C,The hikers reached the summit,The hikers[S] reached[V] the summit[O],등산객들은 정상에 도착했다.,<i>reach</i> 뒤에 바로 목적어!
+beginner,C,She opened the window,She[S] opened[V] the window[O],그녀는 창문을 열었다.,"딜러(목적어)를 데려올 수 있는 동사를 골라야 해요. <i>became, seemed</i>는 서브탱커(보어)를 불러요."
+beginner,C,I love the song,I[S] love[V] the song[O],나는 그 노래를 사랑한다.,목적어 <i>the song</i>을 데려올 수 있는 동사는 <i>love</i>!
+beginner,C,They built a big house,They[S] built[V] a big house[O],그들은 큰 집을 지었다.,They ≠ a big house. 목표를 노리는 동사 <i>built</i>!
+beginner,C,We watched the movie last night,We[S] watched[V] the movie[O] last night[M],우리는 어젯밤에 그 영화를 보았다.,"<i>looked, sounded</i>는 뒤에 보어를 부르는 동사예요."
+beginner,C,The dog caught the ball,The dog[S] caught[V] the ball[O],개가 공을 잡았다.,목적어를 데려오는 동사 <i>caught</i>!
+beginner,C,He plays the guitar well,He[S] plays[V] the guitar[O] well[M],그는 기타를 잘 친다.,"<i>sounds, looks</i>는 보어를 부르는 감각동사예요."
+beginner,C,The teacher praised us,The teacher[S] praised[V] us[O],선생님은 우리를 칭찬하셨다.,"딜러(목적어) 자리에는 <b>목적격</b>(me, us, him, her, them)!"
+beginner,C,Everyone likes them,Everyone[S] likes[V] them[O],모두가 그들을 좋아한다.,목적어 자리에는 목적격 <i>them</i>!
+beginner,C,My parents love me,My parents[S] love[V] me[O],부모님은 나를 사랑하신다.,목적어 자리에는 목적격 <i>me</i>!
+beginner,C,She invited us to the party,She[S] invited[V] us[O] to the party[M],그녀는 우리를 파티에 초대했다.,목적어 자리에는 목적격 <i>us</i>!
+beginner,C,We will discuss the issue tomorrow,We[S] will discuss[V] the issue[O] tomorrow[M],우리는 내일 그 문제를 논의할 것이다.,<i>discuss about</i>(✗)!
+beginner,C,He mentioned the accident,He[S] mentioned[V] the accident[O],그는 그 사고를 언급했다.,<i>mention</i>도 목적어를 바로 데려와요. <i>mention about</i>(✗)
+beginner,C,She explained the rule,She[S] explained[V] the rule[O],그녀는 규칙을 설명했다.,<i>explain about</i>(✗)! 바로 목적어.
+beginner,C,They obeyed the law,They[S] obeyed[V] the law[O],그들은 법을 따랐다.,<i>obey</i>(따르다) 뒤에 바로 목적어!
+beginner,C,The ship reached the island,The ship[S] reached[V] the island[O],배가 섬에 도착했다.,<i>reach</i> 뒤에 바로 목적어!
+beginner,C,He left Seoul for Busan,He[S] left[V] Seoul[O] for Busan[M],그는 부산으로 가려고 서울을 떠났다.,"<i>leave</i> + 장소 = ""그곳을 떠나다"". 전치사 없이 목적어!"
+beginner,C,I contacted him by email,I[S] contacted[V] him[O] by email[M],나는 이메일로 그에게 연락했다.,<i>contact</i> 뒤에 바로 목적어! <i>contact to</i>(✗)
+beginner,P,Students read many books in the library every day,Students[S] read[V] many books[O] in the library[M] every day[M],학생들은 매일 도서관에서 많은 책을 읽는다.,<i>many books</i>는 수식어가 아니라 딜러!
+beginner,P,My brother cleaned his room this morning,My brother[S] cleaned[V] his room[O] this morning[M],내 남동생은 오늘 아침에 자기 방을 청소했다.,<i>his room</i>은 딜러! 떼면 무엇을 청소했는지 알 수 없어요.
+beginner,P,We watched a movie at home last night,We[S] watched[V] a movie[O] at home[M] last night[M],우리는 어젯밤에 집에서 영화를 보았다.,
+beginner,P,The farmer grows apples on the hill,The farmer[S] grows[V] apples[O] on the hill[M],그 농부는 언덕 위에서 사과를 기른다.,
+beginner,P,She plays tennis with her friends on Saturdays,She[S] plays[V] tennis[O] with her friends[M] on Saturdays[M],그녀는 토요일마다 친구들과 테니스를 친다.,
+beginner,P,I met my teacher at the bookstore,I[S] met[V] my teacher[O] at the bookstore[M],나는 서점에서 선생님을 만났다.,
+beginner,P,They built a house near the lake,They[S] built[V] a house[O] near the lake[M],그들은 호수 근처에 집을 지었다.,
+beginner,P,My mom bought fresh fish at the market,My mom[S] bought[V] fresh fish[O] at the market[M],엄마는 시장에서 신선한 생선을 사셨다.,
+beginner,P,He fixed the computer in ten minutes,He[S] fixed[V] the computer[O] in ten minutes[M],그는 10분 만에 컴퓨터를 고쳤다.,
+beginner,P,We visited our grandparents during the holidays,We[S] visited[V] our grandparents[O] during the holidays[M],우리는 연휴 동안 조부모님을 찾아뵈었다.,
+beginner,P,The children made a snowman in the yard,The children[S] made[V] a snowman[O] in the yard[M],아이들이 마당에 눈사람을 만들었다.,
+beginner,P,She drinks coffee every morning,She[S] drinks[V] coffee[O] every morning[M],그녀는 매일 아침 커피를 마신다.,
+beginner,P,I lost my wallet on the bus,I[S] lost[V] my wallet[O] on the bus[M],나는 버스에서 지갑을 잃어버렸다.,
+beginner,P,The boy kicked the ball over the fence,The boy[S] kicked[V] the ball[O] over the fence[M],그 소년은 공을 울타리 너머로 찼다.,
+beginner,P,My dad reads the newspaper after dinner,My dad[S] reads[V] the newspaper[O] after dinner[M],아빠는 저녁 식사 후에 신문을 읽으신다.,
+beginner,P,We ate lunch under a big tree,We[S] ate[V] lunch[O] under a big tree[M],우리는 큰 나무 아래에서 점심을 먹었다.,
+beginner,P,The cat chased a butterfly in the garden,The cat[S] chased[V] a butterfly[O] in the garden[M],고양이가 정원에서 나비를 쫓았다.,
+beginner,P,He writes a diary before bed,He[S] writes[V] a diary[O] before bed[M],그는 자기 전에 일기를 쓴다.,
+beginner,P,She sent an email this morning,She[S] sent[V] an email[O] this morning[M],그녀는 오늘 아침에 이메일을 보냈다.,
+beginner,P,They planted flowers along the road,They[S] planted[V] flowers[O] along the road[M],그들은 길을 따라 꽃을 심었다.,
+beginner,P,I finished the report late at night,I[S] finished[V] the report[O] late at night[M],나는 밤늦게 보고서를 끝냈다.,
+beginner,P,The students asked many questions in class,The students[S] asked[V] many questions[O] in class[M],학생들은 수업 중에 많은 질문을 했다.,
+beginner,P,My sister painted a picture for my birthday,My sister[S] painted[V] a picture[O] for my birthday[M],내 언니는 내 생일을 위해 그림을 그렸다.,
+beginner,P,We climbed Mt. Halla last summer,We[S] climbed[V] Mt. Halla[O] last summer[M],우리는 지난여름에 한라산에 올랐다.,
+beginner,P,He opened the box carefully,He[S] opened[V] the box[O] carefully[M],그는 상자를 조심스럽게 열었다.,
+beginner,P,The team won the match in the end,The team[S] won[V] the match[O] in the end[M],그 팀은 결국 경기에서 이겼다.,
+beginner,P,She cooked spaghetti for dinner,She[S] cooked[V] spaghetti[O] for dinner[M],그녀는 저녁으로 스파게티를 요리했다.,
+beginner,P,I heard the news on the radio,I[S] heard[V] the news[O] on the radio[M],나는 라디오에서 그 소식을 들었다.,
+beginner,P,The dog dug a hole in the garden,The dog[S] dug[V] a hole[O] in the garden[M],개가 정원에 구멍을 팠다.,
+beginner,P,My friends sang songs at the festival,My friends[S] sang[V] songs[O] at the festival[M],내 친구들은 축제에서 노래를 불렀다.,
+beginner,P,We took a taxi to the airport,We[S] took[V] a taxi[O] to the airport[M],우리는 공항까지 택시를 탔다.,
+beginner,P,He studies English online,He[S] studies[V] English[O] online[M],그는 온라인으로 영어를 공부한다.,
+beginner,P,The baby held my finger tightly,The baby[S] held[V] my finger[O] tightly[M],아기가 내 손가락을 꼭 잡았다.,
+beginner,P,They discussed the issue for an hour,They[S] discussed[V] the issue[O] for an hour[M],그들은 한 시간 동안 그 문제를 논의했다.,
+beginner,P,I borrowed a book from the library,I[S] borrowed[V] a book[O] from the library[M],나는 도서관에서 책을 빌렸다.,
+beginner,BB,The hero hit the golem with a hammer,The hero[S] hit[V] the golem[O] with a hammer[M],영웅이 망치로 골렘을 때렸다.,
+beginner,BB,The archer shot an arrow at the golem,The archer[S] shot[V] an arrow[O] at the golem[M],궁수가 골렘을 향해 화살을 쏘았다.,"<i>at the golem</i>은 방향을 꾸미는 수식어, 목표(목적어)는 <i>an arrow</i>!"
+beginner,BB,The golem broke the bridge,The golem[S] broke[V] the bridge[O],골렘이 다리를 부수었다.,
+beginner,BB,The golem threw a huge rock,The golem[S] threw[V] a huge rock[O],골렘이 거대한 바위를 던졌다.,
+beginner,BB,The dealer found the weak spot,The dealer[S] found[V] the weak spot[O],딜러가 약점을 찾았다.,
+beginner,BB,The warrior raised his shield,The warrior[S] raised[V] his shield[O],전사가 방패를 들어 올렸다.,
+beginner,BB,The golem blocked the road,The golem[S] blocked[V] the road[O],골렘이 길을 막았다.,
+beginner,BB,The healer healed the warrior,The healer[S] healed[V] the warrior[O],힐러가 전사를 치료했다.,
+beginner,BB,The golem crushed the wall with its fist,The golem[S] crushed[V] the wall[O] with its fist[M],골렘이 주먹으로 벽을 부숴 버렸다.,
+beginner,BB,The party attacked the golem together,The party[S] attacked[V] the golem[O] together[M],파티가 함께 골렘을 공격했다.,
+beginner,BB,The dealer aimed the bow carefully,The dealer[S] aimed[V] the bow[O] carefully[M],딜러가 신중하게 활을 겨눴다.,
+beginner,BB,The golem lost its balance,The golem[S] lost[V] its balance[O],골렘이 균형을 잃었다.,
+beginner,BJ,The golem entered the cave,The golem[S] entered[V] the cave[O],골렘이 동굴로 들어갔다.,
+beginner,BJ,The hero defeated the golem,The hero[S] defeated[V] the golem[O],영웅이 골렘을 물리쳤다.,
+beginner,BJ,The arrow hit the crystal,The arrow[S] hit[V] the crystal[O],화살이 수정을 맞혔다.,
+beginner,BJ,The warrior blocked the attack,The warrior[S] blocked[V] the attack[O],전사가 공격을 막았다.,
+beginner,BJ,The party won the battle,The party[S] won[V] the battle[O],파티가 전투에서 이겼다.,
+beginner,BJ,The golem dropped a gem,The golem[S] dropped[V] a gem[O],골렘이 보석을 떨어뜨렸다.,
+beginner,BJ,We crossed the canyon,We[S] crossed[V] the canyon[O],우리는 협곡을 건넜다.,
+beginner,BJ,The dealer broke the golem's core,The dealer[S] broke[V] the golem's core[O],딜러가 골렘의 핵을 깼다.,
+beginner,BJ,The villagers thanked the heroes,The villagers[S] thanked[V] the heroes[O],마을 사람들이 영웅들에게 감사했다.,
+beginner,BJ,The golem lost its power,The golem[S] lost[V] its power[O],골렘이 힘을 잃었다.,
+beginner,BJ,The warrior lifted the gem,The warrior[S] lifted[V] the gem[O],전사가 보석을 들어 올렸다.,
+beginner,BJ,The party reached the exit,The party[S] reached[V] the exit[O],파티가 출구에 도착했다.,
+beginner,BJ,Everyone enjoyed the victory,Everyone[S] enjoyed[V] the victory[O],모두가 승리를 즐겼다.,
+intermediate,B,I know that you are right,I[S] know[V] that you are right[O],나는 네가 옳다는 것을 안다.,명사절 <i>that ~</i> 덩어리 전체가 딜러(목적어)!
+intermediate,B,She enjoys swimming in the sea,She[S] enjoys[V] swimming in the sea[O],그녀는 바다에서 수영하는 것을 즐긴다.,동명사 덩어리 목적어!
+intermediate,B,The boy who lives next door broke our window,The boy[S] who lives next door[M] broke[V] our window[O],옆집에 사는 소년이 우리 창문을 깼다.,<i>who lives next door</i>는 boy를 꾸미는 펫!
+intermediate,B,We decided to leave early,We[S] decided[V] to leave early[O],우리는 일찍 떠나기로 결정했다.,to부정사 덩어리 목적어!
+intermediate,B,I lost the book you lent me,I[S] lost[V] the book[O] you lent me[M],나는 네가 빌려준 책을 잃어버렸다.,<i>you lent me</i>는 book을 꾸미는 펫! 그 안의 <i>me</i>는 딜러가 아니에요.
+intermediate,B,He wondered whether she liked him,He[S] wondered[V] whether she liked him[O],그는 그녀가 자기를 좋아하는지 궁금해했다.,
+intermediate,B,My dad fixed the bike with a broken chain,My dad[S] fixed[V] the bike[O] with a broken chain[M],아빠는 체인이 끊어진 자전거를 고치셨다.,
+intermediate,B,The police caught the man who stole the car,The police[S] caught[V] the man[O] who stole the car[M],경찰이 차를 훔친 남자를 잡았다.,
+intermediate,B,I finished writing my report,I[S] finished[V] writing my report[O],나는 보고서 쓰는 것을 끝냈다.,
+intermediate,B,She hopes to see you again,She[S] hopes[V] to see you again[O],그녀는 너를 다시 보길 바란다.,
+intermediate,B,They built a house near the lake,They[S] built[V] a house[O] near the lake[M],그들은 호수 근처에 집을 지었다.,
+intermediate,B,I think that he is lying,I[S] think[V] that he is lying[O],나는 그가 거짓말하고 있다고 생각한다.,
+intermediate,B,The girl in the red dress won the prize,The girl[S] in the red dress[M] won[V] the prize[O],빨간 드레스를 입은 소녀가 상을 탔다.,
+intermediate,B,We met a man carrying a big box,We[S] met[V] a man[O] carrying a big box[M],우리는 큰 상자를 나르는 남자를 만났다.,현재분사구 <i>carrying a big box</i>는 man을 꾸미는 펫!
+intermediate,B,He avoided answering the question,He[S] avoided[V] answering the question[O],그는 질문에 대답하는 것을 피했다.,
+intermediate,B,I remember the day when we first met,I[S] remember[V] the day[O] when we first met[M],나는 우리가 처음 만난 날을 기억한다.,관계부사절 <i>when ~</i>도 펫!
+intermediate,B,The students who passed the test received certificates,The students[S] who passed the test[M] received[V] certificates[O],시험에 통과한 학생들은 증명서를 받았다.,
+intermediate,B,She said that she was tired,She[S] said[V] that she was tired[O],그녀는 피곤하다고 말했다.,
+intermediate,B,My mom planned to visit Jeju next month,My mom[S] planned[V] to visit Jeju[O] next month[M],엄마는 다음 달에 제주도를 방문할 계획을 세우셨다.,
+intermediate,B,I bought a phone made in Korea,I[S] bought[V] a phone[O] made in Korea[M],나는 한국에서 만든 휴대폰을 샀다.,과거분사구 <i>made in Korea</i>는 phone을 꾸미는 펫!
+intermediate,B,Tom doesn't like people who talk too much,Tom[S] doesn't like[V] people[O] who talk too much[M],톰은 말이 너무 많은 사람들을 좋아하지 않는다.,
+intermediate,B,We don't know whether it will rain,We[S] don't know[V] whether it will rain[O],우리는 비가 올지 모른다.,
+intermediate,B,The cat caught a mouse in the kitchen,The cat[S] caught[V] a mouse[O] in the kitchen[M],고양이가 부엌에서 쥐를 잡았다.,
+intermediate,B,He gave up smoking last year,He[S] gave up[V] smoking[O] last year[M],그는 작년에 담배를 끊었다.,
+intermediate,B,I need someone who can help me,I[S] need[V] someone[O] who can help me[M],나는 나를 도와줄 수 있는 누군가가 필요하다.,
+intermediate,B,Everyone agreed that the plan was good,Everyone[S] agreed[V] that the plan was good[O],모두가 그 계획이 좋다는 데 동의했다.,
+intermediate,B,She visited the town where she was born,She[S] visited[V] the town[O] where she was born[M],그녀는 자신이 태어난 마을을 방문했다.,
+intermediate,B,They kept talking during the movie,They[S] kept[V] talking[O] during the movie[M],그들은 영화 내내 계속 이야기했다.,
+intermediate,B,I believe that he will come back,I[S] believe[V] that he will come back[O],나는 그가 돌아올 거라고 믿는다.,
+intermediate,B,She likes reading mystery novels,She[S] likes[V] reading mystery novels[O],그녀는 추리 소설 읽는 것을 좋아한다.,
+intermediate,B,The boy who sits next to me lost his phone,The boy[S] who sits next to me[M] lost[V] his phone[O],내 옆자리 소년이 휴대폰을 잃어버렸다.,
+intermediate,B,We planned to go hiking,We[S] planned[V] to go hiking[O],우리는 하이킹을 가기로 계획했다.,
+intermediate,B,I ate the sandwich my mom made,I[S] ate[V] the sandwich[O] my mom made[M],나는 엄마가 만든 샌드위치를 먹었다.,
+intermediate,B,He asked whether the bus had left,He[S] asked[V] whether the bus had left[O],그는 버스가 떠났는지 물었다.,
+intermediate,B,My brother fixed the computer that I broke,My brother[S] fixed[V] the computer[O] that I broke[M],형이 내가 고장 낸 컴퓨터를 고쳤다.,
+intermediate,B,The students who passed received medals,The students[S] who passed[M] received[V] medals[O],합격한 학생들은 메달을 받았다.,
+intermediate,B,She started learning Chinese,She[S] started[V] learning Chinese[O],그녀는 중국어를 배우기 시작했다.,
+intermediate,B,I forgot that today is her birthday,I[S] forgot[V] that today is her birthday[O],오늘이 그녀 생일인 걸 잊었다.,
+intermediate,B,They bought a house with a big garden,They[S] bought[V] a house[O] with a big garden[M],그들은 큰 정원이 있는 집을 샀다.,
+intermediate,B,We watched the movie everyone was talking about,We[S] watched[V] the movie[O] everyone was talking about[M],우리는 모두가 이야기하던 영화를 보았다.,
+intermediate,B,He hates waiting in line,He[S] hates[V] waiting in line[O],그는 줄 서서 기다리는 것을 싫어한다.,
+intermediate,B,I met a girl who can speak four languages,I[S] met[V] a girl[O] who can speak four languages[M],나는 4개 국어를 하는 소녀를 만났다.,
+intermediate,B,She wants to learn the guitar,She[S] wants[V] to learn the guitar[O],그녀는 기타를 배우고 싶어 한다.,
+intermediate,B,The dog chased the ball I threw,The dog[S] chased[V] the ball[O] I threw[M],개는 내가 던진 공을 쫓았다.,
+intermediate,B,I know that you are busy,I[S] know[V] that you are busy[O],네가 바쁜 거 알아.,
+intermediate,B,We visited the museum that opened last month,We[S] visited[V] the museum[O] that opened last month[M],우리는 지난달 개관한 박물관에 갔다.,
+intermediate,B,He stopped eating junk food,He[S] stopped[V] eating junk food[O],그는 정크푸드를 끊었다.,
+intermediate,B,My mom found the ring she had lost,My mom[S] found[V] the ring[O] she had lost[M],엄마는 잃어버렸던 반지를 찾으셨다.,
+intermediate,B,I need to buy a new bag,I[S] need[V] to buy a new bag[O],나는 새 가방을 사야 한다.,
+intermediate,B,The teacher praised the girl sitting in the front,The teacher[S] praised[V] the girl[O] sitting in the front[M],선생님은 앞에 앉은 소녀를 칭찬하셨다.,
+intermediate,B,She said that the movie was boring,She[S] said[V] that the movie was boring[O],그녀는 영화가 지루했다고 말했다.,
+intermediate,B,They caught a fish as big as my arm,They[S] caught[V] a fish[O] as big as my arm[M],그들은 내 팔만 한 물고기를 잡았다.,
+intermediate,B,I remember meeting him,I[S] remember[V] meeting him[O],나는 그를 만난 것을 기억한다.,
+intermediate,B,He wonders whether she likes him,He[S] wonders[V] whether she likes him[O],그는 그녀가 자기를 좋아하는지 궁금해한다.,
+intermediate,B,We ordered the pasta the waiter recommended,We[S] ordered[V] the pasta[O] the waiter recommended[M],우리는 웨이터가 추천한 파스타를 주문했다.,
+intermediate,B,She loves the songs that her mom sings,She[S] loves[V] the songs[O] that her mom sings[M],그녀는 엄마가 부르는 노래들을 사랑한다.,
+intermediate,J,I believe that she is innocent,I[S] believe[V] that she is innocent[O],나는 그녀가 무죄라고 믿는다.,
+intermediate,J,He likes the girl who sits next to him,He[S] likes[V] the girl[O] who sits next to him[M],그는 옆에 앉는 소녀를 좋아한다.,
+intermediate,J,We want to win the game,We[S] want[V] to win the game[O],우리는 경기에 이기고 싶다.,
+intermediate,J,She stopped crying,She[S] stopped[V] crying[O],그녀는 울음을 멈췄다.,
+intermediate,J,The man wearing a black coat opened the door,The man[S] wearing a black coat[M] opened[V] the door[O],검은 코트를 입은 남자가 문을 열었다.,
+intermediate,J,I read the letter she wrote,I[S] read[V] the letter[O] she wrote[M],나는 그녀가 쓴 편지를 읽었다.,
+intermediate,J,They don't know whether the store is open,They[S] don't know[V] whether the store is open[O],그들은 가게가 열었는지 모른다.,
+intermediate,J,My brother practices playing the guitar every day,My brother[S] practices[V] playing the guitar[O] every day[M],형은 매일 기타 치는 것을 연습한다.,
+intermediate,J,We found a restaurant that serves Korean food,We[S] found[V] a restaurant[O] that serves Korean food[M],우리는 한국 음식을 파는 식당을 찾았다.,
+intermediate,J,He promised to call me,He[S] promised[V] to call me[O],그는 나에게 전화하겠다고 약속했다.,
+intermediate,J,I heard that you moved,I[S] heard[V] that you moved[O],네가 이사했다고 들었어.,
+intermediate,J,The teacher praised the students who helped others,The teacher[S] praised[V] the students[O] who helped others[M],선생님은 다른 사람들을 도운 학생들을 칭찬하셨다.,
+intermediate,J,She learned to swim at the age of five,She[S] learned[V] to swim[O] at the age of five[M],그녀는 다섯 살에 수영을 배웠다.,
+intermediate,J,I saw a dog sleeping under the tree,I[S] saw[V] a dog[O] sleeping under the tree[M],나는 나무 아래에서 자고 있는 개를 보았다.,분사구가 dog를 꾸미는 펫 → 3형식
+intermediate,J,We considered moving to Busan,We[S] considered[V] moving to Busan[O],우리는 부산으로 이사하는 것을 고려했다.,
+intermediate,J,The boy who sings well is my brother,The boy[S] who sings well[M] is[V] my brother[C],노래를 잘하는 소년은 내 남동생이다.,서브탱커(보어) 문장 → 2형식! 딜러가 아니라 기사가 필요해요.
+intermediate,J,My dream is to become a writer,My dream[S] is[V] to become a writer[C],내 꿈은 작가가 되는 것이다.,to부정사가 be동사 뒤 → 주어를 설명하는 서브탱커 → 2형식
+intermediate,J,She told me that she was busy,She[S] told[V] me[IO] that she was busy[DO],그녀는 나에게 바쁘다고 말했다.,간접목적어 + 명사절 직접목적어 → 4형식!
+intermediate,J,They called the baby Sunny,They[S] called[V] the baby[O] Sunny[OC],그들은 아기를 써니라고 불렀다.,
+intermediate,J,The problem is that we are lost,The problem[S] is[V] that we are lost[C],문제는 우리가 길을 잃었다는 것이다.,
+intermediate,J,He asked me to close the window,He[S] asked[V] me[O] to close the window[OC],그는 나에게 창문을 닫아 달라고 했다.,
+intermediate,J,The soup she made tasted great,The soup[S] she made[M] tasted[V] great[C],그녀가 만든 수프는 맛이 훌륭했다.,
+intermediate,J,My aunt sent me a gift,My aunt[S] sent[V] me[IO] a gift[DO],이모는 나에게 선물을 보내 주셨다.,
+intermediate,J,The news made her sad,The news[S] made[V] her[O] sad[OC],그 소식은 그녀를 슬프게 했다.,
+intermediate,J,He was elected class president,He[S] was elected[V] class president[C],그는 반장으로 선출되었다.,5형식 수동태 → 2형식
+intermediate,J,I think that the answer is wrong,I[S] think[V] that the answer is wrong[O],나는 답이 틀렸다고 생각한다.,명사절 목적어 → 3형식! 공격.
+intermediate,J,We enjoyed swimming in the lake,We[S] enjoyed[V] swimming in the lake[O],우리는 호수에서 수영을 즐겼다.,
+intermediate,J,He broke the cup that I loved,He[S] broke[V] the cup[O] that I loved[M],그는 내가 아끼던 컵을 깼다.,
+intermediate,J,She hopes to travel to Spain,She[S] hopes[V] to travel to Spain[O],그녀는 스페인 여행을 바란다.,
+intermediate,J,The girl with long hair won the game,The girl[S] with long hair[M] won[V] the game[O],머리가 긴 소녀가 경기에서 이겼다.,
+intermediate,J,I don't know whether he is right,I[S] don't know[V] whether he is right[O],나는 그가 옳은지 모르겠다.,
+intermediate,J,They finished painting the wall,They[S] finished[V] painting the wall[O],그들은 벽 칠을 끝냈다.,
+intermediate,J,We met a man who knew my father,We[S] met[V] a man[O] who knew my father[M],우리는 아버지를 아는 남자를 만났다.,
+intermediate,J,She said that she was hungry,She[S] said[V] that she was hungry[O],그녀는 배고프다고 말했다.,
+intermediate,J,I bought a hat made of straw,I[S] bought[V] a hat[O] made of straw[M],나는 밀짚모자를 샀다.,
+intermediate,J,He decided to quit his job,He[S] decided[V] to quit his job[O],그는 일을 그만두기로 결정했다.,
+intermediate,J,My dad cleaned the room I had messed up,My dad[S] cleaned[V] the room[O] I had messed up[M],아빠는 내가 어질러 놓은 방을 청소하셨다.,
+intermediate,J,We avoided talking about the test,We[S] avoided[V] talking about the test[O],우리는 시험 이야기를 피했다.,
+intermediate,J,The police found the car that was stolen,The police[S] found[V] the car[O] that was stolen[M],경찰은 도난당한 차를 찾았다.,
+intermediate,J,I heard that the school will close early,I[S] heard[V] that the school will close early[O],학교가 일찍 끝난다고 들었다.,
+intermediate,J,Her idea sounds great,Her idea[S] sounds[V] great[C],그녀의 생각은 훌륭하게 들린다.,2형식 → 후퇴!
+intermediate,J,The man who helped us was a police officer,The man[S] who helped us[M] was[V] a police officer[C],우리를 도와준 남자는 경찰관이었다.,
+intermediate,J,My hobby is collecting coins,My hobby[S] is[V] collecting coins[C],내 취미는 동전 모으기다.,동명사가 be동사 뒤 → 서브탱커 → 2형식
+intermediate,J,She showed me her new room,She[S] showed[V] me[IO] her new room[DO],그녀는 나에게 새 방을 보여 주었다.,
+intermediate,J,The teacher asked us to sit down,The teacher[S] asked[V] us[O] to sit down[OC],선생님은 우리에게 앉으라고 하셨다.,
+intermediate,J,The movie made her a star,The movie[S] made[V] her[O] a star[OC],그 영화는 그녀를 스타로 만들었다.,
+intermediate,J,He sent his friend a postcard,He[S] sent[V] his friend[IO] a postcard[DO],그는 친구에게 엽서를 보냈다.,
+intermediate,J,The plan is that we leave at six,The plan[S] is[V] that we leave at six[C],계획은 6시에 떠나는 것이다.,
+intermediate,J,She was elected team leader,She[S] was elected[V] team leader[C],그녀는 팀 리더로 뽑혔다.,
+intermediate,J,They kept the room warm,They[S] kept[V] the room[O] warm[OC],그들은 방을 따뜻하게 유지했다.,
+intermediate,C,I enjoy watching movies on weekends,I[S] enjoy[V] watching movies[O] on weekends[M],나는 주말에 영화 보는 것을 즐긴다.,<i>enjoy</i>는 <b>동명사</b>만 딜러로 데려가요!
+intermediate,C,She wants to become a doctor,She[S] wants[V] to become a doctor[O],그녀는 의사가 되고 싶어 한다.,<i>want</i>는 <b>to부정사</b>를 딜러로 데려가요!
+intermediate,C,I think that he is a good teacher,I[S] think[V] that he is a good teacher[O],나는 그가 좋은 선생님이라고 생각한다.,"뒤에 완전한 문장 + ""~라고/~라는 것"" → <b>that</b>!"
+intermediate,C,We finished cleaning the room,We[S] finished[V] cleaning the room[O],우리는 방 청소를 끝냈다.,<i>finish</i>는 <b>동명사</b>!
+intermediate,C,He decided to study abroad,He[S] decided[V] to study abroad[O],그는 유학을 가기로 결정했다.,<i>decide</i>는 <b>to부정사</b>!
+intermediate,C,I don't know whether he will come or not,I[S] don't know[V] whether he will come or not[O],나는 그가 올지 안 올지 모른다.,"""~인지 아닌지"" → <b>whether</b>!"
+intermediate,C,I met a girl who speaks three languages,I[S] met[V] a girl[O] who speaks three languages[M],나는 세 개 언어를 하는 소녀를 만났다.,사람을 꾸미는 펫(관계사절)은 <b>who</b>!
+intermediate,C,He bought a car which was very fast,He[S] bought[V] a car[O] which was very fast[M],그는 매우 빠른 차를 샀다.,사물을 꾸미는 펫은 <b>which</b>(또는 that)!
+intermediate,C,She gave up playing the piano,She[S] gave up[V] playing the piano[O],그녀는 피아노 치는 것을 포기했다.,<i>give up</i>은 <b>동명사</b>!
+intermediate,C,They hope to win the race,They[S] hope[V] to win the race[O],그들은 경주에서 이기길 바란다.,<i>hope</i>는 <b>to부정사</b>!
+intermediate,C,We saw a man singing on the street,We[S] saw[V] a man[O] singing on the street[M],우리는 길에서 노래하는 남자를 보았다.,man을 꾸미는 펫 자리 → 현재분사 <b>singing</b>!
+intermediate,C,I found a wallet left on the bus,I[S] found[V] a wallet[O] left on the bus[M],나는 버스에 놓고 내린 지갑을 발견했다.,"지갑은 ""남겨진"" 것 → 과거분사 <b>left</b>!"
+intermediate,C,He avoided meeting the teacher,He[S] avoided[V] meeting the teacher[O],그는 선생님을 만나는 것을 피했다.,
+intermediate,C,I know the boy you told me about,I[S] know[V] the boy[O] you told me about[M],나는 네가 말한 그 소년을 안다.,목적격 관계대명사(who·that)는 생략할 수 있어요! 이 보기 중에선 아무것도 필요 없음이 정답.
+intermediate,C,She promised not to be late again,She[S] promised[V] not to be late again[O],그녀는 다시는 늦지 않겠다고 약속했다.,to부정사의 부정은 <b>not to</b>!
+intermediate,C,We need a room where we can study quietly,We[S] need[V] a room[O] where we can study quietly[M],우리는 조용히 공부할 수 있는 방이 필요하다.,장소를 꾸미고 뒤가 완전한 문장 → 관계부사 <b>where</b>!
+intermediate,C,I don't mind opening the window,I[S] don't mind[V] opening the window[O],나는 창문 여는 것을 꺼리지 않는다.,<i>mind</i>는 <b>동명사</b>!
+intermediate,C,He said that he was sorry,He[S] said[V] that he was sorry[O],그는 미안하다고 말했다.,
+intermediate,C,I hope to see you again,I[S] hope[V] to see you again[O],너를 다시 보길 바라.,<i>hope</i>는 <b>to부정사</b>!
+intermediate,C,She finished washing the dishes,She[S] finished[V] washing the dishes[O],그녀는 설거지를 끝냈다.,<i>finish</i>는 <b>동명사</b>!
+intermediate,C,I know that she is honest,I[S] know[V] that she is honest[O],나는 그녀가 정직하다는 것을 안다.,
+intermediate,C,He asked whether the store was open,He[S] asked[V] whether the store was open[O],그는 가게가 열었는지 물었다.,
+intermediate,C,I met a boy whose dream is to be a pilot,I[S] met[V] a boy[O] whose dream is to be a pilot[M],나는 꿈이 조종사인 소년을 만났다.,"""그의 꿈"" → 소유격 <b>whose</b>!"
+intermediate,C,She bought a dress which was too big,She[S] bought[V] a dress[O] which was too big[M],그녀는 너무 큰 드레스를 샀다.,
+intermediate,C,We enjoyed playing at the beach,We[S] enjoyed[V] playing at the beach[O],우리는 해변에서 노는 것을 즐겼다.,
+intermediate,C,He promised to call me every day,He[S] promised[V] to call me every day[O],그는 매일 전화하겠다고 약속했다.,
+intermediate,C,I saw a cat sleeping on the roof,I[S] saw[V] a cat[O] sleeping on the roof[M],나는 지붕 위에서 자는 고양이를 보았다.,
+intermediate,C,She lost the ring that her grandma gave her,She[S] lost[V] the ring[O] that her grandma gave her[M],그녀는 할머니가 주신 반지를 잃어버렸다.,
+intermediate,C,They agreed to cancel the meeting,They[S] agreed[V] to cancel the meeting[O],그들은 회의를 취소하기로 했다.,
+intermediate,C,He kept asking the same question,He[S] kept[V] asking the same question[O],그는 같은 질문을 계속했다.,<i>keep</i>은 <b>동명사</b>!
+intermediate,C,I bought a book written by a famous writer,I[S] bought[V] a book[O] written by a famous writer[M],나는 유명한 작가가 쓴 책을 샀다.,
+intermediate,C,We need someone who can fix the car,We[S] need[V] someone[O] who can fix the car[M],우리는 차를 고칠 수 있는 사람이 필요하다.,
+intermediate,C,She practiced playing the piano,She[S] practiced[V] playing the piano[O],그녀는 피아노를 연습했다.,
+intermediate,C,I don't know where to go,I[S] don't know[V] where to go[O],어디로 가야 할지 모르겠다.,
+intermediate,C,He refused to take the money,He[S] refused[V] to take the money[O],그는 돈을 받기를 거절했다.,<i>refuse</i>는 <b>to부정사</b>!
+intermediate,C,I visited the city where my dad was born,I[S] visited[V] the city[O] where my dad was born[M],나는 아빠가 태어나신 도시를 방문했다.,
+intermediate,P,I bought a bag that has many pockets at the mall,I[S] bought[V] a bag[O] that has many pockets[M] at the mall[M],나는 쇼핑몰에서 주머니가 많은 가방을 샀다.,관계사절과 장소 펫을 모두 떼면 <i>I bought a bag.</i>
+intermediate,P,The girl with a ponytail kicked the ball hard,The girl[S] with a ponytail[M] kicked[V] the ball[O] hard[M],포니테일을 한 소녀가 공을 세게 찼다.,
+intermediate,P,We watched a movie about dinosaurs last night,We[S] watched[V] a movie[O] about dinosaurs[M] last night[M],우리는 어젯밤에 공룡에 관한 영화를 보았다.,
+intermediate,P,My sister who lives in Seoul sent a letter yesterday,My sister[S] who lives in Seoul[M] sent[V] a letter[O] yesterday[M],서울에 사는 누나가 어제 편지를 보냈다.,<i>sent</i>가 4형식처럼 보여도 간접목적어가 없으면 3형식!
+intermediate,P,He answered the question quickly,He[S] answered[V] the question[O] quickly[M],그는 질문에 빠르게 대답했다.,
+intermediate,P,The dog chased the cat that stole its food around the yard,The dog[S] chased[V] the cat[O] that stole its food[M] around the yard[M],개는 자기 먹이를 훔친 고양이를 마당 여기저기로 쫓았다.,
+intermediate,P,I visited my grandmother in the hospital on Sunday,I[S] visited[V] my grandmother[O] in the hospital[M] on Sunday[M],나는 일요일에 병원에 계신 할머니를 찾아뵈었다.,
+intermediate,P,The students sitting in the front asked many questions,The students[S] sitting in the front[M] asked[V] many questions[O],앞에 앉은 학생들이 많은 질문을 했다.,
+intermediate,P,She wrote a story that made everyone cry in one night,She[S] wrote[V] a story[O] that made everyone cry[M] in one night[M],그녀는 하룻밤 만에 모두를 울린 이야기를 썼다.,관계사절 속 <i>everyone cry</i>는 펫 속 단어라 5형식이 아니에요!
+intermediate,P,They planted trees along the road every spring,They[S] planted[V] trees[O] along the road[M] every spring[M],그들은 매년 봄 길을 따라 나무를 심었다.,
+intermediate,P,I lost the key to my house on the way home,I[S] lost[V] the key[O] to my house[M] on the way home[M],나는 집에 오는 길에 집 열쇠를 잃어버렸다.,
+intermediate,P,The man I met yesterday fixed my computer,The man[S] I met yesterday[M] fixed[V] my computer[O],내가 어제 만난 남자가 내 컴퓨터를 고쳤다.,
+intermediate,P,We ate pizza with extra cheese for dinner,We[S] ate[V] pizza[O] with extra cheese[M] for dinner[M],우리는 저녁으로 치즈를 추가한 피자를 먹었다.,
+intermediate,P,My dad washed the car parked in front of the house,My dad[S] washed[V] the car[O] parked in front of the house[M],아빠는 집 앞에 주차된 차를 세차하셨다.,
+intermediate,P,The teacher explained the rule carefully in class,The teacher[S] explained[V] the rule[O] carefully[M] in class[M],선생님은 수업 시간에 규칙을 자세히 설명하셨다.,
+intermediate,P,I met an old friend whom I hadn't seen for years at the station,I[S] met[V] an old friend[O] whom I hadn't seen for years[M] at the station[M],나는 역에서 몇 년간 못 본 옛 친구를 만났다.,
+intermediate,P,She carried a basket full of apples,She[S] carried[V] a basket[O] full of apples[M],그녀는 사과가 가득 든 바구니를 들었다.,형용사구 <i>full of apples</i>도 basket을 꾸미는 펫!
+intermediate,P,I read a book about space last night,I[S] read[V] a book[O] about space[M] last night[M],나는 어젯밤 우주에 관한 책을 읽었다.,
+intermediate,P,The boy who lives next door washed his dad's car on Sunday,The boy[S] who lives next door[M] washed[V] his dad's car[O] on Sunday[M],옆집 소년이 일요일에 아빠 차를 세차했다.,
+intermediate,P,She sent a message to her friend late at night,She[S] sent[V] a message[O] to her friend[M] late at night[M],그녀는 늦은 밤에 친구에게 메시지를 보냈다.,
+intermediate,P,We built a snowman in the yard after school,We[S] built[V] a snowman[O] in the yard[M] after school[M],우리는 방과 후 마당에 눈사람을 만들었다.,
+intermediate,P,The cat with green eyes caught a mouse quickly,The cat[S] with green eyes[M] caught[V] a mouse[O] quickly[M],초록 눈 고양이가 재빨리 쥐를 잡았다.,
+intermediate,P,I found my keys under the sofa this morning,I[S] found[V] my keys[O] under the sofa[M] this morning[M],오늘 아침 소파 밑에서 열쇠를 찾았다.,
+intermediate,P,He bought a gift for his mom at the market,He[S] bought[V] a gift[O] for his mom[M] at the market[M],그는 시장에서 엄마를 위한 선물을 샀다.,
+intermediate,P,The students in my class cleaned the classroom together,The students[S] in my class[M] cleaned[V] the classroom[O] together[M],우리 반 학생들은 함께 교실을 청소했다.,
+intermediate,P,My grandma knitted a scarf for me last winter,My grandma[S] knitted[V] a scarf[O] for me[M] last winter[M],할머니는 지난겨울 나에게 목도리를 떠 주셨다.,
+intermediate,P,The girl wearing a yellow hat drew a picture on the wall,The girl[S] wearing a yellow hat[M] drew[V] a picture[O] on the wall[M],노란 모자를 쓴 소녀가 벽에 그림을 그렸다.,
+intermediate,P,We ate the cake that Dad bought after dinner,We[S] ate[V] the cake[O] that Dad bought[M] after dinner[M],우리는 저녁 후에 아빠가 사 오신 케이크를 먹었다.,
+intermediate,P,They cleaned the beach full of trash on Saturday,They[S] cleaned[V] the beach[O] full of trash[M] on Saturday[M],그들은 토요일에 쓰레기로 가득한 해변을 청소했다.,
+intermediate,P,I sometimes help my mom in the kitchen,I[S] sometimes[M] help[V] my mom[O] in the kitchen[M],나는 가끔 부엌에서 엄마를 돕는다.,
+intermediate,P,He answered all the questions correctly,He[S] answered[V] all the questions[O] correctly[M],그는 모든 질문에 정확하게 답했다.,
+intermediate,P,The children found a puppy hiding in the box,The children[S] found[V] a puppy[O] hiding in the box[M],아이들은 상자에 숨은 강아지를 찾았다.,
+intermediate,P,She lost her wallet on the bus yesterday,She[S] lost[V] her wallet[O] on the bus[M] yesterday[M],그녀는 어제 버스에서 지갑을 잃어버렸다.,
+intermediate,P,We visited the palace built 600 years ago during the trip,We[S] visited[V] the palace[O] built 600 years ago[M] during the trip[M],우리는 여행 중 600년 전에 지어진 궁궐을 방문했다.,
+intermediate,BB,The golem that guards the canyon raised its giant arms,The golem[S] that guards the canyon[M] raised[V] its giant arms[O],협곡을 지키는 골렘이 거대한 팔을 들어 올렸다.,
+intermediate,BB,The golem wants to crush the heroes,The golem[S] wants[V] to crush the heroes[O],골렘은 영웅들을 부숴 버리고 싶어 한다.,
+intermediate,BB,The archer aimed the stone shining on its chest,The archer[S] aimed[V] the stone[O] shining on its chest[M],궁수는 골렘 가슴에서 빛나는 돌을 겨냥했다.,
+intermediate,BB,The rogue knew that the golem was slow,The rogue[S] knew[V] that the golem was slow[O],도적은 골렘이 느리다는 것을 알았다.,
+intermediate,BB,The golem threw a rock as big as a house,The golem[S] threw[V] a rock[O] as big as a house[M],골렘이 집채만 한 바위를 던졌다.,
+intermediate,BB,We must find the weak point that the golem hides,We[S] must find[V] the weak point[O] that the golem hides[M],우리는 골렘이 숨긴 약점을 찾아야 한다.,
+intermediate,BB,The golem that blocked the road lifted a huge rock,The golem[S] that blocked the road[M] lifted[V] a huge rock[O],길을 막은 골렘이 거대한 바위를 들어 올렸다.,
+intermediate,BB,The archer decided to aim for its eyes,The archer[S] decided[V] to aim for its eyes[O],궁수는 골렘의 눈을 노리기로 했다.,
+intermediate,BB,The rogue found a crack in the golem's leg,The rogue[S] found[V] a crack[O] in the golem's leg[M],도적은 골렘 다리의 균열을 발견했다.,
+intermediate,BB,The golem crushed the bridge we had crossed,The golem[S] crushed[V] the bridge[O] we had crossed[M],골렘은 우리가 건넜던 다리를 부쉈다.,
+intermediate,BB,We knew that the fight would be long,We[S] knew[V] that the fight would be long[O],우리는 싸움이 길어질 걸 알았다.,
+intermediate,BB,The healer kept healing the warrior,The healer[S] kept[V] healing the warrior[O],힐러는 전사를 계속 치료했다.,
+intermediate,BJ,The archer finally hit the crystal in its heart,The archer[S] finally hit[V] the crystal[O] in its heart[M],궁수가 마침내 골렘 심장 속의 수정을 맞혔다.,
+intermediate,BJ,The heroes broke the golem that had blocked the road,The heroes[S] broke[V] the golem[O] that had blocked the road[M],영웅들은 길을 막고 있던 골렘을 부쉈다.,
+intermediate,BJ,We finished fighting the golem,We[S] finished[V] fighting the golem[O],우리는 골렘과의 싸움을 끝냈다.,
+intermediate,BJ,The rogue picked up the gem left in the dust,The rogue[S] picked up[V] the gem[O] left in the dust[M],도적은 먼지 속에 남겨진 보석을 주웠다.,
+intermediate,BJ,Everyone believed that the canyon was safe now,Everyone[S] believed[V] that the canyon was safe now[O],모두가 이제 협곡이 안전하다고 믿었다.,
+intermediate,BJ,The villagers thanked the heroes who saved them,The villagers[S] thanked[V] the heroes[O] who saved them[M],마을 사람들은 자신들을 구해 준 영웅들에게 감사했다.,
+intermediate,BJ,The arrow hit the crack in the golem's chest,The arrow[S] hit[V] the crack[O] in the golem's chest[M],화살이 골렘 가슴의 균열을 맞혔다.,
+intermediate,BJ,The rogue stole the stone that gave the golem power,The rogue[S] stole[V] the stone[O] that gave the golem power[M],도적은 골렘에게 힘을 준 돌을 훔쳤다.,
+intermediate,BJ,We finally defeated the golem,We[S] finally[M] defeated[V] the golem[O],우리는 마침내 골렘을 물리쳤다.,
+intermediate,BJ,The villagers heard that the road was open,The villagers[S] heard[V] that the road was open[O],마을 사람들은 길이 열렸다는 소식을 들었다.,
+intermediate,BJ,The heroes found a map leading to the market,The heroes[S] found[V] a map[O] leading to the market[M],영웅들은 시장으로 이어지는 지도를 찾았다.,
+intermediate,BJ,Everyone enjoyed the feast held in our honor,Everyone[S] enjoyed[V] the feast[O] held in our honor[M],모두가 우리를 위해 열린 잔치를 즐겼다.,
+expert,B,I can't believe what I just saw,I[S] can't believe[V] what I just saw[O],방금 내가 본 것을 믿을 수가 없다.,<i>what</i>절(~하는 것) 덩어리 딜러!
+expert,B,He doesn't know where the nearest station is,He[S] doesn't know[V] where the nearest station is[O],그는 가장 가까운 역이 어디인지 모른다.,간접의문문은 <b>의문사 + 주어 + 동사</b> 순서! 덩어리 전체가 목적어.
+expert,B,She remembered to lock the door,She[S] remembered[V] to lock the door[O],그녀는 잊지 않고 문을 잠갔다.,<i>remember to ~</i>: (앞으로) ~할 것을 기억하다
+expert,B,I will never forget meeting you for the first time,I[S] will never forget[V] meeting you for the first time[O],너를 처음 만난 것을 절대 잊지 못할 거야.,<i>forget -ing</i>: (과거에) ~한 것을 잊다
+expert,B,The scientists discovered a new species that lives deep in the ocean,The scientists[S] discovered[V] a new species[O] that lives deep in the ocean[M],과학자들은 깊은 바닷속에 사는 신종을 발견했다.,
+expert,B,He asked if I could help him,He[S] asked[V] if I could help him[O],그는 내가 도와줄 수 있는지 물었다.,<i>if</i>(~인지) 명사절 목적어!
+expert,B,We don't know how to solve this puzzle,We[S] don't know[V] how to solve this puzzle[O],우리는 이 퍼즐을 어떻게 푸는지 모른다.,의문사 + to부정사 덩어리 목적어!
+expert,B,They finally achieved what they had dreamed of,They[S] finally achieved[V] what they had dreamed of[O],그들은 마침내 꿈꿔 왔던 것을 이루었다.,
+expert,B,The company hired a woman whose experience impressed everyone,The company[S] hired[V] a woman[O] whose experience impressed everyone[M],회사는 경력으로 모두를 감동시킨 여자를 고용했다.,소유격 관계대명사절 펫! 펫 속의 <i>everyone</i>은 딜러가 아니에요.
+expert,B,I regret telling him the secret,I[S] regret[V] telling him the secret[O],나는 그에게 비밀을 말한 것을 후회한다.,동명사 덩어리 안의 <i>him the secret</i>은 덩어리 속 단어예요!
+expert,B,Nobody could explain why the lights went out,Nobody[S] could explain[V] why the lights went out[O],아무도 왜 불이 꺼졌는지 설명하지 못했다.,
+expert,B,She denied having broken the vase,She[S] denied[V] having broken the vase[O],그녀는 꽃병을 깼다는 것을 부인했다.,완료동명사 <i>having p.p.</i>도 덩어리 딜러!
+expert,B,We need to find someone who speaks Chinese,We[S] need[V] to find someone who speaks Chinese[O],우리는 중국어를 하는 사람을 찾아야 한다.,
+expert,B,The detective noticed that the window had been opened,The detective[S] noticed[V] that the window had been opened[O],탐정은 창문이 열렸었다는 것을 알아챘다.,
+expert,B,I bought the same jacket that my brother has,I[S] bought[V] the same jacket[O] that my brother has[M],나는 형이 가지고 있는 것과 같은 재킷을 샀다.,
+expert,B,He couldn't decide whether to stay or leave,He[S] couldn't decide[V] whether to stay or leave[O],그는 머물지 떠날지 결정할 수 없었다.,
+expert,B,The villagers welcomed the travelers exhausted from the long journey,The villagers[S] welcomed[V] the travelers[O] exhausted from the long journey[M],마을 사람들은 긴 여행에 지친 여행자들을 환영했다.,
+expert,B,She suggested going to the beach,She[S] suggested[V] going to the beach[O],그녀는 해변에 가자고 제안했다.,<i>suggest</i>는 동명사 딜러!
+expert,B,I wonder who left this note,I[S] wonder[V] who left this note[O],누가 이 쪽지를 남겼는지 궁금하다.,
+expert,B,The government announced that taxes would rise next year,The government[S] announced[V] that taxes would rise[O] next year[M],정부는 내년에 세금이 오를 것이라고 발표했다.,
+expert,B,We visited the house in which Mozart was born,We[S] visited[V] the house[O] in which Mozart was born[M],우리는 모차르트가 태어난 집을 방문했다.,전치사 + 관계대명사 <i>in which</i>도 펫!
+expert,B,He tried opening the window,He[S] tried[V] opening the window[O],그는 (시험 삼아) 창문을 열어 보았다.,<i>try -ing</i>: 시험 삼아 ~해 보다
+expert,B,I can't imagine living without music,I[S] can't imagine[V] living without music[O],나는 음악 없이 사는 것을 상상할 수 없다.,
+expert,B,The teacher explained how the machine works,The teacher[S] explained[V] how the machine works[O],선생님은 기계가 어떻게 작동하는지 설명하셨다.,
+expert,B,They are planning to build a bridge across the river,They[S] are planning[V] to build a bridge across the river[O],그들은 강을 가로지르는 다리를 지을 계획이다.,
+expert,B,My father quit the job he had done for twenty years,My father[S] quit[V] the job[O] he had done for twenty years[M],아버지는 20년간 해 오신 일을 그만두셨다.,
+expert,B,We should consider what the customers really want,We[S] should consider[V] what the customers really want[O],우리는 고객이 진짜 원하는 것을 고려해야 한다.,
+expert,B,She has finished reading the book you recommended,She[S] has finished[V] reading the book you recommended[O],그녀는 네가 추천한 책을 다 읽었다.,동명사 덩어리 안에 펫까지 통째로 딜러!
+expert,B,Nobody understood what the professor meant,Nobody[S] understood[V] what the professor meant[O],아무도 교수님 말뜻을 이해하지 못했다.,
+expert,B,She couldn't decide which dress to wear,She[S] couldn't decide[V] which dress to wear[O],그녀는 어느 드레스를 입을지 정하지 못했다.,
+expert,B,I regret not studying harder,I[S] regret[V] not studying harder[O],더 열심히 공부하지 않은 걸 후회한다.,동명사의 부정은 <b>not -ing</b>!
+expert,B,The scientists have proved that the theory is wrong,The scientists[S] have proved[V] that the theory is wrong[O],과학자들은 그 이론이 틀렸음을 증명했다.,
+expert,B,He finally admitted having lied,He[S] finally admitted[V] having lied[O],그는 마침내 거짓말했던 것을 인정했다.,
+expert,B,We should find out who is responsible,We[S] should find out[V] who is responsible[O],누가 책임이 있는지 알아내야 한다.,
+expert,B,The company is developing a car that can drive itself,The company[S] is developing[V] a car[O] that can drive itself[M],회사는 자율 주행 차를 개발 중이다.,
+expert,B,I 'll never forget what you did for me,I[S] 'll never forget[V] what you did for me[O],네가 해 준 일 절대 잊지 않을게.,
+expert,B,They discussed how to reduce plastic waste,They[S] discussed[V] how to reduce plastic waste[O],그들은 플라스틱 쓰레기를 줄이는 방법을 논의했다.,
+expert,B,She remembered where she had left her keys,She[S] remembered[V] where she had left her keys[O],그녀는 열쇠를 어디 두었는지 기억해 냈다.,
+expert,B,He bought the painting whose artist was unknown,He[S] bought[V] the painting[O] whose artist was unknown[M],그는 작가 미상의 그림을 샀다.,
+expert,B,We can't afford to waste any more time,We[S] can't afford[V] to waste any more time[O],더 이상 시간을 낭비할 여유가 없다.,
+expert,B,The police are looking for a man who was seen near the bank,The police[S] are looking for[V] a man[O] who was seen near the bank[M],경찰은 은행 근처에서 목격된 남자를 찾고 있다.,
+expert,B,I doubt whether he will keep his promise,I[S] doubt[V] whether he will keep his promise[O],그가 약속을 지킬지 의문이다.,
+expert,B,She mentioned that she had met him before,She[S] mentioned[V] that she had met him before[O],그녀는 전에 그를 만난 적이 있다고 말했다.,
+expert,B,He practiced giving his speech in front of the mirror,He[S] practiced[V] giving his speech[O] in front of the mirror[M],그는 거울 앞에서 연설 연습을 했다.,
+expert,B,The museum displays objects found in ancient tombs,The museum[S] displays[V] objects[O] found in ancient tombs[M],그 박물관은 고대 무덤에서 발견된 유물을 전시한다.,
+expert,B,I wonder how long the trip will take,I[S] wonder[V] how long the trip will take[O],여행이 얼마나 걸릴지 궁금하다.,
+expert,B,The teacher explained why the sky is blue,The teacher[S] explained[V] why the sky is blue[O],선생님은 하늘이 왜 파란지 설명하셨다.,
+expert,B,They postponed announcing the results,They[S] postponed[V] announcing the results[O],그들은 결과 발표를 연기했다.,
+expert,B,We need a leader who can inspire others,We[S] need[V] a leader[O] who can inspire others[M],우리에게는 다른 이들에게 영감을 줄 지도자가 필요하다.,
+expert,B,She learned how to fix a bike,She[S] learned[V] how to fix a bike[O],그녀는 자전거 고치는 법을 배웠다.,
+expert,B,He denied that he had taken the money,He[S] denied[V] that he had taken the money[O],그는 돈을 가져갔다는 것을 부인했다.,
+expert,B,I recently read a novel set in the future,I[S] recently[M] read[V] a novel[O] set in the future[M],나는 최근에 미래 배경 소설을 읽었다.,
+expert,B,The manager asked if anyone had any questions,The manager[S] asked[V] if anyone had any questions[O],매니저는 질문 있는 사람이 있냐고 물었다.,
+expert,B,She enjoys being surrounded by nature,She[S] enjoys[V] being surrounded by nature[O],그녀는 자연에 둘러싸여 있는 걸 즐긴다.,수동형 동명사 <i>being p.p.</i> 덩어리 딜러!
+expert,B,We visited the village in which the movie was filmed,We[S] visited[V] the village[O] in which the movie was filmed[M],우리는 그 영화가 촬영된 마을을 방문했다.,
+expert,B,Everyone wants to know what will happen next,Everyone[S] wants[V] to know what will happen next[O],모두 다음에 무슨 일이 일어날지 알고 싶어 한다.,
+expert,J,I don't remember where I put my keys,I[S] don't remember[V] where I put my keys[O],열쇠를 어디에 뒀는지 기억이 안 난다.,간접의문문 덩어리 목적어 → 3형식
+expert,J,She stopped talking when the teacher came in,She[S] stopped[V] talking[O] when the teacher came in[M],선생님이 들어오시자 그녀는 말을 멈췄다.,<i>stop -ing</i>: ~하는 것을 멈추다 (목적어)
+expert,J,He finally told the truth that he had hidden for years,He[S] finally told[V] the truth[O] that he had hidden for years[M],그는 수년간 숨겨 왔던 진실을 마침내 말했다.,
+expert,J,We couldn't understand what the speaker was saying,We[S] couldn't understand[V] what the speaker was saying[O],우리는 연설자가 무슨 말을 하는지 이해할 수 없었다.,
+expert,J,The police are investigating how the fire started,The police[S] are investigating[V] how the fire started[O],경찰은 화재가 어떻게 시작됐는지 조사 중이다.,
+expert,J,I met the author whose novel I had just read,I[S] met[V] the author[O] whose novel I had just read[M],나는 막 읽은 소설의 작가를 만났다.,
+expert,J,They discussed whether they should cancel the trip,They[S] discussed[V] whether they should cancel the trip[O],그들은 여행을 취소해야 할지 논의했다.,
+expert,J,She has forgotten what she was going to say,She[S] has forgotten[V] what she was going to say[O],그녀는 무슨 말을 하려고 했는지 잊어버렸다.,
+expert,J,The children love the stories their grandmother tells,The children[S] love[V] the stories[O] their grandmother tells[M],아이들은 할머니가 들려주시는 이야기를 좋아한다.,
+expert,J,He admitted that he had made a mistake,He[S] admitted[V] that he had made a mistake[O],그는 실수했다는 것을 인정했다.,
+expert,J,I want to know why you are late,I[S] want[V] to know why you are late[O],네가 왜 늦었는지 알고 싶다.,to부정사 덩어리 안에 간접의문문까지! 통째로 딜러.
+expert,J,The museum displays paintings painted by famous artists,The museum[S] displays[V] paintings[O] painted by famous artists[M],그 박물관은 유명한 화가들이 그린 그림들을 전시한다.,
+expert,J,We must decide what to do next,We[S] must decide[V] what to do next[O],우리는 다음에 무엇을 할지 결정해야 한다.,
+expert,J,She kept asking whether the train had left,She[S] kept[V] asking whether the train had left[O],그녀는 기차가 떠났는지 계속 물었다.,
+expert,J,Everyone knows that smoking is harmful,Everyone[S] knows[V] that smoking is harmful[O],흡연이 해롭다는 것은 모두가 안다.,
+expert,J,She asked me where I had bought my shoes,She[S] asked[V] me[IO] where I had bought my shoes[DO],그녀는 나에게 신발을 어디서 샀는지 물었다.,간접목적어 + 간접의문문 직접목적어 → 4형식!
+expert,J,I found it hard to concentrate,I[S] found[V] it[가목적어] hard[OC] to concentrate[진목적어],나는 집중하기가 어렵다는 것을 알게 되었다.,가목적어 + 목적격보어 → 5형식
+expert,J,The coach had us practice for hours,The coach[S] had[V] us[O] practice for hours[OC],코치는 우리에게 몇 시간 동안 연습을 시켰다.,사역동사 <i>have</i> + 원형 목적격보어 → 5형식
+expert,J,What I want is a quiet place to rest,What I want[S] is[V] a quiet place[C] to rest[M],내가 원하는 것은 쉴 수 있는 조용한 곳이다.,<i>is</i> 뒤 서브탱커 → 2형식! 딜러가 아니라 기사의 영역.
+expert,J,He was seen leaving the building,He[S] was seen[V] leaving the building[C],그가 건물을 떠나는 모습이 목격되었다.,지각동사 5형식의 수동태 → 2형식
+expert,J,The man showed us how to use the machine,The man[S] showed[V] us[IO] how to use the machine[DO],그 남자는 우리에게 기계 사용법을 보여 주었다.,
+expert,J,We heard someone calling for help,We[S] heard[V] someone[O] calling for help[OC],우리는 누군가 도와 달라고 외치는 소리를 들었다.,지각동사 + 목적어 + -ing → 5형식
+expert,J,The truth is that I didn't know what to do,The truth[S] is[V] that I didn't know what to do[C],사실 나는 무엇을 해야 할지 몰랐다.,
+expert,J,They elected her leader of the team,They[S] elected[V] her[O] leader of the team[OC],그들은 그녀를 팀 리더로 선출했다.,
+expert,J,The news left everyone speechless,The news[S] left[V] everyone[O] speechless[OC],그 소식에 모두 말문이 막혔다.,
+expert,J,I can't imagine what life was like back then,I[S] can't imagine[V] what life was like back then[O],그 시절 삶이 어땠는지 상상이 안 된다.,간접의문문 목적어 → 3형식! 공격.
+expert,J,She stopped eating sugar,She[S] stopped[V] eating sugar[O],그녀는 설탕 섭취를 끊었다.,
+expert,J,We didn't know how to get there,We[S] didn't know[V] how to get there[O],우리는 거기 가는 법을 몰랐다.,
+expert,J,He lost the watch his father had given him,He[S] lost[V] the watch[O] his father had given him[M],그는 아버지가 준 시계를 잃어버렸다.,펫 속 <i>given him</i>에 속지 마세요!
+expert,J,The study shows that sleep improves memory,The study[S] shows[V] that sleep improves memory[O],그 연구는 잠이 기억력을 높인다는 것을 보여 준다.,
+expert,J,They are considering building a new stadium,They[S] are considering[V] building a new stadium[O],그들은 새 경기장 건설을 고려 중이다.,
+expert,J,I asked whether the seat was taken,I[S] asked[V] whether the seat was taken[O],나는 자리에 사람이 있는지 물었다.,
+expert,J,She wrote a book that changed many lives,She[S] wrote[V] a book[O] that changed many lives[M],그녀는 많은 사람의 삶을 바꾼 책을 썼다.,
+expert,J,He avoided being seen,He[S] avoided[V] being seen[O],그는 눈에 띄지 않도록 했다.,
+expert,J,We don't know who broke the window,We[S] don't know[V] who broke the window[O],누가 창문을 깼는지 모른다.,
+expert,J,The girl whose bike was stolen reported the theft,The girl[S] whose bike was stolen[M] reported[V] the theft[O],자전거를 도둑맞은 소녀는 도난 신고를 했다.,
+expert,J,I expect to hear from you soon,I[S] expect[V] to hear from you soon[O],곧 연락 주길 기대할게.,
+expert,J,They explained what had gone wrong,They[S] explained[V] what had gone wrong[O],그들은 무엇이 잘못됐는지 설명했다.,
+expert,J,She remembers visiting the castle,She[S] remembers[V] visiting the castle[O],그녀는 그 성을 방문한 것을 기억한다.,
+expert,J,He found the answer he had been looking for,He[S] found[V] the answer[O] he had been looking for[M],그는 찾던 답을 찾았다.,
+expert,J,What I want to know is why he left,What I want to know[S] is[V] why he left[C],내가 알고 싶은 건 그가 왜 떠났는가이다.,2형식 → 후퇴!
+expert,J,She asked me how old I was,She[S] asked[V] me[IO] how old I was[DO],그녀는 나에게 몇 살인지 물었다.,4형식 → 후퇴
+expert,J,He found it impossible to sleep,He[S] found[V] it[가목적어] impossible[OC] to sleep[진목적어],그는 잠드는 것이 불가능하다는 것을 알았다.,5형식 → 후퇴
+expert,J,The teacher made us memorize the poem,The teacher[S] made[V] us[O] memorize the poem[OC],선생님은 우리에게 시를 외우게 하셨다.,
+expert,J,Her advice proved useful,Her advice[S] proved[V] useful[C],그녀의 충고는 유용한 것으로 드러났다.,
+expert,J,I was told that the shop was closed,I[S] was told[V] that the shop was closed[O],가게가 문을 닫았다고 들었다.,4형식 수동태 → 남은 that절 목적어 → 3형식! 딜러 파티로 충분해요.
+expert,J,The coach showed the players how to defend,The coach[S] showed[V] the players[IO] how to defend[DO],코치는 선수들에게 수비하는 법을 보여 주었다.,
+expert,J,The plan seems to be working,The plan[S] seems[V] to be working[C],계획이 효과를 보고 있는 것 같다.,
+expert,J,They kept the news secret,They[S] kept[V] the news[O] secret[OC],그들은 그 소식을 비밀로 했다.,
+expert,J,My wish is to travel around the world,My wish[S] is[V] to travel around the world[C],내 소원은 세계 여행이다.,
+expert,C,I don't know where he lives,I[S] don't know[V] where he lives[O],나는 그가 어디 사는지 모른다.,뒤가 완전한 문장 + 장소 → <b>where</b>!
+expert,C,Please decide what you want for dinner,Please[M] decide[V] what you want for dinner[O],저녁으로 뭘 먹고 싶은지 정해 줘.,<i>want</i>의 목적어가 빠져 있으니 <b>what</b>!
+expert,C,I can't believe what she said,I[S] can't believe[V] what she said[O],나는 그녀가 한 말을 믿을 수 없다.,<i>said</i>의 목적어가 빠진 불완전한 문장 → <b>what</b>!
+expert,C,I believe that she is telling the truth,I[S] believe[V] that she is telling the truth[O],나는 그녀가 진실을 말하고 있다고 믿는다.,뒤가 완전한 문장 → <b>that</b>!
+expert,C,You must remember to turn off the lights before you leave,You[S] must remember[V] to turn off the lights[O] before you leave[M],나가기 전에 불 끄는 것을 잊으면 안 돼.,앞으로 할 일 → <b>remember to</b>!
+expert,C,I remember hearing this song as a child,I[S] remember[V] hearing this song[O] as a child[M],나는 어렸을 때 이 노래를 들은 것을 기억한다.,과거에 한 일 → <b>remember -ing</b>!
+expert,C,He wanted to know if I had ever been to Paris,He[S] wanted[V] to know if I had ever been to Paris[O],그는 내가 파리에 가 본 적 있는지 알고 싶어 했다.,"""~인지"" → <b>if</b>(= whether)!"
+expert,C,We visited the town where my mother grew up,We[S] visited[V] the town[O] where my mother grew up[M],우리는 엄마가 자란 마을을 방문했다.,뒤가 완전한 문장 → 관계부사 <b>where</b>!
+expert,C,We visited the town which is famous for its castle,We[S] visited[V] the town[O] which is famous for its castle[M],우리는 성으로 유명한 마을을 방문했다.,뒤에 주어가 빠진 불완전한 문장 → 관계대명사 <b>which</b>!
+expert,C,I don't know where to start,I[S] don't know[V] where to start[O],어디서부터 시작해야 할지 모르겠다.,
+expert,C,She avoided answering his question,She[S] avoided[V] answering his question[O],그녀는 그의 질문에 답하는 것을 피했다.,
+expert,C,I met a man whose son is a famous actor,I[S] met[V] a man[O] whose son is a famous actor[M],나는 아들이 유명한 배우인 남자를 만났다.,"""그의 아들"" → 소유격 <b>whose</b>!"
+expert,C,He denied stealing the money,He[S] denied[V] stealing the money[O],그는 돈을 훔친 것을 부인했다.,<i>deny</i>는 <b>동명사</b>!
+expert,C,We expect to win the contest,We[S] expect[V] to win the contest[O],우리는 대회 우승을 기대한다.,<i>expect</i>는 <b>to부정사</b>!
+expert,C,I know the reason why she left,I[S] know[V] the reason[O] why she left[M],나는 그녀가 떠난 이유를 안다.,
+expert,C,The police found the car that had been stolen,The police[S] found[V] the car[O] that had been stolen[M],경찰은 도난당했던 차를 찾았다.,선행사(the car)가 있으니 <b>what</b>은 안 돼요!
+expert,C,I wonder when the movie starts,I[S] wonder[V] when the movie starts[O],영화가 언제 시작하는지 궁금하다.,
+expert,C,I regret to tell you that I can't come,I[S] regret[V] to tell you that I can't come[O],갈 수 없다고 말씀드리게 되어 유감입니다.,<i>regret to</i>: ~하게 되어 유감이다 (지금부터 할 말)
+expert,C,I don't know whom to trust,I[S] don't know[V] whom to trust[O],누구를 믿어야 할지 모르겠다.,
+expert,C,She regrets not telling the truth,She[S] regrets[V] not telling the truth[O],그녀는 진실을 말하지 않은 것을 후회한다.,
+expert,C,He admitted breaking the vase,He[S] admitted[V] breaking the vase[O],그는 꽃병을 깬 것을 인정했다.,<i>admit</i>은 <b>동명사</b>!
+expert,C,We can't afford to buy a new car,We[S] can't afford[V] to buy a new car[O],우리는 새 차를 살 여유가 없다.,<i>afford</i>는 <b>to부정사</b>!
+expert,C,I wonder why she is so angry,I[S] wonder[V] why she is so angry[O],그녀가 왜 그렇게 화났는지 궁금하다.,
+expert,C,They discussed where to hold the meeting,They[S] discussed[V] where to hold the meeting[O],그들은 회의를 어디서 열지 논의했다.,
+expert,C,He stopped talking when the teacher came in,He[S] stopped[V] talking[O] when the teacher came in[M],선생님이 들어오시자 그는 말을 멈췄다.,하던 일을 멈춤 → <b>stop -ing</b>! (<i>stop to ~</i>는 ~하려고 멈추다)
+expert,C,I 'm looking for a house whose garden is large,I[S] 'm looking for[V] a house[O] whose garden is large[M],나는 정원이 넓은 집을 찾고 있다.,
+expert,C,She suggested taking a taxi,She[S] suggested[V] taking a taxi[O],그녀는 택시를 타자고 제안했다.,
+expert,C,We found the village where our ancestors lived,We[S] found[V] the village[O] where our ancestors lived[M],우리는 조상들이 살던 마을을 찾았다.,
+expert,C,I can't remember where I put my glasses,I[S] can't remember[V] where I put my glasses[O],안경을 어디 뒀는지 기억이 안 나.,
+expert,C,He pretended to be asleep,He[S] pretended[V] to be asleep[O],그는 자는 척했다.,<i>pretend</i>는 <b>to부정사</b>!
+expert,C,She bought a dress that she had seen in a magazine,She[S] bought[V] a dress[O] that she had seen in a magazine[M],그녀는 잡지에서 본 드레스를 샀다.,
+expert,C,Nobody knows where the treasure is hidden,Nobody[S] knows[V] where the treasure is hidden[O],보물이 어디 숨겨져 있는지 아무도 모른다.,
+expert,C,He couldn't help laughing,He[S] couldn't help[V] laughing[O],그는 웃음을 참을 수 없었다.,<i>can't help -ing</i>: ~하지 않을 수 없다
+expert,C,I forgot to lock the door so it was open all night,I[S] forgot[V] to lock the door[O] so it was open all night[M],문 잠그는 걸 잊어서 밤새 열려 있었다.,해야 할 일을 잊음 → <b>forget to</b>!
+expert,C,We need people who can speak English,We[S] need[V] people[O] who can speak English[M],우리는 영어를 할 수 있는 사람들이 필요하다.,
+expert,C,She asked if the museum was open on Mondays,She[S] asked[V] if the museum was open on Mondays[O],그녀는 박물관이 월요일에 여는지 물었다.,
+expert,P,The tourists took pictures of the castle which was built in the 13th century,The tourists[S] took[V] pictures[O] of the castle[M] which was built in the 13th century[M],관광객들은 13세기에 지어진 성의 사진을 찍었다.,
+expert,P,I finally found the book that I had been looking for in the library,I[S] finally found[V] the book[O] that I had been looking for[M] in the library[M],나는 도서관에서 내가 찾던 책을 마침내 찾았다.,
+expert,P,The boy whose dog was lost put up posters all over the town,The boy[S] whose dog was lost[M] put up[V] posters[O] all over the town[M],개를 잃어버린 소년은 마을 곳곳에 포스터를 붙였다.,
+expert,P,She opened the letter carefully so as not to tear it,She[S] opened[V] the letter[O] carefully[M] so as not to tear it[M],그녀는 찢어지지 않도록 편지를 조심스럽게 열었다.,
+expert,P,The students who had studied abroad shared their experiences with the class,The students[S] who had studied abroad[M] shared[V] their experiences[O] with the class[M],유학했던 학생들이 반 친구들과 경험을 나누었다.,
+expert,P,He bought a watch made in Switzerland for his father's birthday,He[S] bought[V] a watch[O] made in Switzerland[M] for his father's birthday[M],그는 아버지 생신 선물로 스위스제 시계를 샀다.,
+expert,P,We watched the sunrise from the top of the mountain,We[S] watched[V] the sunrise[O] from the top[M] of the mountain[M],우리는 산꼭대기에서 일출을 보았다.,
+expert,P,The chef who won the competition prepared a special dish for the guests,The chef[S] who won the competition[M] prepared[V] a special dish[O] for the guests[M],대회에서 우승한 요리사가 손님들을 위해 특별한 요리를 준비했다.,
+expert,P,Scientists have developed a robot that can climb walls like a spider,Scientists[S] have developed[V] a robot[O] that can climb walls[M] like a spider[M],과학자들은 거미처럼 벽을 오를 수 있는 로봇을 개발했다.,
+expert,P,The man I met on the train gave his business card to me,The man[S] I met on the train[M] gave[V] his business card[O] to me[M],기차에서 만난 남자가 나에게 명함을 주었다.,<i>to me</i>가 붙으면 3형식! (<i>gave me his card</i>는 4형식)
+expert,P,The farmers sell vegetables grown without chemicals at the market,The farmers[S] sell[V] vegetables[O] grown without chemicals[M] at the market[M],농부들은 시장에서 무농약 채소를 판다.,
+expert,P,She has written several novels since she retired,She[S] has written[V] several novels[O] since she retired[M],그녀는 은퇴한 이후 몇 권의 소설을 썼다.,
+expert,P,The company will open a new store in the building where the bank used to be,The company[S] will open[V] a new store[O] in the building[M] where the bank used to be[M],회사는 예전에 은행이 있던 건물에 새 매장을 열 것이다.,
+expert,P,I still clearly remember the day when I first rode a bike,I[S] still clearly remember[V] the day[O] when I first rode a bike[M],나는 처음 자전거를 탄 날을 아직도 또렷이 기억한다.,
+expert,P,The students cleaned the classroom after the party without being told,The students[S] cleaned[V] the classroom[O] after the party[M] without being told[M],학생들은 파티 후 시키지 않았는데도 교실을 청소했다.,
+expert,P,My sister sent a postcard from Italy where she is studying art,My sister[S] sent[V] a postcard[O] from Italy[M] where she is studying art[M],누나는 미술을 공부하는 이탈리아에서 엽서를 보냈다.,
+expert,P,The engineer fixed the machine that had stopped working in ten minutes,The engineer[S] fixed[V] the machine[O] that had stopped working[M] in ten minutes[M],기술자는 작동을 멈춘 기계를 10분 만에 고쳤다.,
+expert,P,The tourists photographed the bridge lit up at night from the boat,The tourists[S] photographed[V] the bridge[O] lit up at night[M] from the boat[M],관광객들은 배에서 밤에 불 켜진 다리를 찍었다.,
+expert,P,My uncle who lives in Canada runs a small restaurant near the lake,My uncle[S] who lives in Canada[M] runs[V] a small restaurant[O] near the lake[M],캐나다에 사는 삼촌은 호수 근처에서 작은 식당을 운영한다.,
+expert,P,She carefully opened the box wrapped in gold paper,She[S] carefully[M] opened[V] the box[O] wrapped in gold paper[M],그녀는 금색 종이로 포장된 상자를 조심스럽게 열었다.,
+expert,P,We reached the summit just before sunrise,We[S] reached[V] the summit[O] just before sunrise[M],우리는 해 뜨기 직전 정상에 도착했다.,
+expert,P,The engineers designed a bridge that can survive earthquakes in two years,The engineers[S] designed[V] a bridge[O] that can survive earthquakes[M] in two years[M],기술자들은 2년 만에 지진을 견디는 다리를 설계했다.,
+expert,P,He spent all his money on books during college,He[S] spent[V] all his money[O] on books[M] during college[M],그는 대학 시절 돈을 전부 책에 썼다.,
+expert,P,The children who were playing in the yard found a bird with a broken wing,The children[S] who were playing in the yard[M] found[V] a bird[O] with a broken wing[M],마당에서 놀던 아이들이 날개가 부러진 새를 찾았다.,
+expert,P,She hung the painting her daughter drew on the wall,She[S] hung[V] the painting[O] her daughter drew[M] on the wall[M],그녀는 딸이 그린 그림을 벽에 걸었다.,
+expert,P,They opened a bakery in the town where they grew up,They[S] opened[V] a bakery[O] in the town[M] where they grew up[M],그들은 자신들이 자란 마을에 빵집을 열었다.,
+expert,P,I will never forget the kindness you showed me that day,I[S] will never forget[V] the kindness[O] you showed me[M] that day[M],그날 네가 보여 준 친절을 절대 잊지 못할 거야.,
+expert,P,The farmer sold vegetables grown in his own garden at the market,The farmer[S] sold[V] vegetables[O] grown in his own garden[M] at the market[M],농부는 자기 밭에서 기른 채소를 시장에서 팔았다.,
+expert,P,He quickly wrote down the number the woman gave him,He[S] quickly[M] wrote down[V] the number[O] the woman gave him[M],그는 그 여자가 준 번호를 재빨리 적었다.,
+expert,P,The students presented the results of their research to the class,The students[S] presented[V] the results[O] of their research[M] to the class[M],학생들은 연구 결과를 반 친구들에게 발표했다.,
+expert,P,We watched a documentary about life in the Arctic last night,We[S] watched[V] a documentary[O] about life in the Arctic[M] last night[M],우리는 어젯밤 북극의 삶에 관한 다큐멘터리를 보았다.,
+expert,P,The company hired fifty workers to build the new factory,The company[S] hired[V] fifty workers[O] to build the new factory[M],회사는 새 공장을 짓기 위해 50명을 고용했다.,
+expert,P,She answered every question without hesitation,She[S] answered[V] every question[O] without hesitation[M],그녀는 모든 질문에 망설임 없이 답했다.,
+expert,P,My grandparents still keep the letters they wrote during the war,My grandparents[S] still[M] keep[V] the letters[O] they wrote during the war[M],조부모님은 전쟁 중에 쓰신 편지들을 아직도 간직하신다.,
+expert,BB,The golem whose body was made of stone ignored our attacks,The golem[S] whose body was made of stone[M] ignored[V] our attacks[O],몸이 돌로 된 골렘은 우리의 공격을 무시했다.,
+expert,BB,Nobody knew how the golem could be stopped,Nobody[S] knew[V] how the golem could be stopped[O],아무도 골렘을 어떻게 멈출 수 있는지 몰랐다.,
+expert,BB,The rogue finally discovered what made the golem move,The rogue[S] finally discovered[V] what made the golem move[O],도적은 마침내 무엇이 골렘을 움직이게 하는지 알아냈다.,what절 속 <i>the golem move</i>는 덩어리 속! 문장은 3형식.
+expert,BB,The golem swung the huge pillar it had pulled from the ground,The golem[S] swung[V] the huge pillar[O] it had pulled from the ground[M],골렘은 땅에서 뽑아낸 거대한 기둥을 휘둘렀다.,
+expert,BB,We had to avoid getting hit by the falling rocks,We[S] had to avoid[V] getting hit by the falling rocks[O],우리는 떨어지는 바위에 맞지 않도록 피해야 했다.,
+expert,BB,The archer remembered what the old map had shown,The archer[S] remembered[V] what the old map had shown[O],궁수는 옛 지도에 나와 있던 것을 기억해 냈다.,
+expert,BB,The golem whose body was covered with moss slowly raised its fist,The golem[S] whose body was covered with moss[M] slowly[M] raised[V] its fist[O],이끼로 덮인 골렘이 천천히 주먹을 들어 올렸다.,
+expert,BB,The rogue figured out where the golem's weak spot was,The rogue[S] figured out[V] where the golem's weak spot was[O],도적은 골렘의 약점이 어디인지 알아냈다.,
+expert,BB,We couldn't avoid being hit by flying stones,We[S] couldn't avoid[V] being hit by flying stones[O],우리는 날아오는 돌을 피할 수 없었다.,
+expert,BB,The archer aimed the arrow that the elves had made,The archer[S] aimed[V] the arrow[O] that the elves had made[M],궁수는 엘프들이 만든 화살을 겨눴다.,
+expert,BB,The golem destroyed everything that stood in its way,The golem[S] destroyed[V] everything[O] that stood in its way[M],골렘은 앞을 막는 모든 것을 부숴 버렸다.,
+expert,BB,Nobody knew how long we could hold on,Nobody[S] knew[V] how long we could hold on[O],우리가 얼마나 버틸지 아무도 몰랐다.,
+expert,BJ,The archer shot the arrow that would decide the battle,The archer[S] shot[V] the arrow[O] that would decide the battle[M],궁수는 전투를 결정지을 화살을 쏘았다.,
+expert,BJ,We finally understood why the golem guarded the canyon,We[S] finally understood[V] why the golem guarded the canyon[O],우리는 마침내 왜 골렘이 협곡을 지켰는지 이해했다.,
+expert,BJ,The rogue took the crystal that had given the golem life,The rogue[S] took[V] the crystal[O] that had given the golem life[M],도적은 골렘에게 생명을 주던 수정을 가져갔다.,펫 속 <i>the golem life</i>는 4형식처럼 보여도 덩어리 속 단어!
+expert,BJ,The villagers celebrated what the heroes had done,The villagers[S] celebrated[V] what the heroes had done[O],마을 사람들은 영웅들이 해낸 일을 축하했다.,
+expert,BJ,Nobody will forget fighting the stone giant,Nobody[S] will forget[V] fighting the stone giant[O],아무도 돌 거인과 싸운 일을 잊지 못할 것이다.,
+expert,BJ,The heroes opened the road that leads to the Demon King's castle,The heroes[S] opened[V] the road[O] that leads to the Demon King's castle[M],영웅들은 마왕성으로 이어지는 길을 열었다.,
+expert,BJ,The arrow finally pierced the crystal hidden in its chest,The arrow[S] finally pierced[V] the crystal[O] hidden in its chest[M],화살이 마침내 골렘 가슴에 숨겨진 수정을 꿰뚫었다.,
+expert,BJ,We realized that teamwork had saved us,We[S] realized[V] that teamwork had saved us[O],우리는 팀워크가 우리를 구했다는 것을 깨달았다.,
+expert,BJ,The villagers celebrated the victory that the heroes had won,The villagers[S] celebrated[V] the victory[O] that the heroes had won[M],마을 사람들은 영웅들이 거둔 승리를 축하했다.,
+expert,BJ,The rogue picked up what was left of the golem,The rogue[S] picked up[V] what was left of the golem[O],도적은 골렘의 잔해를 주웠다.,
+expert,BJ,We finally understood why the canyon was so quiet,We[S] finally understood[V] why the canyon was so quiet[O],우리는 협곡이 왜 그렇게 조용했는지 마침내 이해했다.,
+expert,BJ,The heroes began walking toward the market town,The heroes[S] began[V] walking toward the market town[O],영웅들은 상점가 마을로 걷기 시작했다.,

@@ -1,0 +1,86 @@
+﻿번호,난이도(1쉬움~3어려움),완성문장(정답 채움),해석,정답,보기,해설
+1,1,I don't know where he lives.,나는 그가 어디에 사는지 모른다.,he lives,he lives / does he live / lives he,간접의문문은 의문사 + 주어 + 동사 어순
+2,1,Do you know what this is?,이게 무엇인지 아니?,this is,this is / is this / this does,의문사 + 주어 + 동사 (do 없이)
+3,1,Can you tell me when the train leaves?,기차가 언제 떠나는지 말해 줄래요?,the train leaves,the train leaves / does the train leave / leaves the train,간접의문문에서는 do/does/did를 쓰지 않아요.
+4,1,She asked me who I was.,그녀는 내게 내가 누구인지 물었다.,who,who / whose / what,의문사 who + 주어 + 동사
+5,1,"He said, 'I am happy.' → He said that he was happy.",그는 행복하다고 말했다.,was,was / be / am,전달동사가 과거이면 종속절도 과거로 (시제 일치)
+6,1,"She said, 'I like cats.' → She said that she liked cats.",그녀는 고양이를 좋아한다고 말했다.,liked,liked / liking / like,간접화법에서 현재 → 과거
+7,1,"Tom said, 'I will help you.' → Tom said he would help me.",톰은 나를 도와주겠다고 말했다.,would,would / will / wills,will → would
+8,1,I wonder why he is late.,나는 그가 왜 늦는지 궁금하다.,he is,he is / is he / does he,간접의문문: 의문사 + 주어 + 동사
+9,1,Tell me how you did it.,네가 그것을 어떻게 했는지 말해 줘.,you did it,you did it / did you do it / do you did it,간접의문문 어순
+10,1,I know that she is a teacher.,나는 그녀가 선생님이라는 것을 안다.,is,is / are / am,주어 she → is
+11,1,He told me that he was busy.,그는 내게 자기가 바쁘다고 말했다.,was,was / be / were,주절이 과거이므로 종속절도 과거 (he → was)
+12,1,"Mom said, 'Wash your hands.' → Mom told me to wash my hands.",엄마는 내게 손을 씻으라고 말씀하셨다.,to wash,to wash / wash / washing,명령문의 간접화법: tell + 목적어 + to V
+13,2,Do you know who he is?,그가 누구인지 아니?,who,who / who does / whom is,간접의문문: 의문사 + 주어 + 동사
+14,2,I asked her if she liked pizza.,나는 그녀에게 피자를 좋아하는지 물었다.,if,if / that / what,의문사가 없는 의문문의 간접화법은 if/whether
+15,2,Where do you think she went?,너는 그녀가 어디에 갔다고 생각하니?,she went,she went / did she go / she did go,think 같은 동사가 있으면 의문사를 문장 맨 앞에 두고 뒤는 평서문 어순
+16,2,Who do you think broke the window?,누가 창문을 깼다고 생각하니?,broke,broke / did break / breaking,의문사가 주어이면 뒤에 바로 동사가 와요.
+17,2,"She said, 'I'm busy now.' → She said she was busy then.",그녀는 그때 바쁘다고 말했다.,then,then / now / today,간접화법에서 now → then
+18,2,"He said, 'I'll come tomorrow.' → He said he would come the next day.",그는 다음 날 오겠다고 말했다.,the next day,the next day / tomorrow / yesterday,tomorrow → the next day
+19,2,'Are you hungry?' he asked me. → He asked me whether I was hungry.,그는 내게 배고프냐고 물었다.,whether,whether / that / what,yes/no 의문문의 간접화법: whether/if
+20,2,'Where do you live?' she asked. → She asked me where I lived.,그녀는 내게 어디에 사느냐고 물었다.,lived,lived / do I live / did I live,간접의문문 어순 + 시제 일치 (live → lived)
+21,2,The teacher said that the earth goes around the sun.,선생님은 지구가 태양 주위를 돈다고 말씀하셨다.,goes,goes / went / going,변하지 않는 진리·사실은 시제 일치 예외로 항상 현재형
+22,2,I thought that he was honest.,나는 그가 정직하다고 생각했다.,was,was / be / will be,주절이 과거이면 종속절도 과거
+23,2,I don't know if it will rain tomorrow.,나는 내일 비가 올지 모르겠다.,will rain,will rain / rains / rain,명사절을 이끄는 if(~인지 아닌지)는 미래 의미를 will로 나타내요.
+24,2,Please tell me what time it is.,몇 시인지 말해 주세요.,it is,it is / is it / does it be,간접의문문 어순
+25,2,She said that she had never been to Paris.,그녀는 파리에 가 본 적이 없다고 말했다.,had,had / having / have,직접화법의 현재완료(have been) → 간접화법의 과거완료(had been)
+26,3,"He asked me, 'Did you see her?' → He asked me if I had seen her.",그는 내게 그녀를 봤느냐고 물었다.,if,if / that / what,과거 의문문 → if/whether + 과거완료
+27,3,"She said to him, 'Don't be late.' → She told him not to be late.",그녀는 그에게 늦지 말라고 말했다.,not to be,not to be / don't be / not be,부정 명령문의 간접화법: tell + 목적어 + not to V
+28,3,"The teacher said, 'Water boils at 100°C.' → The teacher said that water boils at 100°C.",선생님은 물이 100℃에서 끓는다고 말씀하셨다.,boils,boils / boiled / had boiled,과학적 사실은 시제 일치의 예외 → 현재형
+29,3,I wonder whether she will accept my offer.,나는 그녀가 내 제안을 받아들일지 궁금하다.,whether,whether / that / what,wonder 뒤에는 whether/if (~인지 아닌지)
+30,3,Nobody knows what will happen tomorrow.,아무도 내일 무슨 일이 일어날지 모른다.,will happen,will happen / will it happen / does happen,간접의문문에서 의문사가 주어이면 바로 동사가 와요.
+31,3,The question is whether we can finish it on time.,문제는 우리가 제때 끝낼 수 있느냐이다.,whether,whether / what / who,보어 자리 명사절: whether (~인지 아닌지)
+32,3,He asked her where she had been the day before.,그는 그녀에게 전날 어디에 있었느냐고 물었다.,had been,had been / has been / was been,과거의 일을 묻는 것을 간접화법으로 → had p.p.
+33,3,"She asked, 'Will you help me?' → She asked me whether I would help her.",그녀는 내게 도와줄 수 있느냐고 물었다.,would help,would help / will to help / help,will → would (시제 일치)
+34,3,I'm not sure who broke the window.,나는 누가 창문을 깼는지 확실하지 않다.,broke,broke / did break / breaking,의문사가 주어인 간접의문문은 의문사 + 동사
+35,3,He said that he had finished his work by then.,그는 그때까지는 일을 끝냈다고 말했다.,had,had / having / have,대과거를 나타내는 had p.p.
+36,3,Can you tell me how long you have lived here?,여기에 얼마나 오래 살았는지 말해 줄래요?,you have lived,you have lived / have you lived / you did live,간접의문문: 의문사구 + 주어 + 동사
+37,3,It is not clear whether he told a lie.,그가 거짓말을 했는지는 분명하지 않다.,whether,whether / what / whom,~인지 아닌지: whether
+38,3,She said that she would go to the party the following day.,그녀는 다음 날 파티에 가겠다고 말했다.,would go,would go / will go / goes,"will → would, tomorrow → the following day"
+39,3,"The guide said, 'Please follow me.' → The guide asked us to follow him.",안내원은 우리에게 자기를 따라오라고 부탁했다.,to follow,to follow / follow / following,Please가 있는 명령문 → ask + 목적어 + to V
+40,3,He said that he would come back the next week.,그는 다음 주에 돌아오겠다고 말했다.,would,would / will / can,주절 과거 → will은 would
+41,2,Can you tell me where he lives?,그가 어디에 사는지 내게 말해 줄 수 있니?,where he lives,where he lives / does he live / lives he,간접의문문은 의문사 + 주어 + 동사 어순이에요. (do/does/did를 쓰지 않아요)
+42,1,Please tell me where he lives.,그가 어디에 사는지 내게 알려 주세요.,where he lives,where he lives / does he live / lives he,간접의문문은 의문사 + 주어 + 동사 어순이에요. (do/does/did를 쓰지 않아요)
+43,2,"Jisu said, ""I am busy."" → Jisu said that she was busy.",지수는 바쁘다고 말했다.,was,was / be / am,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+44,2,I wonder where he lives.,그가 어디에 사는지 나는 궁금하다.,where he lives,where he lives / does he live / lives he,간접의문문은 의문사 + 주어 + 동사 어순이에요. (do/does/did를 쓰지 않아요)
+45,3,He asked me what my name was.,그는 내게 이름이 뭐냐고 물었다.,was,was / be / were,"간접화법: 전달동사가 과거이면 시제를 한 단계 과거로, 인칭·시간 표현도 바꿔요."
+46,2,"Jisu said, ""I like this song."" → Jisu said that she liked that song.",지수는 이 노래를 좋아한다고 말했다.,liked,liked / liking / like,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+47,2,"Jisu said, ""I live in Daegu."" → Jisu said that she lived in Daegu.",지수는 대구에 산다고 말했다.,lived,lived / live / living,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+48,2,She said that she could swim.,그녀는 수영할 수 있다고 말했다.,could,could / could to / will,"간접화법: 전달동사가 과거이면 시제를 한 단계 과거로, 인칭·시간 표현도 바꿔요."
+49,2,"My father said, ""I am busy."" → My father said that he was busy.",아버지는 바쁘다고 말했다.,was,was / be / am,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+50,2,"Tom said, ""I live in Daegu."" → Tom said that he lived in Daegu.",톰은 대구에 산다고 말했다.,lived,lived / live / living,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+51,2,Nobody knows where he lives.,그가 어디에 사는지 아무도 모른다.,where he lives,where he lives / does he live / lives he,간접의문문은 의문사 + 주어 + 동사 어순이에요. (do/does/did를 쓰지 않아요)
+52,2,"Mina said, ""I like this song."" → Mina said that she liked that song.",미나는 이 노래를 좋아한다고 말했다.,liked,liked / liking / like,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+53,2,They said that they were happy.,그들은 행복하다고 말했다.,were,were / being / was,"간접화법: 전달동사가 과거이면 시제를 한 단계 과거로, 인칭·시간 표현도 바꿔요."
+54,2,He said that he was tired.,그는 피곤하다고 말했다.,was,was / be / am,"간접화법: 전달동사가 과거이면 시제를 한 단계 과거로, 인칭·시간 표현도 바꿔요."
+55,2,"Tom said, ""I am busy."" → Tom said that he was busy.",톰은 바쁘다고 말했다.,was,was / be / am,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+56,2,"Mina said, ""I have a cold."" → Mina said that she had a cold.",미나는 감기에 걸렸다고 말했다.,had,had / having / have,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+57,2,"Tom said, ""I want a new bike."" → Tom said that he wanted a new bike.",톰은 새 자전거를 원한다고 말했다.,wanted,wanted / wanting / want,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+58,2,"My father said, ""I want a new bike."" → My father said that he wanted a new bike.",아버지는 새 자전거를 원한다고 말했다.,wanted,wanted / wanting / want,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+59,2,"Jisu said, ""I want a new bike."" → Jisu said that she wanted a new bike.",지수는 새 자전거를 원한다고 말했다.,wanted,wanted / wanting / want,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+60,1,Do you know where he lives?,그가 어디에 사는지 너는 아니?,where he lives,where he lives / does he live / lives he,간접의문문은 의문사 + 주어 + 동사 어순이에요. (do/does/did를 쓰지 않아요)
+61,1,I don't know where he lives.,그가 어디에 사는지 나는 모른다.,where he lives,where he lives / does he live / lives he,간접의문문은 의문사 + 주어 + 동사 어순이에요. (do/does/did를 쓰지 않아요)
+62,2,"Mina said, ""I live in Daegu."" → Mina said that she lived in Daegu.",미나는 대구에 산다고 말했다.,lived,lived / live / living,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+63,2,"Jisu said, ""I am studying English."" → Jisu said that she was studying English.",지수는 영어를 공부하고 있다고 말했다.,was,was / be / am,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+64,2,"My father said, ""I like this song."" → My father said that he liked that song.",아버지는 이 노래를 좋아한다고 말했다.,liked,liked / liking / like,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+65,2,"My father said, ""I live in Daegu."" → My father said that he lived in Daegu.",아버지는 대구에 산다고 말했다.,lived,lived / live / living,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+66,2,He said that he had met her the day before.,그는 그 전날 그녀를 만났다고 말했다.,before,before / after / ago,"간접화법: 전달동사가 과거이면 시제를 한 단계 과거로, 인칭·시간 표현도 바꿔요."
+67,2,"Mina said, ""I am studying English."" → Mina said that she was studying English.",미나는 영어를 공부하고 있다고 말했다.,was,was / be / am,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+68,2,"My father said, ""I have a cold."" → My father said that he had a cold.",아버지는 감기에 걸렸다고 말했다.,had,had / having / have,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+69,2,She said that she liked cats.,그녀는 고양이를 좋아한다고 말했다.,liked,liked / liking / like,"간접화법: 전달동사가 과거이면 시제를 한 단계 과거로, 인칭·시간 표현도 바꿔요."
+70,2,"Tom said, ""I have a cold."" → Tom said that he had a cold.",톰은 감기에 걸렸다고 말했다.,had,had / having / have,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+71,2,He said that he had finished.,그는 끝냈다고 말했다.,had,had / having / have,"간접화법: 전달동사가 과거이면 시제를 한 단계 과거로, 인칭·시간 표현도 바꿔요."
+72,2,"Tom said, ""I like this song."" → Tom said that he liked that song.",톰은 이 노래를 좋아한다고 말했다.,liked,liked / liking / like,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+73,2,"Mina said, ""I am busy."" → Mina said that she was busy.",미나는 바쁘다고 말했다.,was,was / be / am,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+74,2,She told me to open the door.,그녀는 내게 문을 열라고 말했다.,to open,to open / open / opening,"간접화법: 전달동사가 과거이면 시제를 한 단계 과거로, 인칭·시간 표현도 바꿔요."
+75,3,He asked me if I was hungry.,그는 내게 배고픈지 물었다.,if,if / that / what,"간접화법: 전달동사가 과거이면 시제를 한 단계 과거로, 인칭·시간 표현도 바꿔요."
+76,2,He told us not to be late.,그는 우리에게 늦지 말라고 말했다.,not to,not to / to not / don't,"간접화법: 전달동사가 과거이면 시제를 한 단계 과거로, 인칭·시간 표현도 바꿔요."
+77,2,She asked him to help her.,그녀는 그에게 도와 달라고 부탁했다.,to help,to help / help / helping,"간접화법: 전달동사가 과거이면 시제를 한 단계 과거로, 인칭·시간 표현도 바꿔요."
+78,2,"Jisu said, ""I have a cold."" → Jisu said that she had a cold.",지수는 감기에 걸렸다고 말했다.,had,had / having / have,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+79,2,"Mina said, ""I want a new bike."" → Mina said that she wanted a new bike.",미나는 새 자전거를 원한다고 말했다.,wanted,wanted / wanting / want,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+80,3,He asked me where I lived.,그는 내게 어디에 사는지 물었다.,lived,lived / do live / did live,"간접화법: 전달동사가 과거이면 시제를 한 단계 과거로, 인칭·시간 표현도 바꿔요."
+81,2,Tom said that he would help me.,톰은 나를 돕겠다고 말했다.,would,would / will / can,"간접화법: 전달동사가 과거이면 시제를 한 단계 과거로, 인칭·시간 표현도 바꿔요."
+82,3,She asked me whether I liked music.,그녀는 내게 음악을 좋아하는지 물었다.,whether,whether / that / what,"간접화법: 전달동사가 과거이면 시제를 한 단계 과거로, 인칭·시간 표현도 바꿔요."
+83,2,"Tom said, ""I am studying English."" → Tom said that he was studying English.",톰은 영어를 공부하고 있다고 말했다.,was,was / be / am,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+84,2,"My father said, ""I am studying English."" → My father said that he was studying English.",아버지는 영어를 공부하고 있다고 말했다.,was,was / be / am,직접화법의 현재 시제는 간접화법에서 과거로 바뀌어요.
+85,2,She said that she was going then.,그녀는 그때 가고 있다고 말했다.,then,then / now / here,"간접화법: 전달동사가 과거이면 시제를 한 단계 과거로, 인칭·시간 표현도 바꿔요."

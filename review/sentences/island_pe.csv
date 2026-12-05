@@ -1,0 +1,364 @@
+﻿번호,난이도(1쉬움~3어려움),완성문장(정답 채움),해석,정답,보기,해설
+1,1,I saw him cross the street.,나는 그가 길을 건너는 것을 보았다.,cross,cross / to cross / crossed,지각동사(see) + 목적어 + 동사원형/-ing
+2,1,She made me laugh.,그녀는 나를 웃게 만들었다.,laugh,laugh / to laugh / laughing,사역동사 make + 목적어 + 동사원형
+3,1,My mom let me play the game.,엄마는 내가 게임을 하도록 허락해 주셨다.,play,play / to play / played,사역동사 let + 목적어 + 동사원형
+4,1,I heard the baby cry.,나는 아기가 우는 소리를 들었다.,cry,cry / to cry / cried,지각동사(hear) + 목적어 + 동사원형
+5,1,The soup smells good.,그 수프는 좋은 냄새가 난다.,good,good / well / goodly,감각동사(smell) 뒤에는 부사가 아니라 형용사
+6,1,This sweater feels soft.,이 스웨터는 부드럽게 느껴진다.,soft,soft / softly / softness,감각동사(feel) + 형용사
+7,1,She looks happy today.,그녀는 오늘 행복해 보인다.,happy,happy / happily / happiness,look + 형용사 (2형식)
+8,1,He gave me a present.,그는 나에게 선물을 주었다.,me,me / I / my,give + 간접목적어(~에게) + 직접목적어(~을): 목적격 me
+9,1,I will buy her a bag.,나는 그녀에게 가방을 사 줄 것이다.,her,her / she / hers,4형식 buy + 목적격(her) + 직접목적어
+10,1,Mr. Kim teaches us English.,김 선생님은 우리에게 영어를 가르치신다.,us,us / we / our,teach + 목적격(us) + 직접목적어
+11,1,The music sounds nice.,그 음악은 좋게 들린다.,nice,nice / nicely / nicer,감각동사(sound) + 형용사
+12,1,Please help me carry the box.,상자 옮기는 것을 도와주세요.,carry,carry / carried / carries,help + 목적어 + 동사원형(또는 to V)
+13,2,I felt something touch my leg.,나는 무언가가 내 다리에 닿는 것을 느꼈다.,touch,touch / to touch / touches,지각동사(feel) + 목적어 + 동사원형
+14,2,The teacher had us clean the room.,선생님은 우리에게 방을 청소하게 하셨다.,clean,clean / to clean / cleaned,사역동사 have + 사람 + 동사원형
+15,2,I had my bike repaired yesterday.,나는 어제 자전거를 수리받았다.,repaired,repaired / repair / repairing,have + 사물 + p.p.: (남에게) ~되게 하다
+16,2,She got her son to clean his room.,그녀는 아들이 방을 청소하게 했다.,to clean,to clean / clean / cleaning,get + 사람 + to V
+17,2,They watched the children playing in the playground.,그들은 아이들이 놀이터에서 노는 것을 지켜보았다.,playing,playing / played / to play,지각동사 + 목적어 + 현재분사(진행 중인 동작)
+18,2,I heard my name called.,나는 내 이름이 불리는 것을 들었다.,called,called / call / calling,목적어와 수동 관계이면 과거분사(p.p.)
+19,2,We found the movie boring.,우리는 그 영화가 지루하다고 생각했다.,boring,boring / bored / bore,5형식 find + 목적어 + 형용사 (영화가 지루함을 주므로 -ing)
+20,2,The news made her sad.,그 소식은 그녀를 슬프게 했다.,sad,sad / sadly / sadness,make + 목적어 + 형용사 (목적격보어)
+21,2,He told me not to be late.,그는 나에게 늦지 말라고 말했다.,not to be,not to be / to be not / not be,tell + 목적어 + to V의 부정형은 not to V
+22,2,She asked me to open the door.,그녀는 내게 문을 열어 달라고 부탁했다.,to open,to open / open / opening,ask + 목적어 + to V
+23,2,He bought a new bike for me.,그는 나에게 새 자전거를 사 주었다.,for,for / to / of,buy는 3형식으로 바꿀 때 전치사 for를 써요.
+24,2,She sent a letter to her friend.,그녀는 친구에게 편지를 보냈다.,to,to / for / of,send는 3형식에서 전치사 to를 써요.
+25,2,He kept me waiting for an hour.,그는 나를 한 시간 동안 기다리게 했다.,waiting,waiting / to wait / wait,keep + 목적어 + 현재분사
+26,2,I want you to stay here.,나는 네가 여기 머물기를 원한다.,to stay,to stay / stay / staying,want + 목적어 + to V
+27,3,I'll have the report finished by Friday.,금요일까지 보고서를 끝내 놓겠습니다.,finished,finished / finish / finishing,have + 목적어 + p.p.: 목적어가 ~되도록 하다
+28,3,She had her purse stolen on the bus.,그녀는 버스에서 지갑을 도둑맞았다.,stolen,stolen / stole / steal,have + 목적어 + p.p.: 피해를 입다
+29,3,He was seen to enter the building.,그가 그 건물에 들어가는 것이 목격되었다.,to enter,to enter / enter / to entering,지각동사의 수동태에서는 원형부정사가 to V로 바뀌어요.
+30,3,They were made to work hard.,그들은 억지로 열심히 일해야 했다.,to work,to work / work / working,사역동사 make의 수동태: be made to V
+31,3,I got my hair cut yesterday.,나는 어제 머리를 잘랐다(자르게 했다).,cut,cut / to cut / cutting,get + 목적어 + p.p.
+32,3,The doctor advised him to stop smoking.,의사는 그에게 담배를 끊으라고 충고했다.,to stop,to stop / stop / stopped,advise + 목적어 + to V
+33,3,I found it hard to learn English.,나는 영어를 배우는 것이 어렵다고 생각했다.,to learn,to learn / learn / learned,가목적어 it + 형용사 + 진목적어(to V)
+34,3,We thought it wise to leave now.,우리는 지금 떠나는 것이 현명하다고 생각했다.,to leave,to leave / leaving / leave,가목적어 it ~ 진목적어 to V
+35,3,A prize was given to her by her teacher.,상은 선생님에 의해 그녀에게 주어졌다.,by,by / for / from,수동태에서 행위자는 by
+36,3,A book was bought for me by my father.,책은 아버지가 나에게 사 주셨다.,for,for / to / of,buy의 간접목적어는 수동태에서도 for를 써요.
+37,3,I saw the glass broken by him.,나는 그 유리잔이 그에 의해 깨지는 것을 보았다.,broken,broken / break / to break,목적어와 수동 관계 → 과거분사
+38,3,I will let you know what happened.,무슨 일이 있었는지 알려 줄게.,know,know / to know / knowing,사역동사 let + 목적어 + 동사원형
+39,3,What made you think so?,무엇이 너를 그렇게 생각하게 했니?,think,think / to think / thinking,사역동사 make + 목적어 + 동사원형
+40,1,Dad let her open the door.,그녀가 문을 여는 것을 허락했다.,open,open / to open / opening,사역동사 let + 목적어 + 동사원형
+41,2,We saw him crossing the street then.,우리는 그가 길을 건너는 모습을 지켜보았다.,crossing,crossing / to cross / crossed,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+42,2,The room feels soft.,그 방은 부드럽게 느껴진다/보인다.,soft,soft / softly / softness,감각동사 + 형용사 (부사 X)
+43,2,She asked the boy to enter the room.,그녀는 그 소년이 방에 들어가는 것을 부탁했다.,to enter,to enter / enter / entering,ask + 목적어 + to V
+44,1,I watched her open the door.,나는 그녀가 문을 여는 것을 보았다/들었다.,open,open / to open / opened,지각동사 + 목적어 + 동사원형(또는 -ing)
+45,2,The teacher told her to cry loudly.,선생님은 그녀가 크게 우는 것을 하라고 말했다.,to cry,to cry / cry / crying,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+46,2,The soup tastes sweet.,그 수프는 달게 느껴진다/보인다.,sweet,sweet / sweetly / sweetness,감각동사 + 형용사 (부사 X)
+47,2,The teacher had my dad play the piano.,아빠가 피아노를 치는 것을 시켰다.,play,play / to play / playing,사역동사 have + 목적어 + 동사원형
+48,2,She asked the girl to cross the street.,그녀는 그 소녀가 길을 건너는 것을 부탁했다.,to cross,to cross / cross / crossing,ask + 목적어 + to V
+49,2,We noticed the boy playing the piano then.,우리는 그 소년이 피아노를 치는 모습을 지켜보았다.,playing,playing / to play / played,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+50,1,I watched Tom play the piano.,나는 톰이 피아노를 치는 것을 보았다/들었다.,play,play / to play / played,지각동사 + 목적어 + 동사원형(또는 -ing)
+51,2,Your idea sounds great.,네 아이디어는 훌륭하게 느껴진다/보인다.,great,great / greatly / greatness,감각동사 + 형용사 (부사 X)
+52,2,We heard her crossing the street then.,우리는 그녀가 길을 건너는 모습을 지켜보았다.,crossing,crossing / to cross / crossed,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+53,3,My mom helped her dance on the stage.,엄마는 그녀가 무대에서 춤추는 것을 도와주셨다.,dance,dance / danced / dancing,help + 목적어 + (to) 동사원형
+54,2,The teacher had my dad cross the street.,아빠가 길을 건너는 것을 시켰다.,cross,cross / to cross / crossing,사역동사 have + 목적어 + 동사원형
+55,1,I watched my dad cross the street.,나는 아빠가 길을 건너는 것을 보았다/들었다.,cross,cross / to cross / crossed,지각동사 + 목적어 + 동사원형(또는 -ing)
+56,2,The teacher told her to dance on the stage.,선생님은 그녀가 무대에서 춤추는 것을 하라고 말했다.,to dance,to dance / dance / dancing,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+57,2,We saw Tom running in the park then.,우리는 톰이 공원에서 뛰는 모습을 지켜보았다.,running,running / to run / ran,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+58,3,My mom helped my dad open the door.,엄마는 아빠가 문을 여는 것을 도와주셨다.,open,open / opened / opening,help + 목적어 + (to) 동사원형
+59,2,We heard Tom dancing on the stage then.,우리는 톰이 무대에서 춤추는 모습을 지켜보았다.,dancing,dancing / to dance / danced,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+60,2,She asked him to open the door.,그녀는 그가 문을 여는 것을 부탁했다.,to open,to open / open / opening,ask + 목적어 + to V
+61,1,Mom made him open the door.,그가 문을 여는 것을 시켰다.,open,open / to open / opening,사역동사 make + 목적어 + 동사원형
+62,1,I saw him sing a song.,나는 그가 노래를 부르는 것을 보았다/들었다.,sing,sing / to sing / sang,지각동사 + 목적어 + 동사원형(또는 -ing)
+63,3,My mom helped the girl sing a song.,엄마는 그 소녀가 노래를 부르는 것을 도와주셨다.,sing,sing / sang / singing,help + 목적어 + (to) 동사원형
+64,2,We watched my dad singing a song then.,우리는 아빠가 노래를 부르는 모습을 지켜보았다.,singing,singing / to sing / sang,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+65,2,The teacher had the girl dance on the stage.,그 소녀가 무대에서 춤추는 것을 시켰다.,dance,dance / to dance / dancing,사역동사 have + 목적어 + 동사원형
+66,2,We saw the girl singing a song then.,우리는 그 소녀가 노래를 부르는 모습을 지켜보았다.,singing,singing / to sing / sang,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+67,2,We watched the girl entering the room then.,우리는 그 소녀가 방에 들어가는 모습을 지켜보았다.,entering,entering / to enter / entered,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+68,2,The teacher had her run in the park.,그녀가 공원에서 뛰는 것을 시켰다.,run,run / to run / running,사역동사 have + 목적어 + 동사원형
+69,2,She asked Tom to sing a song.,그녀는 톰이 노래를 부르는 것을 부탁했다.,to sing,to sing / sing / singing,ask + 목적어 + to V
+70,2,The teacher had him sing a song.,그가 노래를 부르는 것을 시켰다.,sing,sing / to sing / singing,사역동사 have + 목적어 + 동사원형
+71,2,We saw the boy opening the door then.,우리는 그 소년이 문을 여는 모습을 지켜보았다.,opening,opening / to open / opened,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+72,2,The teacher told the girl to play the piano.,선생님은 그 소녀가 피아노를 치는 것을 하라고 말했다.,to play,to play / play / playing,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+73,1,Mom made her sing a song.,그녀가 노래를 부르는 것을 시켰다.,sing,sing / to sing / singing,사역동사 make + 목적어 + 동사원형
+74,2,We saw her dancing on the stage then.,우리는 그녀가 무대에서 춤추는 모습을 지켜보았다.,dancing,dancing / to dance / danced,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+75,1,I heard my dad run in the park.,나는 아빠가 공원에서 뛰는 것을 보았다/들었다.,run,run / to run / ran,지각동사 + 목적어 + 동사원형(또는 -ing)
+76,1,I saw the boy run in the park.,나는 그 소년이 공원에서 뛰는 것을 보았다/들었다.,run,run / to run / ran,지각동사 + 목적어 + 동사원형(또는 -ing)
+77,1,I noticed my dad enter the room.,나는 아빠가 방에 들어가는 것을 보았다/들었다.,enter,enter / to enter / entered,지각동사 + 목적어 + 동사원형(또는 -ing)
+78,1,I noticed my dad run in the park.,나는 아빠가 공원에서 뛰는 것을 보았다/들었다.,run,run / to run / ran,지각동사 + 목적어 + 동사원형(또는 -ing)
+79,2,She asked my dad to cross the street.,그녀는 아빠가 길을 건너는 것을 부탁했다.,to cross,to cross / cross / crossing,ask + 목적어 + to V
+80,1,Mom made him enter the room.,그가 방에 들어가는 것을 시켰다.,enter,enter / to enter / entering,사역동사 make + 목적어 + 동사원형
+81,1,I watched her dance on the stage.,나는 그녀가 무대에서 춤추는 것을 보았다/들었다.,dance,dance / to dance / danced,지각동사 + 목적어 + 동사원형(또는 -ing)
+82,2,We heard him singing a song then.,우리는 그가 노래를 부르는 모습을 지켜보았다.,singing,singing / to sing / sang,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+83,2,We watched the boy entering the room then.,우리는 그 소년이 방에 들어가는 모습을 지켜보았다.,entering,entering / to enter / entered,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+84,2,We felt Tom dancing on the stage then.,우리는 톰이 무대에서 춤추는 모습을 지켜보았다.,dancing,dancing / to dance / danced,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+85,1,Dad let him cry loudly.,그가 크게 우는 것을 허락했다.,cry,cry / to cry / crying,사역동사 let + 목적어 + 동사원형
+86,1,I felt the girl open the door.,나는 그 소녀가 문을 여는 것을 보았다/들었다.,open,open / to open / opened,지각동사 + 목적어 + 동사원형(또는 -ing)
+87,2,The teacher had him play the piano.,그가 피아노를 치는 것을 시켰다.,play,play / to play / playing,사역동사 have + 목적어 + 동사원형
+88,2,We noticed the girl crying loudly then.,우리는 그 소녀가 크게 우는 모습을 지켜보았다.,crying,crying / to cry / cried,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+89,2,She asked him to dance on the stage.,그녀는 그가 무대에서 춤추는 것을 부탁했다.,to dance,to dance / dance / dancing,ask + 목적어 + to V
+90,2,We noticed my dad running in the park then.,우리는 아빠가 공원에서 뛰는 모습을 지켜보았다.,running,running / to run / ran,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+91,2,We felt the girl opening the door then.,우리는 그 소녀가 문을 여는 모습을 지켜보았다.,opening,opening / to open / opened,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+92,1,I felt my dad play the piano.,나는 아빠가 피아노를 치는 것을 보았다/들었다.,play,play / to play / played,지각동사 + 목적어 + 동사원형(또는 -ing)
+93,2,We noticed Tom dancing on the stage then.,우리는 톰이 무대에서 춤추는 모습을 지켜보았다.,dancing,dancing / to dance / danced,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+94,1,I felt the girl cry loudly.,나는 그 소녀가 크게 우는 것을 보았다/들었다.,cry,cry / to cry / cried,지각동사 + 목적어 + 동사원형(또는 -ing)
+95,1,I heard Tom dance on the stage.,나는 톰이 무대에서 춤추는 것을 보았다/들었다.,dance,dance / to dance / danced,지각동사 + 목적어 + 동사원형(또는 -ing)
+96,1,I saw my dad open the door.,나는 아빠가 문을 여는 것을 보았다/들었다.,open,open / to open / opened,지각동사 + 목적어 + 동사원형(또는 -ing)
+97,1,I saw her dance on the stage.,나는 그녀가 무대에서 춤추는 것을 보았다/들었다.,dance,dance / to dance / danced,지각동사 + 목적어 + 동사원형(또는 -ing)
+98,2,We watched her crying loudly then.,우리는 그녀가 크게 우는 모습을 지켜보았다.,crying,crying / to cry / cried,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+99,2,The teacher told the boy to run in the park.,선생님은 그 소년이 공원에서 뛰는 것을 하라고 말했다.,to run,to run / run / running,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+100,1,I saw my dad sing a song.,나는 아빠가 노래를 부르는 것을 보았다/들었다.,sing,sing / to sing / sang,지각동사 + 목적어 + 동사원형(또는 -ing)
+101,1,Dad let Tom run in the park.,톰이 공원에서 뛰는 것을 허락했다.,run,run / to run / running,사역동사 let + 목적어 + 동사원형
+102,2,The teacher told Tom to sing a song.,선생님은 톰이 노래를 부르는 것을 하라고 말했다.,to sing,to sing / sing / singing,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+103,1,Dad let Tom sing a song.,톰이 노래를 부르는 것을 허락했다.,sing,sing / to sing / singing,사역동사 let + 목적어 + 동사원형
+104,2,We saw her entering the room then.,우리는 그녀가 방에 들어가는 모습을 지켜보았다.,entering,entering / to enter / entered,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+105,2,She asked my dad to dance on the stage.,그녀는 아빠가 무대에서 춤추는 것을 부탁했다.,to dance,to dance / dance / dancing,ask + 목적어 + to V
+106,3,My mom helped Tom sing a song.,엄마는 톰이 노래를 부르는 것을 도와주셨다.,sing,sing / sang / singing,help + 목적어 + (to) 동사원형
+107,1,Mom made Tom run in the park.,톰이 공원에서 뛰는 것을 시켰다.,run,run / to run / running,사역동사 make + 목적어 + 동사원형
+108,2,We watched her dancing on the stage then.,우리는 그녀가 무대에서 춤추는 모습을 지켜보았다.,dancing,dancing / to dance / danced,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+109,2,We felt him opening the door then.,우리는 그가 문을 여는 모습을 지켜보았다.,opening,opening / to open / opened,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+110,2,We watched him dancing on the stage then.,우리는 그가 무대에서 춤추는 모습을 지켜보았다.,dancing,dancing / to dance / danced,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+111,2,We felt my dad playing the piano then.,우리는 아빠가 피아노를 치는 모습을 지켜보았다.,playing,playing / to play / played,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+112,2,We heard my dad running in the park then.,우리는 아빠가 공원에서 뛰는 모습을 지켜보았다.,running,running / to run / ran,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+113,2,We noticed Tom crossing the street then.,우리는 톰이 길을 건너는 모습을 지켜보았다.,crossing,crossing / to cross / crossed,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+114,2,We saw my dad singing a song then.,우리는 아빠가 노래를 부르는 모습을 지켜보았다.,singing,singing / to sing / sang,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+115,1,Dad let her run in the park.,그녀가 공원에서 뛰는 것을 허락했다.,run,run / to run / running,사역동사 let + 목적어 + 동사원형
+116,1,I heard Tom open the door.,나는 톰이 문을 여는 것을 보았다/들었다.,open,open / to open / opened,지각동사 + 목적어 + 동사원형(또는 -ing)
+117,2,The teacher had the boy open the door.,그 소년이 문을 여는 것을 시켰다.,open,open / to open / opening,사역동사 have + 목적어 + 동사원형
+118,1,I heard my dad dance on the stage.,나는 아빠가 무대에서 춤추는 것을 보았다/들었다.,dance,dance / to dance / danced,지각동사 + 목적어 + 동사원형(또는 -ing)
+119,2,The teacher told her to cross the street.,선생님은 그녀가 길을 건너는 것을 하라고 말했다.,to cross,to cross / cross / crossing,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+120,2,She asked my dad to cry loudly.,그녀는 아빠가 크게 우는 것을 부탁했다.,to cry,to cry / cry / crying,ask + 목적어 + to V
+121,2,We saw my dad opening the door then.,우리는 아빠가 문을 여는 모습을 지켜보았다.,opening,opening / to open / opened,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+122,2,We felt the boy singing a song then.,우리는 그 소년이 노래를 부르는 모습을 지켜보았다.,singing,singing / to sing / sang,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+123,2,We noticed the boy opening the door then.,우리는 그 소년이 문을 여는 모습을 지켜보았다.,opening,opening / to open / opened,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+124,1,Dad let the boy cross the street.,그 소년이 길을 건너는 것을 허락했다.,cross,cross / to cross / crossing,사역동사 let + 목적어 + 동사원형
+125,1,I felt my dad open the door.,나는 아빠가 문을 여는 것을 보았다/들었다.,open,open / to open / opened,지각동사 + 목적어 + 동사원형(또는 -ing)
+126,1,Dad let the girl cross the street.,그 소녀가 길을 건너는 것을 허락했다.,cross,cross / to cross / crossing,사역동사 let + 목적어 + 동사원형
+127,2,We noticed him playing the piano then.,우리는 그가 피아노를 치는 모습을 지켜보았다.,playing,playing / to play / played,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+128,1,I watched the girl enter the room.,나는 그 소녀가 방에 들어가는 것을 보았다/들었다.,enter,enter / to enter / entered,지각동사 + 목적어 + 동사원형(또는 -ing)
+129,1,Dad let the girl sing a song.,그 소녀가 노래를 부르는 것을 허락했다.,sing,sing / to sing / singing,사역동사 let + 목적어 + 동사원형
+130,2,She asked Tom to play the piano.,그녀는 톰이 피아노를 치는 것을 부탁했다.,to play,to play / play / playing,ask + 목적어 + to V
+131,2,We saw my dad crossing the street then.,우리는 아빠가 길을 건너는 모습을 지켜보았다.,crossing,crossing / to cross / crossed,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+132,3,My mom helped the boy sing a song.,엄마는 그 소년이 노래를 부르는 것을 도와주셨다.,sing,sing / sang / singing,help + 목적어 + (to) 동사원형
+133,1,I noticed him enter the room.,나는 그가 방에 들어가는 것을 보았다/들었다.,enter,enter / to enter / entered,지각동사 + 목적어 + 동사원형(또는 -ing)
+134,3,My mom helped the girl play the piano.,엄마는 그 소녀가 피아노를 치는 것을 도와주셨다.,play,play / played / playing,help + 목적어 + (to) 동사원형
+135,2,The teacher told him to run in the park.,선생님은 그가 공원에서 뛰는 것을 하라고 말했다.,to run,to run / run / running,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+136,3,My mom helped my dad cross the street.,엄마는 아빠가 길을 건너는 것을 도와주셨다.,cross,cross / crossed / crossing,help + 목적어 + (to) 동사원형
+137,2,We felt him crossing the street then.,우리는 그가 길을 건너는 모습을 지켜보았다.,crossing,crossing / to cross / crossed,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+138,3,My mom helped my dad cry loudly.,엄마는 아빠가 크게 우는 것을 도와주셨다.,cry,cry / cried / crying,help + 목적어 + (to) 동사원형
+139,2,The teacher told Tom to play the piano.,선생님은 톰이 피아노를 치는 것을 하라고 말했다.,to play,to play / play / playing,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+140,1,I heard the boy open the door.,나는 그 소년이 문을 여는 것을 보았다/들었다.,open,open / to open / opened,지각동사 + 목적어 + 동사원형(또는 -ing)
+141,2,We saw the boy crossing the street then.,우리는 그 소년이 길을 건너는 모습을 지켜보았다.,crossing,crossing / to cross / crossed,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+142,1,Mom made Tom cry loudly.,톰이 크게 우는 것을 시켰다.,cry,cry / to cry / crying,사역동사 make + 목적어 + 동사원형
+143,1,I noticed the girl cry loudly.,나는 그 소녀가 크게 우는 것을 보았다/들었다.,cry,cry / to cry / cried,지각동사 + 목적어 + 동사원형(또는 -ing)
+144,2,The teacher had the boy play the piano.,그 소년이 피아노를 치는 것을 시켰다.,play,play / to play / playing,사역동사 have + 목적어 + 동사원형
+145,2,The teacher told her to play the piano.,선생님은 그녀가 피아노를 치는 것을 하라고 말했다.,to play,to play / play / playing,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+146,1,I noticed the boy sing a song.,나는 그 소년이 노래를 부르는 것을 보았다/들었다.,sing,sing / to sing / sang,지각동사 + 목적어 + 동사원형(또는 -ing)
+147,1,I heard the girl run in the park.,나는 그 소녀가 공원에서 뛰는 것을 보았다/들었다.,run,run / to run / ran,지각동사 + 목적어 + 동사원형(또는 -ing)
+148,1,Mom made her play the piano.,그녀가 피아노를 치는 것을 시켰다.,play,play / to play / playing,사역동사 make + 목적어 + 동사원형
+149,3,My mom helped him run in the park.,엄마는 그가 공원에서 뛰는 것을 도와주셨다.,run,run / ran / running,help + 목적어 + (to) 동사원형
+150,2,The coffee smells good.,그 커피는 좋은 냄새가 느껴진다/보인다.,good,good / goodly / well,감각동사 + 형용사 (부사 X)
+151,2,We heard the girl crossing the street then.,우리는 그 소녀가 길을 건너는 모습을 지켜보았다.,crossing,crossing / to cross / crossed,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+152,2,We noticed my dad singing a song then.,우리는 아빠가 노래를 부르는 모습을 지켜보았다.,singing,singing / to sing / sang,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+153,2,We felt him crying loudly then.,우리는 그가 크게 우는 모습을 지켜보았다.,crying,crying / to cry / cried,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+154,1,I saw the girl run in the park.,나는 그 소녀가 공원에서 뛰는 것을 보았다/들었다.,run,run / to run / ran,지각동사 + 목적어 + 동사원형(또는 -ing)
+155,1,Mom made my dad play the piano.,아빠가 피아노를 치는 것을 시켰다.,play,play / to play / playing,사역동사 make + 목적어 + 동사원형
+156,1,I noticed him cry loudly.,나는 그가 크게 우는 것을 보았다/들었다.,cry,cry / to cry / cried,지각동사 + 목적어 + 동사원형(또는 -ing)
+157,3,My mom helped the boy run in the park.,엄마는 그 소년이 공원에서 뛰는 것을 도와주셨다.,run,run / ran / running,help + 목적어 + (to) 동사원형
+158,1,I saw Tom open the door.,나는 톰이 문을 여는 것을 보았다/들었다.,open,open / to open / opened,지각동사 + 목적어 + 동사원형(또는 -ing)
+159,2,The room sounds great.,그 방은 훌륭하게 느껴진다/보인다.,great,great / greatly / greatness,감각동사 + 형용사 (부사 X)
+160,1,I watched the girl play the piano.,나는 그 소녀가 피아노를 치는 것을 보았다/들었다.,play,play / to play / played,지각동사 + 목적어 + 동사원형(또는 -ing)
+161,1,Dad let the girl enter the room.,그 소녀가 방에 들어가는 것을 허락했다.,enter,enter / to enter / entering,사역동사 let + 목적어 + 동사원형
+162,2,We noticed the boy singing a song then.,우리는 그 소년이 노래를 부르는 모습을 지켜보았다.,singing,singing / to sing / sang,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+163,2,The teacher told Tom to dance on the stage.,선생님은 톰이 무대에서 춤추는 것을 하라고 말했다.,to dance,to dance / dance / dancing,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+164,2,We noticed him entering the room then.,우리는 그가 방에 들어가는 모습을 지켜보았다.,entering,entering / to enter / entered,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+165,2,We saw Tom opening the door then.,우리는 톰이 문을 여는 모습을 지켜보았다.,opening,opening / to open / opened,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+166,2,The music looks happy.,그 음악은 행복해 느껴진다/보인다.,happy,happy / happily / happyness,감각동사 + 형용사 (부사 X)
+167,1,I heard him sing a song.,나는 그가 노래를 부르는 것을 보았다/들었다.,sing,sing / to sing / sang,지각동사 + 목적어 + 동사원형(또는 -ing)
+168,2,We watched him singing a song then.,우리는 그가 노래를 부르는 모습을 지켜보았다.,singing,singing / to sing / sang,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+169,1,I watched the boy cross the street.,나는 그 소년이 길을 건너는 것을 보았다/들었다.,cross,cross / to cross / crossed,지각동사 + 목적어 + 동사원형(또는 -ing)
+170,3,My mom helped the boy play the piano.,엄마는 그 소년이 피아노를 치는 것을 도와주셨다.,play,play / played / playing,help + 목적어 + (to) 동사원형
+171,2,She asked Tom to dance on the stage.,그녀는 톰이 무대에서 춤추는 것을 부탁했다.,to dance,to dance / dance / dancing,ask + 목적어 + to V
+172,2,We heard her dancing on the stage then.,우리는 그녀가 무대에서 춤추는 모습을 지켜보았다.,dancing,dancing / to dance / danced,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+173,1,I heard my dad enter the room.,나는 아빠가 방에 들어가는 것을 보았다/들었다.,enter,enter / to enter / entered,지각동사 + 목적어 + 동사원형(또는 -ing)
+174,2,We watched the boy opening the door then.,우리는 그 소년이 문을 여는 모습을 지켜보았다.,opening,opening / to open / opened,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+175,1,I watched him open the door.,나는 그가 문을 여는 것을 보았다/들었다.,open,open / to open / opened,지각동사 + 목적어 + 동사원형(또는 -ing)
+176,2,She asked my dad to open the door.,그녀는 아빠가 문을 여는 것을 부탁했다.,to open,to open / open / opening,ask + 목적어 + to V
+177,1,I felt Tom sing a song.,나는 톰이 노래를 부르는 것을 보았다/들었다.,sing,sing / to sing / sang,지각동사 + 목적어 + 동사원형(또는 -ing)
+178,2,We felt her entering the room then.,우리는 그녀가 방에 들어가는 모습을 지켜보았다.,entering,entering / to enter / entered,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+179,2,We saw the girl opening the door then.,우리는 그 소녀가 문을 여는 모습을 지켜보았다.,opening,opening / to open / opened,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+180,2,The teacher told my dad to cry loudly.,선생님은 아빠가 크게 우는 것을 하라고 말했다.,to cry,to cry / cry / crying,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+181,1,I saw the girl open the door.,나는 그 소녀가 문을 여는 것을 보았다/들었다.,open,open / to open / opened,지각동사 + 목적어 + 동사원형(또는 -ing)
+182,1,I saw him run in the park.,나는 그가 공원에서 뛰는 것을 보았다/들었다.,run,run / to run / ran,지각동사 + 목적어 + 동사원형(또는 -ing)
+183,1,Dad let my dad play the piano.,아빠가 피아노를 치는 것을 허락했다.,play,play / to play / playing,사역동사 let + 목적어 + 동사원형
+184,1,I heard Tom sing a song.,나는 톰이 노래를 부르는 것을 보았다/들었다.,sing,sing / to sing / sang,지각동사 + 목적어 + 동사원형(또는 -ing)
+185,1,I saw my dad cross the street.,나는 아빠가 길을 건너는 것을 보았다/들었다.,cross,cross / to cross / crossed,지각동사 + 목적어 + 동사원형(또는 -ing)
+186,1,I saw the girl sing a song.,나는 그 소녀가 노래를 부르는 것을 보았다/들었다.,sing,sing / to sing / sang,지각동사 + 목적어 + 동사원형(또는 -ing)
+187,2,We heard the boy opening the door then.,우리는 그 소년이 문을 여는 모습을 지켜보았다.,opening,opening / to open / opened,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+188,1,Mom made the boy open the door.,그 소년이 문을 여는 것을 시켰다.,open,open / to open / opening,사역동사 make + 목적어 + 동사원형
+189,2,The teacher had Tom dance on the stage.,톰이 무대에서 춤추는 것을 시켰다.,dance,dance / to dance / dancing,사역동사 have + 목적어 + 동사원형
+190,1,I watched the boy open the door.,나는 그 소년이 문을 여는 것을 보았다/들었다.,open,open / to open / opened,지각동사 + 목적어 + 동사원형(또는 -ing)
+191,2,We watched the boy crossing the street then.,우리는 그 소년이 길을 건너는 모습을 지켜보았다.,crossing,crossing / to cross / crossed,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+192,1,Dad let him play the piano.,그가 피아노를 치는 것을 허락했다.,play,play / to play / playing,사역동사 let + 목적어 + 동사원형
+193,2,The teacher had her play the piano.,그녀가 피아노를 치는 것을 시켰다.,play,play / to play / playing,사역동사 have + 목적어 + 동사원형
+194,2,We saw him singing a song then.,우리는 그가 노래를 부르는 모습을 지켜보았다.,singing,singing / to sing / sang,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+195,2,The teacher had Tom cross the street.,톰이 길을 건너는 것을 시켰다.,cross,cross / to cross / crossing,사역동사 have + 목적어 + 동사원형
+196,2,The teacher told him to dance on the stage.,선생님은 그가 무대에서 춤추는 것을 하라고 말했다.,to dance,to dance / dance / dancing,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+197,3,My mom helped him open the door.,엄마는 그가 문을 여는 것을 도와주셨다.,open,open / opened / opening,help + 목적어 + (to) 동사원형
+198,2,The teacher told my dad to open the door.,선생님은 아빠가 문을 여는 것을 하라고 말했다.,to open,to open / open / opening,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+199,1,I watched him dance on the stage.,나는 그가 무대에서 춤추는 것을 보았다/들었다.,dance,dance / to dance / danced,지각동사 + 목적어 + 동사원형(또는 -ing)
+200,2,We watched my dad crossing the street then.,우리는 아빠가 길을 건너는 모습을 지켜보았다.,crossing,crossing / to cross / crossed,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+201,2,She asked her to cry loudly.,그녀는 그녀가 크게 우는 것을 부탁했다.,to cry,to cry / cry / crying,ask + 목적어 + to V
+202,2,The teacher told my dad to cross the street.,선생님은 아빠가 길을 건너는 것을 하라고 말했다.,to cross,to cross / cross / crossing,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+203,2,We heard Tom opening the door then.,우리는 톰이 문을 여는 모습을 지켜보았다.,opening,opening / to open / opened,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+204,1,I felt the boy sing a song.,나는 그 소년이 노래를 부르는 것을 보았다/들었다.,sing,sing / to sing / sang,지각동사 + 목적어 + 동사원형(또는 -ing)
+205,1,I felt my dad run in the park.,나는 아빠가 공원에서 뛰는 것을 보았다/들었다.,run,run / to run / ran,지각동사 + 목적어 + 동사원형(또는 -ing)
+206,2,The room looks happy.,그 방은 행복해 느껴진다/보인다.,happy,happy / happily / happyness,감각동사 + 형용사 (부사 X)
+207,2,We noticed the girl playing the piano then.,우리는 그 소녀가 피아노를 치는 모습을 지켜보았다.,playing,playing / to play / played,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+208,3,My mom helped him sing a song.,엄마는 그가 노래를 부르는 것을 도와주셨다.,sing,sing / sang / singing,help + 목적어 + (to) 동사원형
+209,2,We saw him running in the park then.,우리는 그가 공원에서 뛰는 모습을 지켜보았다.,running,running / to run / ran,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+210,1,I watched my dad open the door.,나는 아빠가 문을 여는 것을 보았다/들었다.,open,open / to open / opened,지각동사 + 목적어 + 동사원형(또는 -ing)
+211,3,My mom helped the girl cross the street.,엄마는 그 소녀가 길을 건너는 것을 도와주셨다.,cross,cross / crossed / crossing,help + 목적어 + (to) 동사원형
+212,1,Mom made the girl enter the room.,그 소녀가 방에 들어가는 것을 시켰다.,enter,enter / to enter / entering,사역동사 make + 목적어 + 동사원형
+213,2,We heard Tom singing a song then.,우리는 톰이 노래를 부르는 모습을 지켜보았다.,singing,singing / to sing / sang,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+214,2,The teacher told him to sing a song.,선생님은 그가 노래를 부르는 것을 하라고 말했다.,to sing,to sing / sing / singing,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+215,2,We noticed the girl singing a song then.,우리는 그 소녀가 노래를 부르는 모습을 지켜보았다.,singing,singing / to sing / sang,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+216,1,I watched my dad sing a song.,나는 아빠가 노래를 부르는 것을 보았다/들었다.,sing,sing / to sing / sang,지각동사 + 목적어 + 동사원형(또는 -ing)
+217,2,We felt her dancing on the stage then.,우리는 그녀가 무대에서 춤추는 모습을 지켜보았다.,dancing,dancing / to dance / danced,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+218,2,We saw the girl running in the park then.,우리는 그 소녀가 공원에서 뛰는 모습을 지켜보았다.,running,running / to run / ran,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+219,2,The coffee tastes sweet.,그 커피는 달게 느껴진다/보인다.,sweet,sweet / sweetly / sweetness,감각동사 + 형용사 (부사 X)
+220,2,We heard my dad dancing on the stage then.,우리는 아빠가 무대에서 춤추는 모습을 지켜보았다.,dancing,dancing / to dance / danced,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+221,2,She asked the girl to open the door.,그녀는 그 소녀가 문을 여는 것을 부탁했다.,to open,to open / open / opening,ask + 목적어 + to V
+222,3,My mom helped Tom dance on the stage.,엄마는 톰이 무대에서 춤추는 것을 도와주셨다.,dance,dance / danced / dancing,help + 목적어 + (to) 동사원형
+223,2,We noticed my dad entering the room then.,우리는 아빠가 방에 들어가는 모습을 지켜보았다.,entering,entering / to enter / entered,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+224,2,We felt the girl crying loudly then.,우리는 그 소녀가 크게 우는 모습을 지켜보았다.,crying,crying / to cry / cried,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+225,1,I heard him play the piano.,나는 그가 피아노를 치는 것을 보았다/들었다.,play,play / to play / played,지각동사 + 목적어 + 동사원형(또는 -ing)
+226,3,My mom helped her cross the street.,엄마는 그녀가 길을 건너는 것을 도와주셨다.,cross,cross / crossed / crossing,help + 목적어 + (to) 동사원형
+227,2,The teacher had my dad open the door.,아빠가 문을 여는 것을 시켰다.,open,open / to open / opening,사역동사 have + 목적어 + 동사원형
+228,1,I watched the boy enter the room.,나는 그 소년이 방에 들어가는 것을 보았다/들었다.,enter,enter / to enter / entered,지각동사 + 목적어 + 동사원형(또는 -ing)
+229,2,The teacher had the boy sing a song.,그 소년이 노래를 부르는 것을 시켰다.,sing,sing / to sing / singing,사역동사 have + 목적어 + 동사원형
+230,1,I heard the boy play the piano.,나는 그 소년이 피아노를 치는 것을 보았다/들었다.,play,play / to play / played,지각동사 + 목적어 + 동사원형(또는 -ing)
+231,2,We noticed her crying loudly then.,우리는 그녀가 크게 우는 모습을 지켜보았다.,crying,crying / to cry / cried,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+232,2,We watched Tom crying loudly then.,우리는 톰이 크게 우는 모습을 지켜보았다.,crying,crying / to cry / cried,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+233,2,The teacher told him to open the door.,선생님은 그가 문을 여는 것을 하라고 말했다.,to open,to open / open / opening,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+234,1,Dad let the boy enter the room.,그 소년이 방에 들어가는 것을 허락했다.,enter,enter / to enter / entering,사역동사 let + 목적어 + 동사원형
+235,2,We felt Tom crossing the street then.,우리는 톰이 길을 건너는 모습을 지켜보았다.,crossing,crossing / to cross / crossed,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+236,2,The teacher had Tom enter the room.,톰이 방에 들어가는 것을 시켰다.,enter,enter / to enter / entering,사역동사 have + 목적어 + 동사원형
+237,1,Mom made the boy enter the room.,그 소년이 방에 들어가는 것을 시켰다.,enter,enter / to enter / entering,사역동사 make + 목적어 + 동사원형
+238,1,I noticed her play the piano.,나는 그녀가 피아노를 치는 것을 보았다/들었다.,play,play / to play / played,지각동사 + 목적어 + 동사원형(또는 -ing)
+239,1,I noticed her cry loudly.,나는 그녀가 크게 우는 것을 보았다/들었다.,cry,cry / to cry / cried,지각동사 + 목적어 + 동사원형(또는 -ing)
+240,2,She asked the boy to sing a song.,그녀는 그 소년이 노래를 부르는 것을 부탁했다.,to sing,to sing / sing / singing,ask + 목적어 + to V
+241,2,We felt my dad opening the door then.,우리는 아빠가 문을 여는 모습을 지켜보았다.,opening,opening / to open / opened,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+242,2,We heard him playing the piano then.,우리는 그가 피아노를 치는 모습을 지켜보았다.,playing,playing / to play / played,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+243,2,We heard her singing a song then.,우리는 그녀가 노래를 부르는 모습을 지켜보았다.,singing,singing / to sing / sang,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+244,3,My mom helped the girl open the door.,엄마는 그 소녀가 문을 여는 것을 도와주셨다.,open,open / opened / opening,help + 목적어 + (to) 동사원형
+245,1,Dad let her cry loudly.,그녀가 크게 우는 것을 허락했다.,cry,cry / to cry / crying,사역동사 let + 목적어 + 동사원형
+246,2,She asked the girl to play the piano.,그녀는 그 소녀가 피아노를 치는 것을 부탁했다.,to play,to play / play / playing,ask + 목적어 + to V
+247,2,We heard the girl playing the piano then.,우리는 그 소녀가 피아노를 치는 모습을 지켜보았다.,playing,playing / to play / played,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+248,2,The teacher told the girl to sing a song.,선생님은 그 소녀가 노래를 부르는 것을 하라고 말했다.,to sing,to sing / sing / singing,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+249,2,She asked him to sing a song.,그녀는 그가 노래를 부르는 것을 부탁했다.,to sing,to sing / sing / singing,ask + 목적어 + to V
+250,2,We watched him opening the door then.,우리는 그가 문을 여는 모습을 지켜보았다.,opening,opening / to open / opened,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+251,1,Mom made him sing a song.,그가 노래를 부르는 것을 시켰다.,sing,sing / to sing / singing,사역동사 make + 목적어 + 동사원형
+252,1,I watched her cry loudly.,나는 그녀가 크게 우는 것을 보았다/들었다.,cry,cry / to cry / cried,지각동사 + 목적어 + 동사원형(또는 -ing)
+253,2,The cake looks happy.,그 케이크는 행복해 느껴진다/보인다.,happy,happy / happily / happyness,감각동사 + 형용사 (부사 X)
+254,1,Mom made her dance on the stage.,그녀가 무대에서 춤추는 것을 시켰다.,dance,dance / to dance / dancing,사역동사 make + 목적어 + 동사원형
+255,1,I noticed Tom cross the street.,나는 톰이 길을 건너는 것을 보았다/들었다.,cross,cross / to cross / crossed,지각동사 + 목적어 + 동사원형(또는 -ing)
+256,1,I watched him sing a song.,나는 그가 노래를 부르는 것을 보았다/들었다.,sing,sing / to sing / sang,지각동사 + 목적어 + 동사원형(또는 -ing)
+257,1,Mom made my dad sing a song.,아빠가 노래를 부르는 것을 시켰다.,sing,sing / to sing / singing,사역동사 make + 목적어 + 동사원형
+258,1,I heard her cross the street.,나는 그녀가 길을 건너는 것을 보았다/들었다.,cross,cross / to cross / crossed,지각동사 + 목적어 + 동사원형(또는 -ing)
+259,2,She asked Tom to cry loudly.,그녀는 톰이 크게 우는 것을 부탁했다.,to cry,to cry / cry / crying,ask + 목적어 + to V
+260,1,I heard the girl play the piano.,나는 그 소녀가 피아노를 치는 것을 보았다/들었다.,play,play / to play / played,지각동사 + 목적어 + 동사원형(또는 -ing)
+261,1,I felt him cry loudly.,나는 그가 크게 우는 것을 보았다/들었다.,cry,cry / to cry / cried,지각동사 + 목적어 + 동사원형(또는 -ing)
+262,1,I noticed him play the piano.,나는 그가 피아노를 치는 것을 보았다/들었다.,play,play / to play / played,지각동사 + 목적어 + 동사원형(또는 -ing)
+263,1,I noticed Tom dance on the stage.,나는 톰이 무대에서 춤추는 것을 보았다/들었다.,dance,dance / to dance / danced,지각동사 + 목적어 + 동사원형(또는 -ing)
+264,2,The teacher told the girl to open the door.,선생님은 그 소녀가 문을 여는 것을 하라고 말했다.,to open,to open / open / opening,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+265,1,Mom made the girl run in the park.,그 소녀가 공원에서 뛰는 것을 시켰다.,run,run / to run / running,사역동사 make + 목적어 + 동사원형
+266,2,We felt the boy crying loudly then.,우리는 그 소년이 크게 우는 모습을 지켜보았다.,crying,crying / to cry / cried,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+267,1,I saw Tom run in the park.,나는 톰이 공원에서 뛰는 것을 보았다/들었다.,run,run / to run / ran,지각동사 + 목적어 + 동사원형(또는 -ing)
+268,3,My mom helped the boy enter the room.,엄마는 그 소년이 방에 들어가는 것을 도와주셨다.,enter,enter / entered / entering,help + 목적어 + (to) 동사원형
+269,1,I felt the boy play the piano.,나는 그 소년이 피아노를 치는 것을 보았다/들었다.,play,play / to play / played,지각동사 + 목적어 + 동사원형(또는 -ing)
+270,2,We watched my dad opening the door then.,우리는 아빠가 문을 여는 모습을 지켜보았다.,opening,opening / to open / opened,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+271,2,The teacher had the girl sing a song.,그 소녀가 노래를 부르는 것을 시켰다.,sing,sing / to sing / singing,사역동사 have + 목적어 + 동사원형
+272,2,We watched the girl crossing the street then.,우리는 그 소녀가 길을 건너는 모습을 지켜보았다.,crossing,crossing / to cross / crossed,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+273,2,We noticed Tom playing the piano then.,우리는 톰이 피아노를 치는 모습을 지켜보았다.,playing,playing / to play / played,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+274,3,My mom helped Tom play the piano.,엄마는 톰이 피아노를 치는 것을 도와주셨다.,play,play / played / playing,help + 목적어 + (to) 동사원형
+275,2,The teacher told the boy to sing a song.,선생님은 그 소년이 노래를 부르는 것을 하라고 말했다.,to sing,to sing / sing / singing,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+276,2,We felt my dad running in the park then.,우리는 아빠가 공원에서 뛰는 모습을 지켜보았다.,running,running / to run / ran,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+277,1,I saw her enter the room.,나는 그녀가 방에 들어가는 것을 보았다/들었다.,enter,enter / to enter / entered,지각동사 + 목적어 + 동사원형(또는 -ing)
+278,1,I felt him cross the street.,나는 그가 길을 건너는 것을 보았다/들었다.,cross,cross / to cross / crossed,지각동사 + 목적어 + 동사원형(또는 -ing)
+279,2,She asked the boy to play the piano.,그녀는 그 소년이 피아노를 치는 것을 부탁했다.,to play,to play / play / playing,ask + 목적어 + to V
+280,1,I noticed the boy open the door.,나는 그 소년이 문을 여는 것을 보았다/들었다.,open,open / to open / opened,지각동사 + 목적어 + 동사원형(또는 -ing)
+281,2,We noticed him crying loudly then.,우리는 그가 크게 우는 모습을 지켜보았다.,crying,crying / to cry / cried,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+282,1,I watched Tom cry loudly.,나는 톰이 크게 우는 것을 보았다/들었다.,cry,cry / to cry / cried,지각동사 + 목적어 + 동사원형(또는 -ing)
+283,1,I saw Tom dance on the stage.,나는 톰이 무대에서 춤추는 것을 보았다/들었다.,dance,dance / to dance / danced,지각동사 + 목적어 + 동사원형(또는 -ing)
+284,1,I watched the girl cross the street.,나는 그 소녀가 길을 건너는 것을 보았다/들었다.,cross,cross / to cross / crossed,지각동사 + 목적어 + 동사원형(또는 -ing)
+285,2,We heard the boy playing the piano then.,우리는 그 소년이 피아노를 치는 모습을 지켜보았다.,playing,playing / to play / played,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+286,1,Mom made Tom enter the room.,톰이 방에 들어가는 것을 시켰다.,enter,enter / to enter / entering,사역동사 make + 목적어 + 동사원형
+287,2,We watched Tom dancing on the stage then.,우리는 톰이 무대에서 춤추는 모습을 지켜보았다.,dancing,dancing / to dance / danced,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+288,2,We heard my dad entering the room then.,우리는 아빠가 방에 들어가는 모습을 지켜보았다.,entering,entering / to enter / entered,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+289,2,The cake sounds great.,그 케이크는 훌륭하게 느껴진다/보인다.,great,great / greatly / greatness,감각동사 + 형용사 (부사 X)
+290,2,She asked him to run in the park.,그녀는 그가 공원에서 뛰는 것을 부탁했다.,to run,to run / run / running,ask + 목적어 + to V
+291,2,The teacher had her dance on the stage.,그녀가 무대에서 춤추는 것을 시켰다.,dance,dance / to dance / dancing,사역동사 have + 목적어 + 동사원형
+292,2,We watched Tom playing the piano then.,우리는 톰이 피아노를 치는 모습을 지켜보았다.,playing,playing / to play / played,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+293,2,The cake tastes sweet.,그 케이크는 달게 느껴진다/보인다.,sweet,sweet / sweetly / sweetness,감각동사 + 형용사 (부사 X)
+294,2,We watched the girl playing the piano then.,우리는 그 소녀가 피아노를 치는 모습을 지켜보았다.,playing,playing / to play / played,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+295,1,I watched Tom dance on the stage.,나는 톰이 무대에서 춤추는 것을 보았다/들었다.,dance,dance / to dance / danced,지각동사 + 목적어 + 동사원형(또는 -ing)
+296,1,Mom made the boy run in the park.,그 소년이 공원에서 뛰는 것을 시켰다.,run,run / to run / running,사역동사 make + 목적어 + 동사원형
+297,1,I felt her run in the park.,나는 그녀가 공원에서 뛰는 것을 보았다/들었다.,run,run / to run / ran,지각동사 + 목적어 + 동사원형(또는 -ing)
+298,1,Mom made the girl cross the street.,그 소녀가 길을 건너는 것을 시켰다.,cross,cross / to cross / crossing,사역동사 make + 목적어 + 동사원형
+299,2,Your idea looks happy.,네 아이디어는 행복해 느껴진다/보인다.,happy,happy / happily / happyness,감각동사 + 형용사 (부사 X)
+300,1,I heard the boy dance on the stage.,나는 그 소년이 무대에서 춤추는 것을 보았다/들었다.,dance,dance / to dance / danced,지각동사 + 목적어 + 동사원형(또는 -ing)
+301,3,My mom helped my dad dance on the stage.,엄마는 아빠가 무대에서 춤추는 것을 도와주셨다.,dance,dance / danced / dancing,help + 목적어 + (to) 동사원형
+302,3,I had my bike repaired.,나는 자전거를 수리받았다.,repaired,repaired / repair / repairing,"목적어와 목적격보어의 관계가 수동이면 과거분사, 형용사 보어는 부사로 바꾸지 않아요."
+303,1,I felt the girl enter the room.,나는 그 소녀가 방에 들어가는 것을 보았다/들었다.,enter,enter / to enter / entered,지각동사 + 목적어 + 동사원형(또는 -ing)
+304,2,We heard the boy dancing on the stage then.,우리는 그 소년이 무대에서 춤추는 모습을 지켜보았다.,dancing,dancing / to dance / danced,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+305,1,I noticed the boy play the piano.,나는 그 소년이 피아노를 치는 것을 보았다/들었다.,play,play / to play / played,지각동사 + 목적어 + 동사원형(또는 -ing)
+306,1,I felt Tom cross the street.,나는 톰이 길을 건너는 것을 보았다/들었다.,cross,cross / to cross / crossed,지각동사 + 목적어 + 동사원형(또는 -ing)
+307,2,We saw Tom dancing on the stage then.,우리는 톰이 무대에서 춤추는 모습을 지켜보았다.,dancing,dancing / to dance / danced,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+308,1,Dad let Tom play the piano.,톰이 피아노를 치는 것을 허락했다.,play,play / to play / playing,사역동사 let + 목적어 + 동사원형
+309,2,We heard him entering the room then.,우리는 그가 방에 들어가는 모습을 지켜보았다.,entering,entering / to enter / entered,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+310,2,The teacher had him cry loudly.,그가 크게 우는 것을 시켰다.,cry,cry / to cry / crying,사역동사 have + 목적어 + 동사원형
+311,1,I heard the girl cross the street.,나는 그 소녀가 길을 건너는 것을 보았다/들었다.,cross,cross / to cross / crossed,지각동사 + 목적어 + 동사원형(또는 -ing)
+312,1,I heard her sing a song.,나는 그녀가 노래를 부르는 것을 보았다/들었다.,sing,sing / to sing / sang,지각동사 + 목적어 + 동사원형(또는 -ing)
+313,2,We noticed her playing the piano then.,우리는 그녀가 피아노를 치는 모습을 지켜보았다.,playing,playing / to play / played,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+314,1,I felt her enter the room.,나는 그녀가 방에 들어가는 것을 보았다/들었다.,enter,enter / to enter / entered,지각동사 + 목적어 + 동사원형(또는 -ing)
+315,1,I felt her dance on the stage.,나는 그녀가 무대에서 춤추는 것을 보았다/들었다.,dance,dance / to dance / danced,지각동사 + 목적어 + 동사원형(또는 -ing)
+316,2,The teacher had the girl play the piano.,그 소녀가 피아노를 치는 것을 시켰다.,play,play / to play / playing,사역동사 have + 목적어 + 동사원형
+317,1,Dad let him run in the park.,그가 공원에서 뛰는 것을 허락했다.,run,run / to run / running,사역동사 let + 목적어 + 동사원형
+318,1,I felt Tom dance on the stage.,나는 톰이 무대에서 춤추는 것을 보았다/들었다.,dance,dance / to dance / danced,지각동사 + 목적어 + 동사원형(또는 -ing)
+319,1,I saw her cry loudly.,나는 그녀가 크게 우는 것을 보았다/들었다.,cry,cry / to cry / cried,지각동사 + 목적어 + 동사원형(또는 -ing)
+320,1,I noticed my dad sing a song.,나는 아빠가 노래를 부르는 것을 보았다/들었다.,sing,sing / to sing / sang,지각동사 + 목적어 + 동사원형(또는 -ing)
+321,2,She asked her to cross the street.,그녀는 그녀가 길을 건너는 것을 부탁했다.,to cross,to cross / cross / crossing,ask + 목적어 + to V
+322,1,I felt him open the door.,나는 그가 문을 여는 것을 보았다/들었다.,open,open / to open / opened,지각동사 + 목적어 + 동사원형(또는 -ing)
+323,2,We felt her running in the park then.,우리는 그녀가 공원에서 뛰는 모습을 지켜보았다.,running,running / to run / ran,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+324,3,My mom helped Tom cry loudly.,엄마는 톰이 크게 우는 것을 도와주셨다.,cry,cry / cried / crying,help + 목적어 + (to) 동사원형
+325,2,We felt the boy playing the piano then.,우리는 그 소년이 피아노를 치는 모습을 지켜보았다.,playing,playing / to play / played,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+326,1,I saw the boy open the door.,나는 그 소년이 문을 여는 것을 보았다/들었다.,open,open / to open / opened,지각동사 + 목적어 + 동사원형(또는 -ing)
+327,2,We felt Tom singing a song then.,우리는 톰이 노래를 부르는 모습을 지켜보았다.,singing,singing / to sing / sang,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+328,1,Dad let my dad enter the room.,아빠가 방에 들어가는 것을 허락했다.,enter,enter / to enter / entering,사역동사 let + 목적어 + 동사원형
+329,2,We saw her crying loudly then.,우리는 그녀가 크게 우는 모습을 지켜보았다.,crying,crying / to cry / cried,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+330,2,We saw the boy running in the park then.,우리는 그 소년이 공원에서 뛰는 모습을 지켜보았다.,running,running / to run / ran,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+331,2,The cake smells good.,그 케이크는 좋은 냄새가 느껴진다/보인다.,good,good / goodly / well,감각동사 + 형용사 (부사 X)
+332,3,The movie made me sad.,그 영화는 나를 슬프게 만들었다.,sad,sad / sadly / sadness,"목적어와 목적격보어의 관계가 수동이면 과거분사, 형용사 보어는 부사로 바꾸지 않아요."
+333,2,The blanket feels soft.,그 담요는 부드럽게 느껴진다/보인다.,soft,soft / softly / softness,감각동사 + 형용사 (부사 X)
+334,1,I heard her dance on the stage.,나는 그녀가 무대에서 춤추는 것을 보았다/들었다.,dance,dance / to dance / danced,지각동사 + 목적어 + 동사원형(또는 -ing)
+335,2,The teacher told the boy to enter the room.,선생님은 그 소년이 방에 들어가는 것을 하라고 말했다.,to enter,to enter / enter / entering,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+336,1,I noticed Tom play the piano.,나는 톰이 피아노를 치는 것을 보았다/들었다.,play,play / to play / played,지각동사 + 목적어 + 동사원형(또는 -ing)
+337,2,The teacher told my dad to dance on the stage.,선생님은 아빠가 무대에서 춤추는 것을 하라고 말했다.,to dance,to dance / dance / dancing,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+338,3,She got her hair cut.,그녀는 머리를 잘랐다. (남이 해 줌),cut,cut / cutting / to cut,"목적어와 목적격보어의 관계가 수동이면 과거분사, 형용사 보어는 부사로 바꾸지 않아요."
+339,2,The teacher told Tom to cry loudly.,선생님은 톰이 크게 우는 것을 하라고 말했다.,to cry,to cry / cry / crying,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+340,3,My mom helped him dance on the stage.,엄마는 그가 무대에서 춤추는 것을 도와주셨다.,dance,dance / danced / dancing,help + 목적어 + (to) 동사원형
+341,2,We heard the girl running in the park then.,우리는 그 소녀가 공원에서 뛰는 모습을 지켜보았다.,running,running / to run / ran,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+342,1,I felt the boy cry loudly.,나는 그 소년이 크게 우는 것을 보았다/들었다.,cry,cry / to cry / cried,지각동사 + 목적어 + 동사원형(또는 -ing)
+343,3,I found the story interesting.,나는 그 이야기가 흥미롭다고 느꼈다.,interesting,interesting / interested / interest,"목적어와 목적격보어의 관계가 수동이면 과거분사, 형용사 보어는 부사로 바꾸지 않아요."
+344,1,I heard him enter the room.,나는 그가 방에 들어가는 것을 보았다/들었다.,enter,enter / to enter / entered,지각동사 + 목적어 + 동사원형(또는 -ing)
+345,3,He had his wallet stolen.,그는 지갑을 도둑맞았다.,stolen,stolen / steal / stealing,"목적어와 목적격보어의 관계가 수동이면 과거분사, 형용사 보어는 부사로 바꾸지 않아요."
+346,2,We watched her opening the door then.,우리는 그녀가 문을 여는 모습을 지켜보았다.,opening,opening / to open / opened,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+347,2,We felt the girl entering the room then.,우리는 그 소녀가 방에 들어가는 모습을 지켜보았다.,entering,entering / to enter / entered,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+348,2,She asked the boy to run in the park.,그녀는 그 소년이 공원에서 뛰는 것을 부탁했다.,to run,to run / run / running,ask + 목적어 + to V
+349,1,Dad let the boy cry loudly.,그 소년이 크게 우는 것을 허락했다.,cry,cry / to cry / crying,사역동사 let + 목적어 + 동사원형
+350,3,Please keep the door closed.,문을 닫아 둬 주세요.,closed,closed / closing / close,"목적어와 목적격보어의 관계가 수동이면 과거분사, 형용사 보어는 부사로 바꾸지 않아요."
+351,1,I noticed her enter the room.,나는 그녀가 방에 들어가는 것을 보았다/들었다.,enter,enter / to enter / entered,지각동사 + 목적어 + 동사원형(또는 -ing)
+352,2,The teacher told the girl to cross the street.,선생님은 그 소녀가 길을 건너는 것을 하라고 말했다.,to cross,to cross / cross / crossing,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+353,1,I noticed the girl play the piano.,나는 그 소녀가 피아노를 치는 것을 보았다/들었다.,play,play / to play / played,지각동사 + 목적어 + 동사원형(또는 -ing)
+354,2,She asked the girl to sing a song.,그녀는 그 소녀가 노래를 부르는 것을 부탁했다.,to sing,to sing / sing / singing,ask + 목적어 + to V
+355,2,We noticed her entering the room then.,우리는 그녀가 방에 들어가는 모습을 지켜보았다.,entering,entering / to enter / entered,지각동사 + 목적어 + -ing: 동작이 진행 중임을 강조
+356,1,Mom made my dad cry loudly.,아빠가 크게 우는 것을 시켰다.,cry,cry / to cry / crying,사역동사 make + 목적어 + 동사원형
+357,1,I saw the boy cross the street.,나는 그 소년이 길을 건너는 것을 보았다/들었다.,cross,cross / to cross / crossed,지각동사 + 목적어 + 동사원형(또는 -ing)
+358,2,The teacher told the boy to play the piano.,선생님은 그 소년이 피아노를 치는 것을 하라고 말했다.,to play,to play / play / playing,tell/ask/want + 목적어 + to V (준사역은 to부정사)
+359,3,My mom helped her play the piano.,엄마는 그녀가 피아노를 치는 것을 도와주셨다.,play,play / played / playing,help + 목적어 + (to) 동사원형
+360,2,She asked her to play the piano.,그녀는 그녀가 피아노를 치는 것을 부탁했다.,to play,to play / play / playing,ask + 목적어 + to V
+361,2,She asked her to dance on the stage.,그녀는 그녀가 무대에서 춤추는 것을 부탁했다.,to dance,to dance / dance / dancing,ask + 목적어 + to V
+362,1,I noticed the girl sing a song.,나는 그 소녀가 노래를 부르는 것을 보았다/들었다.,sing,sing / to sing / sang,지각동사 + 목적어 + 동사원형(또는 -ing)
+363,1,Dad let my dad dance on the stage.,아빠가 무대에서 춤추는 것을 허락했다.,dance,dance / to dance / dancing,사역동사 let + 목적어 + 동사원형

@@ -1,0 +1,566 @@
+﻿번호,난이도(1쉬움~3어려움),완성문장(정답 채움),해석,정답,보기,해설
+1,1,The window was broken by Tom.,창문은 톰에 의해 깨졌다.,was broken,was broken / broke / is breaking,by Tom이 있는 수동 → was broken
+2,1,English is spoken in many countries.,영어는 많은 나라에서 사용된다.,is spoken,is spoken / speaks / is speaking,be + 과거분사
+3,2,The cake was made by my mom.,그 케이크는 엄마가 만드셨다.,was made,was made / made / making,수동태 be + 과거분사
+4,2,The letter was written yesterday.,그 편지는 어제 쓰였다.,was written,was written / writes / is writing,yesterday(과거) 수동 → was written
+5,3,The bridge will be built next year.,그 다리는 내년에 지어질 것이다.,will be,will be / will / is,미래 수동태 will be + 과거분사
+6,2,The bike was repaired by the teacher last night.,그 자전거는 어젯밤에 선생님에 의해 수리되었다.,was,was / is / were,"주어 the bike는 단수, 과거 → was"
+7,2,The meeting is held by the team leader every morning.,그 회의는 매일 아침 팀장에 의해 열린다.,is held,is held / held / is holding,행위자가 by로 나오는 수동태 → be + 과거분사 (현재: is)
+8,2,The book is translated by the students every week.,그 책은 매주 학생들에 의해 번역된다.,translated,translated / translate / translating,수동태는 be + 과거분사 → translated (translate-translated-translated)
+9,2,The emails are sent by the office staff every week.,그 이메일들은 매주 사무실 직원들에 의해 전송된다.,are,are / were / is,"주어 the emails는 복수, 현재 → are"
+10,2,The photos are taken by Tom every week.,그 사진들은 매주 톰에 의해 찍힌다.,are taken,are taken / took / are taking,행위자가 by로 나오는 수동태 → be + 과거분사 (현재: are)
+11,2,The house was built by the police yesterday.,그 집은 어제 경찰에 의해 지어졌다.,was,was / is / were,"주어 the house는 단수, 과거 → was"
+12,2,The cars were washed by the car wash staff last week.,그 차들은 지난주에 세차장 직원들에 의해 세차되었다.,were,were / are / was,"주어 the cars는 복수, 과거 → were"
+13,2,The dishes were washed by the workers last year.,그 접시들은 작년에 일꾼들에 의해 씻겼다.,were,were / are / was,"주어 the dishes는 복수, 과거 → were"
+14,2,The room is cleaned by my mother every morning.,그 방은 매일 아침 우리 엄마에 의해 청소된다.,cleaned,cleaned / clean / cleaning,수동태는 be + 과거분사 → cleaned (clean-cleaned-cleaned)
+15,2,The meeting is held by the team leader every day.,그 회의는 매일 팀장에 의해 열린다.,held,held / hold / holding,수동태는 be + 과거분사 → held (hold-held-held)
+16,1,The wallet was found by my uncle last week.,그 지갑은 지난주에 삼촌에 의해 발견되었다.,was found,was found / found / was finding,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+17,2,The door was opened by a security guard last night.,그 문은 어젯밤에 경비원에 의해 열렸다.,opened,opened / open / opening,수동태는 be + 과거분사 → opened (open-opened-opened)
+18,1,The book was translated by the teacher last night.,그 책은 어젯밤에 선생님에 의해 번역되었다.,was translated,was translated / translated / was translating,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+19,2,The house is built by the workers every week.,그 집은 매주 일꾼들에 의해 지어진다.,built,built / build / building,수동태는 be + 과거분사 → built (build-built-built)
+20,1,The trees were planted by my mother yesterday.,그 나무들은 어제 우리 엄마에 의해 심어졌다.,were planted,were planted / planted / were planting,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+21,1,The problems were solved by the students last night.,그 문제들은 어젯밤에 학생들에 의해 해결되었다.,were solved,were solved / solved / were solving,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+22,2,The problems were solved by my uncle last year.,그 문제들은 작년에 삼촌에 의해 해결되었다.,were,were / are / was,"주어 the problems는 복수, 과거 → were"
+23,2,The photos are taken by my uncle every morning.,그 사진들은 매일 아침 삼촌에 의해 찍힌다.,are,are / were / is,"주어 the photos는 복수, 현재 → are"
+24,2,The tickets were sold by a ticket clerk last week.,그 표들은 지난주에 매표 직원에 의해 판매되었다.,were,were / are / was,"주어 the tickets는 복수, 과거 → were"
+25,2,The wallet was found by a passerby last year.,그 지갑은 작년에 지나가던 사람에 의해 발견되었다.,was,was / is / were,"주어 the wallet는 단수, 과거 → was"
+26,2,The picture was painted by my uncle yesterday.,그 그림은 어제 삼촌에 의해 그려졌다.,was,was / is / were,"주어 the picture는 단수, 과거 → was"
+27,2,The cakes were made by the students last week.,그 케이크들은 지난주에 학생들에 의해 만들어졌다.,were,were / are / was,"주어 the cakes는 복수, 과거 → were"
+29,2,The bike is repaired by the teacher every morning.,그 자전거는 매일 아침 선생님에 의해 수리된다.,is repaired,is repaired / repaired / is repairing,행위자가 by로 나오는 수동태 → be + 과거분사 (현재: is)
+30,1,The room was cleaned by Anna last year.,그 방은 작년에 안나에 의해 청소되었다.,was cleaned,was cleaned / cleaned / was cleaning,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+31,1,The meeting was held by the team leader yesterday.,그 회의는 어제 팀장에 의해 열렸다.,was held,was held / held / was holding,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+32,1,The emails were sent by the office staff last year.,그 이메일들은 작년에 사무실 직원들에 의해 전송되었다.,were sent,were sent / sent / were sending,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+33,2,The cars are washed by the workers every week.,그 차들은 매주 일꾼들에 의해 세차된다.,are,are / were / is,"주어 the cars는 복수, 현재 → are"
+34,2,The cookies are eaten by the children every morning.,그 쿠키들은 매일 아침 아이들에 의해 먹힌다.,eaten,eaten / ate / eat,수동태는 be + 과거분사 → eaten (eat-ate-eaten)
+35,2,The guests were invited by Tom yesterday.,그 손님들은 어제 톰에 의해 초대되었다.,were,were / are / was,"주어 the guests는 복수, 과거 → were"
+36,2,The house was built by Anna last year.,그 집은 작년에 안나에 의해 지어졌다.,built,built / build / building,수동태는 be + 과거분사 → built (build-built-built)
+37,2,The bike is repaired by a mechanic every day.,그 자전거는 매일 정비사에 의해 수리된다.,is,is / was / are,"주어 the bike는 단수, 현재 → is"
+38,2,The bike was repaired by the workers last year.,그 자전거는 작년에 일꾼들에 의해 수리되었다.,was,was / is / were,"주어 the bike는 단수, 과거 → was"
+39,2,The letters are written by the workers every day.,그 편지들은 매일 일꾼들에 의해 쓰인다.,written,written / wrote / write,수동태는 be + 과거분사 → written (write-wrote-written)
+40,2,The tickets were sold by the police last year.,그 표들은 작년에 경찰에 의해 판매되었다.,were,were / are / was,"주어 the tickets는 복수, 과거 → were"
+41,2,The guests were invited by Anna yesterday.,그 손님들은 어제 안나에 의해 초대되었다.,invited,invited / invite / inviting,수동태는 be + 과거분사 → invited (invite-invited-invited)
+42,2,The shop is closed by the teacher every day.,그 가게는 매일 선생님에 의해 닫힌다.,is,is / was / are,"주어 the shop는 단수, 현재 → is"
+43,1,The door was opened by my uncle last night.,그 문은 어젯밤에 삼촌에 의해 열렸다.,was opened,was opened / opened / was opening,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+44,1,The room was cleaned by the police yesterday.,그 방은 어제 경찰에 의해 청소되었다.,was cleaned,was cleaned / cleaned / was cleaning,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+45,2,The dishes were washed by the workers last week.,그 접시들은 지난주에 일꾼들에 의해 씻겼다.,washed,washed / wash / washing,수동태는 be + 과거분사 → washed (wash-washed-washed)
+46,1,The tickets were sold by Tom last week.,그 표들은 지난주에 톰에 의해 판매되었다.,were sold,were sold / sold / were selling,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+47,2,The emails are sent by the students every week.,그 이메일들은 매주 학생들에 의해 전송된다.,are sent,are sent / sent / are sending,행위자가 by로 나오는 수동태 → be + 과거분사 (현재: are)
+48,1,The machine was invented by Anna last year.,그 기계는 작년에 안나에 의해 발명되었다.,was invented,was invented / invented / was inventing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+49,2,The book was translated by the police last night.,그 책은 어젯밤에 경찰에 의해 번역되었다.,was,was / is / were,"주어 the book는 단수, 과거 → was"
+50,2,The cars were washed by the car wash staff yesterday.,그 차들은 어제 세차장 직원들에 의해 세차되었다.,washed,washed / wash / washing,수동태는 be + 과거분사 → washed (wash-washed-washed)
+51,2,The machine is invented by the police every week.,그 기계는 매주 경찰에 의해 발명된다.,invented,invented / invent / inventing,수동태는 be + 과거분사 → invented (invent-invented-invented)
+52,2,The bag was stolen by the students yesterday.,그 가방은 어제 학생들에 의해 도난당했다.,stolen,stolen / stole / steal,수동태는 be + 과거분사 → stolen (steal-stole-stolen)
+53,2,The letters are written by my mother every day.,그 편지들은 매일 우리 엄마에 의해 쓰인다.,are written,are written / wrote / are writing,행위자가 by로 나오는 수동태 → be + 과거분사 (현재: are)
+54,2,The dishes are washed by the kitchen staff every day.,그 접시들은 매일 주방 직원들에 의해 씻긴다.,are,are / were / is,"주어 the dishes는 복수, 현재 → are"
+55,2,The problems are solved by Tom every morning.,그 문제들은 매일 아침 톰에 의해 해결된다.,solved,solved / solve / solving,수동태는 be + 과거분사 → solved (solve-solved-solved)
+56,2,The wallet was found by the police last night.,그 지갑은 어젯밤에 경찰에 의해 발견되었다.,was,was / is / were,"주어 the wallet는 단수, 과거 → was"
+57,2,The window was broken by the students last week.,그 창문은 지난주에 학생들에 의해 깨졌다.,was,was / is / were,"주어 the window는 단수, 과거 → was"
+58,2,The window was broken by the police yesterday.,그 창문은 어제 경찰에 의해 깨졌다.,was,was / is / were,"주어 the window는 단수, 과거 → was"
+59,2,The cars are washed by the teacher every week.,그 차들은 매주 선생님에 의해 세차된다.,are washed,are washed / washed / are washing,행위자가 by로 나오는 수동태 → be + 과거분사 (현재: are)
+60,2,The wallet is found by many people every day.,그 지갑은 매일 많은 사람들에 의해 발견된다.,is found,is found / found / is finding,행위자가 by로 나오는 수동태 → be + 과거분사 (현재: is)
+61,2,The letters were written by my uncle last year.,그 편지들은 작년에 삼촌에 의해 쓰였다.,were,were / are / was,"주어 the letters는 복수, 과거 → were"
+62,1,The house was built by my mother last year.,그 집은 작년에 우리 엄마에 의해 지어졌다.,was built,was built / built / was building,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+63,1,The machine was invented by many people last year.,그 기계는 작년에 많은 사람들에 의해 발명되었다.,was invented,was invented / invented / was inventing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+64,2,The map was drawn by the workers last week.,그 지도는 지난주에 일꾼들에 의해 그려졌다.,was,was / is / were,"주어 the map는 단수, 과거 → was"
+65,2,The shop is closed by Anna every day.,그 가게는 매일 안나에 의해 닫힌다.,is closed,is closed / closed / is closing,행위자가 by로 나오는 수동태 → be + 과거분사 (현재: is)
+66,2,The book is translated by Anna every day.,그 책은 매일 안나에 의해 번역된다.,translated,translated / translate / translating,수동태는 be + 과거분사 → translated (translate-translated-translated)
+67,2,The shop is closed by the workers every morning.,그 가게는 매일 아침 일꾼들에 의해 닫힌다.,is,is / was / are,"주어 the shop는 단수, 현재 → is"
+68,2,The dinner was cooked by my uncle last week.,그 저녁 식사는 지난주에 삼촌에 의해 요리되었다.,was,was / is / were,"주어 the dinner는 단수, 과거 → was"
+69,2,The cars were washed by the car wash staff last year.,그 차들은 작년에 세차장 직원들에 의해 세차되었다.,were,were / are / was,"주어 the cars는 복수, 과거 → were"
+70,1,The picture was painted by the police last night.,그 그림은 어젯밤에 경찰에 의해 그려졌다.,was painted,was painted / painted / was painting,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+71,2,The house is built by the students every day.,그 집은 매일 학생들에 의해 지어진다.,is,is / was / are,"주어 the house는 단수, 현재 → is"
+72,2,The dishes were washed by the kitchen staff last week.,그 접시들은 지난주에 주방 직원들에 의해 씻겼다.,washed,washed / wash / washing,수동태는 be + 과거분사 → washed (wash-washed-washed)
+73,2,The machine was invented by the workers last year.,그 기계는 작년에 일꾼들에 의해 발명되었다.,invented,invented / invent / inventing,수동태는 be + 과거분사 → invented (invent-invented-invented)
+74,2,The door is opened by my mother every day.,그 문은 매일 우리 엄마에 의해 열린다.,is,is / was / are,"주어 the door는 단수, 현재 → is"
+75,2,The dishes were washed by the kitchen staff last night.,그 접시들은 어젯밤에 주방 직원들에 의해 씻겼다.,washed,washed / wash / washing,수동태는 be + 과거분사 → washed (wash-washed-washed)
+76,2,The problems were solved by the workers last year.,그 문제들은 작년에 일꾼들에 의해 해결되었다.,solved,solved / solve / solving,수동태는 be + 과거분사 → solved (solve-solved-solved)
+77,1,The guests were invited by Anna last night.,그 손님들은 어젯밤에 안나에 의해 초대되었다.,were invited,were invited / invited / were inviting,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+78,2,The cakes are made by the police every day.,그 케이크들은 매일 경찰에 의해 만들어진다.,made,made / make / making,수동태는 be + 과거분사 → made (make-made-made)
+79,2,The cookies were eaten by the children last week.,그 쿠키들은 지난주에 아이들에 의해 먹혔다.,were,were / are / was,"주어 the cookies는 복수, 과거 → were"
+80,2,The shop is closed by the students every day.,그 가게는 매일 학생들에 의해 닫힌다.,closed,closed / close / closing,수동태는 be + 과거분사 → closed (close-closed-closed)
+81,1,The guests were invited by the students yesterday.,그 손님들은 어제 학생들에 의해 초대되었다.,were invited,were invited / invited / were inviting,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+82,2,The door was opened by Tom last year.,그 문은 작년에 톰에 의해 열렸다.,opened,opened / open / opening,수동태는 be + 과거분사 → opened (open-opened-opened)
+83,2,The trees are planted by the police every day.,그 나무들은 매일 경찰에 의해 심어진다.,are,are / were / is,"주어 the trees는 복수, 현재 → are"
+84,1,The book was translated by many people last night.,그 책은 어젯밤에 많은 사람들에 의해 번역되었다.,was translated,was translated / translated / was translating,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+85,2,The door is opened by the workers every morning.,그 문은 매일 아침 일꾼들에 의해 열린다.,is opened,is opened / opened / is opening,행위자가 by로 나오는 수동태 → be + 과거분사 (현재: is)
+86,2,The emails are sent by the office staff every day.,그 이메일들은 매일 사무실 직원들에 의해 전송된다.,sent,sent / send / sending,수동태는 be + 과거분사 → sent (send-sent-sent)
+87,2,The shop was closed by Anna last year.,그 가게는 작년에 안나에 의해 닫혔다.,was,was / is / were,"주어 the shop는 단수, 과거 → was"
+88,1,The bike was repaired by a mechanic last year.,그 자전거는 작년에 정비사에 의해 수리되었다.,was repaired,was repaired / repaired / was repairing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+89,2,The cakes are made by a baker every morning.,그 케이크들은 매일 아침 제빵사에 의해 만들어진다.,made,made / make / making,수동태는 be + 과거분사 → made (make-made-made)
+90,2,The emails were sent by Tom last night.,그 이메일들은 어젯밤에 톰에 의해 전송되었다.,were,were / are / was,"주어 the emails는 복수, 과거 → were"
+91,2,The shop was closed by the teacher last year.,그 가게는 작년에 선생님에 의해 닫혔다.,closed,closed / close / closing,수동태는 be + 과거분사 → closed (close-closed-closed)
+92,2,The tickets were sold by Anna last year.,그 표들은 작년에 안나에 의해 판매되었다.,were,were / are / was,"주어 the tickets는 복수, 과거 → were"
+93,2,The dishes are washed by the students every day.,그 접시들은 매일 학생들에 의해 씻긴다.,washed,washed / wash / washing,수동태는 be + 과거분사 → washed (wash-washed-washed)
+94,2,The emails are sent by the teacher every week.,그 이메일들은 매주 선생님에 의해 전송된다.,sent,sent / send / sending,수동태는 be + 과거분사 → sent (send-sent-sent)
+95,2,The house is built by the students every day.,그 집은 매일 학생들에 의해 지어진다.,is built,is built / built / is building,행위자가 by로 나오는 수동태 → be + 과거분사 (현재: is)
+96,1,The book was translated by my uncle last year.,그 책은 작년에 삼촌에 의해 번역되었다.,was translated,was translated / translated / was translating,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+97,2,The letters are written by my mother every day.,그 편지들은 매일 우리 엄마에 의해 쓰인다.,are,are / were / is,"주어 the letters는 복수, 현재 → are"
+98,2,The door is opened by Tom every week.,그 문은 매주 톰에 의해 열린다.,opened,opened / open / opening,수동태는 be + 과거분사 → opened (open-opened-opened)
+99,2,The cookies are eaten by the children every day.,그 쿠키들은 매일 아이들에 의해 먹힌다.,are eaten,are eaten / ate / are eating,행위자가 by로 나오는 수동태 → be + 과거분사 (현재: are)
+100,2,The book is translated by Anna every week.,그 책은 매주 안나에 의해 번역된다.,translated,translated / translate / translating,수동태는 be + 과거분사 → translated (translate-translated-translated)
+101,2,The bag was stolen by my uncle yesterday.,그 가방은 어제 삼촌에 의해 도난당했다.,was,was / is / were,"주어 the bag는 단수, 과거 → was"
+102,2,The letters were written by my mother last year.,그 편지들은 작년에 우리 엄마에 의해 쓰였다.,written,written / wrote / write,수동태는 be + 과거분사 → written (write-wrote-written)
+103,2,The room was cleaned by my mother yesterday.,그 방은 어제 우리 엄마에 의해 청소되었다.,cleaned,cleaned / clean / cleaning,수동태는 be + 과거분사 → cleaned (clean-cleaned-cleaned)
+104,2,The house was built by the teacher yesterday.,그 집은 어제 선생님에 의해 지어졌다.,built,built / build / building,수동태는 be + 과거분사 → built (build-built-built)
+105,2,The trees are planted by my mother every morning.,그 나무들은 매일 아침 우리 엄마에 의해 심어진다.,are,are / were / is,"주어 the trees는 복수, 현재 → are"
+106,1,The room was cleaned by the teacher last week.,그 방은 지난주에 선생님에 의해 청소되었다.,was cleaned,was cleaned / cleaned / was cleaning,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+107,2,The letters are written by the workers every morning.,그 편지들은 매일 아침 일꾼들에 의해 쓰인다.,are,are / were / is,"주어 the letters는 복수, 현재 → are"
+108,2,The door was opened by a security guard last night.,그 문은 어젯밤에 경비원에 의해 열렸다.,was,was / is / were,"주어 the door는 단수, 과거 → was"
+109,2,The shop is closed by the shop owner every week.,그 가게는 매주 가게 주인에 의해 닫힌다.,is,is / was / are,"주어 the shop는 단수, 현재 → is"
+110,2,The door is opened by my uncle every week.,그 문은 매주 삼촌에 의해 열린다.,is opened,is opened / opened / is opening,행위자가 by로 나오는 수동태 → be + 과거분사 (현재: is)
+111,2,The machine is invented by Tom every day.,그 기계는 매일 톰에 의해 발명된다.,is invented,is invented / invented / is inventing,행위자가 by로 나오는 수동태 → be + 과거분사 (현재: is)
+112,2,The bag was stolen by a thief last week.,그 가방은 지난주에 도둑에 의해 도난당했다.,was,was / is / were,"주어 the bag는 단수, 과거 → was"
+113,1,The map was drawn by the students last night.,그 지도는 어젯밤에 학생들에 의해 그려졌다.,was drawn,was drawn / drew / was drawing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+114,2,The picture is painted by the police every week.,그 그림은 매주 경찰에 의해 그려진다.,is,is / was / are,"주어 the picture는 단수, 현재 → is"
+115,2,The photos were taken by my uncle last night.,그 사진들은 어젯밤에 삼촌에 의해 찍혔다.,were,were / are / was,"주어 the photos는 복수, 과거 → were"
+116,2,The trees are planted by my uncle every day.,그 나무들은 매일 삼촌에 의해 심어진다.,planted,planted / plant / planting,수동태는 be + 과거분사 → planted (plant-planted-planted)
+117,1,The cars were washed by the teacher last night.,그 차들은 어젯밤에 선생님에 의해 세차되었다.,were washed,were washed / washed / were washing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+118,1,The letters were written by a student last night.,그 편지들은 어젯밤에 학생에 의해 쓰였다.,were written,were written / wrote / were writing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+119,2,The cakes are made by the teacher every week.,그 케이크들은 매주 선생님에 의해 만들어진다.,are made,are made / made / are making,행위자가 by로 나오는 수동태 → be + 과거분사 (현재: are)
+120,2,The dinner is cooked by many people every morning.,그 저녁 식사는 매일 아침 많은 사람들에 의해 요리된다.,is cooked,is cooked / cooked / is cooking,행위자가 by로 나오는 수동태 → be + 과거분사 (현재: is)
+121,2,The emails were sent by the teacher last week.,그 이메일들은 지난주에 선생님에 의해 전송되었다.,were,were / are / was,"주어 the emails는 복수, 과거 → were"
+122,2,The book was translated by my mother last night.,그 책은 어젯밤에 우리 엄마에 의해 번역되었다.,was,was / is / were,"주어 the book는 단수, 과거 → was"
+123,2,The letters are written by my uncle every day.,그 편지들은 매일 삼촌에 의해 쓰인다.,are written,are written / wrote / are writing,행위자가 by로 나오는 수동태 → be + 과거분사 (현재: are)
+124,2,The dinner was cooked by Anna yesterday.,그 저녁 식사는 어제 안나에 의해 요리되었다.,cooked,cooked / cook / cooking,수동태는 be + 과거분사 → cooked (cook-cooked-cooked)
+125,2,The cookies are eaten by the teacher every day.,그 쿠키들은 매일 선생님에 의해 먹힌다.,are,are / were / is,"주어 the cookies는 복수, 현재 → are"
+127,2,The shop was closed by many people yesterday.,그 가게는 어제 많은 사람들에 의해 닫혔다.,closed,closed / close / closing,수동태는 be + 과거분사 → closed (close-closed-closed)
+128,2,The cookies were eaten by the workers last year.,그 쿠키들은 작년에 일꾼들에 의해 먹혔다.,eaten,eaten / ate / eat,수동태는 be + 과거분사 → eaten (eat-ate-eaten)
+129,1,The house was built by the students last night.,그 집은 어젯밤에 학생들에 의해 지어졌다.,was built,was built / built / was building,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+130,2,The wallet is found by the students every week.,그 지갑은 매주 학생들에 의해 발견된다.,is found,is found / found / is finding,행위자가 by로 나오는 수동태 → be + 과거분사 (현재: is)
+131,2,The cars were washed by the car wash staff last week.,그 차들은 지난주에 세차장 직원들에 의해 세차되었다.,washed,washed / wash / washing,수동태는 be + 과거분사 → washed (wash-washed-washed)
+132,2,The dinner is cooked by Anna every morning.,그 저녁 식사는 매일 아침 안나에 의해 요리된다.,is,is / was / are,"주어 the dinner는 단수, 현재 → is"
+133,2,The house is built by many people every morning.,그 집은 매일 아침 많은 사람들에 의해 지어진다.,built,built / build / building,수동태는 be + 과거분사 → built (build-built-built)
+134,1,The letters were written by the police yesterday.,그 편지들은 어제 경찰에 의해 쓰였다.,were written,were written / wrote / were writing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+135,2,The tickets were sold by the students last night.,그 표들은 어젯밤에 학생들에 의해 판매되었다.,sold,sold / sell / selling,수동태는 be + 과거분사 → sold (sell-sold-sold)
+136,2,The letters were written by the students last week.,그 편지들은 지난주에 학생들에 의해 쓰였다.,were,were / are / was,"주어 the letters는 복수, 과거 → were"
+137,1,The cakes were made by a baker last year.,그 케이크들은 작년에 제빵사에 의해 만들어졌다.,were made,were made / made / were making,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+138,2,The cars are washed by the car wash staff every morning.,그 차들은 매일 아침 세차장 직원들에 의해 세차된다.,are washed,are washed / washed / are washing,행위자가 by로 나오는 수동태 → be + 과거분사 (현재: are)
+139,2,The guests are invited by my mother every week.,그 손님들은 매주 우리 엄마에 의해 초대된다.,are invited,are invited / invited / are inviting,행위자가 by로 나오는 수동태 → be + 과거분사 (현재: are)
+140,2,The bag is stolen by many people every day.,그 가방은 매일 많은 사람들에 의해 도난당한다.,stolen,stolen / stole / steal,수동태는 be + 과거분사 → stolen (steal-stole-stolen)
+141,2,The dishes are washed by the kitchen staff every day.,그 접시들은 매일 주방 직원들에 의해 씻긴다.,washed,washed / wash / washing,수동태는 be + 과거분사 → washed (wash-washed-washed)
+142,2,The house was built by my mother last year.,그 집은 작년에 우리 엄마에 의해 지어졌다.,built,built / build / building,수동태는 be + 과거분사 → built (build-built-built)
+143,1,The cars were washed by the car wash staff last night.,그 차들은 어젯밤에 세차장 직원들에 의해 세차되었다.,were washed,were washed / washed / were washing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+144,1,The letters were written by my uncle last week.,그 편지들은 지난주에 삼촌에 의해 쓰였다.,were written,were written / wrote / were writing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+145,1,The letters were written by my mother last night.,그 편지들은 어젯밤에 우리 엄마에 의해 쓰였다.,were written,were written / wrote / were writing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+146,1,The cars were washed by Anna last year.,그 차들은 작년에 안나에 의해 세차되었다.,were washed,were washed / washed / were washing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+147,1,The machine was invented by many people last night.,그 기계는 어젯밤에 많은 사람들에 의해 발명되었다.,was invented,was invented / invented / was inventing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+148,1,The cakes were made by my uncle yesterday.,그 케이크들은 어제 삼촌에 의해 만들어졌다.,were made,were made / made / were making,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+149,1,The cars were washed by the workers last night.,그 차들은 어젯밤에 일꾼들에 의해 세차되었다.,were washed,were washed / washed / were washing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+150,1,The machine was invented by the students yesterday.,그 기계는 어제 학생들에 의해 발명되었다.,was invented,was invented / invented / was inventing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+151,1,The cookies were eaten by the workers last night.,그 쿠키들은 어젯밤에 일꾼들에 의해 먹혔다.,were eaten,were eaten / ate / were eating,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+152,1,The dinner was cooked by the police last night.,그 저녁 식사는 어젯밤에 경찰에 의해 요리되었다.,was cooked,was cooked / cooked / was cooking,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+153,1,The cookies were eaten by the children last week.,그 쿠키들은 지난주에 아이들에 의해 먹혔다.,were eaten,were eaten / ate / were eating,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+154,1,The wallet was found by Anna last week.,그 지갑은 지난주에 안나에 의해 발견되었다.,was found,was found / found / was finding,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+155,1,The room was cleaned by Anna yesterday.,그 방은 어제 안나에 의해 청소되었다.,was cleaned,was cleaned / cleaned / was cleaning,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+156,1,The dinner was cooked by the chef yesterday.,그 저녁 식사는 어제 요리사에 의해 요리되었다.,was cooked,was cooked / cooked / was cooking,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+157,1,The bag was stolen by the police last week.,그 가방은 지난주에 경찰에 의해 도난당했다.,was stolen,was stolen / stole / was stealing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+158,1,The photos were taken by the workers last week.,그 사진들은 지난주에 일꾼들에 의해 찍혔다.,were taken,were taken / took / were taking,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+159,1,The trees were planted by the police yesterday.,그 나무들은 어제 경찰에 의해 심어졌다.,were planted,were planted / planted / were planting,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+160,1,The tickets were sold by Anna last week.,그 표들은 지난주에 안나에 의해 판매되었다.,were sold,were sold / sold / were selling,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+161,1,The house was built by many people last night.,그 집은 어젯밤에 많은 사람들에 의해 지어졌다.,was built,was built / built / was building,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+162,1,The room was cleaned by my uncle last year.,그 방은 작년에 삼촌에 의해 청소되었다.,was cleaned,was cleaned / cleaned / was cleaning,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+163,1,The letters were written by my mother yesterday.,그 편지들은 어제 우리 엄마에 의해 쓰였다.,were written,were written / wrote / were writing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+164,1,The map was drawn by the police yesterday.,그 지도는 어제 경찰에 의해 그려졌다.,was drawn,was drawn / drew / was drawing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+165,1,The cars were washed by Tom last night.,그 차들은 어젯밤에 톰에 의해 세차되었다.,were washed,were washed / washed / were washing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+166,1,The cakes were made by the police last year.,그 케이크들은 작년에 경찰에 의해 만들어졌다.,were made,were made / made / were making,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+167,1,The bag was stolen by my mother last year.,그 가방은 작년에 우리 엄마에 의해 도난당했다.,was stolen,was stolen / stole / was stealing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+168,1,The machine was invented by my uncle last week.,그 기계는 지난주에 삼촌에 의해 발명되었다.,was invented,was invented / invented / was inventing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+169,1,The book was translated by the police yesterday.,그 책은 어제 경찰에 의해 번역되었다.,was translated,was translated / translated / was translating,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+170,1,The map was drawn by many people last week.,그 지도는 지난주에 많은 사람들에 의해 그려졌다.,was drawn,was drawn / drew / was drawing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+171,1,The machine was invented by my uncle last night.,그 기계는 어젯밤에 삼촌에 의해 발명되었다.,was invented,was invented / invented / was inventing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+172,1,The cookies were eaten by Tom yesterday.,그 쿠키들은 어제 톰에 의해 먹혔다.,were eaten,were eaten / ate / were eating,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+173,1,The cookies were eaten by Anna last year.,그 쿠키들은 작년에 안나에 의해 먹혔다.,were eaten,were eaten / ate / were eating,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+174,1,The trees were planted by my uncle last night.,그 나무들은 어젯밤에 삼촌에 의해 심어졌다.,were planted,were planted / planted / were planting,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+175,1,The photos were taken by Tom last night.,그 사진들은 어젯밤에 톰에 의해 찍혔다.,were taken,were taken / took / were taking,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+176,1,The machine was invented by my uncle last year.,그 기계는 작년에 삼촌에 의해 발명되었다.,was invented,was invented / invented / was inventing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+177,1,The cars were washed by the car wash staff last year.,그 차들은 작년에 세차장 직원들에 의해 세차되었다.,were washed,were washed / washed / were washing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+179,1,The shop was closed by Tom last week.,그 가게는 지난주에 톰에 의해 닫혔다.,was closed,was closed / closed / was closing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+180,1,The room was cleaned by the police last night.,그 방은 어젯밤에 경찰에 의해 청소되었다.,was cleaned,was cleaned / cleaned / was cleaning,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+181,1,The cars were washed by the car wash staff last week.,그 차들은 지난주에 세차장 직원들에 의해 세차되었다.,were washed,were washed / washed / were washing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+182,1,The letters were written by Anna last night.,그 편지들은 어젯밤에 안나에 의해 쓰였다.,were written,were written / wrote / were writing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+183,1,The window was broken by the teacher yesterday.,그 창문은 어제 선생님에 의해 깨졌다.,was broken,was broken / broke / was breaking,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+184,1,The tickets were sold by many people last year.,그 표들은 작년에 많은 사람들에 의해 판매되었다.,were sold,were sold / sold / were selling,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+185,1,The guests were invited by my mother last week.,그 손님들은 지난주에 우리 엄마에 의해 초대되었다.,were invited,were invited / invited / were inviting,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+186,1,The shop was closed by my uncle last night.,그 가게는 어젯밤에 삼촌에 의해 닫혔다.,was closed,was closed / closed / was closing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+187,1,The cookies were eaten by the teacher last year.,그 쿠키들은 작년에 선생님에 의해 먹혔다.,were eaten,were eaten / ate / were eating,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+188,1,The letters were written by the workers last night.,그 편지들은 어젯밤에 일꾼들에 의해 쓰였다.,were written,were written / wrote / were writing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+189,1,The shop was closed by the shop owner yesterday.,그 가게는 어제 가게 주인에 의해 닫혔다.,was closed,was closed / closed / was closing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+190,1,The map was drawn by my mother last week.,그 지도는 지난주에 우리 엄마에 의해 그려졌다.,was drawn,was drawn / drew / was drawing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+191,1,The picture was painted by my uncle last night.,그 그림은 어젯밤에 삼촌에 의해 그려졌다.,was painted,was painted / painted / was painting,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+192,1,The room was cleaned by my uncle last night.,그 방은 어젯밤에 삼촌에 의해 청소되었다.,was cleaned,was cleaned / cleaned / was cleaning,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+193,1,The trees were planted by the teacher last week.,그 나무들은 지난주에 선생님에 의해 심어졌다.,were planted,were planted / planted / were planting,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+194,1,The cakes were made by a baker last week.,그 케이크들은 지난주에 제빵사에 의해 만들어졌다.,were made,were made / made / were making,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+195,1,The trees were planted by my uncle yesterday.,그 나무들은 어제 삼촌에 의해 심어졌다.,were planted,were planted / planted / were planting,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+196,1,The shop was closed by my mother yesterday.,그 가게는 어제 우리 엄마에 의해 닫혔다.,was closed,was closed / closed / was closing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+197,1,The door was opened by Tom last year.,그 문은 작년에 톰에 의해 열렸다.,was opened,was opened / opened / was opening,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+198,1,The bag was stolen by the students last night.,그 가방은 어젯밤에 학생들에 의해 도난당했다.,was stolen,was stolen / stole / was stealing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+199,1,The dinner was cooked by Anna yesterday.,그 저녁 식사는 어제 안나에 의해 요리되었다.,was cooked,was cooked / cooked / was cooking,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+200,1,The door was opened by many people last week.,그 문은 지난주에 많은 사람들에 의해 열렸다.,was opened,was opened / opened / was opening,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+201,1,The emails were sent by the students yesterday.,그 이메일들은 어제 학생들에 의해 전송되었다.,were sent,were sent / sent / were sending,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+202,1,The map was drawn by the police last year.,그 지도는 작년에 경찰에 의해 그려졌다.,was drawn,was drawn / drew / was drawing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+203,1,The window was broken by a famous artist last week.,그 창문은 지난주에 한 유명한 화가에 의해 깨졌다.,was broken,was broken / broke / was breaking,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+204,1,The bag was stolen by the police yesterday.,그 가방은 어제 경찰에 의해 도난당했다.,was stolen,was stolen / stole / was stealing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+205,1,The trees were planted by Tom last year.,그 나무들은 작년에 톰에 의해 심어졌다.,were planted,were planted / planted / were planting,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+207,1,The cakes were made by the teacher last year.,그 케이크들은 작년에 선생님에 의해 만들어졌다.,were made,were made / made / were making,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+208,1,The tickets were sold by the teacher last night.,그 표들은 어젯밤에 선생님에 의해 판매되었다.,were sold,were sold / sold / were selling,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+209,1,The picture was painted by Anna yesterday.,그 그림은 어제 안나에 의해 그려졌다.,was painted,was painted / painted / was painting,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+210,1,The meeting was held by Tom last week.,그 회의는 지난주에 톰에 의해 열렸다.,was held,was held / held / was holding,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+211,1,The problems were solved by my uncle yesterday.,그 문제들은 어제 삼촌에 의해 해결되었다.,were solved,were solved / solved / were solving,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+212,1,The emails were sent by Anna yesterday.,그 이메일들은 어제 안나에 의해 전송되었다.,were sent,were sent / sent / were sending,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+213,1,The shop was closed by the teacher last week.,그 가게는 지난주에 선생님에 의해 닫혔다.,was closed,was closed / closed / was closing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+214,1,The emails were sent by the workers yesterday.,그 이메일들은 어제 일꾼들에 의해 전송되었다.,were sent,were sent / sent / were sending,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+215,1,The door was opened by a security guard last year.,그 문은 작년에 경비원에 의해 열렸다.,was opened,was opened / opened / was opening,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+216,1,The dishes were washed by the kitchen staff last night.,그 접시들은 어젯밤에 주방 직원들에 의해 씻겼다.,were washed,were washed / washed / were washing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+217,1,The trees were planted by the police last night.,그 나무들은 어젯밤에 경찰에 의해 심어졌다.,were planted,were planted / planted / were planting,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: were)
+218,1,The book was translated by my mother last week.,그 책은 지난주에 우리 엄마에 의해 번역되었다.,was translated,was translated / translated / was translating,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+219,1,The dinner was cooked by the chef last year.,그 저녁 식사는 작년에 요리사에 의해 요리되었다.,was cooked,was cooked / cooked / was cooking,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+220,1,The bag was stolen by the teacher last year.,그 가방은 작년에 선생님에 의해 도난당했다.,was stolen,was stolen / stole / was stealing,행위자가 by로 나오는 수동태 → be + 과거분사 (과거: was)
+221,3,Was the window broken by the police yesterday?,그 창문은 어제 경찰에 의해 깨졌니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+222,3,Was the window broken by many people yesterday?,그 창문은 어제 많은 사람들에 의해 깨졌니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+223,3,Was the window broken by the teacher yesterday?,그 창문은 어제 선생님에 의해 깨졌니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+224,3,Was the window broken by my uncle yesterday?,그 창문은 어제 삼촌에 의해 깨졌니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+225,3,Were the letters written by a student yesterday?,그 편지들은 어제 학생에 의해 쓰였니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+226,3,Were the letters written by my mother yesterday?,그 편지들은 어제 우리 엄마에 의해 쓰였니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+227,3,Were the letters written by the teacher yesterday?,그 편지들은 어제 선생님에 의해 쓰였니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+228,3,Were the letters written by Anna yesterday?,그 편지들은 어제 안나에 의해 쓰였니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+229,3,Was the house built by the students yesterday?,그 집은 어제 학생들에 의해 지어졌니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+230,3,Was the house built by my uncle yesterday?,그 집은 어제 삼촌에 의해 지어졌니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+231,3,Was the house built by a famous artist yesterday?,그 집은 어제 한 유명한 화가에 의해 지어졌니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+232,3,Was the house built by the workers yesterday?,그 집은 어제 일꾼들에 의해 지어졌니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+233,3,Was the picture painted by my mother yesterday?,그 그림은 어제 우리 엄마에 의해 그려졌니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+234,3,Was the picture painted by the students yesterday?,그 그림은 어제 학생들에 의해 그려졌니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+235,3,Was the picture painted by the police yesterday?,그 그림은 어제 경찰에 의해 그려졌니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+236,3,Was the picture painted by the teacher yesterday?,그 그림은 어제 선생님에 의해 그려졌니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+237,3,Was the room cleaned by the students yesterday?,그 방은 어제 학생들에 의해 청소되었니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+238,3,Was the room cleaned by my uncle yesterday?,그 방은 어제 삼촌에 의해 청소되었니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+239,3,Was the room cleaned by a famous artist yesterday?,그 방은 어제 한 유명한 화가에 의해 청소되었니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+240,3,Was the room cleaned by the teacher yesterday?,그 방은 어제 선생님에 의해 청소되었니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+241,3,Were the cakes made by a baker yesterday?,그 케이크들은 어제 제빵사에 의해 만들어졌니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+242,3,Were the cakes made by Tom yesterday?,그 케이크들은 어제 톰에 의해 만들어졌니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+243,3,Were the cakes made by the students yesterday?,그 케이크들은 어제 학생들에 의해 만들어졌니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+244,3,Were the cakes made by Anna yesterday?,그 케이크들은 어제 안나에 의해 만들어졌니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+245,3,Was the door opened by the students yesterday?,그 문은 어제 학생들에 의해 열렸니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+246,3,Was the door opened by the teacher yesterday?,그 문은 어제 선생님에 의해 열렸니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+247,3,Was the door opened by Anna yesterday?,그 문은 어제 안나에 의해 열렸니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+248,3,Was the door opened by the workers yesterday?,그 문은 어제 일꾼들에 의해 열렸니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+249,3,Were the cars washed by my uncle yesterday?,그 차들은 어제 삼촌에 의해 세차되었니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+250,3,Were the cars washed by the students yesterday?,그 차들은 어제 학생들에 의해 세차되었니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+251,3,Were the cars washed by my mother yesterday?,그 차들은 어제 우리 엄마에 의해 세차되었니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+252,3,Were the cars washed by Anna yesterday?,그 차들은 어제 안나에 의해 세차되었니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+253,3,Was the bike repaired by the police yesterday?,그 자전거는 어제 경찰에 의해 수리되었니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+254,3,Was the bike repaired by my mother yesterday?,그 자전거는 어제 우리 엄마에 의해 수리되었니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+255,3,Was the bike repaired by the students yesterday?,그 자전거는 어제 학생들에 의해 수리되었니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+256,3,Was the bike repaired by the workers yesterday?,그 자전거는 어제 일꾼들에 의해 수리되었니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+257,3,Were the photos taken by my uncle yesterday?,그 사진들은 어제 삼촌에 의해 찍혔니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+258,3,Were the photos taken by the police yesterday?,그 사진들은 어제 경찰에 의해 찍혔니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+259,3,Were the photos taken by a famous artist yesterday?,그 사진들은 어제 한 유명한 화가에 의해 찍혔니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+260,3,Were the photos taken by the teacher yesterday?,그 사진들은 어제 선생님에 의해 찍혔니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+261,3,Were the trees planted by many people yesterday?,그 나무들은 어제 많은 사람들에 의해 심어졌니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+262,3,Were the trees planted by a famous artist yesterday?,그 나무들은 어제 한 유명한 화가에 의해 심어졌니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+263,3,Were the trees planted by my mother yesterday?,그 나무들은 어제 우리 엄마에 의해 심어졌니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+264,3,Were the trees planted by my uncle yesterday?,그 나무들은 어제 삼촌에 의해 심어졌니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+265,3,Was the dinner cooked by the chef yesterday?,그 저녁 식사는 어제 요리사에 의해 요리되었니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+266,3,Was the dinner cooked by my mother yesterday?,그 저녁 식사는 어제 우리 엄마에 의해 요리되었니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+267,3,Was the dinner cooked by the students yesterday?,그 저녁 식사는 어제 학생들에 의해 요리되었니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+268,3,Was the dinner cooked by my uncle yesterday?,그 저녁 식사는 어제 삼촌에 의해 요리되었니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+269,3,Were the emails sent by the students yesterday?,그 이메일들은 어제 학생들에 의해 전송되었니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+270,3,Were the emails sent by Tom yesterday?,그 이메일들은 어제 톰에 의해 전송되었니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+271,3,Were the emails sent by my mother yesterday?,그 이메일들은 어제 우리 엄마에 의해 전송되었니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+272,3,Were the emails sent by my uncle yesterday?,그 이메일들은 어제 삼촌에 의해 전송되었니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+273,3,Were the cookies eaten by my mother yesterday?,그 쿠키들은 어제 우리 엄마에 의해 먹혔니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+274,3,Were the cookies eaten by the students yesterday?,그 쿠키들은 어제 학생들에 의해 먹혔니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+275,3,Were the cookies eaten by a famous artist yesterday?,그 쿠키들은 어제 한 유명한 화가에 의해 먹혔니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+276,3,Were the cookies eaten by the teacher yesterday?,그 쿠키들은 어제 선생님에 의해 먹혔니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+277,3,Was the bag stolen by Anna yesterday?,그 가방은 어제 안나에 의해 도난당했니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+278,3,Was the bag stolen by the police yesterday?,그 가방은 어제 경찰에 의해 도난당했니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+279,3,Was the bag stolen by the teacher yesterday?,그 가방은 어제 선생님에 의해 도난당했니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+280,3,Was the bag stolen by the students yesterday?,그 가방은 어제 학생들에 의해 도난당했니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+281,3,Was the wallet found by the workers yesterday?,그 지갑은 어제 일꾼들에 의해 발견되었니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+282,3,Was the wallet found by the teacher yesterday?,그 지갑은 어제 선생님에 의해 발견되었니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+283,3,Was the wallet found by many people yesterday?,그 지갑은 어제 많은 사람들에 의해 발견되었니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+284,3,Was the wallet found by my mother yesterday?,그 지갑은 어제 우리 엄마에 의해 발견되었니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+285,3,Was the shop closed by Tom yesterday?,그 가게는 어제 톰에 의해 닫혔니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+286,3,Was the shop closed by Anna yesterday?,그 가게는 어제 안나에 의해 닫혔니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+287,3,Was the shop closed by the teacher yesterday?,그 가게는 어제 선생님에 의해 닫혔니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+288,3,Was the shop closed by the students yesterday?,그 가게는 어제 학생들에 의해 닫혔니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+289,3,Was the book translated by the students yesterday?,그 책은 어제 학생들에 의해 번역되었니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+290,3,Was the book translated by the police yesterday?,그 책은 어제 경찰에 의해 번역되었니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+291,3,Was the book translated by Tom yesterday?,그 책은 어제 톰에 의해 번역되었니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+292,3,Was the book translated by my mother yesterday?,그 책은 어제 우리 엄마에 의해 번역되었니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+293,3,Were the tickets sold by Tom yesterday?,그 표들은 어제 톰에 의해 판매되었니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+294,3,Were the tickets sold by a ticket clerk yesterday?,그 표들은 어제 매표 직원에 의해 판매되었니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+295,3,Were the tickets sold by the students yesterday?,그 표들은 어제 학생들에 의해 판매되었니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+296,3,Were the tickets sold by the police yesterday?,그 표들은 어제 경찰에 의해 판매되었니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+297,3,Were the problems solved by Anna yesterday?,그 문제들은 어제 안나에 의해 해결되었니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+298,3,Were the problems solved by the police yesterday?,그 문제들은 어제 경찰에 의해 해결되었니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+299,3,Were the problems solved by many people yesterday?,그 문제들은 어제 많은 사람들에 의해 해결되었니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+300,3,Were the problems solved by my mother yesterday?,그 문제들은 어제 우리 엄마에 의해 해결되었니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+301,3,Were the guests invited by the teacher yesterday?,그 손님들은 어제 선생님에 의해 초대되었니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+302,3,Were the guests invited by a famous artist yesterday?,그 손님들은 어제 한 유명한 화가에 의해 초대되었니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+303,3,Were the guests invited by the police yesterday?,그 손님들은 어제 경찰에 의해 초대되었니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+304,3,Were the guests invited by my uncle yesterday?,그 손님들은 어제 삼촌에 의해 초대되었니?,Were,Were / Did / Are,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+305,3,Was the meeting held by the teacher yesterday?,그 회의는 어제 선생님에 의해 열렸니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+306,3,Was the meeting held by many people yesterday?,그 회의는 어제 많은 사람들에 의해 열렸니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+307,3,Was the meeting held by Anna yesterday?,그 회의는 어제 안나에 의해 열렸니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+308,3,Was the meeting held by the students yesterday?,그 회의는 어제 학생들에 의해 열렸니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+309,3,Was the map drawn by my mother yesterday?,그 지도는 어제 우리 엄마에 의해 그려졌니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+310,3,Was the map drawn by a famous artist yesterday?,그 지도는 어제 한 유명한 화가에 의해 그려졌니?,Was,Was / Did / Is,수동태 과거 의문문 → Was/Were + 주어 + 과거분사
+311,1,This door was opened by Tom yesterday.,이 문은 어제 톰이 열었다.,was,was / is / were,과거 수동태: was/were + p.p.
+312,2,The work must be finished by tomorrow.,그 일은 내일까지 끝나야 한다.,be finished,be finished / finish / be finish,조동사 수동태: 조동사 + be + p.p.
+313,2,A new bridge will be built next year.,내년에 새 다리가 세워질 것이다.,will be,will be / will / is,미래 수동태: will be + p.p.
+315,3,He was given a book by his teacher.,그는 선생님께 책을 받았다.,by,by / to / for,행위자는 by + 명사
+316,3,The room was kept clean by her.,방은 그녀에 의해 깨끗하게 유지되었다.,clean,clean / cleanly / cleaning,5형식 수동태: 목적격보어(형용사)는 그대로 남아요.
+317,3,The dog was named Max by them.,그 개는 그들에 의해 맥스라고 이름 지어졌다.,by,by / for / to,name + 목적어 + 보어의 수동태: be named ~ by
+318,3,She was made to sing the song by the teacher.,그녀는 선생님이 시켜서 그 노래를 불렀다.,to sing,to sing / sing / singing,사역동사 수동태: be made to V
+319,2,The classroom will be cleaned tomorrow by the students.,교실은 내일 학생들에 의해 청소될 것이다.,will be cleaned,will be cleaned / will clean / will cleaned,미래의 수동태: will be + 과거분사(cleaned)
+320,1,The letter is sent every morning by Jisu.,그 편지는 매일 아침 지수에 의해 보내진다.,is sent,is sent / sends / was sent,현재의 수동태: am/is/are + 과거분사(sent)
+321,1,The picture is drawn every morning by a child.,그 그림은 매일 아침 한 아이에 의해 그려진다.,is drawn,is drawn / draws / was drawn,현재의 수동태: am/is/are + 과거분사(drawn)
+322,2,This room will be used next Sunday by the club.,이 방은 다음 일요일에 동아리에 의해 사용될 것이다.,will be used,will be used / will use / will used,미래의 수동태: will be + 과거분사(used)
+323,1,Many guests were invited two days ago by the mayor.,많은 손님들은 이틀 전에 시장에 의해 초대되었다.,were invited,were invited / were inviting / are invited,과거의 수동태: was/were + 과거분사(invited)
+324,1,These pictures are taken every day by my father.,이 사진들은 매일 아버지에 의해 찍힌다.,are taken,are taken / take / were taken,현재의 수동태: am/is/are + 과거분사(taken)
+325,1,The letter is sent on Sundays by Jisu.,그 편지는 일요일마다 지수에 의해 보내진다.,is sent,is sent / sends / was sent,현재의 수동태: am/is/are + 과거분사(sent)
+326,2,The car is washed by my brother.,그 차는 내 형에 의해 세차된다.,washed,washed / wash / washing,수동태는 be + 과거분사. 동사원형·-ing는 안 돼요.
+327,1,These pictures were taken two days ago by my father.,이 사진들은 이틀 전에 아버지에 의해 찍혔다.,were taken,were taken / took / are taken,과거의 수동태: was/were + 과거분사(taken)
+328,2,This book will be written next week by a famous writer.,이 책은 다음 주에 유명한 작가에 의해 쓰일 것이다.,will be written,will be written / will write / will written,미래의 수동태: will be + 과거분사(written)
+329,2,The letter will be sent next week by Jisu.,그 편지는 다음 주에 지수에 의해 보내질 것이다.,will be sent,will be sent / will send / will sent,미래의 수동태: will be + 과거분사(sent)
+330,1,My bike was fixed yesterday by my uncle.,내 자전거는 어제 삼촌에 의해 수리되었다.,was fixed,was fixed / was fixing / is fixed,과거의 수동태: was/were + 과거분사(fixed)
+331,1,These pictures were taken yesterday by my father.,이 사진들은 어제 아버지에 의해 찍혔다.,were taken,were taken / took / are taken,과거의 수동태: was/were + 과거분사(taken)
+332,2,The bridge will be built tomorrow by the workers.,그 다리는 내일 노동자들에 의해 지어질 것이다.,will be built,will be built / will build / will built,미래의 수동태: will be + 과거분사(built)
+333,1,This book is written on Sundays by a famous writer.,이 책은 일요일마다 유명한 작가에 의해 쓰인다.,is written,is written / writes / was written,현재의 수동태: am/is/are + 과거분사(written)
+334,3,This book was written by a famous writer.,이 책은 유명한 작가에 의해 쓰였다.,by,by / with / from,수동태에서 행위자(~에 의해)는 by + 행위자
+335,1,These pictures are taken every morning by my father.,이 사진들은 매일 아침 아버지에 의해 찍힌다.,are taken,are taken / take / were taken,현재의 수동태: am/is/are + 과거분사(taken)
+336,1,The door was opened yesterday by the guard.,문은 어제 경비원에 의해 열렸다.,was opened,was opened / was opening / is opened,과거의 수동태: was/were + 과거분사(opened)
+337,1,The bridge was built last night by the workers.,그 다리는 어젯밤에 노동자들에 의해 지어졌다.,was built,was built / was building / is built,과거의 수동태: was/were + 과거분사(built)
+338,2,The window will be broken tomorrow by Tom.,그 창문은 내일 톰에 의해 깨질 것이다.,will be broken,will be broken / will break / will broken,미래의 수동태: will be + 과거분사(broken)
+339,1,This room was used yesterday by the club.,이 방은 어제 동아리에 의해 사용되었다.,was used,was used / was using / is used,과거의 수동태: was/were + 과거분사(used)
+340,3,This room was used by the club.,이 방은 동아리에 의해 사용되었다.,by,by / with / from,수동태에서 행위자(~에 의해)는 by + 행위자
+341,1,The car is washed every morning by my brother.,그 차는 매일 아침 내 형에 의해 세차된다.,is washed,is washed / washes / was washed,현재의 수동태: am/is/are + 과거분사(washed)
+342,1,The bridge is built on Sundays by the workers.,그 다리는 일요일마다 노동자들에 의해 지어진다.,is built,is built / builds / was built,현재의 수동태: am/is/are + 과거분사(built)
+343,2,Many guests are invited by the mayor.,많은 손님들은 시장에 의해 초대된다.,invited,invited / invite / inviting,수동태는 be + 과거분사. 동사원형·-ing는 안 돼요.
+344,3,The wallet wasn't found by a boy.,지갑은 한 소년에 의해 발견되지 않았다.,found,found / find / finding,수동태 부정: be동사 + not + 과거분사
+345,2,My bike was fixed by my uncle.,내 자전거는 삼촌에 의해 수리되었다.,fixed,fixed / fix / fixing,수동태: be동사 뒤에는 과거분사
+346,1,The door is opened on Sundays by the guard.,문은 일요일마다 경비원에 의해 열린다.,is opened,is opened / opens / was opened,현재의 수동태: am/is/are + 과거분사(opened)
+347,2,The wallet will be found next week by a boy.,지갑은 다음 주에 한 소년에 의해 발견될 것이다.,will be found,will be found / will find / will found,미래의 수동태: will be + 과거분사(found)
+348,1,The tickets are sold every day by the staff.,표들은 매일 직원들에 의해 팔린다.,are sold,are sold / sell / were sold,현재의 수동태: am/is/are + 과거분사(sold)
+349,2,My bike will be fixed next week by my uncle.,내 자전거는 다음 주에 삼촌에 의해 수리될 것이다.,will be fixed,will be fixed / will fix / will fixed,미래의 수동태: will be + 과거분사(fixed)
+350,2,The wall will be painted tomorrow by Mina.,벽은 내일 미나에 의해 칠해질 것이다.,will be painted,will be painted / will paint / will painted,미래의 수동태: will be + 과거분사(painted)
+351,2,These cookies will be made tomorrow by my mother.,이 쿠키들은 내일 우리 어머니에 의해 만들어질 것이다.,will be made,will be made / will make / will made,미래의 수동태: will be + 과거분사(made)
+352,1,This book is written every day by a famous writer.,이 책은 매일 유명한 작가에 의해 쓰인다.,is written,is written / writes / was written,현재의 수동태: am/is/are + 과거분사(written)
+353,1,This room was used last week by the club.,이 방은 지난주에 동아리에 의해 사용되었다.,was used,was used / was using / is used,과거의 수동태: was/were + 과거분사(used)
+354,1,The tickets were sold two days ago by the staff.,표들은 이틀 전에 직원들에 의해 팔렸다.,were sold,were sold / were selling / are sold,과거의 수동태: was/were + 과거분사(sold)
+355,1,The door was opened last night by the guard.,문은 어젯밤에 경비원에 의해 열렸다.,was opened,was opened / was opening / is opened,과거의 수동태: was/were + 과거분사(opened)
+356,2,These pictures are taken by my father.,이 사진들은 아버지에 의해 찍힌다.,taken,taken / took / taking,수동태는 be + 과거분사. 동사원형·-ing는 안 돼요.
+357,3,The picture was drawn by a child.,그 그림은 한 아이에 의해 그려졌다.,by,by / with / from,수동태에서 행위자(~에 의해)는 by + 행위자
+358,3,Many guests weren't invited by the mayor.,많은 손님들은 시장에 의해 초대되지 않았다.,invited,invited / invite / inviting,수동태 부정: be동사 + not + 과거분사
+359,1,These pictures were taken last week by my father.,이 사진들은 지난주에 아버지에 의해 찍혔다.,were taken,were taken / took / are taken,과거의 수동태: was/were + 과거분사(taken)
+360,3,The letter was sent by Jisu.,그 편지는 지수에 의해 보내졌다.,by,by / with / from,수동태에서 행위자(~에 의해)는 by + 행위자
+361,3,These cookies were made by my mother.,이 쿠키들은 우리 어머니에 의해 만들어졌다.,by,by / with / from,수동태에서 행위자(~에 의해)는 by + 행위자
+362,3,The car wasn't washed by my brother.,그 차는 내 형에 의해 세차되지 않았다.,washed,washed / wash / washing,수동태 부정: be동사 + not + 과거분사
+363,1,These pictures are taken on Sundays by my father.,이 사진들은 일요일마다 아버지에 의해 찍힌다.,are taken,are taken / take / were taken,현재의 수동태: am/is/are + 과거분사(taken)
+364,3,The bridge wasn't built by the workers.,그 다리는 노동자들에 의해 지어지지 않았다.,built,built / build / building,수동태 부정: be동사 + not + 과거분사
+365,2,The window is broken by Tom.,그 창문은 톰에 의해 깨진다.,broken,broken / broke / breaking,수동태는 be + 과거분사. 동사원형·-ing는 안 돼요.
+366,1,Many guests were invited yesterday by the mayor.,많은 손님들은 어제 시장에 의해 초대되었다.,were invited,were invited / were inviting / are invited,과거의 수동태: was/were + 과거분사(invited)
+367,1,The wallet is found every morning by a boy.,지갑은 매일 아침 한 소년에 의해 발견된다.,is found,is found / finds / was found,현재의 수동태: am/is/are + 과거분사(found)
+368,1,Many guests are invited on Sundays by the mayor.,많은 손님들은 일요일마다 시장에 의해 초대된다.,are invited,are invited / invite / were invited,현재의 수동태: am/is/are + 과거분사(invited)
+369,1,The wallet was found last week by a boy.,지갑은 지난주에 한 소년에 의해 발견되었다.,was found,was found / was finding / is found,과거의 수동태: was/were + 과거분사(found)
+370,1,The classroom was cleaned last night by the students.,교실은 어젯밤에 학생들에 의해 청소되었다.,was cleaned,was cleaned / was cleaning / is cleaned,과거의 수동태: was/were + 과거분사(cleaned)
+371,2,The classroom was cleaned by the students.,교실은 학생들에 의해 청소되었다.,cleaned,cleaned / clean / cleaning,수동태: be동사 뒤에는 과거분사
+372,2,The bridge will be built next week by the workers.,그 다리는 다음 주에 노동자들에 의해 지어질 것이다.,will be built,will be built / will build / will built,미래의 수동태: will be + 과거분사(built)
+373,1,My bike is fixed on Sundays by my uncle.,내 자전거는 일요일마다 삼촌에 의해 수리된다.,is fixed,is fixed / fixes / was fixed,현재의 수동태: am/is/are + 과거분사(fixed)
+374,3,The cake was eaten by the kids.,케이크는 아이들에 의해 먹혔다.,by,by / with / from,수동태에서 행위자(~에 의해)는 by + 행위자
+375,1,The bridge is built every morning by the workers.,그 다리는 매일 아침 노동자들에 의해 지어진다.,is built,is built / builds / was built,현재의 수동태: am/is/are + 과거분사(built)
+376,1,The cake was eaten last night by the kids.,케이크는 어젯밤에 아이들에 의해 먹혔다.,was eaten,was eaten / ate / is eaten,과거의 수동태: was/were + 과거분사(eaten)
+377,1,The meeting was called two days ago by the principal.,그 회의는 이틀 전에 교장 선생님에 의해 소집되었다.,was called,was called / was calling / is called,과거의 수동태: was/were + 과거분사(called)
+378,1,The tickets are sold every morning by the staff.,표들은 매일 아침 직원들에 의해 팔린다.,are sold,are sold / sell / were sold,현재의 수동태: am/is/are + 과거분사(sold)
+379,1,The letter was sent yesterday by Jisu.,그 편지는 어제 지수에 의해 보내졌다.,was sent,was sent / was sending / is sent,과거의 수동태: was/were + 과거분사(sent)
+380,1,My bike is fixed every day by my uncle.,내 자전거는 매일 삼촌에 의해 수리된다.,is fixed,is fixed / fixes / was fixed,현재의 수동태: am/is/are + 과거분사(fixed)
+381,2,These cookies will be made next Sunday by my mother.,이 쿠키들은 다음 일요일에 우리 어머니에 의해 만들어질 것이다.,will be made,will be made / will make / will made,미래의 수동태: will be + 과거분사(made)
+382,1,The car was washed yesterday by my brother.,그 차는 어제 내 형에 의해 세차되었다.,was washed,was washed / was washing / is washed,과거의 수동태: was/were + 과거분사(washed)
+383,1,The window was broken last night by Tom.,그 창문은 어젯밤에 톰에 의해 깨졌다.,was broken,was broken / broke / is broken,과거의 수동태: was/were + 과거분사(broken)
+384,2,The car will be washed tomorrow by my brother.,그 차는 내일 내 형에 의해 세차될 것이다.,will be washed,will be washed / will wash / will washed,미래의 수동태: will be + 과거분사(washed)
+385,2,The wallet will be found tomorrow by a boy.,지갑은 내일 한 소년에 의해 발견될 것이다.,will be found,will be found / will find / will found,미래의 수동태: will be + 과거분사(found)
+386,2,My bike will be fixed tomorrow by my uncle.,내 자전거는 내일 삼촌에 의해 수리될 것이다.,will be fixed,will be fixed / will fix / will fixed,미래의 수동태: will be + 과거분사(fixed)
+387,1,These pictures were taken last night by my father.,이 사진들은 어젯밤에 아버지에 의해 찍혔다.,were taken,were taken / took / are taken,과거의 수동태: was/were + 과거분사(taken)
+388,1,My bike is fixed every morning by my uncle.,내 자전거는 매일 아침 삼촌에 의해 수리된다.,is fixed,is fixed / fixes / was fixed,현재의 수동태: am/is/are + 과거분사(fixed)
+389,3,The meeting was called by the principal.,그 회의는 교장 선생님에 의해 소집되었다.,by,by / with / from,수동태에서 행위자(~에 의해)는 by + 행위자
+390,1,The classroom was cleaned last week by the students.,교실은 지난주에 학생들에 의해 청소되었다.,was cleaned,was cleaned / was cleaning / is cleaned,과거의 수동태: was/were + 과거분사(cleaned)
+391,2,The door will be opened next week by the guard.,문은 다음 주에 경비원에 의해 열릴 것이다.,will be opened,will be opened / will open / will opened,미래의 수동태: will be + 과거분사(opened)
+392,1,The classroom is cleaned on Sundays by the students.,교실은 일요일마다 학생들에 의해 청소된다.,is cleaned,is cleaned / cleans / was cleaned,현재의 수동태: am/is/are + 과거분사(cleaned)
+393,1,The door was opened last week by the guard.,문은 지난주에 경비원에 의해 열렸다.,was opened,was opened / was opening / is opened,과거의 수동태: was/were + 과거분사(opened)
+394,2,My bike is fixed by my uncle.,내 자전거는 삼촌에 의해 수리된다.,fixed,fixed / fix / fixing,수동태는 be + 과거분사. 동사원형·-ing는 안 돼요.
+395,1,The cake was eaten two days ago by the kids.,케이크는 이틀 전에 아이들에 의해 먹혔다.,was eaten,was eaten / ate / is eaten,과거의 수동태: was/were + 과거분사(eaten)
+396,1,This room was used two days ago by the club.,이 방은 이틀 전에 동아리에 의해 사용되었다.,was used,was used / was using / is used,과거의 수동태: was/were + 과거분사(used)
+397,1,The classroom is cleaned every morning by the students.,교실은 매일 아침 학생들에 의해 청소된다.,is cleaned,is cleaned / cleans / was cleaned,현재의 수동태: am/is/are + 과거분사(cleaned)
+398,2,The classroom will be cleaned next Sunday by the students.,교실은 다음 일요일에 학생들에 의해 청소될 것이다.,will be cleaned,will be cleaned / will clean / will cleaned,미래의 수동태: will be + 과거분사(cleaned)
+399,1,This room is used every morning by the club.,이 방은 매일 아침 동아리에 의해 사용된다.,is used,is used / uses / was used,현재의 수동태: am/is/are + 과거분사(used)
+400,2,The cake is eaten by the kids.,케이크는 아이들에 의해 먹힌다.,eaten,eaten / ate / eating,수동태는 be + 과거분사. 동사원형·-ing는 안 돼요.
+401,3,These cookies weren't made by my mother.,이 쿠키들은 우리 어머니에 의해 만들어지지 않았다.,made,made / make / making,수동태 부정: be동사 + not + 과거분사
+402,2,The meeting was called by the principal.,그 회의는 교장 선생님에 의해 소집되었다.,called,called / call / calling,수동태: be동사 뒤에는 과거분사
+403,2,The cake was eaten by the kids.,케이크는 아이들에 의해 먹혔다.,eaten,eaten / ate / eat,수동태: be동사 뒤에는 과거분사
+404,1,The wallet was found last night by a boy.,지갑은 어젯밤에 한 소년에 의해 발견되었다.,was found,was found / was finding / is found,과거의 수동태: was/were + 과거분사(found)
+405,1,The letter is sent every day by Jisu.,그 편지는 매일 지수에 의해 보내진다.,is sent,is sent / sends / was sent,현재의 수동태: am/is/are + 과거분사(sent)
+406,1,These cookies were made last week by my mother.,이 쿠키들은 지난주에 우리 어머니에 의해 만들어졌다.,were made,were made / were making / are made,과거의 수동태: was/were + 과거분사(made)
+407,3,My bike wasn't fixed by my uncle.,내 자전거는 삼촌에 의해 수리되지 않았다.,fixed,fixed / fix / fixing,수동태 부정: be동사 + not + 과거분사
+408,1,The wall was painted two days ago by Mina.,벽은 이틀 전에 미나에 의해 칠해졌다.,was painted,was painted / was painting / is painted,과거의 수동태: was/were + 과거분사(painted)
+409,1,The wall is painted every morning by Mina.,벽은 매일 아침 미나에 의해 칠해진다.,is painted,is painted / paints / was painted,현재의 수동태: am/is/are + 과거분사(painted)
+410,1,Many guests are invited every morning by the mayor.,많은 손님들은 매일 아침 시장에 의해 초대된다.,are invited,are invited / invite / were invited,현재의 수동태: am/is/are + 과거분사(invited)
+411,3,The classroom wasn't cleaned by the students.,교실은 학생들에 의해 청소되지 않았다.,cleaned,cleaned / clean / cleaning,수동태 부정: be동사 + not + 과거분사
+412,3,The door was opened by the guard.,문은 경비원에 의해 열렸다.,by,by / with / from,수동태에서 행위자(~에 의해)는 by + 행위자
+413,3,The bridge was built by the workers.,그 다리는 노동자들에 의해 지어졌다.,by,by / with / from,수동태에서 행위자(~에 의해)는 by + 행위자
+414,2,The picture was drawn by a child.,그 그림은 한 아이에 의해 그려졌다.,drawn,drawn / drew / draw,수동태: be동사 뒤에는 과거분사
+415,1,The car is washed on Sundays by my brother.,그 차는 일요일마다 내 형에 의해 세차된다.,is washed,is washed / washes / was washed,현재의 수동태: am/is/are + 과거분사(washed)
+416,1,The letter was sent two days ago by Jisu.,그 편지는 이틀 전에 지수에 의해 보내졌다.,was sent,was sent / was sending / is sent,과거의 수동태: was/were + 과거분사(sent)
+417,2,The door will be opened next Sunday by the guard.,문은 다음 일요일에 경비원에 의해 열릴 것이다.,will be opened,will be opened / will open / will opened,미래의 수동태: will be + 과거분사(opened)
+418,2,The picture will be drawn tomorrow by a child.,그 그림은 내일 한 아이에 의해 그려질 것이다.,will be drawn,will be drawn / will draw / will drawn,미래의 수동태: will be + 과거분사(drawn)
+419,2,These pictures will be taken next week by my father.,이 사진들은 다음 주에 아버지에 의해 찍힐 것이다.,will be taken,will be taken / will take / will taken,미래의 수동태: will be + 과거분사(taken)
+420,1,This book was written two days ago by a famous writer.,이 책은 이틀 전에 유명한 작가에 의해 쓰였다.,was written,was written / wrote / is written,과거의 수동태: was/were + 과거분사(written)
+421,1,The tickets were sold last week by the staff.,표들은 지난주에 직원들에 의해 팔렸다.,were sold,were sold / were selling / are sold,과거의 수동태: was/were + 과거분사(sold)
+422,2,The door is opened by the guard.,문은 경비원에 의해 열린다.,opened,opened / open / opening,수동태는 be + 과거분사. 동사원형·-ing는 안 돼요.
+423,2,This room was used by the club.,이 방은 동아리에 의해 사용되었다.,used,used / use / using,수동태: be동사 뒤에는 과거분사
+424,1,These cookies are made every morning by my mother.,이 쿠키들은 매일 아침 우리 어머니에 의해 만들어진다.,are made,are made / make / were made,현재의 수동태: am/is/are + 과거분사(made)
+425,2,The wall was painted by Mina.,벽은 미나에 의해 칠해졌다.,painted,painted / paint / painting,수동태: be동사 뒤에는 과거분사
+426,1,The classroom is cleaned every day by the students.,교실은 매일 학생들에 의해 청소된다.,is cleaned,is cleaned / cleans / was cleaned,현재의 수동태: am/is/are + 과거분사(cleaned)
+427,1,The window was broken last week by Tom.,그 창문은 지난주에 톰에 의해 깨졌다.,was broken,was broken / broke / is broken,과거의 수동태: was/were + 과거분사(broken)
+428,1,These cookies were made last night by my mother.,이 쿠키들은 어젯밤에 우리 어머니에 의해 만들어졌다.,were made,were made / were making / are made,과거의 수동태: was/were + 과거분사(made)
+429,2,The door was opened by the guard.,문은 경비원에 의해 열렸다.,opened,opened / open / opening,수동태: be동사 뒤에는 과거분사
+430,2,This book is written by a famous writer.,이 책은 유명한 작가에 의해 쓰인다.,written,written / wrote / writing,수동태는 be + 과거분사. 동사원형·-ing는 안 돼요.
+431,1,The cake is eaten every day by the kids.,케이크는 매일 아이들에 의해 먹힌다.,is eaten,is eaten / eats / was eaten,현재의 수동태: am/is/are + 과거분사(eaten)
+432,2,The window will be broken next week by Tom.,그 창문은 다음 주에 톰에 의해 깨질 것이다.,will be broken,will be broken / will break / will broken,미래의 수동태: will be + 과거분사(broken)
+433,3,The window wasn't broken by Tom.,그 창문은 톰에 의해 깨지지 않았다.,broken,broken / broke / break,수동태 부정: be동사 + not + 과거분사
+434,1,The wallet was found two days ago by a boy.,지갑은 이틀 전에 한 소년에 의해 발견되었다.,was found,was found / was finding / is found,과거의 수동태: was/were + 과거분사(found)
+435,1,The window is broken on Sundays by Tom.,그 창문은 일요일마다 톰에 의해 깨진다.,is broken,is broken / breaks / was broken,현재의 수동태: am/is/are + 과거분사(broken)
+436,2,This book will be written next Sunday by a famous writer.,이 책은 다음 일요일에 유명한 작가에 의해 쓰일 것이다.,will be written,will be written / will write / will written,미래의 수동태: will be + 과거분사(written)
+437,2,The letter will be sent tomorrow by Jisu.,그 편지는 내일 지수에 의해 보내질 것이다.,will be sent,will be sent / will send / will sent,미래의 수동태: will be + 과거분사(sent)
+438,2,Many guests will be invited tomorrow by the mayor.,많은 손님들은 내일 시장에 의해 초대될 것이다.,will be invited,will be invited / will invite / will invited,미래의 수동태: will be + 과거분사(invited)
+439,2,The meeting will be called next Sunday by the principal.,그 회의는 다음 일요일에 교장 선생님에 의해 소집될 것이다.,will be called,will be called / will call / will called,미래의 수동태: will be + 과거분사(called)
+440,1,The meeting is called every morning by the principal.,그 회의는 매일 아침 교장 선생님에 의해 소집된다.,is called,is called / calls / was called,현재의 수동태: am/is/are + 과거분사(called)
+441,3,The cake wasn't eaten by the kids.,케이크는 아이들에 의해 먹혔지 않았다.,eaten,eaten / ate / eat,수동태 부정: be동사 + not + 과거분사
+442,2,The window will be broken next Sunday by Tom.,그 창문은 다음 일요일에 톰에 의해 깨질 것이다.,will be broken,will be broken / will break / will broken,미래의 수동태: will be + 과거분사(broken)
+443,2,The cake will be eaten next Sunday by the kids.,케이크는 다음 일요일에 아이들에 의해 먹힐 것이다.,will be eaten,will be eaten / will eat / will eaten,미래의 수동태: will be + 과거분사(eaten)
+444,1,The wallet is found on Sundays by a boy.,지갑은 일요일마다 한 소년에 의해 발견된다.,is found,is found / finds / was found,현재의 수동태: am/is/are + 과거분사(found)
+445,1,The door is opened every morning by the guard.,문은 매일 아침 경비원에 의해 열린다.,is opened,is opened / opens / was opened,현재의 수동태: am/is/are + 과거분사(opened)
+446,3,This book wasn't written by a famous writer.,이 책은 유명한 작가에 의해 쓰이지 않았다.,written,written / wrote / write,수동태 부정: be동사 + not + 과거분사
+447,2,The tickets are sold by the staff.,표들은 직원들에 의해 팔린다.,sold,sold / sell / selling,수동태는 be + 과거분사. 동사원형·-ing는 안 돼요.
+448,2,The window was broken by Tom.,그 창문은 톰에 의해 깨졌다.,broken,broken / broke / break,수동태: be동사 뒤에는 과거분사
+449,3,The window was broken by Tom.,그 창문은 톰에 의해 깨졌다.,by,by / with / from,수동태에서 행위자(~에 의해)는 by + 행위자
+450,1,The cake is eaten on Sundays by the kids.,케이크는 일요일마다 아이들에 의해 먹힌다.,is eaten,is eaten / eats / was eaten,현재의 수동태: am/is/are + 과거분사(eaten)
+451,2,These pictures will be taken tomorrow by my father.,이 사진들은 내일 아버지에 의해 찍힐 것이다.,will be taken,will be taken / will take / will taken,미래의 수동태: will be + 과거분사(taken)
+452,1,The wallet was found yesterday by a boy.,지갑은 어제 한 소년에 의해 발견되었다.,was found,was found / was finding / is found,과거의 수동태: was/were + 과거분사(found)
+453,1,The bridge was built yesterday by the workers.,그 다리는 어제 노동자들에 의해 지어졌다.,was built,was built / was building / is built,과거의 수동태: was/were + 과거분사(built)
+454,1,The wall was painted last night by Mina.,벽은 어젯밤에 미나에 의해 칠해졌다.,was painted,was painted / was painting / is painted,과거의 수동태: was/were + 과거분사(painted)
+455,1,Many guests were invited last night by the mayor.,많은 손님들은 어젯밤에 시장에 의해 초대되었다.,were invited,were invited / were inviting / are invited,과거의 수동태: was/were + 과거분사(invited)
+456,2,The cake will be eaten next week by the kids.,케이크는 다음 주에 아이들에 의해 먹힐 것이다.,will be eaten,will be eaten / will eat / will eaten,미래의 수동태: will be + 과거분사(eaten)
+457,1,The picture was drawn last night by a child.,그 그림은 어젯밤에 한 아이에 의해 그려졌다.,was drawn,was drawn / drew / is drawn,과거의 수동태: was/were + 과거분사(drawn)
+458,2,This book was written by a famous writer.,이 책은 유명한 작가에 의해 쓰였다.,written,written / wrote / write,수동태: be동사 뒤에는 과거분사
+459,2,The wallet is found by a boy.,지갑은 한 소년에 의해 발견된다.,found,found / find / finding,수동태는 be + 과거분사. 동사원형·-ing는 안 돼요.
+460,2,The meeting will be called next week by the principal.,그 회의는 다음 주에 교장 선생님에 의해 소집될 것이다.,will be called,will be called / will call / will called,미래의 수동태: will be + 과거분사(called)
+461,2,The wallet will be found next Sunday by a boy.,지갑은 다음 일요일에 한 소년에 의해 발견될 것이다.,will be found,will be found / will find / will found,미래의 수동태: will be + 과거분사(found)
+462,3,The picture wasn't drawn by a child.,그 그림은 한 아이에 의해 그려지지 않았다.,drawn,drawn / drew / draw,수동태 부정: be동사 + not + 과거분사
+463,3,My bike was fixed by my uncle.,내 자전거는 삼촌에 의해 수리되었다.,by,by / with / from,수동태에서 행위자(~에 의해)는 by + 행위자
+464,1,The car was washed two days ago by my brother.,그 차는 이틀 전에 내 형에 의해 세차되었다.,was washed,was washed / was washing / is washed,과거의 수동태: was/were + 과거분사(washed)
+465,2,The letter was sent by Jisu.,그 편지는 지수에 의해 보내졌다.,sent,sent / send / sending,수동태: be동사 뒤에는 과거분사
+466,3,The classroom was cleaned by the students.,교실은 학생들에 의해 청소되었다.,by,by / with / from,수동태에서 행위자(~에 의해)는 by + 행위자
+467,1,The meeting is called every day by the principal.,그 회의는 매일 교장 선생님에 의해 소집된다.,is called,is called / calls / was called,현재의 수동태: am/is/are + 과거분사(called)
+468,1,These cookies are made on Sundays by my mother.,이 쿠키들은 일요일마다 우리 어머니에 의해 만들어진다.,are made,are made / make / were made,현재의 수동태: am/is/are + 과거분사(made)
+469,2,The car will be washed next Sunday by my brother.,그 차는 다음 일요일에 내 형에 의해 세차될 것이다.,will be washed,will be washed / will wash / will washed,미래의 수동태: will be + 과거분사(washed)
+470,3,The wall was painted by Mina.,벽은 미나에 의해 칠해졌다.,by,by / with / from,수동태에서 행위자(~에 의해)는 by + 행위자
+471,2,The tickets will be sold tomorrow by the staff.,표들은 내일 직원들에 의해 팔릴 것이다.,will be sold,will be sold / will sell / will sold,미래의 수동태: will be + 과거분사(sold)
+472,1,The meeting was called last night by the principal.,그 회의는 어젯밤에 교장 선생님에 의해 소집되었다.,was called,was called / was calling / is called,과거의 수동태: was/were + 과거분사(called)
+473,2,Many guests will be invited next Sunday by the mayor.,많은 손님들은 다음 일요일에 시장에 의해 초대될 것이다.,will be invited,will be invited / will invite / will invited,미래의 수동태: will be + 과거분사(invited)
+474,2,Many guests were invited by the mayor.,많은 손님들은 시장에 의해 초대되었다.,invited,invited / invite / inviting,수동태: be동사 뒤에는 과거분사
+475,1,The car is washed every day by my brother.,그 차는 매일 내 형에 의해 세차된다.,is washed,is washed / washes / was washed,현재의 수동태: am/is/are + 과거분사(washed)
+476,2,This room will be used next week by the club.,이 방은 다음 주에 동아리에 의해 사용될 것이다.,will be used,will be used / will use / will used,미래의 수동태: will be + 과거분사(used)
+477,1,The picture was drawn two days ago by a child.,그 그림은 이틀 전에 한 아이에 의해 그려졌다.,was drawn,was drawn / drew / is drawn,과거의 수동태: was/were + 과거분사(drawn)
+478,1,This book is written every morning by a famous writer.,이 책은 매일 아침 유명한 작가에 의해 쓰인다.,is written,is written / writes / was written,현재의 수동태: am/is/are + 과거분사(written)
+479,2,The wall will be painted next Sunday by Mina.,벽은 다음 일요일에 미나에 의해 칠해질 것이다.,will be painted,will be painted / will paint / will painted,미래의 수동태: will be + 과거분사(painted)
+480,1,This room was used last night by the club.,이 방은 어젯밤에 동아리에 의해 사용되었다.,was used,was used / was using / is used,과거의 수동태: was/were + 과거분사(used)
+481,3,The tickets were sold by the staff.,표들은 직원들에 의해 팔렸다.,by,by / with / from,수동태에서 행위자(~에 의해)는 by + 행위자
+482,2,The meeting will be called tomorrow by the principal.,그 회의는 내일 교장 선생님에 의해 소집될 것이다.,will be called,will be called / will call / will called,미래의 수동태: will be + 과거분사(called)
+483,1,The tickets were sold yesterday by the staff.,표들은 어제 직원들에 의해 팔렸다.,were sold,were sold / were selling / are sold,과거의 수동태: was/were + 과거분사(sold)
+484,3,The door wasn't opened by the guard.,문은 경비원에 의해 열렸지 않았다.,opened,opened / open / opening,수동태 부정: be동사 + not + 과거분사
+485,2,The tickets were sold by the staff.,표들은 직원들에 의해 팔렸다.,sold,sold / sell / selling,수동태: be동사 뒤에는 과거분사
+486,2,These pictures will be taken next Sunday by my father.,이 사진들은 다음 일요일에 아버지에 의해 찍힐 것이다.,will be taken,will be taken / will take / will taken,미래의 수동태: will be + 과거분사(taken)
+487,2,The classroom will be cleaned next week by the students.,교실은 다음 주에 학생들에 의해 청소될 것이다.,will be cleaned,will be cleaned / will clean / will cleaned,미래의 수동태: will be + 과거분사(cleaned)
+488,1,These cookies were made yesterday by my mother.,이 쿠키들은 어제 우리 어머니에 의해 만들어졌다.,were made,were made / were making / are made,과거의 수동태: was/were + 과거분사(made)
+489,2,The bridge will be built next Sunday by the workers.,그 다리는 다음 일요일에 노동자들에 의해 지어질 것이다.,will be built,will be built / will build / will built,미래의 수동태: will be + 과거분사(built)
+490,1,The window is broken every day by Tom.,그 창문은 매일 톰에 의해 깨진다.,is broken,is broken / breaks / was broken,현재의 수동태: am/is/are + 과거분사(broken)
+491,2,The picture will be drawn next week by a child.,그 그림은 다음 주에 한 아이에 의해 그려질 것이다.,will be drawn,will be drawn / will draw / will drawn,미래의 수동태: will be + 과거분사(drawn)
+492,1,The car was washed last week by my brother.,그 차는 지난주에 내 형에 의해 세차되었다.,was washed,was washed / was washing / is washed,과거의 수동태: was/were + 과거분사(washed)
+493,1,The picture was drawn last week by a child.,그 그림은 지난주에 한 아이에 의해 그려졌다.,was drawn,was drawn / drew / is drawn,과거의 수동태: was/were + 과거분사(drawn)
+494,1,The wallet is found every day by a boy.,지갑은 매일 한 소년에 의해 발견된다.,is found,is found / finds / was found,현재의 수동태: am/is/are + 과거분사(found)
+495,2,The classroom is cleaned by the students.,교실은 학생들에 의해 청소된다.,cleaned,cleaned / clean / cleaning,수동태는 be + 과거분사. 동사원형·-ing는 안 돼요.
+496,2,The picture is drawn by a child.,그 그림은 한 아이에 의해 그려진다.,drawn,drawn / drew / drawing,수동태는 be + 과거분사. 동사원형·-ing는 안 돼요.
+497,3,The wallet was found by a boy.,지갑은 한 소년에 의해 발견되었다.,by,by / with / from,수동태에서 행위자(~에 의해)는 by + 행위자
+498,2,The bridge is built by the workers.,그 다리는 노동자들에 의해 지어진다.,built,built / build / building,수동태는 be + 과거분사. 동사원형·-ing는 안 돼요.
+499,2,The letter will be sent next Sunday by Jisu.,그 편지는 다음 일요일에 지수에 의해 보내질 것이다.,will be sent,will be sent / will send / will sent,미래의 수동태: will be + 과거분사(sent)
+500,2,These cookies will be made next week by my mother.,이 쿠키들은 다음 주에 우리 어머니에 의해 만들어질 것이다.,will be made,will be made / will make / will made,미래의 수동태: will be + 과거분사(made)
+501,2,The meeting is called by the principal.,그 회의는 교장 선생님에 의해 소집된다.,called,called / call / calling,수동태는 be + 과거분사. 동사원형·-ing는 안 돼요.
+502,1,These cookies are made every day by my mother.,이 쿠키들은 매일 우리 어머니에 의해 만들어진다.,are made,are made / make / were made,현재의 수동태: am/is/are + 과거분사(made)
+503,1,The cake was eaten yesterday by the kids.,케이크는 어제 아이들에 의해 먹혔다.,was eaten,was eaten / ate / is eaten,과거의 수동태: was/were + 과거분사(eaten)
+504,2,My bike will be fixed next Sunday by my uncle.,내 자전거는 다음 일요일에 삼촌에 의해 수리될 것이다.,will be fixed,will be fixed / will fix / will fixed,미래의 수동태: will be + 과거분사(fixed)
+505,2,This room is used by the club.,이 방은 동아리에 의해 사용된다.,used,used / use / using,수동태는 be + 과거분사. 동사원형·-ing는 안 돼요.
+506,1,This room is used on Sundays by the club.,이 방은 일요일마다 동아리에 의해 사용된다.,is used,is used / uses / was used,현재의 수동태: am/is/are + 과거분사(used)
+507,2,The letter is sent by Jisu.,그 편지는 지수에 의해 보내진다.,sent,sent / send / sending,수동태는 be + 과거분사. 동사원형·-ing는 안 돼요.
+508,1,The meeting is called on Sundays by the principal.,그 회의는 일요일마다 교장 선생님에 의해 소집된다.,is called,is called / calls / was called,현재의 수동태: am/is/are + 과거분사(called)
+509,1,The wall was painted yesterday by Mina.,벽은 어제 미나에 의해 칠해졌다.,was painted,was painted / was painting / is painted,과거의 수동태: was/were + 과거분사(painted)
+510,1,The picture is drawn on Sundays by a child.,그 그림은 일요일마다 한 아이에 의해 그려진다.,is drawn,is drawn / draws / was drawn,현재의 수동태: am/is/are + 과거분사(drawn)
+511,1,My bike was fixed last night by my uncle.,내 자전거는 어젯밤에 삼촌에 의해 수리되었다.,was fixed,was fixed / was fixing / is fixed,과거의 수동태: was/were + 과거분사(fixed)
+512,1,The meeting was called last week by the principal.,그 회의는 지난주에 교장 선생님에 의해 소집되었다.,was called,was called / was calling / is called,과거의 수동태: was/were + 과거분사(called)
+513,2,These cookies are made by my mother.,이 쿠키들은 우리 어머니에 의해 만들어진다.,made,made / make / making,수동태는 be + 과거분사. 동사원형·-ing는 안 돼요.
+514,1,The door is opened every day by the guard.,문은 매일 경비원에 의해 열린다.,is opened,is opened / opens / was opened,현재의 수동태: am/is/are + 과거분사(opened)
+515,2,These pictures were taken by my father.,이 사진들은 아버지에 의해 찍혔다.,taken,taken / took / take,수동태: be동사 뒤에는 과거분사
+516,1,The bridge is built every day by the workers.,그 다리는 매일 노동자들에 의해 지어진다.,is built,is built / builds / was built,현재의 수동태: am/is/are + 과거분사(built)
+517,1,The wall is painted on Sundays by Mina.,벽은 일요일마다 미나에 의해 칠해진다.,is painted,is painted / paints / was painted,현재의 수동태: am/is/are + 과거분사(painted)
+518,1,These cookies were made two days ago by my mother.,이 쿠키들은 이틀 전에 우리 어머니에 의해 만들어졌다.,were made,were made / were making / are made,과거의 수동태: was/were + 과거분사(made)
+519,3,The wall wasn't painted by Mina.,벽은 미나에 의해 칠해지지 않았다.,painted,painted / paint / painting,수동태 부정: be동사 + not + 과거분사
+520,1,The cake was eaten last week by the kids.,케이크는 지난주에 아이들에 의해 먹혔다.,was eaten,was eaten / ate / is eaten,과거의 수동태: was/were + 과거분사(eaten)
+521,1,The picture is drawn every day by a child.,그 그림은 매일 한 아이에 의해 그려진다.,is drawn,is drawn / draws / was drawn,현재의 수동태: am/is/are + 과거분사(drawn)
+522,2,The picture will be drawn next Sunday by a child.,그 그림은 다음 일요일에 한 아이에 의해 그려질 것이다.,will be drawn,will be drawn / will draw / will drawn,미래의 수동태: will be + 과거분사(drawn)
+523,1,The letter was sent last night by Jisu.,그 편지는 어젯밤에 지수에 의해 보내졌다.,was sent,was sent / was sending / is sent,과거의 수동태: was/were + 과거분사(sent)
+524,2,The car will be washed next week by my brother.,그 차는 다음 주에 내 형에 의해 세차될 것이다.,will be washed,will be washed / will wash / will washed,미래의 수동태: will be + 과거분사(washed)
+525,1,The window was broken two days ago by Tom.,그 창문은 이틀 전에 톰에 의해 깨졌다.,was broken,was broken / broke / is broken,과거의 수동태: was/were + 과거분사(broken)
+526,1,The window was broken yesterday by Tom.,그 창문은 어제 톰에 의해 깨졌다.,was broken,was broken / broke / is broken,과거의 수동태: was/were + 과거분사(broken)
+527,2,The tickets will be sold next week by the staff.,표들은 다음 주에 직원들에 의해 팔릴 것이다.,will be sold,will be sold / will sell / will sold,미래의 수동태: will be + 과거분사(sold)
+528,2,Many guests will be invited next week by the mayor.,많은 손님들은 다음 주에 시장에 의해 초대될 것이다.,will be invited,will be invited / will invite / will invited,미래의 수동태: will be + 과거분사(invited)
+529,1,The door was opened two days ago by the guard.,문은 이틀 전에 경비원에 의해 열렸다.,was opened,was opened / was opening / is opened,과거의 수동태: was/were + 과거분사(opened)
+530,2,The wall is painted by Mina.,벽은 미나에 의해 칠해진다.,painted,painted / paint / painting,수동태는 be + 과거분사. 동사원형·-ing는 안 돼요.
+531,1,The classroom was cleaned yesterday by the students.,교실은 어제 학생들에 의해 청소되었다.,was cleaned,was cleaned / was cleaning / is cleaned,과거의 수동태: was/were + 과거분사(cleaned)
+532,1,This room is used every day by the club.,이 방은 매일 동아리에 의해 사용된다.,is used,is used / uses / was used,현재의 수동태: am/is/are + 과거분사(used)
+533,2,These cookies were made by my mother.,이 쿠키들은 우리 어머니에 의해 만들어졌다.,made,made / make / making,수동태: be동사 뒤에는 과거분사
+534,1,This book was written last night by a famous writer.,이 책은 어젯밤에 유명한 작가에 의해 쓰였다.,was written,was written / wrote / is written,과거의 수동태: was/were + 과거분사(written)
+535,3,These pictures were taken by my father.,이 사진들은 아버지에 의해 찍혔다.,by,by / with / from,수동태에서 행위자(~에 의해)는 by + 행위자
+536,1,The bridge was built last week by the workers.,그 다리는 지난주에 노동자들에 의해 지어졌다.,was built,was built / was building / is built,과거의 수동태: was/were + 과거분사(built)
+537,1,The meeting was called yesterday by the principal.,그 회의는 어제 교장 선생님에 의해 소집되었다.,was called,was called / was calling / is called,과거의 수동태: was/were + 과거분사(called)
+538,1,The tickets were sold last night by the staff.,표들은 어젯밤에 직원들에 의해 팔렸다.,were sold,were sold / were selling / are sold,과거의 수동태: was/were + 과거분사(sold)
+539,1,The letter was sent last week by Jisu.,그 편지는 지난주에 지수에 의해 보내졌다.,was sent,was sent / was sending / is sent,과거의 수동태: was/were + 과거분사(sent)
+540,2,The bridge was built by the workers.,그 다리는 노동자들에 의해 지어졌다.,built,built / build / building,수동태: be동사 뒤에는 과거분사
+541,2,The tickets will be sold next Sunday by the staff.,표들은 다음 일요일에 직원들에 의해 팔릴 것이다.,will be sold,will be sold / will sell / will sold,미래의 수동태: will be + 과거분사(sold)
+542,1,The window is broken every morning by Tom.,그 창문은 매일 아침 톰에 의해 깨진다.,is broken,is broken / breaks / was broken,현재의 수동태: am/is/are + 과거분사(broken)
+543,3,The tickets weren't sold by the staff.,표들은 직원들에 의해 팔렸지 않았다.,sold,sold / sell / selling,수동태 부정: be동사 + not + 과거분사
+544,3,Many guests were invited by the mayor.,많은 손님들은 시장에 의해 초대되었다.,by,by / with / from,수동태에서 행위자(~에 의해)는 by + 행위자
+545,2,The car was washed by my brother.,그 차는 내 형에 의해 세차되었다.,washed,washed / wash / washing,수동태: be동사 뒤에는 과거분사
+546,2,The cake will be eaten tomorrow by the kids.,케이크는 내일 아이들에 의해 먹힐 것이다.,will be eaten,will be eaten / will eat / will eaten,미래의 수동태: will be + 과거분사(eaten)
+547,1,The classroom was cleaned two days ago by the students.,교실은 이틀 전에 학생들에 의해 청소되었다.,was cleaned,was cleaned / was cleaning / is cleaned,과거의 수동태: was/were + 과거분사(cleaned)
+548,2,The wallet was found by a boy.,지갑은 한 소년에 의해 발견되었다.,found,found / find / finding,수동태: be동사 뒤에는 과거분사
+549,3,This room wasn't used by the club.,이 방은 동아리에 의해 사용되지 않았다.,used,used / use / using,수동태 부정: be동사 + not + 과거분사
+550,1,This book was written yesterday by a famous writer.,이 책은 어제 유명한 작가에 의해 쓰였다.,was written,was written / wrote / is written,과거의 수동태: was/were + 과거분사(written)
+551,1,The bridge was built two days ago by the workers.,그 다리는 이틀 전에 노동자들에 의해 지어졌다.,was built,was built / was building / is built,과거의 수동태: was/were + 과거분사(built)
+552,2,The wall will be painted next week by Mina.,벽은 다음 주에 미나에 의해 칠해질 것이다.,will be painted,will be painted / will paint / will painted,미래의 수동태: will be + 과거분사(painted)
+553,1,My bike was fixed two days ago by my uncle.,내 자전거는 이틀 전에 삼촌에 의해 수리되었다.,was fixed,was fixed / was fixing / is fixed,과거의 수동태: was/were + 과거분사(fixed)
+554,1,My bike was fixed last week by my uncle.,내 자전거는 지난주에 삼촌에 의해 수리되었다.,was fixed,was fixed / was fixing / is fixed,과거의 수동태: was/were + 과거분사(fixed)
+555,1,The tickets are sold on Sundays by the staff.,표들은 일요일마다 직원들에 의해 팔린다.,are sold,are sold / sell / were sold,현재의 수동태: am/is/are + 과거분사(sold)
+556,2,The door will be opened tomorrow by the guard.,문은 내일 경비원에 의해 열릴 것이다.,will be opened,will be opened / will open / will opened,미래의 수동태: will be + 과거분사(opened)
+557,1,Many guests are invited every day by the mayor.,많은 손님들은 매일 시장에 의해 초대된다.,are invited,are invited / invite / were invited,현재의 수동태: am/is/are + 과거분사(invited)
+558,1,The car was washed last night by my brother.,그 차는 어젯밤에 내 형에 의해 세차되었다.,was washed,was washed / was washing / is washed,과거의 수동태: was/were + 과거분사(washed)
+559,3,These pictures weren't taken by my father.,이 사진들은 아버지에 의해 찍혔지 않았다.,taken,taken / took / take,수동태 부정: be동사 + not + 과거분사
+560,1,The picture was drawn yesterday by a child.,그 그림은 어제 한 아이에 의해 그려졌다.,was drawn,was drawn / drew / is drawn,과거의 수동태: was/were + 과거분사(drawn)
+561,2,This room will be used tomorrow by the club.,이 방은 내일 동아리에 의해 사용될 것이다.,will be used,will be used / will use / will used,미래의 수동태: will be + 과거분사(used)
+562,3,The letter wasn't sent by Jisu.,그 편지는 지수에 의해 보내지지 않았다.,sent,sent / send / sending,수동태 부정: be동사 + not + 과거분사
+563,2,This book will be written tomorrow by a famous writer.,이 책은 내일 유명한 작가에 의해 쓰일 것이다.,will be written,will be written / will write / will written,미래의 수동태: will be + 과거분사(written)
+564,3,The car was washed by my brother.,그 차는 내 형에 의해 세차되었다.,by,by / with / from,수동태에서 행위자(~에 의해)는 by + 행위자
+565,3,The meeting wasn't called by the principal.,그 회의는 교장 선생님에 의해 소집되지 않았다.,called,called / call / calling,수동태 부정: be동사 + not + 과거분사
+566,1,Many guests were invited last week by the mayor.,많은 손님들은 지난주에 시장에 의해 초대되었다.,were invited,were invited / were inviting / are invited,과거의 수동태: was/were + 과거분사(invited)
+567,1,The wall is painted every day by Mina.,벽은 매일 미나에 의해 칠해진다.,is painted,is painted / paints / was painted,현재의 수동태: am/is/are + 과거분사(painted)
+568,1,The cake is eaten every morning by the kids.,케이크는 매일 아침 아이들에 의해 먹힌다.,is eaten,is eaten / eats / was eaten,현재의 수동태: am/is/are + 과거분사(eaten)
+569,1,This book was written last week by a famous writer.,이 책은 지난주에 유명한 작가에 의해 쓰였다.,was written,was written / wrote / is written,과거의 수동태: was/were + 과거분사(written)
+570,1,The wall was painted last week by Mina.,벽은 지난주에 미나에 의해 칠해졌다.,was painted,was painted / was painting / is painted,과거의 수동태: was/were + 과거분사(painted)
