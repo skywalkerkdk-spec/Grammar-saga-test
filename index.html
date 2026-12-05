@@ -3234,8 +3234,8 @@ function pvCalc(ok,def){const V=G.pv,A=V.P[V.cur],D=V.P[1-V.cur];V.phase='atkres
  if(ok){const S=A.special?pvSkCur(A):null,B=A.buf||{},DB=D.buf||{},hasD=!S||S.dmg>0;let dmg=0;
   if(hasD){dmg=Math.round((A.st.atk*1.2+6)*(0.9+Math.random()*0.2)*(A.deb.weak?0.6:1)*(S?S.dmg:1)*(B.atk?1.3:1)*(DB.def?0.65:1)-(D.deb.armorbreak?0:D.st.def*0.5));dmg=Math.max(3,dmg);}
   const eva0=(D.deb.slow?D.st.eva/2:D.st.eva)+(DB.eva?20:0),eva=def?Math.min(90,eva0+(def.ok?(D.deb.slow?25:45):0)+(def.fast&&!D.deb.slow?10:0)):eva0;const dodge=hasD&&!S&&Math.random()*100<eva;
-  if(dodge){V.log=`💨 ${esc(D.pr.n)}이(가) 공격을 피했다!${def&&def.fast?' ⚡번개 회피!':''}`;V.snd='retreat';}
-  else{let blk='';if(def&&def.ok&&hasD){dmg=Math.max(3,Math.round(dmg*(S?.6:.5)));blk=' 🔰 방어 성공! 피해 감소';}
+  if(dodge){V.log=`${def?(def.ok?'✅ 수비 정답! ':'❌ 수비 오답이었지만 🍀 운 좋게 '):''}💨 ${esc(D.pr.n)}이(가) 공격을 피했다!${def&&def.fast?' ⚡번개 회피!':''}`;V.snd='retreat';}
+  else{let blk='';if(def&&def.ok&&hasD){dmg=Math.max(3,Math.round(dmg*(S?.6:.5)));blk=S?' ✅ 수비 정답! 🔰 피해 감소':' ✅ 수비 정답! 하지만 회피는 실패 · 🔰 방어 성공! 피해 감소';}else if(def&&!def.ok&&hasD){blk=S?' ❌ 수비 오답! 방어 실패':' ❌ 수비 오답! 회피도 방어도 실패';}
    if(hasD&&dmg>0&&DB.share){dmg=Math.max(1,Math.round(dmg/2));blk+=' 🛡️ 분담의 방패! 피해 절반';}
    if(hasD&&dmg>0&&DB.cover&&D.hp<=D.max*0.5){dmg=Math.max(1,Math.round(dmg/2));blk+=' 🤝 희생의 방패!';if(D.hp-dmg<=0){dmg=Math.max(0,D.hp-1);blk+=' 치명타를 버텨 냈다!';delete D.buf.cover;}}
    D.hp=Math.max(0,D.hp-dmg);const ex=[];
@@ -3630,9 +3630,9 @@ function rdResolveDef(){const R=G.rd;if(R.phase!=='def')return;clearTimeout(R.tm
   {const tk=R.tk!=null?R.P[R.tk]:null;if(d>0&&tk&&tk.alive&&!tk.left&&p.seat!==tk.seat&&R.buf&&(R.buf.share||(R.buf.cover&&p.hp-d<=p.max*0.35))){redir+=Math.max(1,Math.round(d/2));lines.push(`🛡️ ${esc(tk.pr.n)}이(가) ${esc(p.pr.n)} 대신 피해를 받는다!`);d=0;res='block';}}
   if(d>0){p.hp=Math.max(0,p.hp-d);if(p.hp<=0){p.alive=false;p.deb={};lines.push(`🪦 ${esc(p.pr.n)}이(가) 쓰러졌다!`);}
    else if((A.type==='debuff'&&Math.random()>=dk)||(A.type!=='debuff'&&A.type!=='special'&&Math.random()<0.12*(1-dk))){const k=bdeb[Math.floor(Math.random()*bdeb.length)];if(k){p.deb[k]=Math.max(p.deb[k]||0,DEBUFF[k].t);lines.push(`${DEBUFF[k].ic} ${esc(p.pr.n)} — ${DEBUFF[k].nm}!`);}}}
-  hits.push({s:p.seat,d,res,h0});});
+  hits.push({s:p.seat,d,res,h0,ok,sp:A.type==='special'});});
  {const tk=R.tk!=null?R.P[R.tk]:null;if(redir>0&&tk&&tk.alive&&!tk.left){const h0=tk.hp;tk.hp=Math.max(0,tk.hp-redir);const ht=hits.find(h=>h.s===tk.seat);if(ht){ht.d+=redir;if(ht.res==='dodge')ht.res='block';}else hits.push({s:tk.seat,d:redir,res:'block',h0});if(tk.hp<=0){tk.alive=false;tk.deb={};lines.push(`🪦 ${esc(tk.pr.n)}이(가) 쓰러졌다!`);}}}
- const sum=hits.map(h=>`${esc(R.P[h.s].pr.n)} ${h.res==='dodge'?'💨회피':h.res==='block'?`🔰-${h.d}`:`💥-${h.d}`}`).join(' · ');
+ const sum=hits.map(h=>`${esc(R.P[h.s].pr.n)} ${h.ok===undefined?(h.res==='dodge'?'💨회피':h.res==='block'?`🔰-${h.d}`:`💥-${h.d}`):h.res==='dodge'?(h.ok?'✅정답 💨회피 성공':'❌오답 🍀운 좋게 회피'):h.res==='block'?(h.ok?(h.sp?`✅정답 🔰-${h.d}`:`✅정답 회피는 실패 🔰-${h.d}`):`🔰-${h.d}`):`❌오답 💥-${h.d}`}`).join(' · ');
  lines.unshift(sum);
  if(A.type==='special'&&allOk){B.stun=true;lines.push(`🌟 특수기술을 막아 냈다! ${esc(B.mname)}이(가) 기절! 다음 공격은 <b>×1.5</b>!`);}
  else if(A.type==='special')lines.push('특수기술을 다 막지 못했다…');
