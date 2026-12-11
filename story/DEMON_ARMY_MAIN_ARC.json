@@ -485,37 +485,19 @@
       "trigger": "before existing finale confrontation",
       "lines": [
         {
-          "speaker": "Silentius",
-          "en": "You brought me every page. Now the world will speak with one voice.",
-          "ko": "너희가 모든 페이지를 가져왔다. 이제 세계는 하나의 목소리로 말할 것이다.",
+          "speaker": "Corectus",
+          "en": "You brought me every page. Now the world will misunderstand together.",
+          "ko": "너희가 모든 페이지를 가져왔다. 이제 세계는 다 함께 오해하게 될 것이다.",
+          "chunks": [
+            {
+              "en": "You brought me every page. Now the world will misunderstand together.",
+              "ko": "너희가 모든 페이지를 가져왔다. 이제 세계는 다 함께 오해하게 될 것이다."
+            }
+          ],
           "direct_chunks": [
             {
-              "en": "You brought",
-              "ko": "너희가 가져왔다"
-            },
-            {
-              "en": "me",
-              "ko": "나에게"
-            },
-            {
-              "en": "every page.",
-              "ko": "모든 페이지를."
-            },
-            {
-              "en": "Now",
-              "ko": "이제"
-            },
-            {
-              "en": "the world",
-              "ko": "세계는"
-            },
-            {
-              "en": "will speak",
-              "ko": "말할 것이다"
-            },
-            {
-              "en": "with one voice.",
-              "ko": "하나의 목소리로."
+              "en": "You brought me every page. Now the world will misunderstand together.",
+              "ko": "너희가 모든 페이지를 가져왔다. 이제 세계는 다 함께 오해하게 될 것이다."
             }
           ]
         },
@@ -544,20 +526,18 @@
         },
         {
           "speaker": "Lexion",
-          "en": "Read the words as they are, not as he commands.",
-          "ko": "그가 명령하는 대로가 아니라 있는 그대로 읽게.",
+          "en": "Read the words as they are, not as he changed them.",
+          "ko": "그가 고친 대로가 아니라 있는 그대로 읽게.",
+          "chunks": [
+            {
+              "en": "Read the words as they are, not as he changed them.",
+              "ko": "그가 고친 대로가 아니라 있는 그대로 읽게."
+            }
+          ],
           "direct_chunks": [
             {
-              "en": "Read the words",
-              "ko": "말을 읽게"
-            },
-            {
-              "en": "as they are,",
-              "ko": "있는 그대로"
-            },
-            {
-              "en": "not as he commands.",
-              "ko": "그가 명령하는 대로가 아니라."
+              "en": "Read the words as they are, not as he changed them.",
+              "ko": "그가 고친 대로가 아니라 있는 그대로 읽게."
             }
           ]
         },
@@ -573,6 +553,238 @@
             {
               "en": "our own words.",
               "ko": "우리 자신의 말을."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dk_first",
+      "town": "cp",
+      "trigger": "after recovering Compare Hills",
+      "lines": [
+        {
+          "speaker": "Dark Knight",
+          "en": "Remember the mark on their chests.",
+          "ko": "그들 가슴의 표식을 기억해라.",
+          "chunks": [
+            {
+              "en": "Remember the mark on their chests.",
+              "ko": "그들 가슴의 표식을 기억해라."
+            }
+          ],
+          "direct_chunks": [
+            {
+              "en": "Remember the mark on their chests.",
+              "ko": "그들 가슴의 표식을 기억해라."
+            }
+          ]
+        },
+        {
+          "speaker": "Comple",
+          "en": "The knight we defeated has saved us.",
+          "ko": "우리가 쓰러뜨린 기사가 우리를 구했군.",
+          "chunks": [
+            {
+              "en": "The knight we defeated has saved us.",
+              "ko": "우리가 쓰러뜨린 기사가 우리를 구했군."
+            }
+          ],
+          "direct_chunks": [
+            {
+              "en": "The knight we defeated has saved us.",
+              "ko": "우리가 쓰러뜨린 기사가 우리를 구했군."
+            }
+          ]
+        },
+        {
+          "speaker": "Verbella",
+          "en": "Someone may have whispered to him, too.",
+          "ko": "그에게도 누군가 속삭였을지 몰라요.",
+          "chunks": [
+            {
+              "en": "Someone may have whispered to him, too.",
+              "ko": "그에게도 누군가 속삭였을지 몰라요."
+            }
+          ],
+          "direct_chunks": [
+            {
+              "en": "Someone may have whispered to him, too.",
+              "ko": "그에게도 누군가 속삭였을지 몰라요."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dk_campfire",
+      "town": "iv",
+      "trigger": "after recovering Verbal Heights",
+      "lines": [
+        {
+          "speaker": "Comple",
+          "en": "Why did you help us?",
+          "ko": "왜 우리를 도왔소?",
+          "chunks": [
+            {
+              "en": "Why did you help us?",
+              "ko": "왜 우리를 도왔소?"
+            }
+          ],
+          "direct_chunks": [
+            {
+              "en": "Why did you help us?",
+              "ko": "왜 우리를 도왔소?"
+            }
+          ]
+        },
+        {
+          "speaker": "Dark Knight",
+          "en": "It is a debt. You stripped a lie from me.",
+          "ko": "빚이다. 너희가 내게서 거짓을 벗겨 주었으니.",
+          "chunks": [
+            {
+              "en": "It is a debt. You stripped a lie from me.",
+              "ko": "빚이다. 너희가 내게서 거짓을 벗겨 주었으니."
+            }
+          ],
+          "direct_chunks": [
+            {
+              "en": "It is a debt. You stripped a lie from me.",
+              "ko": "빚이다. 너희가 내게서 거짓을 벗겨 주었으니."
+            }
+          ]
+        },
+        {
+          "speaker": "Dark Knight",
+          "en": "A knight who keeps rules must ask who wrote them.",
+          "ko": "규칙을 지키는 기사라면 누가 쓴 규칙인지 물어야 한다.",
+          "chunks": [
+            {
+              "en": "A knight who keeps rules must ask who wrote them.",
+              "ko": "규칙을 지키는 기사라면 누가 쓴 규칙인지 물어야 한다."
+            }
+          ],
+          "direct_chunks": [
+            {
+              "en": "A knight who keeps rules must ask who wrote them.",
+              "ko": "규칙을 지키는 기사라면 누가 쓴 규칙인지 물어야 한다."
+            }
+          ]
+        },
+        {
+          "speaker": "Dark Knight",
+          "en": "Vesper did not steal the pages. He hid them. Go to Sensewood.",
+          "ko": "베스퍼는 페이지를 훔치지 않았다. 숨겼다. 센스우드로 가라.",
+          "chunks": [
+            {
+              "en": "Vesper did not steal the pages. He hid them. Go to Sensewood.",
+              "ko": "베스퍼는 페이지를 훔치지 않았다. 숨겼다. 센스우드로 가라."
+            }
+          ],
+          "direct_chunks": [
+            {
+              "en": "Vesper did not steal the pages. He hid them. Go to Sensewood.",
+              "ko": "베스퍼는 페이지를 훔치지 않았다. 숨겼다. 센스우드로 가라."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dk_guide",
+      "town": "ng",
+      "trigger": "after recovering Known-ville",
+      "lines": [
+        {
+          "speaker": "Dark Knight",
+          "en": "The library gate sent them to the Sanctuary of Silence.",
+          "ko": "도서관의 이송문이 그들을 침묵의 성역으로 데려갔다.",
+          "chunks": [
+            {
+              "en": "The library gate sent them to the Sanctuary of Silence.",
+              "ko": "도서관의 이송문이 그들을 침묵의 성역으로 데려갔다."
+            }
+          ],
+          "direct_chunks": [
+            {
+              "en": "The library gate sent them to the Sanctuary of Silence.",
+              "ko": "도서관의 이송문이 그들을 침묵의 성역으로 데려갔다."
+            }
+          ]
+        },
+        {
+          "speaker": "Dark Knight",
+          "en": "The old messenger's ledger is in Speechport. I will open the road.",
+          "ko": "옛 전령의 장부는 스피치포트에 있다. 길은 내가 연다.",
+          "chunks": [
+            {
+              "en": "The old messenger's ledger is in Speechport. I will open the road.",
+              "ko": "옛 전령의 장부는 스피치포트에 있다. 길은 내가 연다."
+            }
+          ],
+          "direct_chunks": [
+            {
+              "en": "The old messenger's ledger is in Speechport. I will open the road.",
+              "ko": "옛 전령의 장부는 스피치포트에 있다. 길은 내가 연다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dk_gate",
+      "town": "sx",
+      "trigger": "after recovering Inversion Keep",
+      "lines": [
+        {
+          "speaker": "Dark Knight",
+          "en": "Keep calling each other's names. I know this spell. I was once inside it.",
+          "ko": "서로의 이름을 계속 불러라. 이 주문은 내가 안다. 나도 한때 그 안에 있었다.",
+          "chunks": [
+            {
+              "en": "Keep calling each other's names. I know this spell. I was once inside it.",
+              "ko": "서로의 이름을 계속 불러라. 이 주문은 내가 안다. 나도 한때 그 안에 있었다."
+            }
+          ],
+          "direct_chunks": [
+            {
+              "en": "Keep calling each other's names. I know this spell. I was once inside it.",
+              "ko": "서로의 이름을 계속 불러라. 이 주문은 내가 안다. 나도 한때 그 안에 있었다."
+            }
+          ]
+        },
+        {
+          "speaker": "Dark Knight",
+          "en": "Everyone has a plan until they get hit. I had one, too.",
+          "ko": "누구나 그럴듯한 계획을 가지고 있지. 나도 그랬다. 처맞기 전까지는.",
+          "chunks": [
+            {
+              "en": "Everyone has a plan until they get hit. I had one, too.",
+              "ko": "누구나 그럴듯한 계획을 가지고 있지. 나도 그랬다. 처맞기 전까지는."
+            }
+          ],
+          "direct_chunks": [
+            {
+              "en": "Everyone has a plan until they get hit. I had one, too.",
+              "ko": "누구나 그럴듯한 계획을 가지고 있지. 나도 그랬다. 처맞기 전까지는."
+            }
+          ]
+        },
+        {
+          "speaker": "Dark Knight",
+          "en": "Go. I will hold this gate.",
+          "ko": "가라. 이 문은 내가 맡는다.",
+          "chunks": [
+            {
+              "en": "Go. I will hold this gate.",
+              "ko": "가라. 이 문은 내가 맡는다."
+            }
+          ],
+          "direct_chunks": [
+            {
+              "en": "Go. I will hold this gate.",
+              "ko": "가라. 이 문은 내가 맡는다."
             }
           ]
         }

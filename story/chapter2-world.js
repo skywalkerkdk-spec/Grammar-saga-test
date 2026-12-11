@@ -120,9 +120,11 @@ window.createChapterWorld = function(api, data) {
       ink_warning:()=>flag('pc_infiltration_verified'),
       cinder_defection:()=>flag('pf_infiltration_verified'),
       vesper_reveal:()=>cursor('cinder_defection')>0&&cursor('ink_warning')>0&&api.pages()===18,
+      dk_first:()=>recovered('cp'),dk_campfire:()=>recovered('iv'),dk_guide:()=>recovered('ng'),dk_gate:()=>recovered('sx'),
     };
     add(scene,[scene],{title:{vesper_first:'여행자에게 건넨 빵',ink_warning:'잉크의 흔적',
-      cinder_defection:'신더의 증언',vesper_reveal:'베스퍼의 고백'}[scene.id],group:'조사',requires:gates[scene.id]});
+      cinder_defection:'신더의 증언',vesper_reveal:'베스퍼의 고백',
+      dk_first:'다크나이트의 빚',dk_campfire:'모닥불 곁의 기사',dk_guide:'기사의 안내',dk_gate:'문을 지키는 기사'}[scene.id],group:'조사',requires:gates[scene.id]});
   }
   for(const event of finaleData.arcs.filter(item=>item.id!=='aftermath')){
     const steps=event.id==='companion_rescue'

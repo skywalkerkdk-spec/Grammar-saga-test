@@ -1522,7 +1522,7 @@
   function sceneLines(lines) {
     return lines.map(line=>({...line,speaker:line.speaker||({
       Narrator:'내레이션',Lexion:'렉시온',Subject:'주어의 계승자',Verbella:'버벨라',Comple:'컴플리',
-      Ob:'오브',Oxy:'옥시',Indy:'인디',Direct:'디렉',Modi:'모디',Silentius:'사일렌티우스',
+      Ob:'오브',Oxy:'옥시',Indy:'인디',Direct:'디렉',Modi:'모디',Silentius:'사일렌티우스',Corectus:'코렉투스',Miscom:'미스콤',Communus:'콤무누스','Dark Knight':'다크나이트',
     }[line.speaker_en]||line.speaker_en)}));
   }
 
@@ -1681,7 +1681,7 @@
       id:finale.id,name:'Sanctuary of Silence · 침묵의 성역',mon,
       size:8,form:'1~5',full:true,mix:true,open:false,bg:'d6',storyRewardOnly:true,
       need:['healer','paladin','dealer','shaman','trader','item'],enc:true,
-      formed:'열여덟 문법 영역을 사용해 사일렌티우스의 침묵을 깨뜨리세요.',
+      formed:'열여덟 문법 영역을 사용해 미스콤의 오해를 풀어 주세요.',
       sample:'Voices of Identity → Chains of Connection → Freedom of Choice → The Final Voice',
       next:'대도서관 비밀 기록실에서 Chapter II 엔딩을 다시 볼 수 있습니다.',
     };

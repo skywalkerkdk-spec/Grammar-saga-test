@@ -630,36 +630,22 @@
       ]
     },
     {
-      "id": "reveal",
-      "speaker": "Silentius",
-      "en": "I needed the book to be whole. Its power will carry my command.",
-      "ko": "책이 완전해질 필요가 있었다. 그 힘이 내 명령을 전할 것이다.",
+      "speaker": "Corectus",
+      "en": "I needed the book to be whole. Only a whole seal can be opened.",
+      "ko": "책이 완전해질 필요가 있었다. 완전한 봉인만이 열릴 수 있으니까.",
+      "chunks": [
+        {
+          "en": "I needed the book to be whole. Only a whole seal can be opened.",
+          "ko": "책이 완전해질 필요가 있었다. 완전한 봉인만이 열릴 수 있으니까."
+        }
+      ],
       "direct_chunks": [
         {
-          "en": "I needed",
-          "ko": "나는 필요로 했다"
-        },
-        {
-          "en": "the book",
-          "ko": "책이"
-        },
-        {
-          "en": "to be whole.",
-          "ko": "완전해지는 것을."
-        },
-        {
-          "en": "Its power",
-          "ko": "그 힘이"
-        },
-        {
-          "en": "will carry",
-          "ko": "전할 것이다"
-        },
-        {
-          "en": "my command.",
-          "ko": "내 명령을."
+          "en": "I needed the book to be whole. Only a whole seal can be opened.",
+          "ko": "책이 완전해질 필요가 있었다. 완전한 봉인만이 열릴 수 있으니까."
         }
-      ]
+      ],
+      "id": "reveal"
     },
     {
       "id": "answer",
@@ -692,6 +678,24 @@
           "ko": "우리가 깨야 할 것."
         }
       ]
+    },
+    {
+      "speaker": "Dark Knight",
+      "en": "Say it short and clear. A word with no gap cannot be twisted. I hold the gate.",
+      "ko": "짧고 분명하게 말해라. 틈이 없는 말은 뒤틀리지 않는다. 이 문은 내가 맡는다.",
+      "chunks": [
+        {
+          "en": "Say it short and clear. A word with no gap cannot be twisted. I hold the gate.",
+          "ko": "짧고 분명하게 말해라. 틈이 없는 말은 뒤틀리지 않는다. 이 문은 내가 맡는다."
+        }
+      ],
+      "direct_chunks": [
+        {
+          "en": "Say it short and clear. A word with no gap cannot be twisted. I hold the gate.",
+          "ko": "짧고 분명하게 말해라. 틈이 없는 말은 뒤틀리지 않는다. 이 문은 내가 맡는다."
+        }
+      ],
+      "id": "dk"
     },
     {
       "id": "phase1",
@@ -802,28 +806,40 @@
       ]
     },
     {
-      "id": "victory",
       "speaker": "Silentius",
-      "en": "I thought silence would end every argument.",
-      "ko": "침묵이 모든 다툼을 끝낼 거라 생각했다.",
+      "en": "You are late, my friend.",
+      "ko": "늦었군, 친구.",
+      "chunks": [
+        {
+          "en": "You are late, my friend.",
+          "ko": "늦었군, 친구."
+        }
+      ],
       "direct_chunks": [
         {
-          "en": "I thought",
-          "ko": "나는 생각했다"
-        },
-        {
-          "en": "silence",
-          "ko": "침묵이"
-        },
-        {
-          "en": "would end",
-          "ko": "끝낼 거라고"
-        },
-        {
-          "en": "every argument.",
-          "ko": "모든 다툼을."
+          "en": "You are late, my friend.",
+          "ko": "늦었군, 친구."
         }
-      ]
+      ],
+      "id": "victory"
+    },
+    {
+      "speaker": "Lexion",
+      "en": "I am here. I should have asked you again.",
+      "ko": "왔네. 그때 자네에게 다시 물었어야 했어.",
+      "chunks": [
+        {
+          "en": "I am here. I should have asked you again.",
+          "ko": "왔네. 그때 자네에게 다시 물었어야 했어."
+        }
+      ],
+      "direct_chunks": [
+        {
+          "en": "I am here. I should have asked you again.",
+          "ko": "왔네. 그때 자네에게 다시 물었어야 했어."
+        }
+      ],
+      "id": "back"
     },
     {
       "id": "victory2",

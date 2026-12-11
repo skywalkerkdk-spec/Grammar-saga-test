@@ -2828,10 +2828,10 @@
       "registered_unique_pages": 18
     },
     "villain": {
-      "name_en": "Silentius",
-      "name_ko": "사일렌티우스",
-      "title_en": "Lord of Silence",
-      "backstory_ko": "언어의 오해로 갈등이 생기는 모습을 보고 모든 사람에게 하나의 목소리만 허용하려 한 전직 기록 연구자라는 신규 제안. 과거의 상처가 타인의 자유를 빼앗는 행동을 정당화하지 않는다.",
+      "name_en": "Miscom",
+      "name_ko": "미스콤",
+      "title_en": "God of Misunderstanding",
+      "backstory_ko": "소통의 신 콤무누스가 사람들의 오해와 다툼에 지쳐 타락한 존재. 오해와 불통이 깊을수록 강해지며, 비밀결사 오독회가 그를 깨우려 했다. 쓰러뜨리면 소통의 신으로 돌아온다.",
       "cookie_identity": "proposed Chapter I hidden speaker"
     },
     "opening": [
@@ -2865,39 +2865,20 @@
         ]
       },
       {
-        "speaker_en": "Silentius",
-        "en": "One voice. One rule. No more arguments.",
-        "ko": "하나의 목소리. 하나의 규칙. 더 이상의 논쟁은 없다.",
+        "speaker": "미스콤",
+        "en": "Misread. Misunderstand. Never reach each other.",
+        "ko": "잘못 읽어라. 오해해라. 서로에게 닿지 마라.",
         "chunks": [
           {
-            "en": "One voice. One rule. No more arguments.",
-            "ko": "하나의 목소리. 하나의 규칙. 더 이상의 논쟁은 없다."
+            "en": "Misread. Misunderstand. Never reach each other.",
+            "ko": "잘못 읽어라. 오해해라. 서로에게 닿지 마라."
           }
         ],
+        "speaker_en": "Miscom",
         "direct_chunks": [
           {
-            "en": "One",
-            "ko": "하나의"
-          },
-          {
-            "en": "voice.",
-            "ko": "목소리."
-          },
-          {
-            "en": "One",
-            "ko": "하나의"
-          },
-          {
-            "en": "rule.",
-            "ko": "규칙."
-          },
-          {
-            "en": "No more",
-            "ko": "더 이상의"
-          },
-          {
-            "en": "arguments.",
-            "ko": "논쟁은 없다."
+            "en": "Misread. Misunderstand. Never reach each other.",
+            "ko": "잘못 읽어라. 오해해라. 서로에게 닿지 마라."
           }
         ]
       }
@@ -2952,56 +2933,38 @@
     ],
     "confrontation": [
       {
-        "speaker": "사일렌티우스",
-        "en": "If everyone spoke only my words, the world would be perfect.",
-        "ko": "모두가 오직 내 말만 한다면 세상은 완벽할 것이다.",
+        "speaker": "미스콤",
+        "en": "The more you misunderstand each other, the stronger I grow.",
+        "ko": "너희가 서로를 오해할수록 나는 더 강해진다.",
         "chunks": [
           {
-            "en": "If everyone spoke",
-            "ko": "모두가 말한다면"
-          },
-          {
-            "en": "only my words,",
-            "ko": "오직 내 말만,"
-          },
-          {
-            "en": "the world",
-            "ko": "세상은"
-          },
-          {
-            "en": "would be",
-            "ko": "~일 것이다"
-          },
-          {
-            "en": "perfect.",
-            "ko": "완벽한."
+            "en": "The more you misunderstand each other, the stronger I grow.",
+            "ko": "너희가 서로를 오해할수록 나는 더 강해진다."
           }
         ],
-        "speaker_en": "Silentius"
+        "speaker_en": "Miscom",
+        "direct_chunks": [
+          {
+            "en": "The more you misunderstand each other, the stronger I grow.",
+            "ko": "너희가 서로를 오해할수록 나는 더 강해진다."
+          }
+        ]
       },
       {
         "speaker": "버벨라",
-        "en": "That is not peace.",
-        "ko": "그건 평화가 아니에요.",
+        "en": "Then we will ask again until we understand.",
+        "ko": "그럼 이해할 때까지 다시 물을게요.",
         "chunks": [
           {
-            "en": "That is not peace.",
-            "ko": "그건 평화가 아니에요."
+            "en": "Then we will ask again until we understand.",
+            "ko": "그럼 이해할 때까지 다시 물을게요."
           }
         ],
         "speaker_en": "Verbella",
         "direct_chunks": [
           {
-            "en": "That",
-            "ko": "그건"
-          },
-          {
-            "en": "is not",
-            "ko": "아니에요"
-          },
-          {
-            "en": "peace.",
-            "ko": "평화가."
+            "en": "Then we will ask again until we understand.",
+            "ko": "그럼 이해할 때까지 다시 물을게요."
           }
         ]
       },
@@ -3094,27 +3057,20 @@
     ],
     "ending": [
       {
-        "speaker_en": "Silentius",
-        "en": "I cannot decide what everyone should say.",
-        "ko": "모든 사람이 무엇을 말해야 할지 내가 결정할 수는 없다.",
+        "speaker": "콤무누스",
+        "en": "I only wished to be understood.",
+        "ko": "나는 이해받고 싶었을 뿐이다.",
         "chunks": [
           {
-            "en": "I cannot decide what everyone should say.",
-            "ko": "모든 사람이 무엇을 말해야 할지 내가 결정할 수는 없다."
+            "en": "I only wished to be understood.",
+            "ko": "나는 이해받고 싶었을 뿐이다."
           }
         ],
+        "speaker_en": "Communus",
         "direct_chunks": [
           {
-            "en": "I cannot decide",
-            "ko": "나는 결정할 수 없다"
-          },
-          {
-            "en": "what everyone",
-            "ko": "모든 사람이"
-          },
-          {
-            "en": "should say.",
-            "ko": "무엇을 말해야 할지."
+            "en": "I only wished to be understood.",
+            "ko": "나는 이해받고 싶었을 뿐이다."
           }
         ]
       },

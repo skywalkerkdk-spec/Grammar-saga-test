@@ -3418,26 +3418,18 @@
           "npc": "sx_agent",
           "action": "confront",
           "line": {
-            "en": "Silentius will speak for you all!",
-            "ko": "사일렌티우스가 너희 모두를 대신해 말할 것이다!",
+            "en": "Corectus will correct you all!",
+            "ko": "코렉투스가 너희 모두를 바로잡을 것이다!",
             "chunks": [
               {
-                "en": "Silentius will speak for you all!",
-                "ko": "사일렌티우스가 너희 모두를 대신해 말할 것이다!"
+                "en": "Corectus will correct you all!",
+                "ko": "코렉투스가 너희 모두를 바로잡을 것이다!"
               }
             ],
             "direct_chunks": [
               {
-                "en": "Silentius",
-                "ko": "사일렌티우스가"
-              },
-              {
-                "en": "will speak",
-                "ko": "말할 것이다"
-              },
-              {
-                "en": "for you all!",
-                "ko": "너희 모두를 대신해!"
+                "en": "Corectus will correct you all!",
+                "ko": "코렉투스가 너희 모두를 바로잡을 것이다!"
               }
             ]
           }

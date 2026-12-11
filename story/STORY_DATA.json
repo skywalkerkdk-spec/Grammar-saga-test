@@ -7558,65 +7558,29 @@
     "12": [
       {
         "speaker": "렉시온",
-        "en": "The dark army attacked our library.",
-        "ko": "대마왕군이 우리 도서관을 공격했네.",
+        "en": "People marked with an inverted question mark attacked our library.",
+        "ko": "뒤집힌 물음표를 단 자들이 우리 도서관을 공격했네.",
         "chunks": [
           {
-            "en": "The dark army",
-            "ko": "대마왕군이"
-          },
-          {
-            "en": "attacked our library.",
-            "ko": "우리 도서관을 공격했네."
+            "en": "People marked with an inverted question mark attacked our library.",
+            "ko": "뒤집힌 물음표를 단 자들이 우리 도서관을 공격했네."
           }
         ],
-        "speaker_en": "Lexion",
-        "direct_chunks": [
-          {
-            "en": "The dark army",
-            "ko": "대마왕군이"
-          },
-          {
-            "en": "attacked",
-            "ko": "공격했네"
-          },
-          {
-            "en": "our library.",
-            "ko": "우리 도서관을."
-          }
-        ]
+        "speaker_en": "Lexion"
       }
     ],
     "15": [
       {
         "speaker": "렉시온",
-        "en": "The black seal links the attacks.",
-        "ko": "검은 인장이 공격들의 연관성을 보여 주네.",
+        "en": "The inverted question mark links the attacks.",
+        "ko": "뒤집힌 물음표가 공격들의 연관성을 보여 주네.",
         "chunks": [
           {
-            "en": "The black seal",
-            "ko": "검은 인장이"
-          },
-          {
-            "en": "links the attacks.",
-            "ko": "공격들을 연결해 주네."
+            "en": "The inverted question mark links the attacks.",
+            "ko": "뒤집힌 물음표가 공격들의 연관성을 보여 주네."
           }
         ],
-        "speaker_en": "Lexion",
-        "direct_chunks": [
-          {
-            "en": "The black seal",
-            "ko": "검은 인장이"
-          },
-          {
-            "en": "links",
-            "ko": "연결하네"
-          },
-          {
-            "en": "the attacks.",
-            "ko": "공격들을."
-          }
-        ]
+        "speaker_en": "Lexion"
       }
     ],
     "18": [
@@ -7644,56 +7608,38 @@
   },
   "finale": [
     {
-      "speaker": "사일렌티우스",
-      "en": "If everyone spoke only my words, the world would be perfect.",
-      "ko": "모두가 오직 내 말만 한다면 세상은 완벽할 것이다.",
+      "speaker": "미스콤",
+      "en": "The more you misunderstand each other, the stronger I grow.",
+      "ko": "너희가 서로를 오해할수록 나는 더 강해진다.",
       "chunks": [
         {
-          "en": "If everyone spoke",
-          "ko": "모두가 말한다면"
-        },
-        {
-          "en": "only my words,",
-          "ko": "오직 내 말만,"
-        },
-        {
-          "en": "the world",
-          "ko": "세상은"
-        },
-        {
-          "en": "would be",
-          "ko": "~일 것이다"
-        },
-        {
-          "en": "perfect.",
-          "ko": "완벽한."
+          "en": "The more you misunderstand each other, the stronger I grow.",
+          "ko": "너희가 서로를 오해할수록 나는 더 강해진다."
         }
       ],
-      "speaker_en": "Silentius"
+      "speaker_en": "Miscom",
+      "direct_chunks": [
+        {
+          "en": "The more you misunderstand each other, the stronger I grow.",
+          "ko": "너희가 서로를 오해할수록 나는 더 강해진다."
+        }
+      ]
     },
     {
       "speaker": "버벨라",
-      "en": "That is not peace.",
-      "ko": "그건 평화가 아니에요.",
+      "en": "Then we will ask again until we understand.",
+      "ko": "그럼 이해할 때까지 다시 물을게요.",
       "chunks": [
         {
-          "en": "That is not peace.",
-          "ko": "그건 평화가 아니에요."
+          "en": "Then we will ask again until we understand.",
+          "ko": "그럼 이해할 때까지 다시 물을게요."
         }
       ],
       "speaker_en": "Verbella",
       "direct_chunks": [
         {
-          "en": "That",
-          "ko": "그건"
-        },
-        {
-          "en": "is not",
-          "ko": "아니에요"
-        },
-        {
-          "en": "peace.",
-          "ko": "평화가."
+          "en": "Then we will ask again until we understand.",
+          "ko": "그럼 이해할 때까지 다시 물을게요."
         }
       ]
     },
