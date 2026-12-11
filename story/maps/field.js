@@ -39,6 +39,22 @@ window.openChapterField = function(container, map, hero, targets, options={}) {
     b.onclick=()=>setZoom(zoom+delta);
     zoomBar.append(b);
   }
+  if (typeof G!=='undefined' && G.dev && window.c2Dev) {
+    const dev=document.createElement('div');
+    dev.className='c2-field-dev';
+    const go=document.createElement('select');
+    go.setAttribute('aria-label','개발자 이동');
+    go.add(new Option('🛠️ 이동…',''));
+    for (const [id,label] of window.c2Dev.places()) go.add(new Option(label,id));
+    go.onchange=()=>{if (go.value) window.c2Dev.go(go.value);};
+    const enc=document.createElement('button');
+    enc.type='button';enc.className='btn-s';
+    const paint=()=>{enc.textContent=window.c2Dev.encOn()?'⚔️ 적 조우 ON':'🚫 적 조우 OFF';};
+    enc.onclick=()=>{window.c2Dev.toggleEnc();paint();};
+    paint();
+    dev.append(go,enc);
+    container.append(dev);
+  }
   container.append(destinations,viewport,zoomBar,controls,instructions);
   let [x,y,initialFace]=options.position||map.spawn;
   let face=initialFace??0;

@@ -137,3 +137,7 @@
 .c2-field-zoom .btn-s{min-height:40px;touch-action:manipulation}
 .c2-fullfield .c2-field-zoom{position:absolute;right:max(14px,env(safe-area-inset-right));bottom:calc(max(14px,env(safe-area-inset-bottom)) + 96px);flex-direction:column;gap:8px;margin:0;z-index:5}
 .c2-fullfield .c2-field-zoom .btn-s{min-width:76px;opacity:.92}
+
+.c2-field-dev{display:flex;gap:6px;margin:6px 0}
+.c2-fullfield .c2-field-dev{position:absolute;right:max(8px,env(safe-area-inset-right));top:calc(max(8px,env(safe-area-inset-top)) + 52px);flex-direction:column;align-items:flex-end;z-index:6;margin:0}
+.c2-field-dev select,.c2-field-dev .btn-s{max-width:44vw;opacity:.92}

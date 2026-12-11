@@ -991,11 +991,25 @@
         G.c2OwSteps=(G.c2OwSteps??encounterDistance())-1;
         if (G.c2OwSteps>0) return false;
         G.c2OwSteps=encounterDistance();
+        if (G.dev&&G.devNoEnc) return false;
         return encounter(next);
       },
     });
   }
   window.chapterOverworld={open:overworldField};
+  // 개발자 모드 전용: 마을·월드맵 바로 이동, 적 조우 켜기/끄기
+  window.c2Dev={
+    places:()=>[['__world','🗺️ 월드맵'],['d4','🏘️ 신택스베리'],...Object.keys(TOWN).map(id=>[id,'🏘️ '+TOWN[id].nm])],
+    go(id) {
+      closeDialogueIfOpen();
+      G.owDungeon=false;
+      if (id==='__world') overworldField();
+      else if (id==='d4') syntaxburyField();
+      else twOpen(id);
+    },
+    encOn:()=>!G.devNoEnc,
+    toggleEnc() {G.devNoEnc=!G.devNoEnc;return !G.devNoEnc;},
+  };
   document.addEventListener('click',event=>{
     if (event.target.closest?.('#wmwalk')) overworldField();
   });
@@ -1065,6 +1079,7 @@
         if (isTown) {G.c2TownPosition=next;return false;}
         if (state) state.position=next;
         if (remaining===0 || Math.abs(next[0]-start[0])+Math.abs(next[1]-start[1])<=2) return false;
+        if (G.dev&&G.devNoEnc) return false;
         if (state) return --state.steps<=0 && beginMeadowFight(next,false);
         G.c2MeadowSteps=--steps;
         return steps<=0 && beginMeadowFight(next,false);

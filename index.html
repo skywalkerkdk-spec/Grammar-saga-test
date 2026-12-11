@@ -2300,13 +2300,16 @@ function devPanel(){
  return `<div class="devp"><b>🛠️ 개발자 모드</b> <span class="hint">학생 화면에는 보이지 않아요</span>
  <div class="devrow"><button class="btn-s" data-dx="ending">🎬 엔딩 바로 보기</button><button class="btn-s" data-dx="dark">🌑 흑막 장면</button><button class="btn-s" data-dx="final">📜 마지막 화면</button></div>
  <div class="devrow"><button class="btn-s" data-dj="d6:sc">👑 사천왕부터</button><button class="btn-s" data-dj="d6:king">👿 다크나이트(DK)전 바로</button><button class="btn-s" data-dx="grave">🪦 묘지 테스트</button><button class="btn-s" data-dx="gold">💎💰 +1000</button><button class="btn-s" data-dx="stone">⚒️ 강화석 +5</button><button class="btn-s" data-dx="gift">🎁 보상 코드 만들기</button></div>
+ <div class="devrow"><b>📍 이동</b> ${window.c2Dev?window.c2Dev.places().map(([id,l])=>`<button class="btn-s" data-dgo="${id}">${l}</button>`).join(''):''}<button class="btn-s" data-dx="enc">${window.c2Dev&&!window.c2Dev.encOn()?'🚫 적 조우 OFF':'⚔️ 적 조우 ON'}</button></div>
  <div class="devrow">${D}</div></div>`;}
 function devStart(id){G.rpg=false;const d=DUNGEONS.find(x=>x.id===id);G.dg=d;G.mates=d.full?d.need.slice():d.need.slice();G.pets=1;G.run=genRun(d);G.hp=3;G.deaths=0;G.streak=0;G.ei=0;G.done=false;G.first=true;G.b=null;G.pick=null;G.ok=0;G.tot=0;G.okw=0;G.totw=0;G.wrongs=[];G.goldRun=0;G.clearPaid=false;}
 function bindDev(){
+ document.querySelectorAll('[data-dgo]').forEach(b=>b.onclick=()=>window.c2Dev.go(b.dataset.dgo));
  document.querySelectorAll('[data-dj]').forEach(b=>b.onclick=()=>{const [id,m]=b.dataset.dj.split(':');devStart(id);
   if(m==='boss')G.ei=Math.max(0,G.run.findIndex(e=>e.boss));
   if(m==='sc')G.ei=4;if(m==='king')G.ei=G.run.length-3;G.scr='battle';render();});
  document.querySelectorAll('[data-dx]').forEach(b=>b.onclick=()=>{const x=b.dataset.dx;
+  if(x==='enc'){window.c2Dev&&window.c2Dev.toggleEnc();render();return;}
   if(x==='gift'){giftDevMake();return;}
   if(x==='stone'){SV.stone=(SV.stone||0)+5;saveNow();render();return;}
   if(x==='gold'){SV.cry+=1000;SV.rg=(SV.rg||0)+1000;saveNow();render();return;}
@@ -5704,6 +5707,17 @@ window.sbGoHome=function(){G.owDungeon=false;G.owHome=null;G.owAuto=false;G.clea
      if(home){G.owHome=null;G.owAuto=false;SV.sbStart=true;render();setTimeout(()=>{if(window.chapterSyntaxbury&&G.scr==='dsel')window.chapterSyntaxbury.open();},0);}   /* 신택스베리 상점·대장간에서 나오면 마을로 */
      else{G.owHome=null;G.owAuto=true;render();}};}});}}catch(e){}
   return x;};
+})();
+(function(){const _d=dsel;
+ dsel=function(){
+  _d.apply(this,arguments);
+  if(!G.dev||G.scr!=='dsel'||!window.c2Dev||document.querySelector('#app .devp'))return;
+  const c=document.querySelector('#app .card')||document.querySelector('#app');
+  const btns=window.c2Dev.places().map(([id,l])=>`<button class="btn-s" data-dgo2="${id}">${l}</button>`).join('');
+  c.insertAdjacentHTML('afterbegin',`<div class="devp"><b>🛠️ 개발자 이동</b> <div class="devrow">${btns}<button class="btn-s" id="devenc2">${window.c2Dev.encOn()?'⚔️ 적 조우 ON':'🚫 적 조우 OFF'}</button></div></div>`);
+  c.querySelectorAll('[data-dgo2]').forEach(b=>b.onclick=()=>window.c2Dev.go(b.dataset.dgo2));
+  const e=c.querySelector('#devenc2');if(e)e.onclick=()=>{window.c2Dev.toggleEnc();e.textContent=window.c2Dev.encOn()?'⚔️ 적 조우 ON':'🚫 적 조우 OFF';};
+ };
 })();
 
 /* ---------- RPG 모드: 신택스 왕국 지도로 보기 ---------- */
