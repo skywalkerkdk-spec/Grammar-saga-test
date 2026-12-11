@@ -31,7 +31,15 @@ window.openChapterField = function(container, map, hero, targets, options={}) {
     if (target) moveTo(...live[target.id],()=>target.action(event.detail));
     destinations.value='';
   };
-  container.append(destinations,viewport,controls,instructions);
+  const zoomBar=document.createElement('div');
+  zoomBar.className='c2-field-controls';
+  for (const [label,delta] of [['－ 축소',-.25],['＋ 확대',.25]]) {
+    const b=document.createElement('button');
+    b.type='button';b.className='btn-s';b.textContent=label;
+    b.onclick=()=>setZoom(zoom+delta);
+    zoomBar.append(b);
+  }
+  container.append(destinations,viewport,zoomBar,controls,instructions);
   let [x,y,initialFace]=options.position||map.spawn;
   let face=initialFace??0;
 
@@ -116,6 +124,13 @@ window.openChapterField = function(container, map, hero, targets, options={}) {
     return true;
   }
 
+  let zoom=window.__c2FieldZoom||1,lastPaint=null;
+  function setZoom(value) {
+    zoom=Math.min(2.6,Math.max(.6,value));
+    window.__c2FieldZoom=zoom;
+    world.style.zoom=zoom;
+    if (lastPaint) paint(...lastPaint);
+  }
   function paint(px,py,step) {
     const left=(px+.5)*size;
     const top=(py+.72)*size;
@@ -123,8 +138,9 @@ window.openChapterField = function(container, map, hero, targets, options={}) {
     actor.style.top=top+'px';
     actor.style.zIndex=String(10+Math.floor(py*10));
     actor.style.backgroundPosition=`${step/7*100}% ${face/3*100}%`;
-    viewport.scrollLeft=left-viewport.clientWidth/2;
-    viewport.scrollTop=top-viewport.clientHeight/2;
+    lastPaint=[px,py,step];
+    viewport.scrollLeft=left*zoom-viewport.clientWidth/2;
+    viewport.scrollTop=top*zoom-viewport.clientHeight/2;
   }
 
   function schedule() {
@@ -371,7 +387,36 @@ window.openChapterField = function(container, map, hero, targets, options={}) {
     if (dragSkipClick) {dragSkipClick=false;return;}
     if (event.target!==world) return;
     const box=world.getBoundingClientRect();
-    moveTo(Math.floor((event.clientX-box.left)/size),Math.floor((event.clientY-box.top)/size));
+    moveTo(Math.floor((event.clientX-box.left)/(size*zoom)),Math.floor((event.clientY-box.top)/(size*zoom)));
   };
+  // 두 손가락 핀치로 확대·축소, 컴퓨터는 Ctrl+휠
+  const touches=new Map();let pinchBase=null;
+  viewport.addEventListener('pointerdown',event=>{
+    touches.set(event.pointerId,[event.clientX,event.clientY]);
+    if (touches.size===2) {
+      const [a,b]=[...touches.values()];
+      pinchBase=[Math.hypot(a[0]-b[0],a[1]-b[1]),zoom];
+      clearTimeout(dragTimer);dragId=null;dragging=false;dragSkipClick=true;
+      if (held?.token===viewport) {held=null;requested=null;}
+    }
+  },true);
+  viewport.addEventListener('pointermove',event=>{
+    if (!touches.has(event.pointerId)) return;
+    touches.set(event.pointerId,[event.clientX,event.clientY]);
+    if (touches.size===2 && pinchBase) {
+      const [a,b]=[...touches.values()];
+      const dist=Math.hypot(a[0]-b[0],a[1]-b[1]);
+      if (pinchBase[0]>10) setZoom(pinchBase[1]*dist/pinchBase[0]);
+    }
+  },true);
+  const liftTouch=event=>{touches.delete(event.pointerId);if (touches.size<2) pinchBase=null;};
+  viewport.addEventListener('pointerup',liftTouch,true);
+  viewport.addEventListener('pointercancel',liftTouch,true);
+  viewport.addEventListener('wheel',event=>{
+    if (!event.ctrlKey) return;
+    event.preventDefault();
+    setZoom(zoom*(event.deltaY<0?1.1:.9));
+  },{passive:false});
+  world.style.zoom=zoom;
   schedule();
 };
