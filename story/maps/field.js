@@ -32,7 +32,7 @@ window.openChapterField = function(container, map, hero, targets, options={}) {
     destinations.value='';
   };
   const zoomBar=document.createElement('div');
-  zoomBar.className='c2-field-controls';
+  zoomBar.className='c2-field-zoom';
   for (const [label,delta] of [['－ 축소',-.25],['＋ 확대',.25]]) {
     const b=document.createElement('button');
     b.type='button';b.className='btn-s';b.textContent=label;
