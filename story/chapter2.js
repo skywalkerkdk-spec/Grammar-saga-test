@@ -1521,7 +1521,7 @@
 
   function sceneLines(lines) {
     return lines.map(line=>({...line,speaker:line.speaker||({
-      Narrator:'내레이션',Lexion:'렉시온',Subject:'주어의 계승자',Verbella:'버벨라',Comple:'컴플리',
+      Narrator:'내레이션',Lexion:'렉시온',Subject:'서브젝',Verbella:'버벨라',Comple:'컴플리',
       Ob:'오브',Oxy:'옥시',Indy:'인디',Direct:'디렉',Modi:'모디',Silentius:'사일렌티우스',Corectus:'코렉투스',Miscom:'미스콤',Communus:'콤무누스','Dark Knight':'다크나이트',
     }[line.speaker_en]||line.speaker_en)}));
   }

@@ -923,8 +923,8 @@
     },
     {
       "id": "army",
-      "title_en": "The Origins of the Dark Army",
-      "title_ko": "대마왕군의 기원",
+      "title_en": "The Origins of the Misreading Society",
+      "title_ko": "오독회의 기원",
       "genre": "restricted_historical_fragments",
       "volumes": [
         {
@@ -933,7 +933,7 @@
           "title_en": "The Disagreement",
           "title_ko": "의견의 충돌",
           "en": "An unsigned record describes a meeting of teachers. Some wanted one rule for every village, while others defended local customs. The writer feared that disagreements would lead to violence. The record does not name the people who attended.\n\nThe recorder described the seating but left the names blank. The present catalog treats the meeting as a point of contention rather than the army’s proven founding.",
-          "ko": "서명 없는 기록은 교사들의 회의를 묘사한다. 일부는 모든 마을에 하나의 규칙을 원했고 다른 이들은 지역 관습을 지키려 했다. 작성자는 의견 충돌이 폭력으로 이어질까 두려워했다. 참석자 이름은 기록에 없다.\n\n기록자는 좌석 배치를 묘사했지만 이름 칸은 비워 두었다. 현재 목록은 이 회의를 대마왕군 창설이 입증된 사건이 아니라 의견이 갈린 지점으로 본다.",
+          "ko": "서명 없는 기록은 교사들의 회의를 묘사한다. 일부는 모든 마을에 하나의 규칙을 원했고 다른 이들은 지역 관습을 지키려 했다. 작성자는 의견 충돌이 폭력으로 이어질까 두려워했다. 참석자 이름은 기록에 없다.\n\n기록자는 좌석 배치를 묘사했지만 이름 칸은 비워 두었다. 현재 목록은 이 회의를 오독회 창설이 입증된 사건이 아니라 의견이 갈린 지점으로 본다.",
           "unlock": {
             "registered_pages": 6
           },
@@ -961,7 +961,7 @@
             },
             {
               "en": "The present catalog treats the meeting as a point of contention rather than the army’s proven founding.",
-              "ko": "현재 목록은 이 회의를 대마왕군 창설이 입증된 사건이 아니라 의견이 갈린 지점으로 본다."
+              "ko": "현재 목록은 이 회의를 오독회 창설이 입증된 사건이 아니라 의견이 갈린 지점으로 본다."
             }
           ]
         },

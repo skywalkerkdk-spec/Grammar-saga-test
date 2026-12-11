@@ -629,6 +629,18 @@
       },
       "boss_intro": [
         {
+          "speaker": "렉시온",
+          "en": "The guardian once kept the seal. Someone twisted the spell, and now it blocks us.",
+          "ko": "수호자는 원래 봉인을 지키던 자였네. 누군가 주문을 뒤틀어 지금은 우리를 막고 있네.",
+          "chunks": [
+            {
+              "en": "The guardian once kept the seal. Someone twisted the spell, and now it blocks us.",
+              "ko": "수호자는 원래 봉인을 지키던 자였네. 누군가 주문을 뒤틀어 지금은 우리를 막고 있네."
+            }
+          ],
+          "speaker_en": "Lexion"
+        },
+        {
           "speaker": "옥시",
           "en": "The page is giving off dark magic.",
           "ko": "페이지가 어둠의 마력을 내뿜고 있어.",
@@ -713,6 +725,18 @@
               "ko": "또 한 장의 페이지를."
             }
           ]
+        },
+        {
+          "speaker": "비이",
+          "en": "The curse is lifting. Take the page. This was my duty all along.",
+          "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네.",
+          "chunks": [
+            {
+              "en": "The curse is lifting. Take the page. This was my duty all along.",
+              "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네."
+            }
+          ],
+          "speaker_en": "비이"
         }
       ],
       "town_legacy": "비이 마을",
@@ -1045,6 +1069,18 @@
       },
       "boss_intro": [
         {
+          "speaker": "렉시온",
+          "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+          "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군.",
+          "chunks": [
+            {
+              "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+              "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군."
+            }
+          ],
+          "speaker_en": "Lexion"
+        },
+        {
           "speaker": "옥시",
           "en": "The page is giving off dark magic.",
           "ko": "페이지가 어둠의 마력을 내뿜고 있어.",
@@ -1129,6 +1165,18 @@
               "ko": "또 한 장의 페이지를."
             }
           ]
+        },
+        {
+          "speaker": "다우트",
+          "en": "The curse is lifting. Take the page. This was my duty all along.",
+          "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네.",
+          "chunks": [
+            {
+              "en": "The curse is lifting. Take the page. This was my duty all along.",
+              "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네."
+            }
+          ],
+          "speaker_en": "다우트"
         }
       ],
       "town_legacy": "두낫 마을",
@@ -1461,6 +1509,18 @@
       },
       "boss_intro": [
         {
+          "speaker": "렉시온",
+          "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+          "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군.",
+          "chunks": [
+            {
+              "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+              "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군."
+            }
+          ],
+          "speaker_en": "Lexion"
+        },
+        {
           "speaker": "옥시",
           "en": "The page is giving off dark magic.",
           "ko": "페이지가 어둠의 마력을 내뿜고 있어.",
@@ -1545,6 +1605,18 @@
               "ko": "또 한 장의 페이지를."
             }
           ]
+        },
+        {
+          "speaker": "크로노스",
+          "en": "The curse is lifting. Take the page. This was my duty all along.",
+          "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네.",
+          "chunks": [
+            {
+              "en": "The curse is lifting. Take the page. This was my duty all along.",
+              "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네."
+            }
+          ],
+          "speaker_en": "크로노스"
         }
       ],
       "town_legacy": "크로노 마을",
@@ -1829,6 +1901,18 @@
       },
       "boss_intro": [
         {
+          "speaker": "렉시온",
+          "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+          "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군.",
+          "chunks": [
+            {
+              "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+              "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군."
+            }
+          ],
+          "speaker_en": "Lexion"
+        },
+        {
           "speaker": "옥시",
           "en": "The page is giving off dark magic.",
           "ko": "페이지가 어둠의 마력을 내뿜고 있어.",
@@ -1913,6 +1997,18 @@
               "ko": "또 한 장의 페이지를."
             }
           ]
+        },
+        {
+          "speaker": "머스타",
+          "en": "The curse is lifting. Take the page. This was my duty all along.",
+          "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네.",
+          "chunks": [
+            {
+              "en": "The curse is lifting. Take the page. This was my duty all along.",
+              "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네."
+            }
+          ],
+          "speaker_en": "머스타"
         }
       ],
       "town_legacy": "캔윌 마을",
@@ -2215,6 +2311,18 @@
       },
       "boss_intro": [
         {
+          "speaker": "렉시온",
+          "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+          "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군.",
+          "chunks": [
+            {
+              "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+              "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군."
+            }
+          ],
+          "speaker_en": "Lexion"
+        },
+        {
           "speaker": "옥시",
           "en": "The page is giving off dark magic.",
           "ko": "페이지가 어둠의 마력을 내뿜고 있어.",
@@ -2299,6 +2407,18 @@
               "ko": "또 한 장의 페이지를."
             }
           ]
+        },
+        {
+          "speaker": "릴레이터",
+          "en": "The curse is lifting. Take the page. This was my duty all along.",
+          "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네.",
+          "chunks": [
+            {
+              "en": "The curse is lifting. Take the page. This was my duty all along.",
+              "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네."
+            }
+          ],
+          "speaker_en": "릴레이터"
         }
       ],
       "town_legacy": "이어말 숲 마을",
@@ -2589,6 +2709,18 @@
       },
       "boss_intro": [
         {
+          "speaker": "렉시온",
+          "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+          "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군.",
+          "chunks": [
+            {
+              "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+              "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군."
+            }
+          ],
+          "speaker_en": "Lexion"
+        },
+        {
           "speaker": "옥시",
           "en": "The page is giving off dark magic.",
           "ko": "페이지가 어둠의 마력을 내뿜고 있어.",
@@ -2673,6 +2805,18 @@
               "ko": "또 한 장의 페이지를."
             }
           ]
+        },
+        {
+          "speaker": "패시버스",
+          "en": "The curse is lifting. Take the page. This was my duty all along.",
+          "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네.",
+          "chunks": [
+            {
+              "en": "The curse is lifting. Take the page. This was my duty all along.",
+              "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네."
+            }
+          ],
+          "speaker_en": "패시버스"
         }
       ],
       "town_legacy": "수동 마을",
@@ -2959,6 +3103,18 @@
       },
       "boss_intro": [
         {
+          "speaker": "렉시온",
+          "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+          "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군.",
+          "chunks": [
+            {
+              "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+              "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군."
+            }
+          ],
+          "speaker_en": "Lexion"
+        },
+        {
           "speaker": "옥시",
           "en": "The page is giving off dark magic.",
           "ko": "페이지가 어둠의 마력을 내뿜고 있어.",
@@ -3043,6 +3199,18 @@
               "ko": "또 한 장의 페이지를."
             }
           ]
+        },
+        {
+          "speaker": "퍼펙터스",
+          "en": "The curse is lifting. Take the page. This was my duty all along.",
+          "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네.",
+          "chunks": [
+            {
+              "en": "The curse is lifting. Take the page. This was my duty all along.",
+              "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네."
+            }
+          ],
+          "speaker_en": "퍼펙터스"
         }
       ],
       "town_legacy": "해브 마을",
@@ -3367,6 +3535,18 @@
       },
       "boss_intro": [
         {
+          "speaker": "렉시온",
+          "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+          "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군.",
+          "chunks": [
+            {
+              "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+              "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군."
+            }
+          ],
+          "speaker_en": "Lexion"
+        },
+        {
           "speaker": "옥시",
           "en": "The page is giving off dark magic.",
           "ko": "페이지가 어둠의 마력을 내뿜고 있어.",
@@ -3451,6 +3631,18 @@
               "ko": "또 한 장의 페이지를."
             }
           ]
+        },
+        {
+          "speaker": "로카루스",
+          "en": "The curse is lifting. Take the page. This was my duty all along.",
+          "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네.",
+          "chunks": [
+            {
+              "en": "The curse is lifting. Take the page. This was my duty all along.",
+              "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네."
+            }
+          ],
+          "speaker_en": "로카루스"
         }
       ],
       "town_legacy": "웨어 마을",
@@ -3781,6 +3973,18 @@
       },
       "boss_intro": [
         {
+          "speaker": "렉시온",
+          "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+          "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군.",
+          "chunks": [
+            {
+              "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+              "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군."
+            }
+          ],
+          "speaker_en": "Lexion"
+        },
+        {
           "speaker": "옥시",
           "en": "The page is giving off dark magic.",
           "ko": "페이지가 어둠의 마력을 내뿜고 있어.",
@@ -3865,6 +4069,18 @@
               "ko": "또 한 장의 페이지를."
             }
           ]
+        },
+        {
+          "speaker": "파틱스",
+          "en": "The curse is lifting. Take the page. This was my duty all along.",
+          "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네.",
+          "chunks": [
+            {
+              "en": "The curse is lifting. Take the page. This was my duty all along.",
+              "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네."
+            }
+          ],
+          "speaker_en": "파틱스"
         }
       ],
       "town_legacy": "이잉 마을",
@@ -4181,6 +4397,18 @@
       },
       "boss_intro": [
         {
+          "speaker": "렉시온",
+          "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+          "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군.",
+          "chunks": [
+            {
+              "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+              "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군."
+            }
+          ],
+          "speaker_en": "Lexion"
+        },
+        {
           "speaker": "옥시",
           "en": "The page is giving off dark magic.",
           "ko": "페이지가 어둠의 마력을 내뿜고 있어.",
@@ -4265,6 +4493,18 @@
               "ko": "또 한 장의 페이지를."
             }
           ]
+        },
+        {
+          "speaker": "위슈라",
+          "en": "The curse is lifting. Take the page. This was my duty all along.",
+          "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네.",
+          "chunks": [
+            {
+              "en": "The curse is lifting. Take the page. This was my duty all along.",
+              "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네."
+            }
+          ],
+          "speaker_en": "위슈라"
         }
       ],
       "town_legacy": "이프 마을",
@@ -4575,6 +4815,18 @@
       },
       "boss_intro": [
         {
+          "speaker": "렉시온",
+          "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+          "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군.",
+          "chunks": [
+            {
+              "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+              "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군."
+            }
+          ],
+          "speaker_en": "Lexion"
+        },
+        {
           "speaker": "옥시",
           "en": "The page is giving off dark magic.",
           "ko": "페이지가 어둠의 마력을 내뿜고 있어.",
@@ -4659,6 +4911,18 @@
               "ko": "또 한 장의 페이지를."
             }
           ]
+        },
+        {
+          "speaker": "막시무스",
+          "en": "The curse is lifting. Take the page. This was my duty all along.",
+          "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네.",
+          "chunks": [
+            {
+              "en": "The curse is lifting. Take the page. This was my duty all along.",
+              "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네."
+            }
+          ],
+          "speaker_en": "막시무스"
         }
       ],
       "town_legacy": "비교 마을",
@@ -4999,6 +5263,18 @@
       },
       "boss_intro": [
         {
+          "speaker": "렉시온",
+          "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+          "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군.",
+          "chunks": [
+            {
+              "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+              "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군."
+            }
+          ],
+          "speaker_en": "Lexion"
+        },
+        {
           "speaker": "옥시",
           "en": "The page is giving off dark magic.",
           "ko": "페이지가 어둠의 마력을 내뿜고 있어.",
@@ -5083,6 +5359,18 @@
               "ko": "또 한 장의 페이지를."
             }
           ]
+        },
+        {
+          "speaker": "프로노무스",
+          "en": "The curse is lifting. Take the page. This was my duty all along.",
+          "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네.",
+          "chunks": [
+            {
+              "en": "The curse is lifting. Take the page. This was my duty all along.",
+              "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네."
+            }
+          ],
+          "speaker_en": "프로노무스"
         }
       ],
       "town_legacy": "프로 마을",
@@ -5419,6 +5707,18 @@
       },
       "boss_intro": [
         {
+          "speaker": "렉시온",
+          "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+          "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군.",
+          "chunks": [
+            {
+              "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+              "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군."
+            }
+          ],
+          "speaker_en": "Lexion"
+        },
+        {
           "speaker": "옥시",
           "en": "The page is giving off dark magic.",
           "ko": "페이지가 어둠의 마력을 내뿜고 있어.",
@@ -5503,6 +5803,18 @@
               "ko": "또 한 장의 페이지를."
             }
           ]
+        },
+        {
+          "speaker": "프레포스",
+          "en": "The curse is lifting. Take the page. This was my duty all along.",
+          "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네.",
+          "chunks": [
+            {
+              "en": "The curse is lifting. Take the page. This was my duty all along.",
+              "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네."
+            }
+          ],
+          "speaker_en": "프레포스"
         }
       ],
       "town_legacy": "프렙 마을",
@@ -5797,6 +6109,18 @@
       },
       "boss_intro": [
         {
+          "speaker": "렉시온",
+          "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+          "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군.",
+          "chunks": [
+            {
+              "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+              "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군."
+            }
+          ],
+          "speaker_en": "Lexion"
+        },
+        {
           "speaker": "옥시",
           "en": "The page is giving off dark magic.",
           "ko": "페이지가 어둠의 마력을 내뿜고 있어.",
@@ -5881,6 +6205,18 @@
               "ko": "또 한 장의 페이지를."
             }
           ]
+        },
+        {
+          "speaker": "버발리스",
+          "en": "The curse is lifting. Take the page. This was my duty all along.",
+          "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네.",
+          "chunks": [
+            {
+              "en": "The curse is lifting. Take the page. This was my duty all along.",
+              "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네."
+            }
+          ],
+          "speaker_en": "버발리스"
         }
       ],
       "town_legacy": "투 마을",
@@ -6203,6 +6539,18 @@
       },
       "boss_intro": [
         {
+          "speaker": "렉시온",
+          "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+          "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군.",
+          "chunks": [
+            {
+              "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+              "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군."
+            }
+          ],
+          "speaker_en": "Lexion"
+        },
+        {
           "speaker": "옥시",
           "en": "The page is giving off dark magic.",
           "ko": "페이지가 어둠의 마력을 내뿜고 있어.",
@@ -6287,6 +6635,18 @@
               "ko": "또 한 장의 페이지를."
             }
           ]
+        },
+        {
+          "speaker": "센사르",
+          "en": "The curse is lifting. Take the page. This was my duty all along.",
+          "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네.",
+          "chunks": [
+            {
+              "en": "The curse is lifting. Take the page. This was my duty all along.",
+              "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네."
+            }
+          ],
+          "speaker_en": "센사르"
         }
       ],
       "town_legacy": "센스 마을",
@@ -6579,6 +6939,18 @@
       },
       "boss_intro": [
         {
+          "speaker": "렉시온",
+          "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+          "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군.",
+          "chunks": [
+            {
+              "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+              "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군."
+            }
+          ],
+          "speaker_en": "Lexion"
+        },
+        {
           "speaker": "옥시",
           "en": "The page is giving off dark magic.",
           "ko": "페이지가 어둠의 마력을 내뿜고 있어.",
@@ -6663,6 +7035,18 @@
               "ko": "또 한 장의 페이지를."
             }
           ]
+        },
+        {
+          "speaker": "노미나",
+          "en": "The curse is lifting. Take the page. This was my duty all along.",
+          "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네.",
+          "chunks": [
+            {
+              "en": "The curse is lifting. Take the page. This was my duty all along.",
+              "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네."
+            }
+          ],
+          "speaker_en": "노미나"
         }
       ],
       "town_legacy": "엑스 마을",
@@ -7003,6 +7387,18 @@
       },
       "boss_intro": [
         {
+          "speaker": "렉시온",
+          "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+          "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군.",
+          "chunks": [
+            {
+              "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+              "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군."
+            }
+          ],
+          "speaker_en": "Lexion"
+        },
+        {
           "speaker": "옥시",
           "en": "The page is giving off dark magic.",
           "ko": "페이지가 어둠의 마력을 내뿜고 있어.",
@@ -7087,6 +7483,18 @@
               "ko": "또 한 장의 페이지를."
             }
           ]
+        },
+        {
+          "speaker": "리포터스",
+          "en": "The curse is lifting. Take the page. This was my duty all along.",
+          "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네.",
+          "chunks": [
+            {
+              "en": "The curse is lifting. Take the page. This was my duty all along.",
+              "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네."
+            }
+          ],
+          "speaker_en": "리포터스"
         }
       ],
       "town_legacy": "세이 마을",
@@ -7391,6 +7799,18 @@
       },
       "boss_intro": [
         {
+          "speaker": "렉시온",
+          "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+          "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군.",
+          "chunks": [
+            {
+              "en": "The guardian once kept the seal. The twisted spell has taken hold of him.",
+              "ko": "수호자는 원래 봉인을 지키던 자였네. 뒤틀린 주문이 그를 사로잡았군."
+            }
+          ],
+          "speaker_en": "Lexion"
+        },
+        {
           "speaker": "옥시",
           "en": "The page is giving off dark magic.",
           "ko": "페이지가 어둠의 마력을 내뿜고 있어.",
@@ -7475,6 +7895,18 @@
               "ko": "또 한 장의 페이지를."
             }
           ]
+        },
+        {
+          "speaker": "인버터스",
+          "en": "The curse is lifting. Take the page. This was my duty all along.",
+          "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네.",
+          "chunks": [
+            {
+              "en": "The curse is lifting. Take the page. This was my duty all along.",
+              "ko": "저주가 풀리는군. 페이지를 가져가게. 이것이 본래 내 임무였네."
+            }
+          ],
+          "speaker_en": "인버터스"
         }
       ],
       "town_legacy": "톱 마을",

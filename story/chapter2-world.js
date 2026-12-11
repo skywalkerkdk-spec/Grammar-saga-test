@@ -130,7 +130,7 @@ window.createChapterWorld = function(api, data) {
     const steps=event.id==='companion_rescue'
       ? event.scenes.map((scene,index)=>index===3?{...scene,lines:[...scene.lines,...close.rescue.lines]}:scene)
       : event.scenes;
-    add(event,steps,{group:'대마왕군',requires:event.id==='eve'
+    add(event,steps,{group:'오독회',requires:event.id==='eve'
       ? ()=>api.pages()===18&&!flag('sanctuary_of_silence_cleared')
       : ()=>event.requires.every(flag)});
   }

@@ -4,7 +4,7 @@
   "companions": [
     {
       "character_key": "Subject",
-      "name_ko": "주어의 계승자",
+      "name_ko": "서브젝",
       "grammar": "Subject",
       "role": "탱커",
       "personality_ko": "책임감이 강하지만 모든 일을 혼자 해결하려 한다.",

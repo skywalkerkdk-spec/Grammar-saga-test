@@ -1884,12 +1884,12 @@
       "title_en": "The Night of the Theft",
       "title_ko": "도난의 밤",
       "record": {
-        "en": "The dark army attacked the library. Its agents stole eighteen pages.",
-        "ko_direct": "대마왕군이 도서관을 공격했다. / 그들의 부하들이 열여덟 페이지를 훔쳤다.",
+        "en": "The Misreading Society attacked the library. Its agents stole eighteen pages.",
+        "ko_direct": "오독회가 도서관을 공격했다. / 그들의 부하들이 열여덟 페이지를 훔쳤다.",
         "chunks": [
           {
-            "en": "The dark army",
-            "ko": "대마왕군이"
+            "en": "The Misreading Society",
+            "ko": "오독회가"
           },
           {
             "en": "attacked",
