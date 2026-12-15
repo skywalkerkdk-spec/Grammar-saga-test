@@ -205,16 +205,17 @@
         const isHero=line.speakerId==='Subject';
         const header=node('div',undefined,'c2-field-speaker'+(isHero?' is-hero':''));
         const atlas=atlasFor(line.speakerId);
-        const source=isHero ? 'mp_'+(isRpgM()?rhero():lhero())+'.webp'
+        const source=line.portrait || (isHero ? 'mp_'+(isRpgM()?rhero():lhero())+'.webp'
           : line.speakerId==='Narrator' ? null
           : atlas?.front?.ready ? atlas.front.sheet
-          : options.field;
+          : options.field);
         if (source) {
           const portrait=node('img');
           const art=/art\/npc\/sprites\/(npc_[\w]+)\.webp$/.exec(source);
           portrait.src=art?'art/npc/face/'+art[1]+'.webp':source;
-          portrait.alt='';
+          portrait.alt=line.portrait?line.speaker:'';
           const frame=node('div',undefined,'c2-speaker-photo'+(art?' is-art':'')+(isHero?' is-hero-photo':''));
+          if(line.portrait)frame.classList.add('sb-portrait',line.portrait.startsWith('data:')?'sb-party':'sb-local');
           frame.append(portrait);
           header.append(frame);
         }
@@ -261,6 +262,7 @@
         line.responses.forEach(([label,reply],i)=>{
           const choice=button(label,()=>{reply();advance.click();});
           if(!i)choice.dataset.advance='';
+          if(line.responses.length>2)choice.classList.add('sb-option');
           actions.append(choice);
         });
       }else actions.append(advance);
@@ -918,52 +920,102 @@
     return {cue,end};
   }
   const sbScenes = [
-    ['빈 수레', [
-      ['아이','Dad promised me the first ride.','아빠가 축제 수레에 저부터 태워 준댔어요.'],
-      ['광장','The cart rolls in. Nobody is driving it.','수레가 혼자 굴러온다. 고삐를 잡은 사람이 없다.'],
-      ['아이','He never lets go of the reins. Never.','아빠는 절대 고삐를 놓지 않아요. 절대로요.'],
-      ['버벨라','Listen. Even the birds are silent.','들어 봐요. 숲에서 새소리조차 안 들려요.'],
-      ['버벨라','I will go with you. Follow the tracks!','제가 같이 갈게요. 바퀴 자국을 따라 고요한 숲으로 가요!']
+    ["빈 수레", [
+      ["아이", "Wait! That’s Dad’s horse!", "잠깐만요! 저거 아빠 말이에요!"],
+      ["나", "Easy, girl. Where’s your driver?", "워, 워. 혼자 왔어? 마부는 어디 갔지?"],
+      ["아이", "Dad tied that red ribbon on the cart for me.", "저 빨간 리본, 아빠가 저 보라고 수레에 묶어 준 거예요."],
+      ["버벨라", "When did you last see him?", "아빠를 마지막으로 본 게 언제니?"],
+      ["아이", "At breakfast. He took my little saw, too.", "아침 먹을 때요. 제 작은 톱도 빌려 가셨어요."],
+      ["나", "What did he need two saws for?", "톱이 두 개나 필요했대?"],
+      ["아이", "He needed thin branches for the festival lanterns.", "축제 등불에 쓸 가느다란 나뭇가지가 필요하댔어요."],
+      ["나", "Where could he have gone?", "그런 가지를 구하려면 어디로 갔을까?"],
+      ["버벨라", "There are willows by the river and in the Quiet Wood.", "버드나무라면 강가에도 있고 고요한 숲에도 있어요."],
+      ["녹스", "The river bridge is up. I raised it at dawn.", "강 쪽 다리는 들려 있어. 새벽에 내가 직접 올렸거든."],
+      ["나", "Did you see a cart with a red ribbon?", "빨간 리본을 단 수레가 지나가는 걸 보셨나요?"],
+      ["녹스", "Yes. It went west. The driver waved a tiny saw at me.", "그래, 서문으로 나갔지. 마부가 작은 톱을 흔들며 인사하더군."],
+      ["아이", "That’s how Dad waves when his hands are full!", "아빠는 양손에 짐이 있으면 꼭 그렇게 인사해요!"],
+      ["버벨라", "West of here, the only willows grow in the Quiet Wood.", "서문 밖에서 버드나무가 자라는 곳은 고요한 숲뿐이에요."],
+      ["나", "Then we’ll start there. I’ll look for your dad.", "그럼 거기부터 찾아보자. 아빠를 찾아올게."],
+      ["아이", "He promised me the first ride. What if he can’t find his way home?", "축제 때 저부터 태워 준댔는데… 아빠가 집에 오는 길을 못 찾으면요?"],
+      ["버벨라", "I’ll bring my bandages. You take the reins.", "붕대는 제가 챙길게요. 고삐를 잡아 주세요."],
+      ["녹스", "I’ll stay with the little one. Take the west road.", "아이는 내가 돌볼게. 서쪽 길로 가게."]
     ]],
-    ['아빠의 목소리', [
-      ['아이','Dad! You came back!','아빠! 돌아왔구나!'],
-      ['나무꾼','Hop in. I made you a promise.','올라타렴. 아빠가 약속했잖아.'],
-      ['아이','Wait. Why is your hand green?','잠깐만. 아빠 손이 왜 초록색이야?'],
-      ['나무꾼','I am… a slime?','나는… 슬라임인가?'],
-      ['컴플리','He is still your dad. Keep talking to him.','여전히 네 아빠야. 계속 말을 걸어 주렴.'],
-      ['컴플리','The water is green, too. It comes from the cave.','우물물도 초록색이야. 물줄기를 거슬러 슬라임 떼의 동굴로 가자.']
+    ["아빠의 목소리", [
+      ["아이", "Dad! You came back!", "아빠! 돌아왔구나!"],
+      ["나무꾼", "I heard you calling all the way from the gate.", "성문에서부터 네 목소리가 다 들리더라."],
+      ["아이", "Dad, your hand is green. Does it hurt?", "아빠, 손이 초록색이야. 아파?"],
+      ["나무꾼", "I can’t feel it. Am I turning into a slime?", "감각이 없어. 내가 슬라임이 되어 가는 건가?"],
+      ["컴플리", "Ask him something only your dad would know.", "너희 아빠만 아는 걸 물어보렴."],
+      ["아이", "What did we hide under the seat?", "우리 수레 의자 밑에 뭐 숨겼지?"],
+      ["나무꾼", "Two honey cakes. Well… one now.", "꿀빵 두 개. 음… 지금은 하나겠네."],
+      ["아이", "Dad! That one was mine!", "아빠! 그거 내 거였잖아!"],
+      ["버벨라", "He remembers. When did your fingers go numb?", "기억은 그대로예요. 손끝이 언제부터 저렸어요?"],
+      ["나무꾼", "I washed my hands in the stream. Then I dropped the saw.", "개울에 손을 씻고 나서 톱을 떨어뜨렸어요."],
+      ["녹스", "The washerwomen have green hands, too. They never went near the wood.", "빨래하던 사람들도 손이 초록색이야. 숲에는 가지도 않았는데."],
+      ["컴플리", "Same stream, different places. Where does it start?", "장소는 달라도 같은 물이군. 그 개울은 어디서 시작하지?"],
+      ["녹스", "It flows out of the Slime Cave.", "슬라임 떼의 동굴에서 흘러나오지."],
+      ["나", "Keep everyone away from the water. We’ll check the cave.", "사람들이 물에 닿지 않게 해 주세요. 저희가 동굴을 살펴볼게요."],
+      ["컴플리", "Stay behind my shield. One splash is enough.", "내 방패 뒤에 붙어. 한 방울이라도 튀면 곤란하니까."]
     ]],
-    ['빈 안장', [
-      ['나무꾼','My hands are warm again.','손이 다시 따뜻해졌어.'],
-      ['아이','Good. You can hold the reins now.','잘됐다. 이제 고삐를 잡을 수 있겠네.'],
-      ['남문','A horse runs through the gate. Its saddle is empty.','말 한 마리가 성문을 달려 들어온다. 안장이 비어 있다.'],
-      ['녹스','That is the lead horse of the caravan!','저건 상인단의 선두마잖아!'],
-      ['오브','Look at the saddle. A stone fist left this mark.','안장을 봐. 돌주먹에 찍힌 자국이야.'],
-      ['오브','A golem blocks the road. Let’s clear the canyon.','골렘이 길을 막았어. 골렘의 협곡에서 상인들을 구하자.']
+    ["빈 안장", [
+      ["나무꾼", "I can feel my fingers again!", "손끝에 감각이 돌아왔어!"],
+      ["아이", "Good. You can bake me another cake.", "잘됐다. 그럼 내 꿀빵 다시 만들어 줄 수 있겠네."],
+      ["녹스", "Clear the gate! That horse has no rider!", "성문 앞을 비켜! 말이 혼자 달려온다!"],
+      ["나", "Another runaway horse? I’m getting good at this.", "또 말이야? 이젠 고삐 잡는 데 도가 트겠어."],
+      ["녹스", "See those brass bells? That’s the caravan’s lead horse.", "저 놋방울 보이지? 상인단의 선두마야."],
+      ["오브", "The saddle is torn. Look at the red dust inside the tear.", "안장이 찢어졌어. 틈에 낀 붉은 가루를 봐."],
+      ["나", "Red dust… Could it be from the brickworks?", "붉은 가루라… 벽돌 공장에서 묻었을까?"],
+      ["녹스", "They use white clay. The canyon walls are red, though.", "거긴 흰 점토를 써. 붉은 건 협곡의 바위지."],
+      ["오브", "Five dents in a row. That rock had fingers.", "움푹 팬 자국이 나란히 다섯 개야. 바위에 손가락이 달렸나 봐."],
+      ["버벨라", "A golem? Then the merchants may still be trapped there.", "골렘인가요? 그럼 상인들이 아직 거기 갇혀 있을지도 몰라요."],
+      ["오브", "I know a ledge above the road. I can cover you from there.", "길 위쪽에 발 디딜 곳을 알아. 거기서 엄호할게."],
+      ["나", "Let’s get to Golem Canyon before dark.", "해가 지기 전에 골렘의 협곡으로 가자."]
     ]],
-    ['받는 사람 없는 짐', [
-      ['상인','You saved us! Where do these boxes go?','살려 줘서 고마워요! 그런데 이 짐들은 어디로 옮기죠?'],
-      ['넬','I ordered flour. Why did I get a box of horseshoes?','밀가루를 시켰는데 왜 말편자가 한 상자나 온 거죠?'],
-      ['인디','Someone cut the names out of the ledger.','누가 장부에서 받는 사람 이름만 오려 냈어.'],
-      ['디렉','The goods are all here. We can match them up.','물건은 다 있어. 받는 사람과 짝을 맞춰 보자.'],
-      ['녹스','The merchants are at the guild.','길드에 상인들이 모였어. 길드에서 상인의 상점가로 들어가 줘.']
+    ["받는 사람 없는 짐", [
+      ["상인", "We made it! Now, who ordered six sacks of flour?", "살았다! 자, 밀가루 여섯 포대 주문하신 분?"],
+      ["넬", "Me! But you gave me twelve horseshoes.", "저요! 그런데 제게 말편자 열두 개를 주셨잖아요."],
+      ["인디", "The names are missing. Someone cut them out of the ledger.", "받는 사람 이름이 없어. 누가 장부에서 오려 냈어."],
+      ["디렉", "Please stop shaking me. I’m not a sack of flour.", "저 좀 그만 흔드세요. 전 밀가루 포대가 아니라고요."],
+      ["넬", "Did that chest just talk?", "방금 저 상자가 말했어요?"],
+      ["디렉", "Yes. And I have excellent hearing.", "네. 귀도 아주 밝답니다."],
+      ["나", "Does anyone have a copy of the orders?", "주문서 사본을 가지고 계신 분은 없나요?"],
+      ["상인", "The shopkeepers keep one half. We carry the other.", "상점 주인들이 반쪽을 갖고, 저희가 나머지 반쪽을 가지고 다녀요."],
+      ["인디", "Then the torn edges should fit together.", "그럼 찢어진 부분을 맞춰 보면 되겠네."],
+      ["디렉", "You find the person. I’ll check the package.", "인디는 받을 사람을 찾아요. 제가 물건을 확인할게요."],
+      ["녹스", "Everyone brought their halves to the guild. The market entrance is there.", "다들 주문서 반쪽을 들고 길드에 모였어. 상점가 입구도 거기 있어."],
+      ["넬", "Please hurry. I can’t make bread out of horseshoes.", "서둘러 줘요. 말편자로는 빵을 구울 수가 없거든요."]
     ]],
-    ['마지막 한 상자', [
-      ['넬','At last! Flour! The first loaf is yours.','드디어 밀가루가 왔네! 첫 빵은 네 몫이야.'],
-      ['인디','One delivery was right all along.','처음부터 제대로 배달된 게 딱 한 건 있어.'],
-      ['디렉','Someone sent the alchemist a black crystal.','누군가 연금술사에게 검은 결정을 보냈어.'],
-      ['광장','A flash turns the fountain purple.','섬광이 번쩍이고 분수의 물이 보랏빛으로 변한다.'],
-      ['넬','Did my bread just bite me?','방금 빵이 나를 깨문 거야?'],
-      ['옥시','The crystal made it come alive. To the workshop!','결정이 빵을 살아 움직이게 했어. 연금술사의 공방으로 가자!']
+    ["마지막 한 상자", [
+      ["넬", "Fresh bread! You get the first loaf.", "갓 구운 빵이에요! 첫 빵은 모험가님 몫이에요."],
+      ["인디", "Wait. We have one order left, but no box.", "잠깐. 주문서가 한 장 남았는데 상자가 없어."],
+      ["디렉", "A black crystal for the alchemist. Signed and delivered.", "연금술사에게 검은 결정 하나. 이미 인수 서명까지 받았네요."],
+      ["나", "The fountain just turned purple!", "분수가 갑자기 보라색으로 변했어!"],
+      ["넬", "Ow! Did my bread just bite me?", "아야! 방금 빵이 나를 깨문 거야?"],
+      ["옥시", "Put it under a bowl. A heavy one.", "그릇을 덮어 둬. 이왕이면 묵직한 걸로."],
+      ["인디", "Why was this the only order with a name on it?", "왜 이 주문서에만 이름이 남아 있었을까?"],
+      ["나", "Someone wanted this box to arrive before the others.", "누군가 이 상자만큼은 다른 짐보다 먼저 도착하길 바랐나 봐."],
+      ["옥시", "See that purple trail? It runs along the pipe.", "저 보라색 자국 보여? 관을 따라 이어져 있어."],
+      ["넬", "That pipe carries hot water from the workshop to my ovens.", "저 관으로 공방에서 제 오븐까지 뜨거운 물이 들어와요."],
+      ["옥시", "The fountain and the ovens share a pipe. The trouble started upstream.", "분수와 오븐이 같은 관을 쓰는군. 문제가 생긴 곳은 물이 나오는 쪽이야."],
+      ["나", "Let’s check the alchemist’s workshop. Bring the receipt.", "연금술사의 공방으로 가자. 인수증도 챙겨 줘."],
+      ["넬", "And take the bowl. It’s moving.", "그릇도 가져가요. 움직이고 있어요."]
     ]],
-    ['첫 번째 승객', [
-      ['넬','The bread is safe now. I checked twice.','이제 빵은 안전해. 두 번이나 확인했어.'],
-      ['아이','Get in! I saved you a seat.','타세요! 자리를 비워 뒀어요.'],
-      ['광장','The festival cart carries two passengers under the lanterns.','등불 아래로 축제 수레가 지나간다. 첫 승객은 아이와 당신이다.'],
-      ['연금술사','I found this order inside the crystal.','결정 속에서 이 명령서를 찾았네.'],
-      ['녹스','The seal belongs to the Dark Knight.','다크나이트 성의 인장이야.'],
-      ['버벨라','A seal is not a signature. Who really sent it?','인장만으로 누가 보냈는지 알 수 없어요.'],
-      ['버벨라','Let’s ask him ourselves.','다크나이트 성으로 가서 직접 물어봐요.']
+    ["첫 번째 승객", [
+      ["넬", "The bread is safe. I poked it twice.", "이젠 빵이 안전해요. 두 번이나 찔러 봤어요."],
+      ["아이", "Get in! I saved you a seat.", "타세요! 자리 맡아 뒀어요!"],
+      ["나", "I can see the whole square from up here!", "여기서 보니까 광장이 한눈에 들어오네!"],
+      ["연금술사", "Excuse me. I found a note inside the broken crystal.", "잠깐 실례할게요. 깨진 결정 속에서 쪽지를 찾았어요."],
+      ["녹스", "That’s the seal of the Dark Knight’s castle.", "다크나이트 성의 인장이군."],
+      ["오브", "So the Dark Knight sent it?", "그럼 다크나이트가 보낸 거야?"],
+      ["버벨라", "Wait. Who actually signed the note?", "잠시만요. 쪽지에 직접 서명한 사람이 누구죠?"],
+      ["연금술사", "Nobody. It just says, “Open before the festival.”", "아무도요. ‘축제 전에 열 것’이라고만 적혀 있어요."],
+      ["인디", "Someone cut names out of a whole ledger. A missing signature matters.", "장부에서 이름만 골라 오린 자가 있었어. 서명이 없다는 게 마음에 걸려."],
+      ["디렉", "Even a chest knows a label can be wrong.", "상자인 저도 이름표가 틀릴 수 있다는 건 알아요."],
+      ["나", "Nox, who keeps a record of the seals?", "녹스, 인장 사용 기록은 누가 관리하죠?"],
+      ["녹스", "The keeper at the castle gate. Every seal goes in his book.", "성문 관리인이지. 인장을 쓸 때마다 장부에 적어 둬."],
+      ["컴플리", "Then we go to the castle and ask to see that book.", "그럼 성으로 가서 그 장부를 보여 달라고 하자."],
+      ["아이", "Can we finish our ride first? Just one more turn?", "그전에 수레 한 바퀴만 더 돌면 안 돼요? 딱 한 바퀴만요."],
+      ["나", "One more turn. Then we leave for the Dark Knight’s castle.", "한 바퀴만 더. 그러고 나서 다크나이트 성으로 출발하자."]
     ]]
   ];
   function sbState(){
@@ -1000,16 +1052,48 @@
     if(!s?.pending)return;
     const stage=s.stage;
     const [title,lines]=sbScenes[stage];
-    const say=(speaker,en,ko)=>({speaker,speakerName:speaker,en,ko,chunks:[{en,ko}]});
+    const party={'나':'tank','버벨라':'healer','컴플리':'paladin','오브':'dealer','인디':'trader','디렉':'item','옥시':'shaman'};
+    const town={'아이':'g1_o1','나무꾼':'g1_o0','녹스':'g2_extra_4','넬':'g2_extra_3','상인':'ps_o1','연금술사':'g2_o0'};
+    function say(speaker,en,ko){
+      const portrait=party[speaker]?NBUST[party[speaker]]:'art/npc/face/npc_'+town[speaker]+'.webp';
+      return {speaker,speakerName:speaker,speakerId:speaker==='나'?'Subject':undefined,portrait,en,ko,chunks:[{en,ko}]};
+    }
     const script=lines.map(row=>say(...row));
     let promise=s.promise;
     if(stage===0){
+      const question=script[7],decision=script[15];
+      const automatic=script.slice(8,14);
+      const routes=[
+        ['다음',automatic],
+        ['수레를 살핀다',[
+          say('나','A slip of paper is caught under the seat.','의자 밑에 종이 한 장이 끼어 있어.'),
+          say('버벨라','It’s a woodcutting permit. It says “Quiet Wood.”','벌목 허가증이야. 고요한 숲이라고 적혀 있어.'),
+          say('아이','That’s my drawing on the back!','뒷면에 제가 그린 그림도 있어요!'),
+          say('버벨라','It’s dated today. That’s where we should look first.','오늘 날짜네요. 그곳부터 찾아보는 게 좋겠어요.')
+        ]],
+        ['아이에게 더 묻는다',[
+          say('나','Did your dad tell you when he’d be back?','아빠가 언제 돌아오신다고 하셨니?'),
+          say('아이','Before lunch. He said he’d wave from the hill with the two windmills.','점심 전이요. 풍차 두 개가 있는 언덕에서 손을 흔들어 주신댔어요.'),
+          say('녹스','Those mills stand at the entrance to the Quiet Wood.','그 풍차들은 고요한 숲 입구에 있어.'),
+          say('버벨라','Then we can follow the path past the mills.','그렇다면 풍차를 지나 숲으로 이어지는 길부터 살펴봐요.')
+        ]],
+        ['경비병에게 물어본다',[
+          say('나','Nox, did you see this cart this morning?','녹스, 아침에 이 수레를 보셨나요?'),
+          say('녹스','Yes. I tied that ribbon back on at the west gate.','그럼. 서문에서 내가 저 리본을 다시 묶어 줬거든.'),
+          say('녹스','He asked if the path to the Quiet Wood was clear.','고요한 숲으로 가는 길이 뚫렸냐고 묻더군.'),
+          say('버벨라','That gives us a place to start.','어디부터 찾아봐야 할지 알겠네요.')
+        ]]
+      ];
+      question.responses=routes.map(([label,branch])=>[label,()=>{
+        const at=script.indexOf(question)+1;
+        script.splice(at,script.indexOf(decision)-at-1,...branch);
+      }]);
       const reply=(key,en,ko)=>()=>{
         promise=key;
-        script[3]={...say('나',en,ko),speakerId:'Subject'};
+        script[script.indexOf(decision)+1]=say('나',en,ko);
       };
-      script.splice(3,0,script[2]);
-      script[2].responses=[
+      script.splice(16,0,say('나','We’ll help.','우리가 도와줄게.'));
+      decision.responses=[
         ['같이 타자고 약속한다',reply('ride','Let’s ride together when he comes back.','아빠가 돌아오시면 같이 타자.')],
         ['등불을 맡긴다',reply('lamp','Keep this light on. Help us find our way home.','이 등불을 켜 두렴. 우리가 집을 찾을 수 있게.')]
       ];
@@ -1017,6 +1101,7 @@
     if(stage===1&&promise==='lamp'){
       script[1]=say('나무꾼','I saw your light through the trees.','나무 사이로 네 등불이 보였단다.');
     }
+    if(stage===1&&promise==='ride')script[1]=say('나무꾼','I hear we need an extra seat!','수레에 자리가 하나 더 필요하다면서?');
     if(stage===5){
       if(promise==='lamp')script[1]=say('아이','Look! Our light is on the cart!','보세요! 우리 등불을 수레에 달았어요!');
       if(promise==='ride')script[1]=say('아이','You promised! Get in. I saved your seat.','같이 타자고 약속했죠? 어서 타세요. 자리 맡아 놨어요.');
@@ -1028,7 +1113,7 @@
       s.pending=false;
       saveNow();
       refresh();
-    },null,{dock:true,questTitle:title,onLine:director?.cue,cancel:director?.end,confirm:true,palette:['#f5d58b'],skip:false});
+    },null,{dock:true,questTitle:title,onLine:i=>director?.cue(stage===5&&i>3?3:i),cancel:director?.end,confirm:true,palette:['#f5d58b'],skip:false});
   }
   window.sbCampaign={allows:sbAllows,win:sbWin,goal:sbGoal};
   function syntaxburyField() {

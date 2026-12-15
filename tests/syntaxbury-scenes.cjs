@@ -41,19 +41,35 @@ for(const still of [false,true])for(let stage=0;stage<6;stage++){
  if(stage===5)assert.equal(decor.children.filter(n=>n.kind.includes('light')).length,12);
 }
 console.log('PASS 6 scenes × 2 motion settings: paths, camera, cancellation, cleanup, lights');
-for(const branch of [0,1]){
+const NBUST=JSON.parse(fs.readFileSync('index.html','utf8').match(/const NBUST=(.*);/)[1]);
+function checkFaces(script){
+  for(const line of script){
+    assert(line.portrait&&!line.portrait.includes('undefined'),line.speaker);
+    if(!line.portrait.startsWith('data:image/'))assert(fs.existsSync(line.portrait),line.portrait);
+  }
+}
+for(const route of [0,1,2,3])for(const branch of [0,1]){
   let script,complete;
-  const ctx={SV:{mode:'story',cleared:[]},G:{},saveNow(){},show(title,lines,done){script=lines;complete=done}};
+  const ctx={NBUST,SV:{mode:'story',cleared:[]},G:{},saveNow(){},show(title,lines,done){script=lines;complete=done}};
   vm.runInNewContext(source.slice(source.indexOf('const sbScenes'),source.indexOf('window.sbCampaign=')),ctx);
   ctx.sbPlay(()=>{});
-  script[2].responses[branch][1]();
-  assert.equal(script[3].speakerId,'Subject');
+  const question=script.find(l=>l.responses?.length===4);
+  assert.equal(question.responses[0][0],'다음');
+  for(const r of [1,0,route])question.responses[r][1]();
+  assert.equal(script.filter(l=>l.en.includes('Where could')).length,1);
+  const decision=script.find(l=>l.responses?.length===2);
+  const pos=script.indexOf(decision);
+  assert(script.slice(0,pos).some(l=>l.ko.includes('고요한 숲')));
+  decision.responses[branch][1]();
+  assert.equal(script[pos+1].speakerId,'Subject');
+  checkFaces(script);
   assert(!ctx.SV.sbArc.promise);
   complete();
   for(let i=1;i<=5;i++){
     ctx.sbWin('d'+i);
     ctx.SV=JSON.parse(JSON.stringify(ctx.SV));
     ctx.sbPlay(()=>{});
+    checkFaces(script);
     if(i===1&&branch===1)assert(script[1].ko.includes('등불'));
     if(i===5)assert(script[1].ko.includes(branch?'등불':'약속'));
     complete();

@@ -4,7 +4,8 @@ const arc=source.slice(source.indexOf('const sbScenes'),source.indexOf('function
 const window={}, G={},controller={};let SV={mode:'story',cleared:[]},finish,stored,seen=[];
 function saveNow(){stored=JSON.stringify(SV)}
 function show(title,lines,done){assert(lines.every(l=>l.en&&l.ko&&l.chunks.length));finish=done;seen.push(title)}
-new Function('window','controller','G','saveNow','show','let SV=controller.save;'+arc+';Object.assign(window,{sbPlay,sbState})')(window,{save:SV},G,saveNow,show);
+const NBUST=JSON.parse(fs.readFileSync('index.html','utf8').match(/const NBUST=(.*);/)[1]);
+new Function('NBUST','window','controller','G','saveNow','show','let SV=controller.save;'+arc+';Object.assign(window,{sbPlay,sbState})')(NBUST,window,{save:SV},G,saveNow,show);
 const {allows,win}=window.sbCampaign;
 for(let n=1;n<=6;n++){
  const id='d'+n;
