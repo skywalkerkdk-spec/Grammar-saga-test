@@ -834,6 +834,7 @@
   function sbDirector(body,map,stage){
     const world=body.querySelector('.c2-field-world');
     if(!world)return null;
+    const vendor=(stage===3||stage===4)&&world.querySelector('.sb-vendor')?.closest?.('button');
     const view=world.parentElement, size=map.displaySize;
     const still=window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
     const scene=node('div',undefined,'sb-scene');
@@ -882,6 +883,7 @@
           world.classList.add('sb-dusk');
           for(const x of [43,45,49,51])for(const y of [35,40,45])prop(decor,'light',x,y);
         }
+        if(vendor)vendor.style.visibility='hidden';
         body.classList.add('sb-playing');
       }
       cancelAnimationFrame(raf);
@@ -945,6 +947,7 @@
       cancelAnimationFrame(raf);active=false;previous=-1;
       const hero=world.querySelector('.c2-field-hero');
       if(hero)hero.style.visibility='';
+      if(vendor)vendor.style.visibility='';
       decor.replaceChildren();world.classList.remove('sb-dusk');
       scene.replaceChildren();body.classList.remove('sb-playing');
       view.scrollLeft=origin[0];view.scrollTop=origin[1];
@@ -1014,7 +1017,8 @@
       ["상인", "The shopkeepers|keep one half.|We|carry the other.", "1:상점 주인들이|2:반쪽을 갖고,|3:저희가|4:나머지 반쪽을 가지고 다녀요."],
       ["인디", "Then|the torn edges|should fit together.", "1:그럼|2:찢어진 부분을|3:맞춰 보면 되겠네."],
       ["디렉", "You|find the person.|I’ll|check the package.", "1:인디는|2:받을 사람을 찾아요.|3:제가|4:물건을 확인할게요."],
-      ["녹스", "Everyone|brought their halves to the guild.|The market entrance|is there.", "1:다들|2:주문서 반쪽을 들고 길드에 모였어.|3:상점가 입구도|4:거기 있어."],
+      ["상인", "Meet me|at the stalls|between the guild and the pet shop.", "3:길드와 펫 가게 사이|2:좌판 앞에서|1:만나요."],
+      ["상인", "Bring your half of the order.|I’ll take you to the market.", "1:주문서 반쪽을 가져오세요.|2:제가 상점가로 안내할게요."],
       ["넬", "Please hurry.|I can’t make bread|out of horseshoes.", "1:서둘러 줘요.|3:말편자로는|2:빵을 구울 수가 없거든요."]
     ]],
     ["공방에서 흘러온 보랏빛", [
@@ -1084,9 +1088,25 @@
     const s=sbState();
     if(!s)return '';
     if(s.pending)return s.stage?'신텍스베리로 돌아가세요.':'신텍스베리 광장으로 가세요.';
-    return ['고요한 숲에서 실종자 찾기','슬라임 떼의 동굴에서 물의 근원 조사','골렘의 협곡에서 상인단 구출','4형식 · 마을 길드에서 상인의 상점가 진입','5형식 · 필드의 연금술사 공방에서 검은 결정 깨기','다크나이트 성에서 인장의 주인 만나기'][s.stage];
+    return ['고요한 숲에서 실종자 찾기','슬라임 떼의 동굴에서 물의 근원 조사','골렘의 협곡에서 상인단 구출','4형식 상점가 · 길드와 펫 가게 사이 좌판 상인 만나기','5형식 · 필드의 연금술사 공방에서 검은 결정 깨기','다크나이트 성에서 인장의 주인 만나기'][s.stage];
+  }
+  function sbLine(speaker,en,ko){
+    const party={'나':'tank','버벨라':'healer','컴플리':'paladin','오브':'dealer','인디':'trader','디렉':'item','옥시':'shaman'};
+    const town={'아이':'g1_o1','나무꾼':'g1_o0','녹스':'g2_extra_4','넬':'g2_extra_3','상인':'ps_o1','연금술사':'g2_o0'};
+    // Each Korean segment starts with its matching English phrase number.
+    const partyMember=party[speaker];
+    const portrait=partyMember?NBUST[partyMember]:'art/npc/face/npc_'+town[speaker]+'.webp';
+    const phrases={
+      en:en.split('|').map((text,key)=>({text,key})),
+      ko:ko.split('|').map(part=>({key:Number(part.split(':',1)[0])-1,text:part.slice(part.indexOf(':')+1)}))
+    };
+    const chunks=phrases.en.map(({text,key})=>({en:text,ko:phrases.ko.find(p=>p.key===key).text}));
+    return {speaker,speakerName:speaker,speakerId:speaker==='나'?'Subject':undefined,partyMember,portrait,
+      en:phrases.en.map(p=>p.text).join(' '),ko:phrases.ko.map(p=>p.text).join(' '),chunks,phrases};
   }
   function sbPlay(refresh,director){
+    const say=sbLine;
+
     const s=sbState();
     if(!s?.pending)return;
     const stage=s.stage;
@@ -1098,20 +1118,6 @@
       ['연금술사','The tank is clean.|The fountain is safe.','1:수조가 깨끗해요.|2:분수도 안전해요.'],
       ['나','Then|let’s check the seal at the castle.','1:그럼|2:성에서 인장을 확인하자.']
     ]]:sbScenes[stage];
-    const party={'나':'tank','버벨라':'healer','컴플리':'paladin','오브':'dealer','인디':'trader','디렉':'item','옥시':'shaman'};
-    const town={'아이':'g1_o1','나무꾼':'g1_o0','녹스':'g2_extra_4','넬':'g2_extra_3','상인':'ps_o1','연금술사':'g2_o0'};
-    // Each Korean segment starts with its matching English phrase number.
-    function say(speaker,en,ko){
-      const partyMember=party[speaker];
-      const portrait=partyMember?NBUST[partyMember]:'art/npc/face/npc_'+town[speaker]+'.webp';
-      const phrases={
-        en:en.split('|').map((text,key)=>({text,key})),
-        ko:ko.split('|').map(part=>({key:Number(part.split(':',1)[0])-1,text:part.slice(part.indexOf(':')+1)}))
-      };
-      const chunks=phrases.en.map(({text,key})=>({en:text,ko:phrases.ko.find(p=>p.key===key).text}));
-      return {speaker,speakerName:speaker,speakerId:speaker==='나'?'Subject':undefined,partyMember,portrait,
-        en:phrases.en.map(p=>p.text).join(' '),ko:phrases.ko.map(p=>p.text).join(' '),chunks,phrases};
-    }
     const script=lines.map(row=>say(...row));
     let promise=s.promise;
     if(stage===0){
@@ -1181,7 +1187,7 @@
     // 폐기된 옛 마을(Queston·Perfect Oasis·Pronovia·Nounville)의 주민과 의뢰를 이 마을로 옮겨 왔습니다.
     const SB_TOWNS=['g2'];
     const spots=[[20,24],[34,24],[58,24],[76,24],[21,33],[36,33],[60,33],[75,33],[26,28],[68,28],[40,27],[56,34],[30,22],[46,22],[62,22],[50,34]];
-    const points={...map.points,exit_east_b:[95,28]};
+    const points={...map.points,exit_east_b:[95,28],sb_vendor:[48,22]};
     const folks=[];
     const place=entry=>{const spot=spots[folks.length];if(!spot)return;points[entry.id]=spot;folks.push(entry);};
     const back=()=>syntaxburyField();
@@ -1214,18 +1220,39 @@
     if (hub) townFieldActions(body,hub,back);
     let director;
     const noticeSB=node('div',undefined,'c2-next-step');
-    const market=()=>{
+    const marketReady=()=>{
       const s=sbState();
-      if(s?.stage!==3||s.pending)return;
-      closeDialogueIfOpen();
-      G.owDungeon=true;G.owHome='sb';G.owAuto=false;wmEnter('d4');
+      return s?.stage===3&&!s.pending;
+    };
+    const meetVendor=()=>{
+      const s=sbState();
+      const ready=marketReady();
+      const line=ready
+        ?sbLine('상인','The edges match!|Shall I take you to the market?', '1:찢어진 자리가 딱 맞네요!|2:상점가로 안내해 드릴까요?')
+        :s&&s.stage<=3
+          ?sbLine('상인','The stalls are quiet today.|We’re still waiting for the caravan.', '1:오늘은 좌판이 한산하죠.|2:아직 상인단을 기다리고 있어요.')
+          :sbLine('상인','The baker got her flour.|I can smell fresh bread already!', '1:빵집에 밀가루가 도착했어요.|2:벌써 갓 구운 빵 냄새가 나네요!');
+      let enter=false;
+      if(ready)line.responses=[['상점가로 간다 · 4형식',()=>{enter=true;}],['나중에 갈게요',()=>{enter=false;}]];
+      show('좌판 상인',[line],()=>{
+        if(!enter||!marketReady())return;
+        closeDialogueIfOpen();
+        G.owDungeon=true;G.owHome='sb';G.owAuto=false;wmEnter('d4');
+      },null,{dock:true,skip:false,questTitle:ready?'상인의 상점가 · 4형식':undefined});
+    };
+    const walkToVendor=()=>{
+      const select=body.querySelector('select[aria-label="탐험 목적지"]');
+      if(!select||!marketReady())return;
+      body.querySelector('.c2-field-info').hidden=true;
+      select.value='sb_vendor';
+      select.dispatchEvent(new CustomEvent('change',{detail:{guide:true}}));
     };
     const refresh=()=>{
       const current=sbState();
       noticeSB.replaceChildren();
       if(current)noticeSB.append(node('strong','📜 '+sbGoal()));
       if(current?.pending)noticeSB.append(button('이야기 이어보기',()=>sbPlay(refresh,director)));
-      if(current?.stage===3&&!current.pending)noticeSB.append(button('상인의 상점가 · 4형식',market));
+      if(marketReady())noticeSB.append(button('좌판 상인에게 걸어가기',walkToVendor));
       if(current?.stage===4&&!current.pending)noticeSB.append(button('연금술사의 공방 · 5형식으로 걷기',()=>overworldField('d5')));
       const toggle=body.querySelector('.c2-field-infobtn');
       if(toggle&&current)toggle.textContent='📜 '+sbGoal();
@@ -1240,7 +1267,16 @@
       toWorld();
     };
     const targets=[
-      {id:'guild',label:'🏛️ 길드 (스토리 모드 허브)',action:()=>{const s=sbState();if(s?.stage===3&&!s.pending)market();else go('dsel')();}},
+      {id:'guild',label:'🏛️ 길드 (스토리 모드 허브)',action:go('dsel')},
+      {id:'sb_vendor',label:'좌판 상인 · 상점가 안내',caption:'좌판 상인',job:'상점가 안내',action:meetVendor,
+        art:()=>{
+          const sprite=node('div',undefined,'c2-npc-sprite sb-vendor');
+          const walk=atlasFor('ps_o1')?.walk;
+          sprite.style.backgroundImage='url('+(walk?.sheet||'art/npc/sprites/npc_ps_o1_walk.webp')+')';
+          sprite.style.backgroundSize='400% 400%';
+          sprite.style.backgroundPosition='33.333% 0';
+          return sprite;
+        }},
       {id:'shop',label:'🐾 펫 · 아이템 가게',action:go('shop',{shopTab:'adopt'})},
       {id:'smith',label:'⚒️ 대장간',action:go('forge',{forgeView:'gear',stoneBoot:0,enhRes:null})},
       {id:'potion',label:'🧪 물약 가게',action:go('shop',{shopTab:'potion'})},
