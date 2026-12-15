@@ -1224,18 +1224,22 @@
       const s=sbState();
       return s?.stage===3&&!s.pending;
     };
+    // The quest shortcut expires, but the vendor keeps offering repeat battles.
+    const marketCleared=()=>SV.mode==='story'&&!G.dev&&
+      (SV.sbArc ? SV.sbArc.stage>=4 : SV.cleared.includes('d4')&&SV.cleared.includes('d6'));
     const meetVendor=()=>{
-      const s=sbState();
-      const ready=marketReady();
-      const line=ready
+      const first=marketReady();
+      const replay=marketCleared();
+      const ready=first||replay;
+      const line=first
         ?sbLine('상인','The edges match!|Shall I take you to the market?', '1:찢어진 자리가 딱 맞네요!|2:상점가로 안내해 드릴까요?')
-        :s&&s.stage<=3
-          ?sbLine('상인','The stalls are quiet today.|We’re still waiting for the caravan.', '1:오늘은 좌판이 한산하죠.|2:아직 상인단을 기다리고 있어요.')
-          :sbLine('상인','The baker got her flour.|I can smell fresh bread already!', '1:빵집에 밀가루가 도착했어요.|2:벌써 갓 구운 빵 냄새가 나네요!');
+        :replay
+          ?sbLine('상인','We have new orders today.|Would you like to help us again?', '1:오늘은 새 주문이 들어왔어요.|2:한 번 더 도와주시겠어요?')
+          :sbLine('상인','The stalls are quiet today.|We’re still waiting for the caravan.', '1:오늘은 좌판이 한산하죠.|2:아직 상인단을 기다리고 있어요.');
       let enter=false;
-      if(ready)line.responses=[['상점가로 간다 · 4형식',()=>{enter=true;}],['나중에 갈게요',()=>{enter=false;}]];
+      if(ready)line.responses=[[replay?'상점가 전투 재도전 · 4형식':'상점가로 간다 · 4형식',()=>{enter=true;}],['나중에 갈게요',()=>{enter=false;}]];
       show('좌판 상인',[line],()=>{
-        if(!enter||!marketReady())return;
+        if(!enter||!(marketReady()||marketCleared()))return;
         closeDialogueIfOpen();
         G.owDungeon=true;G.owHome='sb';G.owAuto=false;wmEnter('d4');
       },null,{dock:true,skip:false,questTitle:ready?'상인의 상점가 · 4형식':undefined});
