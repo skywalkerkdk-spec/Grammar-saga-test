@@ -2278,7 +2278,7 @@ function clear(){
   <textarea id="notetxt" class="notetxt hide" readonly></textarea>
  </div>
  ${d.daily?dailyReview():''}
- <div class="feedback ok"><b>다음 모험 예고</b><br>${d.next}</div>
+ <div class="feedback ok"><b>다음 모험 예고</b><br>${SV.mode==='story'&&/^d[1-5]$/.test(d.id)?(d.id==='d4'?'상점가 거래 완료! 신택스베리 광장으로 돌아가세요.':d.id==='d5'?'공방의 결정을 깨뜨렸습니다. 필드를 걸어 신택스베리로 돌아가 분수를 확인하세요.':'필드를 걸어 신택스베리로 돌아가세요.'):d.next}</div>
  <p class="hint">📋 <b>오답 노트 복사</b>를 누른 뒤 선생님이 알려 준 패들릿에 붙여 넣어 제출하세요.</p>
  ${d.full&&!d.mix?'<button class="next" id="replayEnd">🎬 엔딩 다시 보기</button>':''}<button class="ghost" id="dsel">🗺️ 던전 목록</button><button class="ghost" id="again">🔁 처음 화면</button></div>`;
  if(!(G.run&&G.run.bq&&G.run.bq.quiet))sfx('fanfare');
@@ -2288,7 +2288,12 @@ function clear(){
   try{navigator.clipboard.writeText(txt).then(done,fb);}catch(e){fb();}};
  const re=$('replayEnd');if(re)re.onclick=()=>{G.scr='ending';G.endPhase='roll';render();};
  $('dsel').onclick=()=>{G.clearPaid=false;G.fails=0;G.scr='dsel';render();};
- if(SV.mode==='story'&&/^d[1-5]$/.test(d.id)&&!G.owFight){
+ if(SV.mode==='story'&&/^d[1235]$/.test(d.id)&&!G.owFight){
+   SV.sbWalkBack=G.c2VillagePositions?.world?.slice()||window.chapterFields?.world?.points[d.id]?.slice()||SV.sbWalkBack;
+   saveNow();
+   $('dsel').textContent='🚶 던전 앞 필드로 나가기';
+   $('dsel').onclick=()=>{Object.assign(G,{owDungeon:false,owHome:null,owAuto:false,clearPaid:false,fails:0,scr:'dsel'});render();window.chapterOverworld.open();};
+ }else if(SV.mode==='story'&&d.id==='d4'&&!G.owFight){
    $('dsel').textContent='🏘️ 신택스베리로 귀환';
    $('dsel').onclick=window.sbGoHome;
  }
@@ -5598,7 +5603,7 @@ function wmUnlocked(id){if(window.sbCampaign?.allows(id)===false)return false;if
  if(id==='TEMPLE'||id==='d7'||id==='d8')return templeUnlocked();const d=wmDg(id);if(!d)return false;
  if(['d1','d2','d3','d4','d5','d6'].includes(id))return dOpen(d);return d.open!==false&&(d.exp?expOpen(d):true);}
 function wmClosePop(){const o=document.getElementById('wmpop');if(o)o.remove();}
-function wmEnter(id){if(window.sbCampaign?.allows(id)===false)return;wmClosePop();G.reg=null;G.wlist=false;sfx('formed');
+function wmEnter(id){if(window.sbCampaign?.allows(id)===false)return;G.clearPaid=false;wmClosePop();G.reg=null;G.wlist=false;sfx('formed');
  if(isRpgM()&&id!=='TEMPLE'){const dd=wmDg(id);if(dd){rpgStart(dd);return;}}
  if(id==='TEMPLE'){sfx('bell');G.scr='temple';render();return;}
  const d=wmDg(id);G.dg=d;
@@ -5696,7 +5701,7 @@ window.sbGoHome=function(){G.owDungeon=false;G.owHome=null;G.owAuto=false;G.clea
   <button class="shopbtn" id="toshop">${petc('mini')}<div><b>🏪 상점</b><span>펫·꾸미기·스킨 · 대장간 · 보유 💎 ${SV.cry}</span></div></button>
   <div class="dtools"><button class="btn-s" id="wmtown" style="font-size:20px;padding:14px 22px">🏘️ 신택스베리 마을로</button> <button class="btn-s" id="wmwalk" style="font-size:20px;padding:14px 22px">🚶 필드로 나가기</button>${promoPrefBtn()}</div></div>`;
   bindModeTabs();
-  const wt=document.getElementById('wmtown');if(wt)wt.onclick=()=>{G.owHome=null;G.owAuto=false;if(window.chapterSyntaxbury)window.chapterSyntaxbury.open();};
+  const wt=document.getElementById('wmtown');if(wt&&SV.sbWalkBack)wt.hidden=true;if(wt)wt.onclick=()=>{G.owHome=null;G.owAuto=false;if(window.chapterSyntaxbury)window.chapterSyntaxbury.open();};
   const s=document.getElementById('toshop');if(s)s.onclick=()=>{G.scr='mall';G.toast=null;sfx('select');render();};
   if(G.owAuto||G.sbEnter){const auto=G.owAuto,enter=G.sbEnter;G.owAuto=false;G.sbEnter=false;setTimeout(()=>{if(G.scr!=='dsel'||SV.mode!=='story')return;
     if(enter&&window.chapterSyntaxbury){SV.sbStart=true;saveNow();window.chapterSyntaxbury.open();}   /* 이야기의 시작: 신택스베리 마을 안에서 */
@@ -8168,7 +8173,7 @@ function rvDecorate(){const R=G.run,hud=document.querySelector('#app .hud .mut')
 <script src="story/maps/field.js"></script>
 <script src="story/chapter2-reading.js"></script>
 <script src="story/chapter2-world.js"></script>
-<script src="story/chapter2.js"></script>
+<script src="story/chapter2.js?v=sb6"></script>
 <script src="classroom.js"></script>
 </body>
 </html>

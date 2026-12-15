@@ -24,3 +24,18 @@ assert.equal(window.sbState(),null);
 delete SV.sbArc;SV.cleared=['d1','d2','d5'];assert.equal(window.sbState().stage,2);assert(!allows('d3'));
 SV.mode='rpg';win('d3');assert(allows('d6'));assert.equal(SV.sbArc.stage,2);
 console.log('PASS', [...new Set(seen)]);
+SV.mode='story';
+for(const n of [4,5]){
+ SV.sbArc={stage:n-1,pending:false};
+ const goal=window.sbCampaign.goal;
+ assert(goal().includes(n===4?'상점가':'공방'));
+ G.owFight={};win('d'+n);assert(!SV.sbArc.pending);G.owFight=null;
+ win('d'+n);assert(SV.sbArc.pending);
+ saveNow();Object.assign(SV,JSON.parse(stored));
+ window.sbPlay(()=>{});assert(seen.at(-1).includes(n===4?'보랏빛':'분수'));finish();
+ assert(goal().includes(n===4?'공방':'성'));
+ win('d'+n);window.sbPlay(()=>{});assert(seen.at(-1).includes(n===4?'상점가':'공방'));finish();
+ assert.equal(SV.sbArc.stage,n);assert(!SV.sbArc.pending);
+ const count=seen.length;window.sbPlay(()=>{});assert.equal(seen.length,count);
+}
+console.log('PASS d4/d5 field encounters, save, return, replay');

@@ -36,9 +36,10 @@ for(const still of [false,true])for(let stage=0;stage<6;stage++){
    assert(scene.children.length>0);assert.equal(queue.size,0);
    assert.notEqual(view.scrollLeft,900);
  }
+ if(stage===5)assert.equal(decor.children.filter(n=>n.kind.includes('light')).length,12);
  d.end();assert.equal(view.scrollLeft,900);assert.equal(view.scrollTop,700);
  assert.equal(scene.children.length,0);assert(!body.classList.contains('sb-playing'));
- if(stage===5)assert.equal(decor.children.filter(n=>n.kind.includes('light')).length,12);
+ assert.equal(decor.children.length,0);assert(!world.classList.contains('sb-dusk'));
 }
 console.log('PASS 6 scenes × 2 motion settings: paths, camera, cancellation, cleanup, lights');
 const NBUST=JSON.parse(fs.readFileSync('index.html','utf8').match(/const NBUST=(.*);/)[1]);

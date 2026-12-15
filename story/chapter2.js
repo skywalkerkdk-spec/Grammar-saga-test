@@ -850,20 +850,14 @@
       const el=node('div',undefined,'sb-prop sb-'+kind);
       put(el,x,y);layer.append(el);return el;
     }
-    if(stage===1||stage===2)for(const x of [43,50])prop(decor,'aid',x,39);
-    if(stage>=3)for(const [x,y] of [[43,36],[44,37],[50,40],[25,23],[27,23]])prop(decor,'crate',x,y);
-    if(stage===5){
-      world.classList.add('sb-dusk');
-      for(const x of [43,45,49,51])for(const y of [35,40,45])prop(decor,'light',x,y);
-    }
     // Each cue specifies a line, a sprite or prop, and the start/end of a shot.
     const cues=[
       [[0,'g1_o1',45,41,45,38,'!'],[1,'cart',48,43,48,36,'…']],
       [[0,'g1_o0',46,34,46,37],[0,'g1_o1',45,41,45,37,'!'],[2,'curse',46,37,46,37]],
       [[0,'g1_o0',46,37,46,37],[0,'g1_o1',45,37,45,37],[2,'ps_o2',49,43,49,38,'!']],
       [[0,'ps_o1',48,42,48,37],[1,'crate',46,40,46,38,'?'],[2,'tn_o3',45,34,45,37]],
-      [[0,'pf_o0',45,40,45,37],[2,'crystal',49,37,49,37],[3,'burst',49,37,49,37,'!']],
-      [[0,'g1_o1',45,42,45,37],[1,'cart',46,42,46,37],[3,'tn_o3',49,34,49,38,'!']]
+      [[0,'ps_o1',45,40,45,37],[2,'crystal',49,37,49,37],[3,'burst',49,37,49,37,'!']],
+      [[0,'g1_o1',45,42,45,37],[1,'cart',46,42,46,37],[3,'g2_o0',49,34,49,38,'!']]
     ][stage];
     let raf=0,active=false,origin,previous=-1;
     function frame(el,a,p,walking){
@@ -884,6 +878,10 @@
         origin=actor&&actor.style.left?[view.scrollLeft,view.scrollTop]:
           [(map.spawn[0]+.5)*size*zoom-view.clientWidth/2,(map.spawn[1]+.72)*size*zoom-view.clientHeight/2];
         active=true;
+        if(stage===5){
+          world.classList.add('sb-dusk');
+          for(const x of [43,45,49,51])for(const y of [35,40,45])prop(decor,'light',x,y);
+        }
         body.classList.add('sb-playing');
       }
       cancelAnimationFrame(raf);
@@ -947,6 +945,7 @@
       cancelAnimationFrame(raf);active=false;previous=-1;
       const hero=world.querySelector('.c2-field-hero');
       if(hero)hero.style.visibility='';
+      decor.replaceChildren();world.classList.remove('sb-dusk');
       scene.replaceChildren();body.classList.remove('sb-playing');
       view.scrollLeft=origin[0];view.scrollTop=origin[1];
     }
@@ -1018,23 +1017,24 @@
       ["녹스", "Everyone|brought their halves to the guild.|The market entrance|is there.", "1:다들|2:주문서 반쪽을 들고 길드에 모였어.|3:상점가 입구도|4:거기 있어."],
       ["넬", "Please hurry.|I can’t make bread|out of horseshoes.", "1:서둘러 줘요.|3:말편자로는|2:빵을 구울 수가 없거든요."]
     ]],
-    ["마지막 한 상자", [
-      ["넬", "Fresh bread!|You get|the first loaf.", "1:갓 구운 빵이에요!|3:첫 빵은|2:모험가님 몫이에요."],
-      ["인디", "Wait.|We have one order left,|but no box.", "1:잠깐.|2:주문서가 한 장 남았는데|3:상자가 없어."],
-      ["디렉", "A black crystal|for the alchemist.|Signed and delivered.", "2:연금술사에게|1:검은 결정 하나.|3:이미 인수 서명까지 받았네요."],
-      ["나", "The fountain|just|turned purple!", "1:분수가|2:갑자기|3:보라색으로 변했어!"],
-      ["넬", "Ow!|Did my bread|just|bite me?", "1:아야!|3:방금|2:빵이|4:나를 깨문 거야?"],
-      ["옥시", "Put it under a bowl.|A heavy one.", "1:그릇을 덮어 둬.|2:이왕이면 묵직한 걸로."],
-      ["인디", "Why|was this the only order|with a name on it?", "1:왜|2:이 주문서에만|3:이름이 남아 있었을까?"],
-      ["나", "Someone|wanted|this box|to arrive before the others.", "1:누군가|3:이 상자만큼은|4:다른 짐보다 먼저 도착하길|2:바랐나 봐."],
-      ["옥시", "See that purple trail?|It runs|along the pipe.", "1:저 보라색 자국 보여?|3:관을 따라|2:이어져 있어."],
-      ["넬", "That pipe|carries hot water|from the workshop|to my ovens.", "1:저 관으로|3:공방에서|4:제 오븐까지|2:뜨거운 물이 들어와요."],
-      ["옥시", "The fountain and the ovens|share a pipe.|The trouble started upstream.", "1:분수와 오븐이|2:같은 관을 쓰는군.|3:문제가 생긴 곳은 물이 나오는 쪽이야."],
-      ["나", "Let’s check the alchemist’s workshop.|Bring the receipt.", "1:연금술사의 공방으로 가자.|2:인수증도 챙겨 줘."],
-      ["넬", "And take the bowl.|It’s moving.", "1:그릇도 가져가요.|2:움직이고 있어요."]
+    ["공방에서 흘러온 보랏빛", [
+      ["상인", "Every family|got the right parcel.|You saved the festival!", "1:집집마다|2:짐이 제대로 도착했어요.|3:덕분에 축제를 열 수 있겠어요!"],
+      ["디렉", "I gave the boy|his cart wheels.|Listen!", "1:그 아이한테|2:수레바퀴도 줬어요.|3:들어 봐요!"],
+      ["아이", "That’s not my cart.|It’s the fountain!", "1:제 수레 소리가 아니에요.|2:분수에서 나는 소리예요!"],
+      ["나", "The water|just turned purple!", "1:물이|2:갑자기 보라색으로 변했어!"],
+      ["옥시", "Look at that drop.|It turned|the grass|to glass.", "1:저 물방울 좀 봐.|3:풀을|4:유리로|2:바꿔 버렸어."],
+      ["나", "Everyone,|step away from the water!", "1:다들|2:물에서 떨어져요!"],
+      ["연금술사", "I shut off the pump.|Why is the water still flowing?", "1:펌프를 껐는데|2:왜 아직도 물이 나오지?"],
+      ["옥시", "Which pipe|feeds the fountain?", "1:어느 관에서|2:분수로 물이 들어오죠?"],
+      ["연금술사", "The copper one.|It runs straight from my workshop.", "1:구리관이요.|2:제 공방에서 바로 이어져요."],
+      ["나", "What happened|just before the water changed?", "2:물이 변하기 직전에|1:무슨 일이 있었죠?"],
+      ["연금술사", "A black crystal|fell into the tank.|Then the door turned to stone!", "1:검은 결정이|2:수조에 빠졌어요.|3:그러더니 문이 돌로 변했죠!"],
+      ["옥시", "The crystal|is making|the water|dangerous.|We have to break it.", "1:그 결정이|3:물을|4:위험하게|2:만들고 있어.|5:결정을 깨야 해."],
+      ["연금술사", "Try the side door.|It’s still wood.", "1:옆문으로 가 보세요.|2:아직 나무로 돼 있어요."],
+      ["나", "Let’s head to the alchemist’s workshop.|Keep everyone away from the fountain.", "1:연금술사의 공방으로 가자.|2:분수에는 아무도 접근하지 못하게 해 주세요."]
     ]],
-    ["첫 번째 승객", [
-      ["넬", "The bread is safe.|I poked it twice.", "1:이젠 빵이 안전해요.|2:두 번이나 찔러 봤어요."],
+    ["다시 흐르는 분수와 첫 번째 승객", [
+      ["연금술사", "You broke the crystal in my workshop!|The water is clear again.|Let the festival begin!", "1:공방의 결정을 깨 주셨군요!|2:물이 다시 맑아졌어요.|3:이제 축제를 시작합시다!"],
       ["아이", "Get in!|I saved you a seat.", "1:타세요!|2:자리 맡아 뒀어요!"],
       ["나", "I can see|the whole square|from up here!", "3:여기서 보니까|2:광장이|1:한눈에 들어오네!"],
       ["연금술사", "Excuse me.|I found|a note|inside the broken crystal.", "1:잠깐 실례할게요.|4:깨진 결정 속에서|3:쪽지를|2:찾았어요."],
@@ -1070,7 +1070,13 @@
   }
   function sbWin(id){
     const s=sbState();
-    if(!s||s.pending||id!=='d'+(s.stage+1))return;
+    if(!s||s.pending||G.owFight)return;
+    if((id==='d4'||id==='d5')&&Number(id[1])<=s.stage){
+      s.revisit=id;
+      s.pending=true;
+      return;
+    }
+    if(id!=='d'+(s.stage+1))return;
     s.stage++;
     s.pending=s.stage<6;
   }
@@ -1078,13 +1084,20 @@
     const s=sbState();
     if(!s)return '';
     if(s.pending)return s.stage?'신텍스베리로 돌아가세요.':'신텍스베리 광장으로 가세요.';
-    return ['고요한 숲에서 실종자 찾기','슬라임 떼의 동굴에서 물의 근원 조사','골렘의 협곡에서 상인단 구출','마을 길드에서 상인의 상점가 진입','연금술사의 공방에서 결정 조사','다크나이트 성에서 인장의 주인 만나기'][s.stage];
+    return ['고요한 숲에서 실종자 찾기','슬라임 떼의 동굴에서 물의 근원 조사','골렘의 협곡에서 상인단 구출','4형식 · 마을 길드에서 상인의 상점가 진입','5형식 · 필드의 연금술사 공방에서 검은 결정 깨기','다크나이트 성에서 인장의 주인 만나기'][s.stage];
   }
   function sbPlay(refresh,director){
     const s=sbState();
     if(!s?.pending)return;
     const stage=s.stage;
-    const [title,lines]=sbScenes[stage];
+    const revisit=s.revisit;
+    const [title,lines]=revisit==='d4'?['상점가에서 돌아온 길',[
+      ['상인','Thanks for checking.|Everyone got the right parcel.','1:확인해 줘서 고마워요.|2:다들 자기 짐을 받았어요.'],
+      ['인디','Good.|Let’s get back to our mission.','1:잘됐네.|2:우리 임무를 계속하자.']
+    ]]:revisit==='d5'?['공방 점검 완료',[
+      ['연금술사','The tank is clean.|The fountain is safe.','1:수조가 깨끗해요.|2:분수도 안전해요.'],
+      ['나','Then|let’s check the seal at the castle.','1:그럼|2:성에서 인장을 확인하자.']
+    ]]:sbScenes[stage];
     const party={'나':'tank','버벨라':'healer','컴플리':'paladin','오브':'dealer','인디':'trader','디렉':'item','옥시':'shaman'};
     const town={'아이':'g1_o1','나무꾼':'g1_o0','녹스':'g2_extra_4','넬':'g2_extra_3','상인':'ps_o1','연금술사':'g2_o0'};
     // Each Korean segment starts with its matching English phrase number.
@@ -1143,14 +1156,15 @@
       script[1]=say('나무꾼','I saw|your light|through the trees.','3:나무 사이로|2:네 등불이|1:보였단다.');
     }
     if(stage===1&&promise==='ride')script[1]=say('나무꾼','I hear|we need an extra seat!','2:수레에 자리가 하나 더|1:필요하다면서?');
-    if(stage===5){
+    if(stage===5&&!revisit){
       if(promise==='lamp')script[1]=say('아이','Look!|Our light|is on the cart!','1:보세요!|2:우리 등불을|3:수레에 달았어요!');
       if(promise==='ride')script[1]=say('아이','You promised!|Get in.|I saved your seat.','1:같이 타자고 약속했죠?|2:어서 타세요.|3:자리 맡아 놨어요.');
     }
     show(title,script,()=>{
       director?.end();
-      if(SV.sbArc!==s||s.stage!==stage||!s.pending)return;
+      if(SV.sbArc!==s||s.stage!==stage||s.revisit!==revisit||!s.pending)return;
       if(stage===0&&promise)s.promise=promise;
+      delete s.revisit;
       s.pending=false;
       saveNow();
       refresh();
@@ -1160,6 +1174,7 @@
   function syntaxburyField() {
     const map=window.chapterFields?.sb;
     if (!map || typeof window.openChapterField!=='function') return;
+    if(SV.sbWalkBack){delete SV.sbWalkBack;saveNow();}
     const toWorld=()=>{closeDialogueIfOpen();overworldField();};
     const body=hubPanel('Syntaxbury · 신택스베리',toWorld);
     body.querySelector('button').textContent='🚶 필드로 돌아가기';
@@ -1200,7 +1215,8 @@
     let director;
     const noticeSB=node('div',undefined,'c2-next-step');
     const market=()=>{
-      if(!sbAllows('d4'))return;
+      const s=sbState();
+      if(s?.stage!==3||s.pending)return;
       closeDialogueIfOpen();
       G.owDungeon=true;G.owHome='sb';G.owAuto=false;wmEnter('d4');
     };
@@ -1209,7 +1225,8 @@
       noticeSB.replaceChildren();
       if(current)noticeSB.append(node('strong','📜 '+sbGoal()));
       if(current?.pending)noticeSB.append(button('이야기 이어보기',()=>sbPlay(refresh,director)));
-      if(SV.mode==='story'&&sbAllows('d4'))noticeSB.append(button('상인의 상점가 · 4형식',market));
+      if(current?.stage===3&&!current.pending)noticeSB.append(button('상인의 상점가 · 4형식',market));
+      if(current?.stage===4&&!current.pending)noticeSB.append(button('연금술사의 공방 · 5형식으로 걷기',()=>overworldField('d5')));
       const toggle=body.querySelector('.c2-field-infobtn');
       if(toggle&&current)toggle.textContent='📜 '+sbGoal();
     };
@@ -1226,7 +1243,7 @@
       {id:'guild',label:'🏛️ 길드 (스토리 모드 허브)',action:()=>{const s=sbState();if(s?.stage===3&&!s.pending)market();else go('dsel')();}},
       {id:'shop',label:'🐾 펫 · 아이템 가게',action:go('shop',{shopTab:'adopt'})},
       {id:'smith',label:'⚒️ 대장간',action:go('forge',{forgeView:'gear',stoneBoot:0,enhRes:null})},
-      {id:'potion',label:'🧪 물약 · 연금술사',action:go('shop',{shopTab:'potion'})},
+      {id:'potion',label:'🧪 물약 가게',action:go('shop',{shopTab:'potion'})},
       {id:'exit_south',label:'🚪 남쪽 문 (필드)',action:()=>leave('exit_south')},
       {id:'exit_west',label:'⬅️ 서쪽 길 (필드)',action:()=>leave('exit_west')},
       {id:'exit_east',label:'➡️ 동쪽 다리 (필드)',action:()=>leave('exit_east')},
@@ -1236,8 +1253,8 @@
     if(sbState()?.pending)positions.sb=map.spawn.slice();
     window.openChapterField(body,{...map,points},isRpgM()?rhero():lhero(),[...targets,...folks],{position:positions.sb,onStep(pos){positions.sb=pos;}});
     const stage=sbState()?.stage;
-    if(stage!=null){
-      director=sbDirector(body,map,stage);
+    if(stage!=null&&sbState().pending){
+      if(!sbState().revisit)director=sbDirector(body,map,stage);
       sbPlay(refresh,director);
     }
   }
@@ -1245,7 +1262,7 @@
 
   // ---- 월드맵 걷기: 큰 대륙 지도를 걸어 다니며 마을·던전 아이콘으로 들어갑니다 ----
   const OW_TOWNS={tn_t:'tn',md_t:'md',rp_t:'rp',ps_t:'ps',rv_t:'rv',sj_t:'sj',cp_t:'cp'};
-  function overworldField() {
+  function overworldField(destination) {
     const map=window.chapterFields?.world;
     if (!map || typeof window.openChapterField!=='function') return;
     const body=hubPanel('월드맵 · 그래머 대륙');
@@ -1372,9 +1389,10 @@
       return true;
     }
     window.openChapterField(body,map,isRpgM()?rhero():lhero(),targets,{
-      position:positions.world,
+      position:positions.world||SV.sbWalkBack,
       onStep(next) {
         positions.world=next;
+        if(SV.sbWalkBack)SV.sbWalkBack=next.slice();
         const id=siteAt.get(next[0]+','+next[1]);
         if (!id) ignore=null;
         else if (ignore!==id) {
@@ -1390,6 +1408,10 @@
         return encounter(next);
       },
     });
+    if(destination==='d5'&&sbAllows('d5')){
+      const select=body.querySelector('select[aria-label="탐험 목적지"]');
+      if(select){select.value=destination;select.dispatchEvent(new CustomEvent('change',{detail:{guide:true}}));}
+    }
   }
   window.chapterOverworld={open:overworldField};
   // 개발자 모드 전용: 마을·월드맵 바로 이동, 적 조우 켜기/끄기
