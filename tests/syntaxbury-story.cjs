@@ -1,0 +1,25 @@
+const fs=require('node:fs'), assert=require('node:assert/strict');
+const source=fs.readFileSync('story/chapter2.js','utf8');
+const arc=source.slice(source.indexOf('const sbScenes'),source.indexOf('function syntaxburyField'));
+const window={}, G={},controller={};let SV={mode:'story',cleared:[]},finish,stored,seen=[];
+function saveNow(){stored=JSON.stringify(SV)}
+function show(title,lines,done){assert(lines.every(l=>l.en&&l.ko&&l.chunks.length));finish=done;seen.push(title)}
+new Function('window','controller','G','saveNow','show','let SV=controller.save;'+arc+';Object.assign(window,{sbPlay,sbState})')(window,{save:SV},G,saveNow,show);
+const {allows,win}=window.sbCampaign;
+for(let n=1;n<=6;n++){
+ const id='d'+n;
+ assert(!allows(id));
+ window.sbPlay(()=>{});
+ assert(!allows(id));
+ win(id);assert(!allows(id));
+ window.sbPlay(()=>{});finish();finish();
+ assert(allows(id));
+ if(n<6)assert(!allows('d'+(n+1)));
+ win(id);win(id);saveNow();Object.assign(SV,JSON.parse(stored));
+ assert.equal(SV.sbArc.stage,n);
+ if(n<6)assert(!allows('d'+(n+1)));
+}
+assert.equal(window.sbState(),null);
+delete SV.sbArc;SV.cleared=['d1','d2','d5'];assert.equal(window.sbState().stage,2);assert(!allows('d3'));
+SV.mode='rpg';win('d3');assert(allows('d6'));assert.equal(SV.sbArc.stage,2);
+console.log('PASS', [...new Set(seen)]);

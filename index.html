@@ -2262,7 +2262,7 @@ function clear(){
  if(G.wrongs.length&&G.rvFor!==G.wrongs&&!G.rvm&&!G.dev){startReview(G.wrongs.map(w=>w.e),skip=>{G.rvFor=G.wrongs;if(skip)G.rvSkipFor=G.wrongs;G.scr='clear';render();});return;}
  const d=G.dg,rate=G.tot?Math.round(G.ok/G.tot*100):0;
  const first=!SV.cleared.includes(d.id);const bonus=d.storyRewardOnly?0:Math.max(1,bonusC(Math.round(LEVELS[LV()].b)));
- const rvSk=G.rvSkipFor===G.wrongs;if(!G.clearPaid){if(!rvSk){SV.cry+=bonus;G.goldRun+=bonus;}if(first)SV.cleared.push(d.id);G.stoneMsg=[];if(!rvSk&&!d.storyRewardOnly)stoneOnClear(d,false);promoClear(d,false);saveNow();G.clearPaid=true;if(!rvSk&&!d.storyRewardOnly)rankDgLearn();}
+ const rvSk=G.rvSkipFor===G.wrongs;if(!G.clearPaid){if(!rvSk){SV.cry+=bonus;G.goldRun+=bonus;}if(first)SV.cleared.push(d.id);if(!G.owFight)window.sbCampaign?.win(d.id);G.stoneMsg=[];if(!rvSk&&!d.storyRewardOnly)stoneOnClear(d,false);promoClear(d,false);saveNow();G.clearPaid=true;if(!rvSk&&!d.storyRewardOnly)rankDgLearn();}
  let title,em;if(rate>=90){title='전설의 파티 리더';em='👑';}else if(rate>=70){title='믿음직한 탱커';em='🛡️';}else{title='성장 중인 견습 탱커';em='🌱';}
  $('app').innerHTML=hud()+`<div class="card">
  <div class="big-emoji">${em}</div><h2 class="tf" style="text-align:center;font-size:34px;margin:0;color:var(--gold)">${d.name} 클리어!</h2>
@@ -2289,6 +2289,10 @@ function clear(){
  $('shopb').onclick=()=>{G.clearPaid=false;G.scr='shop';G.toast=null;render();};
  const re=$('replayEnd');if(re)re.onclick=()=>{G.scr='ending';G.endPhase='roll';render();};
  $('dsel').onclick=()=>{G.clearPaid=false;G.fails=0;G.scr='dsel';render();};
+ if(SV.mode==='story'&&/^d[1-5]$/.test(d.id)&&!G.owFight){
+   $('dsel').textContent='🏘️ 신택스베리로 귀환';
+   $('dsel').onclick=window.sbGoHome;
+ }
  $('again').onclick=()=>{G=fresh();G.scr='splash';render();};
 }
 
@@ -5591,11 +5595,11 @@ const WM=[ // [id, 번호, 한글, 영어, x, y, 붉은글씨]
 ['d6',0,'다크나이트(DK)성',"Dark Knight's Castle",458,700,1],['d7',0,'타락한 신전','Corrupted Infinitive Temple',410,905,1],['d8',0,'타락한 제룬드 숲','Corrupted Gerund Wood',245,905,1]];
 function wmDg(id){return DUNGEONS.find(d=>d.id===id);}
 const isRpgM=()=>SV.mode==='rpg'&&typeof rpgOpen==='function'&&rpgOpen();
-function wmUnlocked(id){if(isRpgM()){const d=wmDg(id);if(!d)return false;const L=rpgDungeons();return L.includes(d)&&rpgUnlocked(d);}
+function wmUnlocked(id){if(window.sbCampaign?.allows(id)===false)return false;if(isRpgM()){const d=wmDg(id);if(!d)return false;const L=rpgDungeons();return L.includes(d)&&rpgUnlocked(d);}
  if(id==='TEMPLE'||id==='d7'||id==='d8')return templeUnlocked();const d=wmDg(id);if(!d)return false;
  if(['d1','d2','d3','d4','d5','d6'].includes(id))return dOpen(d);return d.open!==false&&(d.exp?expOpen(d):true);}
 function wmClosePop(){const o=document.getElementById('wmpop');if(o)o.remove();}
-function wmEnter(id){wmClosePop();G.reg=null;G.wlist=false;sfx('formed');
+function wmEnter(id){if(window.sbCampaign?.allows(id)===false)return;wmClosePop();G.reg=null;G.wlist=false;sfx('formed');
  if(isRpgM()&&id!=='TEMPLE'){const dd=wmDg(id);if(dd){rpgStart(dd);return;}}
  if(id==='TEMPLE'){sfx('bell');G.scr='temple';render();return;}
  const d=wmDg(id);G.dg=d;
@@ -5689,7 +5693,7 @@ window.sbGoHome=function(){G.owDungeon=false;G.owHome=null;G.owAuto=false;G.clea
   if(SV.mode!=='story')return _d();
   G.rpg=false;
   $('app').innerHTML=hud()+`<div class="card"><div class="speaker">🗺️ 스토리 모드</div>
-  <div class="story">필드를 걸어 다니며 몬스터와 싸우고, 마을과 던전을 찾아가는 모험 모드입니다. 던전을 클리어하면 <b>🚶 필드로 돌아가기</b>로 이어서 걸을 수 있어요.</div>${modeTabs()}
+  <div class="story">${window.sbCampaign?.goal()||'필드를 탐험하고 마을과 던전을 방문하세요.'}</div>${modeTabs()}
   <button class="shopbtn" id="toshop">${petc('mini')}<div><b>🏪 상점</b><span>펫·꾸미기·스킨 · 대장간 · 보유 💎 ${SV.cry}</span></div></button>
   <div class="dtools"><button class="btn-s" id="wmtown" style="font-size:20px;padding:14px 22px">🏘️ 신택스베리 마을로</button> <button class="btn-s" id="wmwalk" style="font-size:20px;padding:14px 22px">🚶 필드로 나가기</button>${promoPrefBtn()}</div></div>`;
   bindModeTabs();

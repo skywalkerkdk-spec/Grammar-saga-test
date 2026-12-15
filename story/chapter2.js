@@ -786,6 +786,98 @@
   }
 
   // ---- 신택스베리(서쪽 왕국 시장 마을): 길드·상점·대장간·물약 가게가 있는 걷기 마을 ----
+  // Syntaxbury: only a completed town scene releases the next dungeon.
+  const sbScenes = [
+    ['빈 수레', [
+      ['아이','Dad promised me the first ride.','아빠가 축제 수레에 저부터 태워 준댔어요.'],
+      ['광장','The cart rolls in. Nobody is driving it.','수레가 혼자 굴러온다. 고삐를 잡은 사람이 없다.'],
+      ['아이','He never lets go of the reins. Never.','아빠는 절대 고삐를 놓지 않아요. 절대로요.'],
+      ['버벨라','Listen. Even the birds are silent.','들어 봐요. 숲에서 새소리조차 안 들려요.'],
+      ['버벨라','I will go with you. Follow the tracks!','제가 같이 갈게요. 바퀴 자국을 따라 고요한 숲으로 가요!']
+    ]],
+    ['아빠의 목소리', [
+      ['아이','Dad! You came back!','아빠! 돌아왔구나!'],
+      ['나무꾼','Hop in. I made you a promise.','올라타렴. 아빠가 약속했잖아.'],
+      ['아이','Wait. Why is your hand green?','잠깐만. 아빠 손이 왜 초록색이야?'],
+      ['나무꾼','I am… a slime?','나는… 슬라임인가?'],
+      ['컴플리','He is still your dad. Keep talking to him.','여전히 네 아빠야. 계속 말을 걸어 주렴.'],
+      ['컴플리','The water is green, too. It comes from the cave.','우물물도 초록색이야. 물줄기를 거슬러 슬라임 떼의 동굴로 가자.']
+    ]],
+    ['빈 안장', [
+      ['나무꾼','My hands are warm again.','손이 다시 따뜻해졌어.'],
+      ['아이','Good. You can hold the reins now.','잘됐다. 이제 고삐를 잡을 수 있겠네.'],
+      ['남문','A horse runs through the gate. Its saddle is empty.','말 한 마리가 성문을 달려 들어온다. 안장이 비어 있다.'],
+      ['녹스','That is the lead horse of the caravan!','저건 상인단의 선두마잖아!'],
+      ['오브','Look at the saddle. A stone fist left this mark.','안장을 봐. 돌주먹에 찍힌 자국이야.'],
+      ['오브','A golem blocks the road. Let’s clear the canyon.','골렘이 길을 막았어. 골렘의 협곡에서 상인들을 구하자.']
+    ]],
+    ['받는 사람 없는 짐', [
+      ['상인','You saved us! Where do these boxes go?','살려 줘서 고마워요! 그런데 이 짐들은 어디로 옮기죠?'],
+      ['넬','I ordered flour. Why did I get a box of horseshoes?','밀가루를 시켰는데 왜 말편자가 한 상자나 온 거죠?'],
+      ['인디','Someone cut the names out of the ledger.','누가 장부에서 받는 사람 이름만 오려 냈어.'],
+      ['디렉','The goods are all here. We can match them up.','물건은 다 있어. 받는 사람과 짝을 맞춰 보자.'],
+      ['녹스','The merchants are at the guild.','길드에 상인들이 모였어. 길드에서 상인의 상점가로 들어가 줘.']
+    ]],
+    ['마지막 한 상자', [
+      ['넬','At last! Flour! The first loaf is yours.','드디어 밀가루가 왔네! 첫 빵은 네 몫이야.'],
+      ['인디','One delivery was right all along.','처음부터 제대로 배달된 게 딱 한 건 있어.'],
+      ['디렉','Someone sent the alchemist a black crystal.','누군가 연금술사에게 검은 결정을 보냈어.'],
+      ['광장','A flash turns the fountain purple.','섬광이 번쩍이고 분수의 물이 보랏빛으로 변한다.'],
+      ['넬','Did my bread just bite me?','방금 빵이 나를 깨문 거야?'],
+      ['옥시','The crystal made it come alive. To the workshop!','결정이 빵을 살아 움직이게 했어. 연금술사의 공방으로 가자!']
+    ]],
+    ['첫 번째 승객', [
+      ['넬','The bread is safe now. I checked twice.','이제 빵은 안전해. 두 번이나 확인했어.'],
+      ['아이','Get in! I saved you a seat.','타세요! 자리를 비워 뒀어요.'],
+      ['광장','The festival cart carries two passengers under the lanterns.','등불 아래로 축제 수레가 지나간다. 첫 승객은 아이와 당신이다.'],
+      ['연금술사','I found this order inside the crystal.','결정 속에서 이 명령서를 찾았네.'],
+      ['녹스','The seal belongs to the Dark Knight.','다크나이트 성의 인장이야.'],
+      ['버벨라','A seal is not a signature. Who really sent it?','인장만으로 누가 보냈는지 알 수 없어요.'],
+      ['버벨라','Let’s ask him ourselves.','다크나이트 성으로 가서 직접 물어봐요.']
+    ]]
+  ];
+  function sbState(){
+    if(SV.mode!=='story'||G.dev) return null;
+    if(!SV.sbArc){
+      // Grandfather older saves, but do not import future free-mode clears.
+      if(SV.cleared.includes('d6')) return null;
+      let n=0;
+      while(n<5 && SV.cleared.includes('d'+(n+1))) n++;
+      SV.sbArc={stage:n,pending:true};
+      saveNow();
+    }
+    return SV.sbArc.stage<6?SV.sbArc:null;
+  }
+  function sbAllows(id){
+    if(!/^d[1-6]$/.test(id))return true;
+    const s=sbState();
+    return !s || Number(id.slice(1))<=s.stage+Number(!s.pending);
+  }
+  function sbWin(id){
+    const s=sbState();
+    if(!s||s.pending||id!=='d'+(s.stage+1))return;
+    s.stage++;
+    s.pending=s.stage<6;
+  }
+  function sbGoal(){
+    const s=sbState();
+    if(!s)return '';
+    if(s.pending)return s.stage?'신텍스베리로 돌아가세요.':'신텍스베리 광장으로 가세요.';
+    return ['고요한 숲에서 실종자 찾기','슬라임 떼의 동굴에서 물의 근원 조사','골렘의 협곡에서 상인단 구출','마을 길드에서 상인의 상점가 진입','연금술사의 공방에서 결정 조사','다크나이트 성에서 인장의 주인 만나기'][s.stage];
+  }
+  function sbPlay(refresh){
+    const s=sbState();
+    if(!s?.pending)return;
+    const stage=s.stage;
+    const [title,lines]=sbScenes[stage];
+    show(title,lines.map(([speaker,en,ko])=>({speaker,speaker_en:speaker,speakerName:speaker,en,ko,chunks:[{en,ko}]})),()=>{
+      if(SV.sbArc!==s||s.stage!==stage||!s.pending)return;
+      s.pending=false;
+      saveNow();
+      refresh();
+    },null,{dock:true,questTitle:title,confirm:true,palette:['#f5d58b'],skip:false});
+  }
+  window.sbCampaign={allows:sbAllows,win:sbWin,goal:sbGoal};
   function syntaxburyField() {
     const map=window.chapterFields?.sb;
     if (!map || typeof window.openChapterField!=='function') return;
@@ -826,7 +918,24 @@
     }
     const hub=episodes.get(SB_TOWNS[0]);
     if (hub) townFieldActions(body,hub,back);
-    fullscreenField(body,'Syntaxbury · 신택스베리',!!guideId);
+    const noticeSB=node('div',undefined,'c2-next-step');
+    const market=()=>{
+      if(!sbAllows('d4'))return;
+      closeDialogueIfOpen();
+      G.owDungeon=true;G.owHome='sb';G.owAuto=false;wmEnter('d4');
+    };
+    const refresh=()=>{
+      const current=sbState();
+      noticeSB.replaceChildren();
+      if(current)noticeSB.append(node('strong','📜 '+sbGoal()));
+      if(current?.pending)noticeSB.append(button('이야기 이어보기',()=>sbPlay(refresh)));
+      if(SV.mode==='story'&&sbAllows('d4'))noticeSB.append(button('상인의 상점가 · 4형식',market));
+      const toggle=body.querySelector('.c2-field-infobtn');
+      if(toggle&&current)toggle.textContent='📜 '+sbGoal();
+    };
+    if(SV.mode==='story')body.append(noticeSB);
+    fullscreenField(body,'Syntaxbury · 신택스베리',!!guideId||!!sbState());
+    refresh();
     const go=(scr,extra)=>()=>{closeDialogueIfOpen();G.owDungeon=true;G.owHome='sb';G.owAuto=false;G.toast=null;Object.assign(G,{scr},extra||{});sfx('select');render();};
     // 길마다 받아 둔 의뢰가 있으면 그 길로, 없으면 월드맵 필드로 나갑니다.
     const leave=exitId=>{
@@ -834,7 +943,7 @@
       toWorld();
     };
     const targets=[
-      {id:'guild',label:'🏛️ 길드 (스토리 모드 허브)',action:go('dsel')},
+      {id:'guild',label:'🏛️ 길드 (스토리 모드 허브)',action:()=>{const s=sbState();if(s?.stage===3&&!s.pending)market();else go('dsel')();}},
       {id:'shop',label:'🐾 펫 · 아이템 가게',action:go('shop',{shopTab:'adopt'})},
       {id:'smith',label:'⚒️ 대장간',action:go('forge',{forgeView:'gear',stoneBoot:0,enhRes:null})},
       {id:'potion',label:'🧪 물약 · 연금술사',action:go('shop',{shopTab:'potion'})},
@@ -845,6 +954,7 @@
     ];
     const positions=G.c2VillagePositions ||= {};
     window.openChapterField(body,{...map,points},isRpgM()?rhero():lhero(),[...targets,...folks],{position:positions.sb,onStep(pos){positions.sb=pos;}});
+    sbPlay(refresh);
   }
   window.chapterSyntaxbury={open:syntaxburyField};
 
@@ -890,12 +1000,12 @@
           panel.append(button('계속 걷기',()=>{panel.replaceChildren();}));
           return;
         }
-        const unlocked=id==='TEMPLE'?wmUnlocked(id):wmUnlocked(id);
+        const unlocked=wmUnlocked(id);
         const d=typeof wmDg==='function'?wmDg(id):null;
         panel.append(node('b',(unlocked?'⚔️ ':'🔒 ')+(d?.name||m.ko||id)));
         if (d?.desc) panel.append(node('span',d.desc.replace(/<[^>]+>/g,'')));
         if (unlocked) panel.append(button(id==='TEMPLE'?'신전에 들어가기':'던전에 들어가기',()=>{closeDialogueIfOpen();G.owDungeon=true;G.owHome=null;wmEnter(id);}));
-        else panel.append(node('span','아직 잠겨 있습니다. 앞 단계의 던전을 먼저 클리어하세요.'));
+        else panel.append(node('span',!sbAllows(id)?sbGoal():'아직 잠겨 있습니다. 앞 단계의 던전을 먼저 클리어하세요.'));
       }
       panel.append(button('계속 걷기',()=>{panel.replaceChildren();}));
     }
