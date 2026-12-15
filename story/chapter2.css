@@ -178,3 +178,11 @@
 /* The party looks across the dialogue toward the villagers. */
 .c2-field-speaker.is-hero .c2-speaker-photo.sb-party img{transform:scaleX(-1);transform-origin:center}
 .c2-quest-dialogue .c2-field-speaker.is-hero .sb-party img{transform:scaleX(-1);transform-origin:center}
+
+/* On-demand translation for each dialogue line. */
+.c2-lines button.c2-translation{box-sizing:border-box;display:block;width:100%;min-height:46px;margin:9px 0 0;padding:9px 12px;border:1px solid #808997;border-radius:8px;background:#505866;color:#fff;box-shadow:none;font:inherit;line-height:1.5;white-space:normal;cursor:pointer;touch-action:manipulation}
+.c2-translation .c2-reveal-label{font-size:15px;font-weight:600;letter-spacing:.02em}
+.c2-lines button.c2-translation[aria-expanded="true"]{background:#1c2638;border-color:#667185;text-align:left}
+.c2-translation .c2-line{display:block;margin:0}
+.c2-translation .c2-reveal-hide{display:block;text-align:right;font-size:12px;color:#c6cfdb;margin-top:4px}
+.c2-lines button.c2-translation:focus-visible{outline:3px solid #f5cf83;outline-offset:2px}

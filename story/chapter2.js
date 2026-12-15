@@ -68,7 +68,7 @@
     const rows=node('div',undefined,'c2-actions');
     const info=node('p','');
     info.setAttribute('role','status');
-    const descriptions={literal:'영어와 우리말을 의미 덩어리별 색으로 나란히 보여 줍니다.',english:'영어 문장만 보여 줍니다.'};
+    const descriptions={literal:'영어를 먼저 읽고 회색 칸을 누르면 같은 색으로 짝지은 우리말 해석을 볼 수 있어요.',english:'영어 문장만 보여 줍니다.'};
     const refresh=()=>{
       for (const el of rows.querySelectorAll('[data-mode]')) el.setAttribute('aria-pressed',String(el.dataset.mode===reading.mode));
       const colorButton=rows.querySelector('[data-setting="color"]');
@@ -152,6 +152,26 @@
     return p;
   }
 
+  // The concealed text stays outside the live region until explicitly requested.
+  function translationCover(translation,opened,onChange){
+    const cover=node('button',undefined,'c2-translation');
+    cover.type='button';
+    const label=node('span','한글 해석 보기','c2-reveal-label');
+    const hide=node('span','다시 가리기','c2-reveal-hide');
+    function paint(){
+      cover.setAttribute('aria-expanded',String(opened));
+      if(opened)cover.replaceChildren(translation,hide);
+      else cover.replaceChildren(label);
+    }
+    cover.addEventListener('click',()=>{
+      opened=!opened;
+      onChange(opened);
+      paint();
+    });
+    paint();
+    return cover;
+  }
+
   function show(title, lines, done, back, options = {}) {
     const docked=!!(options.field||options.dock);
     const field=docked ? dialogue : null;
@@ -183,8 +203,10 @@
     dialogue.append(section);
     const speech = window.speechSynthesis && typeof window.SpeechSynthesisUtterance === 'function';
 
+    let translatedLine=null;
     function renderLine() {
       const line=lines[index];
+      if(translatedLine!==index)translatedLine=null;
       options.onLine?.(index);
       const mode=reading.mode;
       const controls=node('div',undefined,'c2-actions');
@@ -230,7 +252,7 @@
       } else content.append(speaker);
       const languages=mode==='english' ? ['en'] : ['en','ko'];
       for (const language of languages) {
-        const p=node('p',undefined,'c2-line');
+        const p=node(language==='ko'?'span':'p',undefined,'c2-line');
         p.lang=language;
         if(line.phrases){
           const palette=story?.palette||['#F5CF83','#91C9FF','#9CE0AD','#D4B5FA','#F4A9B9'];
@@ -248,7 +270,9 @@
           p.append(span);
         });
         else withNames(p,line[language],language);
-        content.append(p);
+        if(language==='ko'){
+          content.append(translationCover(p,translatedLine===index,open=>{translatedLine=open?index:null;}));
+        }else content.append(p);
       }
       const actions=node('div',undefined,'c2-actions');
       const audio=button('영어 듣기',()=>{
