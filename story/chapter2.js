@@ -185,6 +185,7 @@
 
     function renderLine() {
       const line=lines[index];
+      options.onLine?.(index);
       const mode=reading.mode;
       const controls=node('div',undefined,'c2-actions');
       for (const [key,label] of [['color','색상']]) {
@@ -256,7 +257,13 @@
       advance.dataset.advance='';
       actions.append(audio);
       if (!docked || lines.length>1) actions.append(previous);
-      actions.append(advance);
+      if(line.responses){
+        line.responses.forEach(([label,reply],i)=>{
+          const choice=button(label,()=>{reply();advance.click();});
+          if(!i)choice.dataset.advance='';
+          actions.append(choice);
+        });
+      }else actions.append(advance);
       if (options.skip!==false) actions.append(button('건너뛰기',finish));
       if (!docked || options.confirm || index<lines.length-1) actions.append(button('닫기',leave));
       if (docked) section.replaceChildren(content,controls,actions);
@@ -787,6 +794,129 @@
 
   // ---- 신택스베리(서쪽 왕국 시장 마을): 길드·상점·대장간·물약 가게가 있는 걷기 마을 ----
   // Syntaxbury: only a completed town scene releases the next dungeon.
+  // Coordinates are on the open north/south lane of the 96 x 64 Syntaxbury map.
+  // Scene actors have no collision and never replace an interactive resident.
+  function sbDirector(body,map,stage){
+    const world=body.querySelector('.c2-field-world');
+    if(!world)return null;
+    const view=world.parentElement, size=map.displaySize;
+    const still=window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    const scene=node('div',undefined,'sb-scene');
+    const decor=node('div',undefined,'sb-decor');
+    for(const layer of [decor,scene]){
+      layer.setAttribute('aria-hidden','true');
+      world.append(layer);
+    }
+    const put=(el,x,y)=>{
+      el.style.left=(x+.5)*size+'px';
+      el.style.top=(y+.72)*size+'px';
+    };
+    function prop(layer,kind,x,y){
+      const el=node('div',undefined,'sb-prop sb-'+kind);
+      put(el,x,y);layer.append(el);return el;
+    }
+    if(stage===1||stage===2)for(const x of [43,50])prop(decor,'aid',x,39);
+    if(stage>=3)for(const [x,y] of [[43,36],[44,37],[50,40],[25,23],[27,23]])prop(decor,'crate',x,y);
+    if(stage===5){
+      world.classList.add('sb-dusk');
+      for(const x of [43,45,49,51])for(const y of [35,40,45])prop(decor,'light',x,y);
+    }
+    // Each cue specifies a line, a sprite or prop, and the start/end of a shot.
+    const cues=[
+      [[0,'g1_o1',45,41,45,38,'!'],[1,'cart',48,43,48,36,'…']],
+      [[0,'g1_o0',46,34,46,37],[0,'g1_o1',45,41,45,37,'!'],[2,'curse',46,37,46,37]],
+      [[0,'g1_o0',46,37,46,37],[0,'g1_o1',45,37,45,37],[2,'ps_o2',49,43,49,38,'!']],
+      [[0,'ps_o1',48,42,48,37],[1,'crate',46,40,46,38,'?'],[2,'tn_o3',45,34,45,37]],
+      [[0,'pf_o0',45,40,45,37],[2,'crystal',49,37,49,37],[3,'burst',49,37,49,37,'!']],
+      [[0,'g1_o1',45,42,45,37],[1,'cart',46,42,46,37],[3,'tn_o3',49,34,49,38,'!']]
+    ][stage];
+    let raf=0,active=false,origin,previous=-1;
+    function frame(el,a,p,walking){
+      const [,key,x,y,u,v]=a;
+      const walk=atlasFor(key)?.walk;
+      put(el,x+(u-x)*p,y+(v-y)*p);
+      if(walk){
+        const row=walking?(v<y?3:0):(u<47?2:1);
+        const col=walking?Math.floor(p*Math.abs(v-y)*2)%walk.cols:walk.idle;
+        el.style.backgroundPosition=(100*col/(walk.cols-1))+'% '+(100*row/3)+'%';
+      }
+    }
+    function cue(index){
+      if(index===previous)return;
+      if(!active){
+        const actor=world.querySelector('.c2-field-hero');
+        const zoom=Number(world.style.zoom)||1;
+        origin=actor&&actor.style.left?[view.scrollLeft,view.scrollTop]:
+          [(map.spawn[0]+.5)*size*zoom-view.clientWidth/2,(map.spawn[1]+.72)*size*zoom-view.clientHeight/2];
+        active=true;
+        body.classList.add('sb-playing');
+      }
+      cancelAnimationFrame(raf);
+      scene.replaceChildren();
+      const visible=cues.filter(a=>a[0]<=index);
+      if(stage===5&&index>=2){
+        visible[0]=[2,'g1_o1',46,37,46,35];
+        visible[1]=[2,'cart',46,37,46,35];
+      }
+      const hero=world.querySelector('.c2-field-hero');
+      const riding=stage===5&&index===2&&hero?.cloneNode;
+      if(hero)hero.style.visibility=riding?'hidden':'';
+      const actors=visible.map(a=>{
+        const [,key,x,y]=a;
+        const walk=atlasFor(key)?.walk;
+        const el=prop(scene,walk?'guest':key,x,y);
+        if(walk){
+          el.style.backgroundImage='url('+walk.sheet+')';
+          el.style.backgroundSize=walk.cols*100+'% 400%';
+        }
+        if(a[6]&&a[0]===index)el.append(node('b',a[6],'sb-emote'));
+        if(stage===5&&index>=2&&key==='g1_o1'){
+          el.style.marginTop='-18px';
+          el.style.marginLeft=riding?'-13px':'';
+          if(riding){
+            const passenger=hero.cloneNode(false);
+            Object.assign(passenger.style,{visibility:'visible',left:'54px',top:'47px',zIndex:'1'});
+            el.append(passenger);
+          }
+        }
+        return el;
+      });
+      const [line,key,x,y,u,v]=visible[visible.length-1];
+      const zoom=Number(world.style.zoom)||1;
+      const fromX=previous<0?origin[0]:view.scrollLeft,fromY=previous<0?origin[1]:view.scrollTop;
+      const closeUp=index===line;
+      const tx=((closeUp?u:47)+.5)*size*zoom-view.clientWidth*.5;
+      const ty=((closeUp?v:38)+.5)*size*zoom-view.clientHeight*.29;
+      const start=performance.now(),forward=index>previous;
+      previous=index;
+      if(forward&&!still&&key==='burst'&&closeUp){
+        view.animate?.([{filter:'brightness(1)'},{filter:'brightness(1.65) hue-rotate(65deg)'},{filter:'brightness(1)'}],{duration:650});
+      }
+      function paint(now){
+        if(!active||!world.isConnected)return;
+        const t=still?1:Math.min(1,Math.max(0,(now-start)/980));
+        const pan=1-Math.pow(1-t,3);
+        view.scrollLeft=fromX+(tx-fromX)*pan;
+        view.scrollTop=fromY+(ty-fromY)*pan;
+        visible.forEach((a,i)=>{
+          const moving=forward&&a[0]===index&&a[3]!==a[5]&&t<1;
+          frame(actors[i],a,moving?t:1,moving);
+        });
+        if(t<1)raf=requestAnimationFrame(paint);
+      }
+      // Wait for the field's first player-centering frame.
+      raf=requestAnimationFrame(paint);
+    }
+    function end(){
+      if(!active)return;
+      cancelAnimationFrame(raf);active=false;previous=-1;
+      const hero=world.querySelector('.c2-field-hero');
+      if(hero)hero.style.visibility='';
+      scene.replaceChildren();body.classList.remove('sb-playing');
+      view.scrollLeft=origin[0];view.scrollTop=origin[1];
+    }
+    return {cue,end};
+  }
   const sbScenes = [
     ['빈 수레', [
       ['아이','Dad promised me the first ride.','아빠가 축제 수레에 저부터 태워 준댔어요.'],
@@ -865,17 +995,40 @@
     if(s.pending)return s.stage?'신텍스베리로 돌아가세요.':'신텍스베리 광장으로 가세요.';
     return ['고요한 숲에서 실종자 찾기','슬라임 떼의 동굴에서 물의 근원 조사','골렘의 협곡에서 상인단 구출','마을 길드에서 상인의 상점가 진입','연금술사의 공방에서 결정 조사','다크나이트 성에서 인장의 주인 만나기'][s.stage];
   }
-  function sbPlay(refresh){
+  function sbPlay(refresh,director){
     const s=sbState();
     if(!s?.pending)return;
     const stage=s.stage;
     const [title,lines]=sbScenes[stage];
-    show(title,lines.map(([speaker,en,ko])=>({speaker,speaker_en:speaker,speakerName:speaker,en,ko,chunks:[{en,ko}]})),()=>{
+    const say=(speaker,en,ko)=>({speaker,speakerName:speaker,en,ko,chunks:[{en,ko}]});
+    const script=lines.map(row=>say(...row));
+    let promise=s.promise;
+    if(stage===0){
+      const reply=(key,en,ko)=>()=>{
+        promise=key;
+        script[3]={...say('나',en,ko),speakerId:'Subject'};
+      };
+      script.splice(3,0,script[2]);
+      script[2].responses=[
+        ['같이 타자고 약속한다',reply('ride','Let’s ride together when he comes back.','아빠가 돌아오시면 같이 타자.')],
+        ['등불을 맡긴다',reply('lamp','Keep this light on. Help us find our way home.','이 등불을 켜 두렴. 우리가 집을 찾을 수 있게.')]
+      ];
+    }
+    if(stage===1&&promise==='lamp'){
+      script[1]=say('나무꾼','I saw your light through the trees.','나무 사이로 네 등불이 보였단다.');
+    }
+    if(stage===5){
+      if(promise==='lamp')script[1]=say('아이','Look! Our light is on the cart!','보세요! 우리 등불을 수레에 달았어요!');
+      if(promise==='ride')script[1]=say('아이','You promised! Get in. I saved your seat.','같이 타자고 약속했죠? 어서 타세요. 자리 맡아 놨어요.');
+    }
+    show(title,script,()=>{
+      director?.end();
       if(SV.sbArc!==s||s.stage!==stage||!s.pending)return;
+      if(stage===0&&promise)s.promise=promise;
       s.pending=false;
       saveNow();
       refresh();
-    },null,{dock:true,questTitle:title,confirm:true,palette:['#f5d58b'],skip:false});
+    },null,{dock:true,questTitle:title,onLine:director?.cue,cancel:director?.end,confirm:true,palette:['#f5d58b'],skip:false});
   }
   window.sbCampaign={allows:sbAllows,win:sbWin,goal:sbGoal};
   function syntaxburyField() {
@@ -918,6 +1071,7 @@
     }
     const hub=episodes.get(SB_TOWNS[0]);
     if (hub) townFieldActions(body,hub,back);
+    let director;
     const noticeSB=node('div',undefined,'c2-next-step');
     const market=()=>{
       if(!sbAllows('d4'))return;
@@ -928,7 +1082,7 @@
       const current=sbState();
       noticeSB.replaceChildren();
       if(current)noticeSB.append(node('strong','📜 '+sbGoal()));
-      if(current?.pending)noticeSB.append(button('이야기 이어보기',()=>sbPlay(refresh)));
+      if(current?.pending)noticeSB.append(button('이야기 이어보기',()=>sbPlay(refresh,director)));
       if(SV.mode==='story'&&sbAllows('d4'))noticeSB.append(button('상인의 상점가 · 4형식',market));
       const toggle=body.querySelector('.c2-field-infobtn');
       if(toggle&&current)toggle.textContent='📜 '+sbGoal();
@@ -953,8 +1107,13 @@
       {id:'exit_east_b',label:'➡️ 동쪽 강변길 (필드)',action:()=>leave('exit_east_b')},
     ];
     const positions=G.c2VillagePositions ||= {};
+    if(sbState()?.pending)positions.sb=map.spawn.slice();
     window.openChapterField(body,{...map,points},isRpgM()?rhero():lhero(),[...targets,...folks],{position:positions.sb,onStep(pos){positions.sb=pos;}});
-    sbPlay(refresh);
+    const stage=sbState()?.stage;
+    if(stage!=null){
+      director=sbDirector(body,map,stage);
+      sbPlay(refresh,director);
+    }
   }
   window.chapterSyntaxbury={open:syntaxburyField};
 

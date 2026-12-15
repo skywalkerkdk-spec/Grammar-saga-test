@@ -1,0 +1,62 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const source=fs.readFileSync('story/chapter2.js','utf8');
+const window={};
+for(const file of ['npc-atlas','sb-field'])vm.runInNewContext(fs.readFileSync('story/maps/'+file+'.js','utf8'),{window});
+const map=window.chapterFields.sb;
+const atlasFor=k=>window.NPC_ATLAS[k];
+function node(tag,value,kind){
+ const set=new Set();
+ return {kind,children:[],style:{},isConnected:true,classList:{add:k=>set.add(k),remove:k=>set.delete(k),contains:k=>set.has(k)},
+   setAttribute(){},append(el){this.children.push(el)},replaceChildren(){this.children=[]},querySelector(){return null}};
+}
+for(const still of [false,true])for(let stage=0;stage<6;stage++){
+ let id=0,time=0;
+ const queue=new Map();
+ const ctx={window,atlasFor,node,performance:{now:()=>time},requestAnimationFrame:f=>{queue.set(++id,f);return id},cancelAnimationFrame:i=>queue.delete(i)};
+ window.matchMedia=()=>({matches:still});
+ vm.runInNewContext(source.slice(source.indexOf('function sbDirector'),source.indexOf('  function sbState'))+';this.lines=sbScenes',ctx);
+ const body=node(),world=node();
+ const view=world.parentElement={clientWidth:390,clientHeight:820,scrollLeft:900,scrollTop:700};
+ body.querySelector=()=>world;
+ world.querySelector=()=>({style:{left:'1400px'}});
+ const d=ctx.sbDirector(body,map,stage);
+ const [decor,scene]=world.children;
+ const tick=()=>{
+   time+=80;
+   for(const [k,f] of [...queue]){queue.delete(k);f(time)}
+   for(const el of scene.children){
+     const x=Math.round(parseFloat(el.style.left)/30-.5),y=Math.round(parseFloat(el.style.top)/30-.72);
+     assert.equal(map.tiles[y][x],'.',stage+' at '+x+','+y);
+     if(el.kind.includes('guest'))assert(!el.style.backgroundPosition.includes('NaN'));
+   }
+ };
+ d.cue(0);tick();d.cue(1);d.end();assert.equal(queue.size,0);
+ for(let i=0;i<ctx.lines[stage][1].length;i++){
+   d.cue(i);for(let t=0;t<15;t++)tick();
+   assert(scene.children.length>0);assert.equal(queue.size,0);
+   assert.notEqual(view.scrollLeft,900);
+ }
+ d.end();assert.equal(view.scrollLeft,900);assert.equal(view.scrollTop,700);
+ assert.equal(scene.children.length,0);assert(!body.classList.contains('sb-playing'));
+ if(stage===5)assert.equal(decor.children.filter(n=>n.kind.includes('light')).length,12);
+}
+console.log('PASS 6 scenes × 2 motion settings: paths, camera, cancellation, cleanup, lights');
+for(const branch of [0,1]){
+  let script,complete;
+  const ctx={SV:{mode:'story',cleared:[]},G:{},saveNow(){},show(title,lines,done){script=lines;complete=done}};
+  vm.runInNewContext(source.slice(source.indexOf('const sbScenes'),source.indexOf('window.sbCampaign=')),ctx);
+  ctx.sbPlay(()=>{});
+  script[2].responses[branch][1]();
+  assert.equal(script[3].speakerId,'Subject');
+  assert(!ctx.SV.sbArc.promise);
+  complete();
+  for(let i=1;i<=5;i++){
+    ctx.sbWin('d'+i);
+    ctx.SV=JSON.parse(JSON.stringify(ctx.SV));
+    ctx.sbPlay(()=>{});
+    if(i===1&&branch===1)assert(script[1].ko.includes('등불'));
+    if(i===5)assert(script[1].ko.includes(branch?'등불':'약속'));
+    complete();
+  }
+}
+console.log('PASS choice continuity through five returns');
