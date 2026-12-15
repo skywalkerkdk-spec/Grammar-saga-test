@@ -2280,13 +2280,12 @@ function clear(){
  ${d.daily?dailyReview():''}
  <div class="feedback ok"><b>다음 모험 예고</b><br>${d.next}</div>
  <p class="hint">📋 <b>오답 노트 복사</b>를 누른 뒤 선생님이 알려 준 패들릿에 붙여 넣어 제출하세요.</p>
- ${d.full&&!d.mix?'<button class="next" id="replayEnd">🎬 엔딩 다시 보기</button>':''}<button class="next" id="shopb">🐾 펫 가게 가기</button><button class="ghost" id="dsel">🗺️ 던전 목록</button><button class="ghost" id="again">🔁 처음 화면</button></div>`;
+ ${d.full&&!d.mix?'<button class="next" id="replayEnd">🎬 엔딩 다시 보기</button>':''}<button class="ghost" id="dsel">🗺️ 던전 목록</button><button class="ghost" id="again">🔁 처음 화면</button></div>`;
  if(!(G.run&&G.run.bq&&G.run.bq.quiet))sfx('fanfare');
  setTimeout(()=>{if(G.scr==='clear')bqShow('learn');},700);
  $('copyn').onclick=()=>{const txt=noteText(d,rate);const done=()=>{$('copymsg').textContent='✅ 복사했어요! 패들릿에 붙여 넣으세요.';sfx('select');};
   const fb=()=>{const ta=$('notetxt');ta.value=txt;ta.classList.remove('hide');ta.focus();ta.select();try{document.execCommand('copy');done();}catch(e){$('copymsg').textContent='아래 글을 전체 선택(Ctrl+A)해서 복사하세요.';}};
   try{navigator.clipboard.writeText(txt).then(done,fb);}catch(e){fb();}};
- $('shopb').onclick=()=>{G.clearPaid=false;G.scr='shop';G.toast=null;render();};
  const re=$('replayEnd');if(re)re.onclick=()=>{G.scr='ending';G.endPhase='roll';render();};
  $('dsel').onclick=()=>{G.clearPaid=false;G.fails=0;G.scr='dsel';render();};
  if(SV.mode==='story'&&/^d[1-5]$/.test(d.id)&&!G.owFight){
@@ -4815,7 +4814,7 @@ INTRO.push(
 );
 const SN=t=>t.replace(/\{N\}/g,esc(G.name||'모험가'));
 function por(w){const c=CAST[w]||CAST.sage;
- if(c.k)return sp(c.k).replace('class="px ','style="width:104px;height:104px;flex:none" class="px ');
+ if(c.k||w==='pet')return `<img alt="${c.nm||'주인공'}" src="${NBUST[c.k]||c.img}" style="width:104px;height:104px;object-fit:contain;transform:scaleX(-1);flex:none;margin-left:auto;order:1">`;
  if(c.img)return `<img src="${c.img}" alt="${c.nm}" style="width:104px;height:104px;flex:none;object-fit:cover;border-radius:16px;border:2px solid #ffd866;box-shadow:0 2px 8px #0006" onerror="this.outerHTML='<div style=&quot;font-size:64px;flex:none;width:104px;text-align:center&quot;>${c.em}</div>'">`;
  return `<div style="font-size:64px;flex:none;width:104px;text-align:center">${c.em}</div>`;}
 function whoNm(w){return w==='tank'?esc(G.name||'모험가'):CAST[w].nm+(CAST[w].ttl?` <small class="hint">· ${CAST[w].ttl}</small>`:'');}

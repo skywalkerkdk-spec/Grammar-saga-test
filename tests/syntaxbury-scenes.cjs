@@ -44,6 +44,12 @@ console.log('PASS 6 scenes × 2 motion settings: paths, camera, cancellation, cl
 const NBUST=JSON.parse(fs.readFileSync('index.html','utf8').match(/const NBUST=(.*);/)[1]);
 function checkFaces(script){
   for(const line of script){
+    const {en,ko}=line.phrases;
+    assert(en.length>=2 && en.length<=5);
+    assert.equal(en.map(p=>p.text).join(' '),line.en);
+    assert.equal(ko.map(p=>p.text).join(' '),line.ko);
+    assert.equal(ko.map(p=>p.key).sort().join(),en.map(p=>p.key).join());
+    assert.equal(!!line.partyMember,line.portrait.startsWith('data:'));
     assert(line.portrait&&!line.portrait.includes('undefined'),line.speaker);
     if(!line.portrait.startsWith('data:image/'))assert(fs.existsSync(line.portrait),line.portrait);
   }

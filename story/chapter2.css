@@ -174,3 +174,7 @@
 .c2-quest-dialogue .c2-field-speaker .sb-local img{transform:scale(1.26);transform-origin:50% 14%}
 .c2-quest-dialogue .sb-option{border-color:#a78b5a;white-space:normal}
 .c2-quest-dialogue .sb-option[data-advance]{color:#ffeab0;border-color:#edc06d}
+
+/* The party looks across the dialogue toward the villagers. */
+.c2-field-speaker.is-hero .c2-speaker-photo.sb-party img{transform:scaleX(-1);transform-origin:center}
+.c2-quest-dialogue .c2-field-speaker.is-hero .sb-party img{transform:scaleX(-1);transform-origin:center}
