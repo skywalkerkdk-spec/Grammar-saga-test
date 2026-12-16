@@ -30,7 +30,7 @@
   const titleFor=episode=>displayName(episode.title_en,episode.title);
   const townFor=episode=>{
     const site=window.chapterFields?.world?.sites?.[episode.id+'_t'];
-    return site?.kind==='T'?displayName(site.en,site.ko):displayName(episode.town_en,episode.town);
+    return site?.kind==='T'?displayName(site.en,({md:'모달베일',rp:'렐라우드',cp:'컴페어 힐스'})[episode.id]||site.ko):displayName(episode.town_en,episode.town);
   };
 
   function node(tag, value, className) {
@@ -76,7 +76,7 @@
       for (const el of rows.querySelectorAll('[data-mode]')) el.setAttribute('aria-pressed',String(el.dataset.mode===reading.mode));
       const colorButton=rows.querySelector('[data-setting="color"]');
       colorButton.setAttribute('aria-pressed',String(reading.color));
-      colorButton.disabled=reading.mode!=='literal';
+      colorButton.disabled=false;
       info.textContent=descriptions[reading.mode];
     };
     for (const [key,label] of Object.entries(modes)) {
@@ -88,6 +88,13 @@
     color.dataset.setting='color';
     rows.append(color);
     body.append(note,rows,info);
+    if(typeof RCOL!=='undefined'&&typeof RK!=='undefined'){
+      const legend=node('p','문장성분 색상  ');
+      for(const [role,color] of Object.entries(RCOL)){
+        const item=node('span',RK[role]+'  ');item.style.color=color;legend.append(item);
+      }
+      body.append(legend);
+    }
     refresh();
   }
 
@@ -142,20 +149,25 @@
   function chunkedLine(chunks,language,fallback) {
     const p=node('p',undefined,'c2-line');
     p.lang=language;
-    if(reading.mode==='literal'&&chunks?.length) {
+    if(chunks?.length) {
       const palette=story.palette;
       chunks.forEach((chunk,i)=>{
         if(i)p.append(' ');
         const span=node('span');
         withNames(span,chunk[language],language);
-        if(reading.color)span.style.color=palette[i%palette.length];
+        if(reading.color)span.style.color=roleColor(chunk.role,palette,i);
         p.append(span);
       });
     } else withNames(p,fallback,language);
     return p;
   }
 
-  // The concealed text stays outside the live region until explicitly requested.
+  function roleColor(role,palette,index){
+    if(role==='N')return '#efe5d5'; // vocative, interjection or standalone fragment
+    if(role&&typeof RCOL!=='undefined'&&RCOL[role])return RCOL[role];
+    return palette[index%palette.length];
+  }
+  // Keep the translation outside the live region until explicitly requested.
   function translationCover(translation,opened,onChange){
     const cover=node('button',undefined,'c2-translation');
     cover.type='button';
@@ -220,7 +232,7 @@
         });
         toggle.dataset.setting=key;
         toggle.setAttribute('aria-pressed',String(reading[key]));
-        toggle.disabled=mode!=='literal'&&!line.phrases;
+        toggle.disabled=false;
         controls.append(toggle);
       }
       const content=node('div',undefined,'c2-lines');
@@ -258,20 +270,24 @@
       for (const language of languages) {
         const p=node(language==='ko'?'span':'p',undefined,'c2-line');
         p.lang=language;
-        if(line.phrases){
-          const palette=story?.palette||['#F5CF83','#91C9FF','#9CE0AD','#D4B5FA','#F4A9B9'];
-          line.phrases[language].forEach(({text,key},i)=>{
-            if(i)p.append(' ');
-            const span=node('span',text);
-            if(reading.color)span.style.color=palette[key%palette.length];
+        const palette=options.palette||story.palette;
+        const explicit=line.phrases?.[language];
+        const chunks=explicit||[line.direct_chunks,line.chunks].filter(a=>a?.length)
+          .sort((a,b)=>b.length-a.length)[0];
+        if(chunks?.length)chunks.forEach((chunk,i)=>{
+          if(i)p.append(' ');
+          const parts=chunk.parts||[{text:explicit?chunk.text:chunk[language],role:chunk.role}];
+          parts.forEach(({text,role,joined},j)=>{
+            if(j&&!joined)p.append(' ');
+            const span=node('span',explicit?text:undefined);
+            if(!explicit)withNames(span,text,language);
+            if(role)span.dataset.role=role;
+            if(reading.color){
+              span.style.color=roleColor(role,palette,chunk.key??i);
+              if(role&&role!=='N'&&typeof RK!=='undefined')span.title=RK[role];
+            }
             p.append(span);
           });
-        }else if (mode==='literal') (line.direct_chunks||line.chunks).forEach((chunk,i)=>{
-          if (i) p.append(' ');
-          const span=node('span');
-          withNames(span,chunk[language],language);
-          if (reading.color) span.style.color=(options.palette||story.palette)[i%(options.palette||story.palette).length];
-          p.append(span);
         });
         else withNames(p,line[language],language);
         if(language==='ko'){
@@ -614,13 +630,13 @@
     if(episode.id==='tn'&&resident.index===3&&letterPending()){
       const arc=SV.sbArc;
       show('내일 찍힌 소인',[
-        sbLine('나','Are you Will?|We found this letter in Syntaxbury.', '1:윌 씨세요?|2:신택스베리에서 이 편지를 찾았어요.'),
-        sbLine('우체부 윌','That’s my postmark.|But look at the date!', '1:제가 찍는 소인이 맞아요.|2:그런데 날짜를 보세요!'),
-        sbLine('버벨라','Tomorrow?|How did it get here today?', '1:내일이라고요?|2:그런데 어떻게 오늘 여기 도착했죠?'),
-        sbLine('우체부 윌','This seal will open tomorrow.|At least, I hope so.', '1:이 봉인은 내일 풀릴 거예요.|2:그래야 할 텐데요.'),
-        sbLine('나','Why?|What happened?', '1:왜요?|2:무슨 일이 있었나요?'),
-        sbLine('우체부 윌','Yesterday I delivered Pasty’s cake.|Today Preston says|he still needs flour!', '1:어제 패스티의 케이크를 배달했거든요.|2:그런데 오늘 프레스턴이|3:아직 밀가루가 필요하대요!'),
-        sbLine('버벨라','Two cakes for one birthday?|Let’s ask Preston at the bakery.', '1:생일 한 번에 케이크가 두 개라고요?|2:빵집에 가서 프레스턴에게 물어봐요.')
+        sbLine('나','V:Are S:you C:Will?|S:We V:found O:this letter M:in Syntaxbury.','1:C:윌 씨세요?|2:M:신택스베리에서 O:이 편지를 V:찾았어요.'),
+        sbLine('우체부 윌','S:That’s C:my postmark.|N:But V:look at O:the date!','1:C:제가 찍는 소인이 V:맞아요.|2:N:그런데 O:날짜를 V:보세요!'),
+        sbLine('버벨라','N:Tomorrow?|M:How V:did S:it V:get M:here today?','1:N:내일이라고요?|2:N:그런데 M:어떻게 오늘 여기 V:도착했죠?'),
+        sbLine('우체부 윌','S:This seal V:will open M:tomorrow.|M:At least, S:I V:hope O:so.','1:S:이 봉인은 M:내일 V:풀릴 거예요.|2:V:그래야 할 텐데요.'),
+        sbLine('나','M:Why?|S:What V:happened?','1:M:왜요?|2:S:무슨 일이 V:있었나요?'),
+        sbLine('우체부 윌','M:Yesterday S:I V:delivered O:Pasty’s cake.|M:Today S:Preston V:says|S:he M:still V:needs O:flour!','1:M:어제 O:패스티의 케이크를 V:배달했거든요.|2:N:그런데 M:오늘 S:프레스턴이|3:M:아직 O:밀가루가 V:필요하대요!'),
+        sbLine('버벨라','N:Two cakes M:for one birthday?|V:Let’s ask O:Preston M:at the bakery.','1:M:생일 한 번에 N:케이크가 두 개라고요?|2:M:빵집에 가서 O:프레스턴에게 V:물어봐요.')
       ],()=>{
         arc.letterDelivered=true;
         if(!episodeState('tn').accepted)update('tn',{accepted:true});
@@ -628,6 +644,21 @@
         refresh?.();
       },null,{dock:true,questTitle:'내일 찍힌 소인',confirm:true,skip:false});
       return;
+    }
+    if(episode.id==='tn'&&tnStep()){
+      const clear=['done','arrived'].includes(tnStep());
+      const residents=[
+        ['제빵사 프레스턴','S:I V:have O:a cake order.|N:But S:the date V:is C:unclear.', '1:O:케이크 주문이 V:있는데|2:S:날짜가 C:불분명해요.','S:The cake V:is C:ready.|V:Try O:a slice!', '1:S:케이크가 C:완성됐어요.|2:O:한 조각 V:드셔 보세요!'],
+        ['패스티','S:Tomorrow V:is C:my birthday.|S:I V:love O:strawberries!', '1:S:내일은 C:제 생일이에요.|2:S:저는 O:딸기를 V:좋아해요!', 'S:I V:am C:twelve!|S:The clock V:works M:again.', '1:S:저는 C:열두 살이에요!|2:S:시계가 M:다시 V:움직여요.'],
+        ['시계 할아버지 틱','S:My clock V:shows O:the wrong time.|V:Listen M:carefully.', '1:S:내 시계가 O:틀린 시간을 V:보여 주는구나.|2:M:잘 V:들어 보렴.', 'S:The hands V:move M:forward.|S:Time V:flows M:again.', '1:S:바늘이 M:앞으로 V:가는구나.|2:S:시간이 M:다시 V:흘러.'],
+        ['우체부 윌','S:The seal V:is C:intact.|S:We V:must wait M:until tomorrow.', '1:S:봉인이 C:그대로예요.|2:M:내일까지 V:기다려야 해요.', 'S:I V:warned O:the travelers.|S:The bridge V:is C:unsafe.', '1:O:여행객들에게 V:알렸어요.|2:S:다리가 C:위험해요.']
+      ];
+      const row=residents[resident.index];
+      if(row){
+        const i=clear?3:1;
+        show(townFor(episode),[sbLine(row[0],row[i],row[i+1])],null,null,{dock:true,skip:false});
+        return;
+      }
     }
     const recovered=twCleared(episode.id)||SV.town?.[episode.id]?.q?.[resident.index];
     const identity=originalResidentIdentity(resident);
@@ -862,7 +893,7 @@
       if(step==='tick')route('시계 할아버지 틱에게 걸어가기',()=>walk('npc2'));
       if(step==='plain')route('텐스 평원으로 걸어가기',()=>overworldField('tn'));
       if(step==='return')route('생일 종소리 다시 듣기',()=>{body.querySelector('.c2-field-info').hidden=true;tnStory(refresh,birthday);});
-      if(step==='done'&&mappedTown('md'))route('모달밸리로 걸어가기',()=>overworldField('md_t'));
+      if(step==='done'&&mappedTown('md'))route('모달베일로 걸어가기',()=>overworldField('md_t'));
     }
     if(tense){
       if(SV.sbWalkBack&&tnReturning())delete SV.sbWalkBack;
@@ -1039,118 +1070,118 @@
   }
   const sbScenes = [
     ["빈 수레", [
-      ["아이", "Wait!|That’s|Dad’s horse!", "1:잠깐만요!|2:저거|3:아빠 말이에요!"],
-      ["나", "Easy, girl.|Where’s your driver?", "1:워, 워.|2:혼자 왔어? 마부는 어디 갔지?"],
-      ["아이", "Dad|tied|that red ribbon|on the cart|for me.", "3:저 빨간 리본,|1:아빠가|5:저 보라고|4:수레에|2:묶어 준 거예요."],
-      ["버벨라", "When|did you last see him?", "2:아빠를 마지막으로 본 게|1:언제니?"],
-      ["아이", "At breakfast.|He took|my little saw, too.", "1:아침 먹을 때요.|3:제 작은 톱도|2:빌려 가셨어요."],
-      ["나", "Why|did he need|two saws?", "3:톱이 두 개나|1:왜|2:필요했대?"],
-      ["아이", "He needed|thin branches|for the festival lanterns.", "3:축제 등불에 쓸|2:가느다란 나뭇가지가|1:필요하댔어요."],
-      ["나", "Where|could he have gone|for branches like those?", "3:그런 가지를 구하려면|1:어디로|2:갔을까?"],
-      ["버벨라", "There are willows|by the river|and in the Quiet Wood.", "1:버드나무라면|2:강가에도 있고|3:고요한 숲에도 있어요."],
-      ["녹스", "The river bridge|is up.|I raised it|at dawn.", "1:강 쪽 다리는|2:들려 있어.|4:새벽에|3:내가 직접 올렸거든."],
-      ["나", "Did you see|a cart|with a red ribbon?", "3:빨간 리본을 단|2:수레가|1:지나가는 걸 보셨나요?"],
-      ["녹스", "Yes.|It went west.|The driver|waved a tiny saw at me.", "1:그래,|2:서문으로 나갔지.|3:마부가|4:작은 톱을 흔들며 인사하더군."],
-      ["아이", "That’s how Dad waves|when his hands are full!", "2:양손에 짐이 있으면|1:아빠는 꼭 그렇게 인사해요!"],
-      ["버벨라", "West of here,|the only willows grow|in the Quiet Wood.", "1:서문 밖에서|2:버드나무가 자라는 곳은|3:고요한 숲뿐이에요."],
-      ["나", "Then|we’ll start there.|I’ll look for|your dad.", "1:그럼|2:거기부터 찾아보자.|4:아빠를|3:찾아올게."],
-      ["아이", "He promised me the first ride.|What if he can’t find his way home?", "1:축제 때 저부터 태워 준댔는데…|2:아빠가 집에 오는 길을 못 찾으면요?"],
-      ["버벨라", "I’ll bring|my bandages.|You take|the reins.", "2:붕대는|1:제가 챙길게요.|4:고삐를|3:잡아 주세요."],
-      ["녹스", "I’ll stay with the little one.|Take|the west road.", "1:아이는 내가 돌볼게.|3:서쪽 길로|2:가게."]
+      ["아이","V:Wait!|S:That’s|C:Dad’s horse!","1:V:잠깐만요!|2:S:저거|3:C:아빠 말이에요!"],
+      ["나","N:Easy, girl.|M:Where V:is S:your driver?","1:N:워, 워.|2:M:혼자 V:왔어? S:마부는 M:어디 V:갔지?"],
+      ["아이","S:Dad|V:tied|O:that red ribbon|M:on the cart|M:for me.","3:O:저 빨간 리본,|1:S:아빠가|5:M:저 보라고|4:M:수레에|2:V:묶어 준 거예요."],
+      ["버벨라","M:When|V:did S:you M:last V:see O:him?","2:O:아빠를 M:마지막으로 V:본 게|1:M:언제니?"],
+      ["아이","M:At breakfast.|S:He V:took|O:my little saw, M:too.","1:M:아침 먹을 때요.|3:O:제 작은 톱도|2:V:빌려 가셨어요."],
+      ["나","M:Why|V:did S:he V:need|O:two saws?","3:O:톱이 두 개나|1:M:왜|2:V:필요했대?"],
+      ["아이","S:He V:needed|O:thin branches|M:for the festival lanterns.","3:M:축제 등불에 쓸|2:O:가느다란 나뭇가지가|1:V:필요하댔어요."],
+      ["나","M:Where|V:could S:he V:have gone|M:for branches like those?","3:M:그런 가지를 구하려면|1:M:어디로|2:V:갔을까?"],
+      ["버벨라","N:There V:are S:willows|M:by the river|M:and in the Quiet Wood.","1:S:버드나무라면|2:M:강가에도 V:있고|3:M:고요한 숲에도 V:있어요."],
+      ["녹스","S:The river bridge|V:is C:up.|S:I V:raised O:it|M:at dawn.","1:S:강 쪽 다리는|2:V:들려 있어.|4:M:새벽에|3:S:내가 M:직접 V:올렸거든."],
+      ["나","V:Did S:you V:see|O:a cart|O:with a red ribbon?","3:O:빨간 리본을 단|2:O:수레가|1:O:지나가는 걸 V:보셨나요?"],
+      ["녹스","N:Yes.|S:It V:went M:west.|S:The driver|V:waved O:a tiny saw M:at me.","1:N:그래,|2:M:서문으로 V:나갔지.|3:S:마부가|4:O:작은 톱을 V:흔들며 인사하더군."],
+      ["아이","S:That’s C:how Dad waves|M:when S:his hands V:are C:full!","2:S:양손에 짐이 V:있으면|1:S:아빠는 M:꼭 그렇게 V:인사해요!"],
+      ["버벨라","M:West of here,|S:the only willows V:grow|M:in the Quiet Wood.","1:M:서문 밖에서|2:S:버드나무가 V:자라는 곳은|3:M:고요한 숲뿐이에요."],
+      ["나","M:Then|S:we’ll V:start M:there.|S:I’ll V:look for|O:your dad.","1:M:그럼|2:M:거기부터 V:찾아보자.|4:O:아빠를|3:V:찾아올게."],
+      ["아이","S:He V:promised IO:me DO:the first ride.|N:What M:if S:he V:can’t find O:his way home?","1:M:축제 때 IO:저부터 V:태워 준댔는데…|2:S:아빠가 M:집에 오는 O:길을 V:못 찾으면요?"],
+      ["버벨라","S:I’ll V:bring|O:my bandages.|S:You V:take|O:the reins.","2:O:붕대는|1:S:제가 V:챙길게요.|4:O:고삐를|3:V:잡아 주세요."],
+      ["녹스","S:I’ll V:stay M:with the little one.|V:Take|O:the west road.","1:M:아이는 S:내가 V:돌볼게.|3:M:서쪽 길로|2:V:가게."]
     ]],
     ["아빠의 목소리", [
-      ["아이", "Dad!|You came back!", "1:아빠!|2:돌아왔구나!"],
-      ["나무꾼", "I heard|you calling|all the way from the gate.", "3:성문에서부터|2:네 목소리가|1:다 들리더라."],
-      ["아이", "Dad,|your hand|is green.|Does it hurt?", "1:아빠,|2:손이|3:초록색이야.|4:아파?"],
-      ["나무꾼", "I can’t feel it.|Am I turning into a slime?", "1:감각이 없어.|2:내가 슬라임이 되어 가는 건가?"],
-      ["컴플리", "Ask him|something only your dad would know.", "2:너희 아빠만 아는 걸|1:물어보렴."],
-      ["아이", "What did|we hide|under the seat?", "3:우리 수레 의자 밑에|1:뭐|2:숨겼지?"],
-      ["나무꾼", "Two honey cakes.|Well…|one now.", "1:꿀빵 두 개.|2:음…|3:지금은 하나겠네."],
-      ["아이", "Dad!|That one|was mine!", "1:아빠!|2:그거|3:내 거였잖아!"],
-      ["버벨라", "He remembers.|When did|your fingers|go numb?", "1:기억은 그대로예요.|3:손끝이|2:언제부터|4:저렸어요?"],
-      ["나무꾼", "I washed my hands|in the stream.|Then I dropped|the saw.", "2:개울에|1:손을 씻고 나서|4:톱을|3:떨어뜨렸어요."],
-      ["녹스", "The washerwomen|have green hands, too.|They never went near the wood.", "1:빨래하던 사람들도|2:손이 초록색이야.|3:숲에는 가지도 않았는데."],
-      ["컴플리", "Same stream,|different places.|Where does it start?", "2:장소는 달라도|1:같은 물이군.|3:그 개울은 어디서 시작하지?"],
-      ["녹스", "It flows out of|the Slime Cave.", "2:슬라임 떼의 동굴에서|1:흘러나오지."],
-      ["나", "Keep everyone away from the water.|We’ll check the cave.", "1:사람들이 물에 닿지 않게 해 주세요.|2:저희가 동굴을 살펴볼게요."],
-      ["컴플리", "Stay behind my shield.|One splash is enough.", "1:내 방패 뒤에 붙어.|2:한 방울이라도 튀면 곤란하니까."]
+      ["아이","N:Dad!|S:You V:came M:back!","1:N:아빠!|2:V:돌아왔구나!"],
+      ["나무꾼","S:I V:heard|O:you OC:calling|M:all the way from the gate.","3:M:성문에서부터|2:O:네 목소리가|1:M:다 V:들리더라."],
+      ["아이","N:Dad,|S:your hand|V:is C:green.|V:Does S:it V:hurt?","1:N:아빠,|2:S:손이|3:C:초록색이야.|4:V:아파?"],
+      ["나무꾼","S:I V:can’t feel O:it.|V:Am S:I V:turning M:into a slime?","1:O:감각이 V:없어.|2:S:내가 M:슬라임이 V:되어 가는 건가?"],
+      ["컴플리","V:Ask IO:him|DO:something only your dad would know.","2:DO:너희 아빠만 아는 걸|1:V:물어보렴."],
+      ["아이","O:What V:did|S:we V:hide|M:under the seat?","3:S:우리 M:수레 의자 밑에|1:O:뭐|2:V:숨겼지?"],
+      ["나무꾼","N:Two honey cakes.|N:Well…|N:one M:now.","1:N:꿀빵 두 개.|2:N:음…|3:M:지금은 N:하나겠네."],
+      ["아이","N:Dad!|S:That one|V:was C:mine!","1:N:아빠!|2:S:그거|3:C:내 거였잖아!"],
+      ["버벨라","S:He V:remembers.|M:When V:did|S:your fingers|V:go C:numb?","1:S:기억은 V:그대로예요.|3:S:손끝이|2:M:언제부터|4:C:저렸어요?"],
+      ["나무꾼","S:I V:washed O:my hands|M:in the stream.|M:Then S:I V:dropped|O:the saw.","2:M:개울에|1:O:손을 V:씻고 나서|4:O:톱을|3:V:떨어뜨렸어요."],
+      ["녹스","S:The washerwomen|V:have O:green hands, M:too.|S:They M:never V:went M:near the wood.","1:S:빨래하던 사람들도|2:O:손이 초록색이야.|3:M:숲에는 가지도 V:않았는데."],
+      ["컴플리","N:Same stream,|N:different places.|M:Where V:does S:it V:start?","2:C:장소는 달라도|1:S:같은 물이군.|3:S:그 개울은 M:어디서 V:시작하지?"],
+      ["녹스","S:It V:flows M:out of|M:the Slime Cave.","2:M:슬라임 떼의 동굴에서|1:V:흘러나오지."],
+      ["나","V:Keep O:everyone OC:away from the water.|S:We’ll V:check O:the cave.","1:O:사람들이 OC:물에 닿지 않게 V:해 주세요.|2:S:저희가 O:동굴을 V:살펴볼게요."],
+      ["컴플리","V:Stay M:behind my shield.|S:One splash V:is C:enough.","1:M:내 방패 뒤에 V:붙어.|2:S:한 방울이라도 튀면 C:곤란하니까."]
     ]],
     ["빈 안장", [
-      ["나무꾼", "I can feel|my fingers again!", "2:손끝에|1:감각이 돌아왔어!"],
-      ["아이", "Good.|You can bake me another cake.", "1:잘됐다.|2:그럼 내 꿀빵 다시 만들어 줄 수 있겠네."],
-      ["녹스", "Clear the gate!|That horse|has no rider!", "1:성문 앞을 비켜!|2:말이|3:혼자 달려온다!"],
-      ["나", "Another runaway horse?|I’m getting good at this.", "1:또 말이야?|2:이젠 고삐 잡는 데 도가 트겠어."],
-      ["녹스", "See those brass bells?|That’s the caravan’s lead horse.", "1:저 놋방울 보이지?|2:상인단의 선두마야."],
-      ["오브", "The saddle|is torn.|Look at|the red dust|inside the tear.", "1:안장이|2:찢어졌어.|5:틈에 낀|4:붉은 가루를|3:봐."],
-      ["나", "Red dust…|Could it be|from the brickworks?", "1:붉은 가루라…|3:벽돌 공장에서|2:묻었을까?"],
-      ["녹스", "They use white clay.|The canyon walls are red, though.", "1:거긴 흰 점토를 써.|2:붉은 건 협곡의 바위지."],
-      ["오브", "Five dents in a row.|That rock had fingers.", "1:움푹 팬 자국이 나란히 다섯 개야.|2:바위에 손가락이 달렸나 봐."],
-      ["버벨라", "A golem?|Then|the merchants|may still be trapped there.", "1:골렘인가요?|2:그럼|3:상인들이|4:아직 거기 갇혀 있을지도 몰라요."],
-      ["오브", "I know a ledge|above the road.|I can cover you|from there.", "2:길 위쪽에|1:발 디딜 곳을 알아.|4:거기서|3:엄호할게."],
-      ["나", "Let’s get to|Golem Canyon|before dark.", "3:해가 지기 전에|2:골렘의 협곡으로|1:가자."]
+      ["나무꾼","S:I V:can feel|O:my fingers M:again!","2:O:손끝에|1:S:감각이 V:돌아왔어!"],
+      ["아이","N:Good.|S:You V:can bake IO:me DO:another cake.","1:N:잘됐다.|2:M:그럼 DO:내 꿀빵 M:다시 V:만들어 줄 수 있겠네."],
+      ["녹스","V:Clear O:the gate!|S:That horse|V:has O:no rider!","1:O:성문 앞을 V:비켜!|2:S:말이|3:M:혼자 V:달려온다!"],
+      ["나","N:Another runaway horse?|S:I’m V:getting C:good M:at this.","1:N:또 말이야?|2:M:이젠 고삐 잡는 데 C:도가 V:트겠어."],
+      ["녹스","V:See O:those brass bells?|S:That’s C:the caravan’s lead horse.","1:O:저 놋방울 V:보이지?|2:C:상인단의 선두마야."],
+      ["오브","S:The saddle|V:is torn.|V:Look at|O:the red dust|M:inside the tear.","1:S:안장이|2:V:찢어졌어.|5:M:틈에 낀|4:O:붉은 가루를|3:V:봐."],
+      ["나","N:Red dust…|V:Could S:it V:be|M:from the brickworks?","1:N:붉은 가루라…|3:M:벽돌 공장에서|2:V:묻었을까?"],
+      ["녹스","S:They V:use O:white clay.|S:The canyon walls V:are C:red, M:though.","1:M:거긴 O:흰 점토를 V:써.|2:C:붉은 건 S:협곡의 바위지."],
+      ["오브","N:Five dents M:in a row.|S:That rock V:had O:fingers.","1:N:움푹 팬 자국이 M:나란히 N:다섯 개야.|2:M:바위에 O:손가락이 V:달렸나 봐."],
+      ["버벨라","N:A golem?|M:Then|S:the merchants|V:may M:still V:be trapped M:there.","1:N:골렘인가요?|2:M:그럼|3:S:상인들이|4:M:아직 거기 V:갇혀 있을지도 몰라요."],
+      ["오브","S:I V:know O:a ledge|M:above the road.|S:I V:can cover O:you|M:from there.","2:M:길 위쪽에|1:O:발 디딜 곳을 V:알아.|4:M:거기서|3:V:엄호할게."],
+      ["나","V:Let’s get M:to|M:Golem Canyon|M:before dark.","3:M:해가 지기 전에|2:M:골렘의 협곡으로|1:V:가자."]
     ]],
     ["받는 사람 없는 짐", [
-      ["상인", "We made it!|Now,|who ordered|six sacks of flour?", "1:살았다!|2:자,|4:밀가루 여섯 포대|3:주문하신 분?"],
-      ["넬", "Me!|But|you gave me twelve horseshoes.", "1:저요!|2:그런데|3:제게 말편자 열두 개를 주셨잖아요."],
-      ["인디", "The names|are missing.|Someone|cut them out of the ledger.", "1:받는 사람 이름이|2:없어.|3:누가|4:장부에서 오려 냈어."],
-      ["디렉", "Please stop shaking me.|I’m not a sack of flour.", "1:저 좀 그만 흔드세요.|2:전 밀가루 포대가 아니라고요."],
-      ["넬", "Did that chest|just|talk?", "2:방금|1:저 상자가|3:말했어요?"],
-      ["디렉", "Yes.|And I have excellent hearing.", "1:네.|2:귀도 아주 밝답니다."],
-      ["나", "Does anyone have|a copy of the orders?", "2:주문서 사본을|1:가지고 계신 분은 없나요?"],
-      ["상인", "The shopkeepers|keep one half.|We|carry the other.", "1:상점 주인들이|2:반쪽을 갖고,|3:저희가|4:나머지 반쪽을 가지고 다녀요."],
-      ["인디", "Then|the torn edges|should fit together.", "1:그럼|2:찢어진 부분을|3:맞춰 보면 되겠네."],
-      ["디렉", "You|find the person.|I’ll|check the package.", "1:인디는|2:받을 사람을 찾아요.|3:제가|4:물건을 확인할게요."],
-      ["상인", "Meet me|at the stalls|between the guild and the pet shop.", "3:길드와 펫 가게 사이|2:좌판 앞에서|1:만나요."],
-      ["상인", "Bring your half of the order.|I’ll take you to the market.", "1:주문서 반쪽을 가져오세요.|2:제가 상점가로 안내할게요."],
-      ["넬", "Please hurry.|I can’t make bread|out of horseshoes.", "1:서둘러 줘요.|3:말편자로는|2:빵을 구울 수가 없거든요."]
+      ["상인","S:We V:made O:it!|M:Now,|S:who V:ordered|O:six sacks of flour?","1:V:살았다!|2:M:자,|4:O:밀가루 여섯 포대|3:V:주문하신 S:분?"],
+      ["넬","N:Me!|N:But|S:you V:gave IO:me DO:twelve horseshoes.","1:N:저요!|2:N:그런데|3:IO:제게 DO:말편자 열두 개를 V:주셨잖아요."],
+      ["인디","S:The names|V:are C:missing.|S:Someone|V:cut O:them M:out of the ledger.","1:S:받는 사람 이름이|2:V:없어.|3:S:누가|4:M:장부에서 V:오려 냈어."],
+      ["디렉","M:Please V:stop O:shaking me.|S:I’m V:not C:a sack of flour.","1:O:저 M:좀 그만 V:흔드세요.|2:S:전 C:밀가루 포대가 V:아니라고요."],
+      ["넬","V:Did S:that chest|M:just|V:talk?","2:M:방금|1:S:저 상자가|3:V:말했어요?"],
+      ["디렉","N:Yes.|N:And S:I V:have O:excellent hearing.","1:N:네.|2:S:귀도 M:아주 C:밝답니다."],
+      ["나","V:Does S:anyone V:have|O:a copy of the orders?","2:O:주문서 사본을|1:V:가지고 계신 S:분은 V:없나요?"],
+      ["상인","S:The shopkeepers|V:keep O:one half.|S:We|V:carry O:the other.","1:S:상점 주인들이|2:O:반쪽을 V:갖고,|3:S:저희가|4:O:나머지 반쪽을 V:가지고 다녀요."],
+      ["인디","M:Then|S:the torn edges|V:should fit M:together.","1:M:그럼|2:S:찢어진 부분을|3:V:맞춰 보면 되겠네."],
+      ["디렉","S:You|V:find O:the person.|S:I’ll|V:check O:the package.","1:S:인디는|2:O:받을 사람을 V:찾아요.|3:S:제가|4:O:물건을 V:확인할게요."],
+      ["상인","V:Meet O:me|M:at the stalls|M:between the guild and the pet shop.","3:M:길드와 펫 가게 사이|2:M:좌판 앞에서|1:V:만나요."],
+      ["상인","V:Bring O:your half of the order.|S:I’ll V:take O:you M:to the market.","1:O:주문서 반쪽을 V:가져오세요.|2:S:제가 M:상점가로 V:안내할게요."],
+      ["넬","M:Please V:hurry.|S:I V:can’t make O:bread|M:out of horseshoes.","1:V:서둘러 줘요.|3:M:말편자로는|2:O:빵을 V:구울 수가 없거든요."]
     ]],
     ["공방에서 흘러온 보랏빛", [
-      ["상인", "Every family|got the right parcel.|You saved the festival!", "1:집집마다|2:짐이 제대로 도착했어요.|3:덕분에 축제를 열 수 있겠어요!"],
-      ["디렉", "I gave the boy|his cart wheels.|Listen!", "1:그 아이한테|2:수레바퀴도 줬어요.|3:들어 봐요!"],
-      ["아이", "That’s not my cart.|It’s the fountain!", "1:제 수레 소리가 아니에요.|2:분수에서 나는 소리예요!"],
-      ["나", "The water|just turned purple!", "1:물이|2:갑자기 보라색으로 변했어!"],
-      ["옥시", "Look at that drop.|It turned|the grass|to glass.", "1:저 물방울 좀 봐.|3:풀을|4:유리로|2:바꿔 버렸어."],
-      ["나", "Everyone,|step away from the water!", "1:다들|2:물에서 떨어져요!"],
-      ["연금술사", "I shut off the pump.|Why is the water still flowing?", "1:펌프를 껐는데|2:왜 아직도 물이 나오지?"],
-      ["옥시", "Which pipe|feeds the fountain?", "1:어느 관에서|2:분수로 물이 들어오죠?"],
-      ["연금술사", "The copper one.|It runs straight from my workshop.", "1:구리관이요.|2:제 공방에서 바로 이어져요."],
-      ["나", "What happened|just before the water changed?", "2:물이 변하기 직전에|1:무슨 일이 있었죠?"],
-      ["연금술사", "A black crystal|fell into the tank.|Then the door turned to stone!", "1:검은 결정이|2:수조에 빠졌어요.|3:그러더니 문이 돌로 변했죠!"],
-      ["옥시", "The crystal|is making|the water|dangerous.|We have to break it.", "1:그 결정이|3:물을|4:위험하게|2:만들고 있어.|5:결정을 깨야 해."],
-      ["연금술사", "Try the side door.|It’s still wood.", "1:옆문으로 가 보세요.|2:아직 나무로 돼 있어요."],
-      ["나", "Let’s head to the alchemist’s workshop.|Keep everyone away from the fountain.", "1:연금술사의 공방으로 가자.|2:분수에는 아무도 접근하지 못하게 해 주세요."]
+      ["상인","S:Every family|V:got O:the right parcel.|S:You V:saved O:the festival!","1:S:집집마다|2:O:짐이 M:제대로 도착했어요.|3:M:덕분에 O:축제를 V:열 수 있겠어요!"],
+      ["디렉","S:I V:gave IO:the boy|DO:his cart wheels.|V:Listen!","1:IO:그 아이한테|2:DO:수레바퀴도 V:줬어요.|3:V:들어 봐요!"],
+      ["아이","S:That’s V:not C:my cart.|S:It’s C:the fountain!","1:C:제 수레 소리가 V:아니에요.|2:C:분수에서 나는 소리예요!"],
+      ["나","S:The water|M:just V:turned C:purple!","1:S:물이|2:M:갑자기 C:보라색으로 V:변했어!"],
+      ["옥시","V:Look at O:that drop.|S:It V:turned|O:the grass|OC:to glass.","1:O:저 물방울 M:좀 V:봐.|3:O:풀을|4:OC:유리로|2:V:바꿔 버렸어."],
+      ["나","N:Everyone,|V:step M:away from the water!","1:N:다들|2:M:물에서 V:떨어져요!"],
+      ["연금술사","S:I V:shut off O:the pump.|M:Why V:is S:the water M:still V:flowing?","1:O:펌프를 V:껐는데|2:M:왜 아직도 S:물이 V:나오지?"],
+      ["옥시","S:Which pipe|V:feeds O:the fountain?","1:S:어느 관에서|2:O:분수로 M:물이 V:들어오죠?"],
+      ["연금술사","N:The copper one.|S:It V:runs M:straight from my workshop.","1:N:구리관이요.|2:M:제 공방에서 바로 V:이어져요."],
+      ["나","S:What V:happened|M:just before S:the water V:changed?","2:S:물이 V:변하기 M:직전에|1:S:무슨 일이 V:있었죠?"],
+      ["연금술사","S:A black crystal|V:fell M:into the tank.|M:Then S:the door V:turned M:to stone!","1:S:검은 결정이|2:M:수조에 V:빠졌어요.|3:M:그러더니 S:문이 C:돌로 V:변했죠!"],
+      ["옥시","S:The crystal|V:is making|O:the water|OC:dangerous.|S:We V:have to break O:it.","1:S:그 결정이|3:O:물을|4:OC:위험하게|2:V:만들고 있어.|5:O:결정을 V:깨야 해."],
+      ["연금술사","V:Try O:the side door.|S:It’s M:still C:wood.","1:M:옆문으로 V:가 보세요.|2:M:아직 C:나무로 V:돼 있어요."],
+      ["나","V:Let’s head M:to the alchemist’s workshop.|V:Keep O:everyone OC:away from the fountain.","1:M:연금술사의 공방으로 V:가자.|2:M:분수에는 O:아무도 OC:접근하지 못하게 V:해 주세요."]
     ]],
     ["다시 흐르는 분수와 첫 번째 승객", [
-      ["연금술사", "You broke the crystal in my workshop!|The water is clear again.|Let the festival begin!", "1:공방의 결정을 깨 주셨군요!|2:물이 다시 맑아졌어요.|3:이제 축제를 시작합시다!"],
-      ["아이", "Get in!|I saved you a seat.", "1:타세요!|2:자리 맡아 뒀어요!"],
-      ["나", "I can see|the whole square|from up here!", "3:여기서 보니까|2:광장이|1:한눈에 들어오네!"],
-      ["연금술사", "Excuse me.|I found|a note|inside the broken crystal.", "1:잠깐 실례할게요.|4:깨진 결정 속에서|3:쪽지를|2:찾았어요."],
-      ["녹스", "That’s the seal of|the Dark Knight’s castle.", "2:다크나이트 성의|1:인장이군."],
-      ["오브", "So|the Dark Knight|sent it?", "1:그럼|2:다크나이트가|3:보낸 거야?"],
-      ["버벨라", "Wait.|Who|actually signed|the note?", "1:잠시만요.|4:쪽지에|3:직접 서명한|2:사람이 누구죠?"],
-      ["연금술사", "Nobody.|It just says,|“Open before the festival.”", "1:아무도요.|3:‘축제 전에 열 것’이라고만|2:적혀 있어요."],
-      ["인디", "Someone cut names out of a whole ledger.|A missing signature|matters.", "1:장부에서 이름만 골라 오린 자가 있었어.|2:서명이 없다는 게|3:마음에 걸려."],
-      ["디렉", "Even a chest|knows|a label can be wrong.", "1:상자인 저도|3:이름표가 틀릴 수 있다는 건|2:알아요."],
-      ["나", "Nox,|who|keeps|a record of the seals?", "1:녹스,|4:인장 사용 기록은|2:누가|3:관리하죠?"],
-      ["녹스", "The keeper at the castle gate.|Every seal goes in his book.", "1:성문 관리인이지.|2:인장을 쓸 때마다 장부에 적어 둬."],
-      ["컴플리", "Then|we go to the castle|and ask to see that book.", "1:그럼|2:성으로 가서|3:그 장부를 보여 달라고 하자."],
-      ["아이", "Can we finish our ride first?|Just one more turn?", "1:그전에 수레 한 바퀴만 더 돌면 안 돼요?|2:딱 한 바퀴만요."],
-      ["나", "One more turn.|Then|we leave|for the Dark Knight’s castle.", "1:한 바퀴만 더.|2:그러고 나서|4:다크나이트 성으로|3:출발하자."]
+      ["연금술사","S:You V:broke O:the crystal M:in my workshop!|S:The water V:is C:clear M:again.|V:Let O:the festival OC:begin!","1:O:공방의 결정을 V:깨 주셨군요!|2:S:물이 M:다시 C:맑아졌어요.|3:M:이제 O:축제를 V:시작합시다!"],
+      ["아이","V:Get in!|S:I V:saved IO:you DO:a seat.","1:V:타세요!|2:DO:자리 V:맡아 뒀어요!"],
+      ["나","S:I V:can see|O:the whole square|M:from up here!","3:M:여기서 V:보니까|2:O:광장이|1:M:한눈에 V:들어오네!"],
+      ["연금술사","V:Excuse O:me.|S:I V:found|O:a note|M:inside the broken crystal.","1:M:잠깐 V:실례할게요.|4:M:깨진 결정 속에서|3:O:쪽지를|2:V:찾았어요."],
+      ["녹스","S:That’s C:the seal of|C:the Dark Knight’s castle.","2:C:다크나이트 성의|1:C:인장이군."],
+      ["오브","N:So|S:the Dark Knight|V:sent O:it?","1:N:그럼|2:S:다크나이트가|3:V:보낸 거야?"],
+      ["버벨라","V:Wait.|S:Who|M:actually V:signed|O:the note?","1:V:잠시만요.|4:O:쪽지에|3:M:직접 V:서명한|2:S:사람이 누구죠?"],
+      ["연금술사","N:Nobody.|S:It M:just V:says,|V:“Open M:before the festival.”","1:N:아무도요.|3:M:‘축제 전에 V:열 것’이라고만|2:V:적혀 있어요."],
+      ["인디","S:Someone V:cut O:names M:out of a whole ledger.|S:A missing signature|V:matters.","1:M:장부에서 O:이름만 V:골라 오린 S:자가 V:있었어.|2:S:서명이 없다는 게|3:V:마음에 걸려."],
+      ["디렉","S:Even a chest|V:knows|O:a label can be wrong.","1:S:상자인 저도|3:O:이름표가 틀릴 수 있다는 건|2:V:알아요."],
+      ["나","N:Nox,|S:who|V:keeps|O:a record of the seals?","1:N:녹스,|4:O:인장 사용 기록은|2:S:누가|3:V:관리하죠?"],
+      ["녹스","N:The keeper at the castle gate.|S:Every seal V:goes M:in his book.","1:N:성문 관리인이지.|2:M:인장을 쓸 때마다 장부에 V:적어 둬."],
+      ["컴플리","M:Then|S:we V:go M:to the castle|N:and V:ask O:to see that book.","1:M:그럼|2:M:성으로 V:가서|3:O:그 장부를 V:보여 달라고 하자."],
+      ["아이","V:Can S:we V:finish O:our ride M:first?|M:Just N:one more turn?","1:M:그전에 수레 O:한 바퀴만 M:더 V:돌면 안 돼요?|2:M:딱 N:한 바퀴만요."],
+      ["나","N:One more turn.|M:Then|S:we V:leave|M:for the Dark Knight’s castle.","1:N:한 바퀴만 더.|2:M:그러고 나서|4:M:다크나이트 성으로|3:V:출발하자."]
     ]],
     ["수레에 실린 마지막 편지", [
-      ["아이","You’re back!|Did you find the last piece?", "1:돌아오셨네요!|2:마지막 조각을 찾았어요?"],
-      ["나","We did.|Read the words on your cart.", "1:찾았지.|2:수레에 적힌 글을 읽어 봐."],
-      ["아이","“Dad is home.”|Even the little dot is back!", "1:‘아빠가 돌아왔다.’|2:작은 마침표까지 돌아왔어요!"],
-      ["녹스","You brought the gatekeeper’s book.|Did the Dark Knight send the crystal?", "1:성문 관리인의 장부를 가져왔구나.|2:그 결정을 보낸 게 다크나이트였니?"],
-      ["버벨라","Look at the date.|His seal was stolen|the night before the festival.", "1:날짜를 보세요.|3:축제 전날 밤에|2:그의 인장을 도둑맞았어요."],
-      ["나","Before he fell,|he told me one thing.", "1:쓰러지기 직전에|2:그가 한마디 했어요."],
-      ["다크나이트","Find the letter|I never sent.|It bears my seal.", "2:내가 보낸 적 없는|1:편지를 찾아라.|3:거기 내 인장이 찍혀 있다."],
-      ["아이","A letter?|I found one|under the seat!", "1:편지요?|3:의자 밑에서|2:한 통 찾았어요!"],
-      ["인디","The same seal!|Who’s it for?", "1:같은 인장이야!|2:받는 사람이 누구지?"],
-      ["아이","It says,|“To Will, the postman in Tensefield.”", "2:‘텐스필드의 우체부 윌에게’라고|1:쓰여 있어요."],
-      ["녹스","Then go to Tensefield.|Ask Will|when he mailed this letter.", "1:그럼 텐스필드로 가거라.|3:이 편지를 언제 부쳤는지|2:윌에게 물어봐."],
-      ["나","I’ll take it to him.|Can you look after the cart?", "1:제가 직접 전할게요.|2:수레를 잘 지켜 줄래?"],
-      ["아이","Of course!|I’ll save you a seat|for the ride home.", "1:물론이죠!|3:돌아오실 때 타시게|2:자리 하나 비워 둘게요."]
+      ["아이","S:You’re C:back!|V:Did S:you V:find O:the last piece?","1:V:돌아오셨네요!|2:O:마지막 조각을 V:찾았어요?"],
+      ["나","S:We V:did.|V:Read O:the words on your cart.","1:V:찾았지.|2:O:수레에 적힌 글을 V:읽어 봐."],
+      ["아이","S:“Dad V:is C:home.”|S:Even the little dot V:is C:back!","1:S:‘아빠가 V:돌아왔다.’|2:S:작은 마침표까지 V:돌아왔어요!"],
+      ["녹스","S:You V:brought O:the gatekeeper’s book.|V:Did S:the Dark Knight V:send O:the crystal?","1:O:성문 관리인의 장부를 V:가져왔구나.|2:O:그 결정을 V:보낸 게 S:다크나이트였니?"],
+      ["버벨라","V:Look at O:the date.|S:His seal V:was stolen|M:the night before the festival.","1:O:날짜를 V:보세요.|3:M:축제 전날 밤에|2:S:그의 인장을 V:도둑맞았어요."],
+      ["나","M:Before S:he V:fell,|S:he V:told IO:me DO:one thing.","1:M:쓰러지기 직전에|2:S:그가 DO:한마디 V:했어요."],
+      ["다크나이트","S:The Misreading Society V:used O:me.|V:Find O:the letter S:I M:never V:sent.|S:It V:bears O:my seal.","1:S:오독회가 O:나를 V:이용했다.|2:S:내가 M:한 번도 V:보내지 않은 O:편지를 V:찾아라.|3:M:거기 S:내 인장이 V:찍혀 있다."],
+      ["아이","N:A letter?|S:I V:found O:one|M:under the seat!","1:N:편지요?|3:M:의자 밑에서|2:O:한 통 V:찾았어요!"],
+      ["인디","N:The same seal!|O:Who V:is S:it M:for?","1:N:같은 인장이야!|2:S:받는 사람이 C:누구지?"],
+      ["아이","S:It V:says,|O:“To Will, the postman in Tensefield.”","2:O:‘텐스필드의 우체부 윌에게’라고|1:V:쓰여 있어요."],
+      ["녹스","M:Then V:go M:to Tensefield.|V:Ask IO:Will|DO:when he mailed this letter.","1:M:그럼 텐스필드로 V:가거라.|3:O:이 편지를 M:언제 V:부쳤는지|2:IO:윌에게 V:물어봐."],
+      ["나","S:I’ll V:take O:it M:to him.|V:Can S:you V:look after O:the cart?","1:S:제가 M:직접 V:전할게요.|2:O:수레를 M:잘 V:지켜 줄래?"],
+      ["아이","N:Of course!|S:I’ll V:save IO:you DO:a seat|M:for the ride home.","1:N:물론이죠!|3:M:돌아오실 때 타시게|2:DO:자리 하나 V:비워 둘게요."]
 
     ]]
   ];
@@ -1205,89 +1236,101 @@
     const arc=SV.sbArc;
     return !arc.letterDelivered?'will':arc.tense||'bakery';
   }
+  function tnRecordPages(){
+    const count=({cave:1,flour:1,tick:2,plain:2,return:2,done:3,arrived:3})[tnStep()]||0;
+    for(const id of ['g1','g2','tn'].slice(0,count)){
+      if(!SV.cleared.includes(id)||episodeState(id).registered)continue;
+      update(id,{accepted:true,rewardClaimed:true,registered:true});
+    }
+  }
   function tnGoal(){
     return ({
       will:'텐스필드의 우체부 윌에게 편지 전하기',
       bakery:'텐스필드 · 프레스턴에게 케이크 이야기 듣기',
-      meadow:'비 초원에서 애쉬의 수레와 배송표 찾기',
+      meadow:'비 초원 · 비이의 저주를 풀고 배송표 찾기',
       ribbon:'텐스필드로 돌아가 애쉬와 배송표 확인하기',
-      cave:'퀘스천 동굴에서 빨간 리본이 묶인 상자 구하기',
+      cave:'퀘스천 동굴 · 다우트에게서 질문을 되찾기',
       flour:'텐스필드로 돌아가 벨에게 밀가루 전하기',
       tick:'텐스필드 · 시계 할아버지 틱 만나기',
-      plain:'텐스 평원에서 시제의 수문장 쓰러뜨리기',
+      plain:'텐스 평원 · 크로노스의 저주 풀기',
       return:'텐스필드로 돌아가 생일 시계 확인하기',
-      done:'모달밸리로 가서 다리의 경고문 확인하기'
+      done:'모달베일로 가서 다리의 경고문 확인하기'
     })[tnStep()]||'';
   }
   function tnStory(refresh,director){
     const arc=SV.sbArc,step=tnStep(),say=sbLine;
     let clue=arc.clue,lines,title;
     if(step==='bakery'){
-      title='사라진 식재료';
+      title='제빵사는 누구일까?';
       lines=[
-        say('제빵사 프레스턴','Belle,|did you order carrots?', '1:벨,|2:당근을 주문했어요?'),
-        say('제빵사 벨','No!|I ordered flour for Pasty’s cake.|These are for the restaurant.', '1:아뇨!|2:패스티 케이크에 쓸 밀가루를 주문했죠.|3:이건 식당에 갈 거예요.'),
-        say('오브','Carrot cake?|I like carrot cake.', '1:당근 케이크?|2:난 당근 케이크 좋은데.'),
-        say('컴플리','We still need flour.', '1:그래도 밀가루는 필요해.'),
-        say('배달원 애쉬','It was raining in Be Meadow.|Both labels fell off.', '1:비 초원에 비가 내렸어요.|2:배송표가 둘 다 떨어졌죠.'),
-        say('배달원 애쉬','I went back for them,|but monsters surrounded my cart.', '1:배송표를 주우러 돌아갔는데|2:괴물들이 수레를 에워쌌어요.'),
-        say('나','Where did the second box go?', '1:두 번째 상자는 어디로 갔어요?'),
-        say('배달원 애쉬','The next driver took it.|His route is on the back of the label.', '1:다른 마부가 가져갔어요.|2:그 마부의 경로는 배송표 뒷면에 있어요.'),
-        say('버벨라','Then we need that label.|Let’s clear the road in Be Meadow.', '1:그럼 그 배송표가 필요하네.|2:비 초원으로 가서 길을 뚫자.')
+        say('제빵사 프레스턴','S:I V:am C:a farmer.|M:Why V:is S:my shovel M:in the oven?','1:S:나는 C:농부예요.|2:M:왜 S:내 삽이 M:오븐 안에 V:있지?'),
+        say('패스티','S:That V:is C:a bread paddle!|S:You V:are C:a baker!','1:S:그건 C:빵을 꺼내는 주걱이잖아요!|2:S:아저씨는 C:제빵사예요!'),
+        say('제빵사 벨','S:He V:knew O:his name M:this morning.|M:Now S:even his apron V:says O:“Farmer.”','1:M:아침에는 O:자기 이름도 V:기억했어요.|2:M:이젠 S:앞치마에도 O:‘농부’라고 V:쓰여 있어요.'),
+        say('배달원 애쉬','S:It V:started M:in Be Meadow.|S:I V:saw O:a strange mark M:on the gate.','1:M:비 초원에서 V:시작됐어요.|2:M:문에서 O:이상한 표식을 V:봤어요.'),
+        say('배달원 애쉬','S:The sign V:said S:“I V:am C:Bee.”|M:Then S:it V:said S:“I V:am C:nobody.”','1:S:표지판에 ‘나는 C:비이다’라고 V:적혀 있었죠.|2:M:그러더니 S:‘나는 C:아무도 아니다’로 V:바뀌었어요.'),
+        say('버벨라','S:Bee V:guards O:the meadow.|S:Someone V:changed O:his spell!','1:S:비이는 O:그 초원을 V:지켜.|2:S:누가 O:그의 주문을 V:바꿨어!'),
+        say('배달원 애쉬','S:My cart V:is M:still there.|S:The rain V:washed O:both labels M:off the boxes.','1:S:제 수레도 M:아직 거기 V:있어요.|2:S:비에 O:상자 배송표가 둘 다 V:떨어졌어요.'),
+        say('제빵사 벨','S:I V:ordered O:flour M:for the birthday cake.|S:I V:got O:carrots M:instead.','1:M:생일 케이크에 쓸 O:밀가루를 V:주문했어요.|2:M:대신 O:당근이 V:왔죠.'),
+        say('나','S:We V:will free O:Bee M:first.|M:Then S:we V:can check O:the labels M:under the cart.','1:S:우리가 M:먼저 O:비이를 V:구할게요.|2:M:그러고 나면 수레 밑의 O:배송표도 V:확인할 수 있어요.'),
       ];
     }else if(step==='ribbon'){
-      title='빨간 리본의 행방';
+      title='물어볼 수 없는 마을';
       lines=[
-        say('나','We found both labels under the cart.|Only one is still readable.', '1:수레 밑에서 배송표 두 장을 찾았어요.|2:한 장만 아직 읽을 수 있어요.'),
-        say('배달원 애쉬','“These vegetables are for Chef Dot.”|That’s the box we have here!', '1:‘이 채소는 도트 요리사님께 갑니다.’|2:그럼 그게 여기 있는 상자잖아요!'),
-        say('디렉','Turn it over.|“Kitchen supplies via Question Cave.”', '1:뒤집어 봐.|2:‘주방 물품은 퀘스천 동굴을 경유할 것.’'),
-        say('종업원 바질','Our cart is stuck inside the cave.|The bats are back.|There are twenty boxes in there!', '1:우리 수레가 동굴 안에 갇혔어요.|2:박쥐들이 돌아왔거든요.|3:거기 상자가 스무 개나 돼요!'),
-        say('나','How can we tell which box is ours?', '1:어떤 게 우리 상자인지 어떻게 알지?'),
-        say('배달원 애쉬','Wait!|I tied a red ribbon around the flour box.|It was Pasty’s favorite color.', '1:잠깐만요!|2:밀가루 상자에 빨간 리본을 묶었어요.|3:패스티가 가장 좋아하는 색이었거든요.'),
-        say('컴플리','Basil, take these vegetables to Dot.|We’ll get the box with the red ribbon from Question Cave.', '1:바질, 이 채소는 도트에게 전해 주세요.|2:우린 퀘스천 동굴에서 빨간 리본이 달린 상자를 찾아올게요.')
+        say('제빵사 프레스턴','S:I V:am C:a baker!|S:Who V:put O:carrots M:in my oven?','1:S:나는 C:제빵사예요!|2:S:누가 M:내 오븐에 O:당근을 V:넣었죠?'),
+        say('나','S:Bee V:gave IO:us DO:the Page of Identity.|S:His curse V:is broken.','1:S:비이가 IO:우리에게 DO:정체성의 페이지를 V:줬어요.|2:S:그의 저주가 V:풀렸어요.'),
+        say('디렉','S:We V:found O:the labels.|S:The flour V:went M:to Question Cave.','1:O:배송표를 V:찾았어.|2:S:밀가루는 M:퀘스천 동굴로 V:갔어.'),
+        say('종업원 바질','S:The driver V:sent O:a note M:from the cave.|S:“The road V:is C:safe.”|S:He V:crossed out O:“safe” M:six times!','1:S:마부가 M:동굴에서 O:쪽지를 V:보냈어요.|2:S:‘길이 C:안전하다.’|3:O:‘안전하다’에 M:여섯 번이나 V:줄을 그었어요!'),
+        say('나','V:Is S:the road…?|S:My question M:just V:disappeared!','1:S:길이…?|2:M:방금 S:내 질문이 V:사라졌어!'),
+        say('배달원 애쉬','S:The flour box V:has O:a red ribbon.|S:It V:is M:on his cart.','1:S:밀가루 상자에는 O:빨간 리본이 V:달렸어요.|2:M:그 마부의 수레에 V:있어요.'),
+        say('버벨라','V:Look at O:his note.|N:There V:is S:a gap M:before “safe.”|S:He V:wrote O:“not”!','1:O:쪽지를 V:봐.|2:M:‘안전하다’ 앞에 S:빈칸이 V:있어.|3:O:‘아니다’라고 V:썼던 거야!'),
+        say('컴플리','S:The driver V:needs O:help.|S:Doubt V:guards O:that cave.|S:His spell V:has taken O:our questions and our “not.”','1:S:마부는 O:도움이 V:필요해.|2:S:다우트가 O:그 동굴을 V:지키잖아.|3:S:그의 주문이 O:질문과 부정어를 V:빼앗았어.'),
+        say('나','V:Stop O:the next cart!|S:We V:will go M:into Question Cave on foot.','1:O:다음 수레를 V:막아 주세요!|2:S:우리는 M:걸어서 퀘스천 동굴에 V:들어갈게요.'),
       ];
+      const tail=lines.slice(5);
+      const insert=line=>()=>lines.splice(5,lines.length-5,line,...tail);
       lines[4].responses=[
-        ['애쉬에게 포장을 묻는다',()=>{lines.splice(5,lines.length-7,say('나','Ash,|did you wrap the box yourself?', '1:애쉬,|2:상자를 직접 포장하셨나요?'));}],
-        ['일행과 단서를 맞춰 본다',()=>{lines.splice(5,lines.length-7,say('옥시','There’s a red thread on the label.|Was it part of a ribbon?', '1:배송표에 빨간 실이 있어.|2:리본에서 나온 걸까?'));}]
+        ['포장을 그려 달라고 한다',insert(say('나','N:Ash, V:draw O:the box.|N:A red ribbon!','1:N:애쉬, O:상자를 V:그려 주세요.|2:N:빨간 리본이네!'))],
+        ['일행과 단서를 맞춰 본다',insert(say('옥시','S:A red thread V:is stuck M:to the label.|S:It V:matches O:this ribbon.','1:S:빨간 실이 M:배송표에 V:붙어 있어.|2:O:이 리본과 S:색이 C:같아.'))]
       ];
     }else if(step==='flour'){
       title='한 조각 더';
       lines=[
-        say('나','Here’s the box with the red ribbon.|Is this your flour?', '1:빨간 리본이 달린 상자예요.|2:이게 벨의 밀가루인가요?'),
-        say('제빵사 벨','Yes!|Preston, heat the oven.|Ash, stay for the party.', '1:맞아요!|2:프레스턴, 오븐을 데워 주세요.|3:애쉬, 파티에 꼭 와요.'),
-        say('배달원 애쉬','Me?|I thought everyone was angry with me.', '1:제가요?|2:다들 저한테 화난 줄 알았어요.'),
-        say('패스티','I saved you a seat.|Can you tie that ribbon around my chair?', '1:제가 자리도 남겨 뒀어요.|2:그 리본을 제 의자에 묶어 주실래요?'),
-        say('제빵사 프레스턴','There!|The cake is ready.|Who wants the first slice?', '1:자!|2:케이크 완성입니다.|3:첫 조각은 누가 먹을래요?'),
-        say('오브','Me!|Wait…|Why is there flour on my fork?', '1:저요!|2:어라…|3:왜 포크에 밀가루가 묻어 있지?'),
-        say('배달원 애쉬','The ribbon’s back on the box!|I just tied it to the chair!', '1:리본이 다시 상자에 달려 있어요!|2:방금 의자에 묶었는데요!'),
-        say('버벨라','It happened when the bell rang.|That explains Will’s second delivery!', '1:종이 울릴 때 그렇게 됐어.|2:윌이 케이크를 두 번 배달하게 된 이유가 이거였구나!'),
-        say('패스티','Grandpa Tick looks after that clock.|Let’s ask him before it rings again!', '1:그 시계는 틱 할아버지가 관리하세요.|2:다시 울리기 전에 가서 물어봐요!')
+        say('패스티','V:Is S:the driver C:safe?|N:Oh! S:I V:can ask O:questions M:again!','1:S:마부 아저씨는 C:무사하세요?|2:N:와! M:다시 V:질문할 수 있어요!'),
+        say('나','N:Yes, S:he V:is.|S:Doubt V:gave IO:us DO:the Page of Questions.|M:Here V:is S:your flour.','1:N:응, V:무사해.|2:S:다우트가 IO:우리에게 DO:질문의 페이지를 V:줬어.|3:M:여기 S:밀가루도 V:있어.'),
+        say('제빵사 벨','N:Preston, V:heat O:the oven.|N:Ash, V:stay M:for the party.','1:N:프레스턴, O:오븐을 V:데워 주세요.|2:N:애쉬, M:파티에 꼭 V:와요.'),
+        say('배달원 애쉬','N:Me?|V:Are S:you C:angry M:with me?','1:N:제가요?|2:M:저한테 C:화나셨어요?'),
+        say('패스티','S:I V:am not C:angry!|S:I V:saved IO:you DO:a seat.|V:Tie O:the ribbon M:to my chair.','1:C:화 V:안 났어요!|2:S:제가 DO:자리도 V:남겨 뒀어요.|3:M:제 의자에 O:리본을 V:묶어 주세요.'),
+        say('제빵사 프레스턴','S:The cake V:is C:ready!|S:Who V:wants O:the first slice?','1:S:케이크가 C:완성됐어요!|2:O:첫 조각은 S:누가 V:먹을래요?'),
+        say('오브','N:Me!|V:Wait…|M:Why V:is N:there S:flour M:on my fork?','1:N:저요!|2:V:어라…|3:M:왜 포크에 S:밀가루가 V:묻어 있지?'),
+        say('배달원 애쉬','S:The ribbon V:is M:back on the box!|S:I M:just V:tied O:it M:to the chair!','1:S:리본이 M:다시 상자에 V:달려 있어요!|2:M:방금 의자에 V:묶었는데요!'),
+        say('버벨라','S:It V:happened M:when S:the bell V:rang.|S:That V:explains O:the second cake!','1:S:종이 V:울릴 M:때 그렇게 V:됐어.|2:O:케이크가 두 개였던 C:이유가 이거였구나!'),
+        say('패스티','S:Grandpa Tick V:looks after O:that clock.|V:Let’s ask O:him M:before S:it V:rings M:again!','1:S:틱 할아버지가 O:그 시계를 V:관리하세요.|2:M:다시 울리기 전에 V:가서 물어봐요!'),
       ];
     }else if(step==='tick'){
       title='두 번 울린 생일 종';
       lines=[
-        say('시계 할아버지 틱','Cover your ears.|The bell is about to ring again.', '1:귀를 막으렴.|2:종이 또 울릴 거야.'),
-        say('패스티','That’s my birthday bell!|But my birthday is tomorrow.', '1:제 생일 종이에요!|2:그런데 제 생일은 내일인데요.'),
-        say('제빵사 프레스턴','I just baked her cake.|Now the flour is back in the bag!', '1:방금 이 아이의 케이크를 구웠어요.|2:그런데 밀가루가 다시 자루 안에 있어요!'),
-        say('나','Will’s letter says tomorrow, too.|Could his stamp be wrong?', '1:윌의 편지도 내일 날짜예요.|2:도장이 잘못된 걸까요?'),
-        say('시계 할아버지 틱','Let’s test that.|What should we look at first?', '1:확인해 보자꾸나.|2:뭐부터 살펴볼까?'),
-        say('옥시','Watch the shadow|of the clock on the plain.', '2:평원에 있는 시계의|1:그림자를 봐.'),
-        say('나','The shadow is moving forward.|The hands are moving backward!', '1:그림자는 앞으로 움직이는데|2:시곗바늘은 거꾸로 돌고 있어!'),
-        say('시계 할아버지 틱','The guardian turned the hourglass upside down.|Every time the bell rings,|yesterday comes back.', '1:수문장이 모래시계를 뒤집었구나.|2:종이 울릴 때마다|3:어제가 돌아오는 거야.'),
-        say('패스티','If today keeps starting over,|will I ever turn twelve?', '1:오늘이 자꾸 처음부터 시작되면|2:저는 열두 살이 될 수 있을까요?'),
-        say('나','Save me a slice.|We’ll stop the guardian|on the Tense Plain.', '1:케이크 한 조각 남겨 줘.|3:텐스 평원에서|2:우리가 수문장을 막을게.')
+        say('시계 할아버지 틱','V:Cover O:your ears.|S:The bell V:is about to ring M:again.','1:O:귀를 V:막으렴.|2:S:종이 M:또 V:울릴 거야.'),
+        say('패스티','S:That’s C:my birthday bell!|N:But S:my birthday V:is C:tomorrow.','1:C:제 생일 종이에요!|2:N:그런데 S:제 생일은 C:내일인데요.'),
+        say('제빵사 프레스턴','S:I M:just V:baked O:her cake.|M:Now S:the flour V:is M:back in the bag!','1:M:방금 O:이 아이의 케이크를 V:구웠어요.|2:N:그런데 S:밀가루가 M:다시 자루 안에 V:있어요!'),
+        say('나','S:Will’s letter V:says O:tomorrow, M:too.|V:Could S:his stamp V:be C:wrong?','1:S:윌의 편지도 O:내일 C:날짜예요.|2:S:도장이 C:잘못된 V:걸까요?'),
+        say('시계 할아버지 틱','V:Let’s test O:that.|O:What V:should S:we V:look at M:first?','1:V:확인해 보자꾸나.|2:O:뭐부터 V:살펴볼까?'),
+        say('옥시','V:Watch O:the shadow|O:of the clock on the plain.','2:O:평원에 있는 시계의|1:O:그림자를 V:봐.'),
+        say('나','S:The shadow V:is moving M:forward.|S:The hands V:are moving M:backward!','1:S:그림자는 M:앞으로 V:움직이는데|2:S:시곗바늘은 M:거꾸로 V:돌고 있어!'),
+        say('시계 할아버지 틱','S:Chronos V:turned O:the hourglass OC:upside down.|M:Every time S:the bell V:rings,|S:yesterday V:comes M:back.','1:S:크로노스가 O:모래시계를 V:뒤집었구나.|2:S:종이 V:울릴 M:때마다|3:S:어제가 V:돌아오는 거야.'),
+        say('패스티','M:If S:today V:keeps starting M:over,|V:will S:I M:ever V:turn C:twelve?','1:S:오늘이 M:자꾸 처음부터 V:시작되면|2:S:저는 C:열두 살이 V:될 수 있을까요?'),
+        say('나','V:Save IO:me DO:a slice.|S:We’ll V:stop O:the guardian|M:on the Tense Plain.','1:DO:케이크 한 조각 V:남겨 줘.|3:M:텐스 평원에서|2:S:우리가 O:수문장을 V:막을게.')
       ];
       const question=lines[4],tail=lines.slice(5);
       const paths={
         stamp:[
-          say('나','I’ll stamp a blank page.|It says today.', '1:빈 종이에 도장을 찍어 볼게요.|2:오늘 날짜네요.'),
-          say('우체부 윌','There goes the bell!|Look at the ink now.', '1:종이 울렸어요!|2:지금 잉크를 보세요.'),
-          say('버벨라','It says yesterday!|The ink changed|after the bell rang.', '1:어제 날짜잖아요!|3:종이 울린 뒤에|2:잉크가 바뀌었어요.')
+          say('나','S:I’ll V:stamp O:a blank page.|S:It V:says O:today.','1:O:빈 종이에 도장을 V:찍어 볼게요.|2:O:오늘 C:날짜네요.'),
+          say('우체부 윌','M:There V:goes S:the bell!|V:Look at O:the ink M:now.','1:S:종이 V:울렸어요!|2:M:지금 O:잉크를 V:보세요.'),
+          say('버벨라','S:It V:says O:yesterday!|S:The ink V:changed|M:after S:the bell V:rang.','1:O:어제 C:날짜잖아요!|3:S:종이 V:울린 M:뒤에|2:S:잉크가 V:바뀌었어요.')
         ],
         cake:[
-          say('제빵사 프레스턴','This is the order.|I just wrote “I baked the cake.”', '1:이게 주문서예요.|2:방금 ‘케이크를 구웠다’라고 썼어요.'),
-          say('패스티','Ding!|There it goes again!', '1:땡!|2:또 울렸어요!'),
-          say('버벨라','Now it says “I will bake the cake.”|The bell changed the tense!', '1:이제 ‘케이크를 구울 것이다’로 바뀌었어요.|2:종소리가 시제를 바꾼 거예요!')
+          say('제빵사 프레스턴','S:This V:is C:the order.|S:I M:just V:wrote S:“I V:baked O:the cake.”','1:S:이게 C:주문서예요.|2:M:방금 O:‘케이크를 V:구웠다’라고 썼어요.'),
+          say('패스티','N:Ding!|M:There S:it V:goes M:again!','1:N:땡!|2:M:또 V:울렸어요!'),
+          say('버벨라','M:Now S:it V:says S:“I V:will bake O:the cake.”|S:The bell V:changed O:the tense!','1:M:이제 O:‘케이크를 V:구울 것이다’로 바뀌었어요.|2:S:종소리가 O:시제를 V:바꾼 거예요!')
         ]
       };
       const choose=key=>()=>{clue=key;lines.splice(5,lines.length-5,...paths[key],...tail);};
@@ -1295,18 +1338,22 @@
     }else if(step==='return'){
       title='드디어 내일';
       lines=[
-        say('패스티','Shh!|It’s almost midnight.', '1:쉿!|2:곧 자정이에요.'),
-        say('시계 할아버지 틱','Eleven… twelve!|The hands are still moving forward.', '1:열한 번… 열두 번!|2:시곗바늘이 계속 앞으로 가는구나.'),
+        say('패스티','N:Shh!|S:It’s M:almost C:midnight.','1:N:쉿!|2:M:곧 C:자정이에요.'),
+        say('시계 할아버지 틱','N:Eleven… twelve!|S:The hands V:are M:still V:moving M:forward.','1:N:열한 번… 열두 번!|2:S:시곗바늘이 M:계속 앞으로 V:가는구나.'),
         clue==='cake'
-          ?say('제빵사 프레스턴','“I baked the cake.”|This time the words stayed on the page!', '1:‘케이크를 구웠다.’|2:이번엔 글씨가 그대로예요!')
-          :say('우체부 윌','I stamped the page again.|The date finally stayed put!', '1:다시 도장을 찍어 봤어요.|2:드디어 날짜가 바뀌지 않아요!'),
-        say('나','Yesterday you were eleven.|How old are you today?', '1:어제는 열한 살이었지.|2:오늘은 몇 살이야?'),
-        say('패스티','I’m twelve!|I’m finally twelve!', '1:열두 살이요!|2:드디어 열두 살이 됐어요!'),
-        say('패스티','Here’s your slice.|I saved the one with the biggest strawberry.', '1:약속한 한 조각이에요.|2:딸기가 제일 큰 걸로 남겨 뒀어요.'),
-        say('우체부 윌','Wait!|Today’s date matches the postmark.|The seal just broke!', '1:잠깐만요!|2:오늘 날짜가 소인과 일치해요.|3:봉인이 풀렸어요!'),
-        say('우체부 윌','“You must not cross the bridge in Modalvale.”|Look!|The word “not” is fading!', '1:‘모달밸리의 다리를 건너면 안 됩니다.’|2:보세요!|3:not이 사라지고 있어요!'),
-        say('컴플리','Without that word,|it tells everyone to cross!', '1:그 단어가 없으면|2:모두에게 건너라고 명령하는 거잖아!'),
-        say('나','Will, warn the travelers.|We’ll go to Modalvale|and check the sign.', '1:윌, 여행객들에게 알려 주세요.|2:우리는 모달밸리로 가서|3:경고문을 확인할게요.')
+          ?say('제빵사 프레스턴','S:“I V:baked O:the cake.”|M:This time S:the words V:stayed M:on the page!','1:O:‘케이크를 V:구웠다.’|2:M:이번엔 S:글씨가 C:그대로예요!')
+          :say('우체부 윌','S:I V:stamped O:the page M:again.|S:The date M:finally V:stayed C:put!','1:M:다시 O:도장을 V:찍어 봤어요.|2:M:드디어 S:날짜가 V:바뀌지 않아요!'),
+        say('나','M:Yesterday S:you V:were C:eleven.|C:How old V:are S:you M:today?','1:M:어제는 C:열한 살이었지.|2:M:오늘은 C:몇 살이야?'),
+        say('패스티','S:I’m C:twelve!|S:I’m M:finally C:twelve!','1:C:열두 살이요!|2:M:드디어 C:열두 살이 V:됐어요!'),
+        say('패스티','M:Here V:is S:your slice.|S:I V:saved O:the one with the biggest strawberry.','1:S:약속한 한 조각이에요.|2:O:딸기가 제일 큰 걸로 V:남겨 뒀어요.'),
+        say('나','S:Chronos V:gave IO:us DO:the Page of Time.|V:Look at O:the corners of all three pages.','1:S:크로노스가 IO:우리에게 DO:시간의 페이지를 V:줬어.|2:O:세 페이지의 모서리를 V:봐.'),
+        say('옥시','S:They V:fit M:together.|S:They V:form O:an upside-down question mark!|N:¿','1:M:서로 V:맞아떨어져.|2:O:뒤집힌 물음표가 V:되잖아!|3:N:¿'),
+        say('배달원 애쉬','S:I V:saw O:that mark M:in Be Meadow!|S:It V:was M:on the gate.','1:M:비 초원에서 O:그 표식을 V:봤어요!|2:M:문에 V:있었어요.'),
+        say('우체부 윌','S:That V:is C:the mark of the Misreading Society.|S:They V:changed O:all three spells.','1:S:그건 C:오독회의 표식이에요.|2:S:그들이 O:세 주문을 M:모두 V:바꿨군요.'),
+        say('우체부 윌','V:Wait!|S:Today’s date V:matches O:the postmark.|S:The seal M:just V:broke!','1:V:잠깐만요!|2:S:오늘 날짜가 O:소인과 V:일치해요.|3:S:봉인이 V:풀렸어요!'),
+        say('우체부 윌','S:“You V:must not cross O:the bridge M:in Modalvale.”|V:Look!|S:The word “not” V:is fading!','1:M:‘모달베일에서 O:다리를 V:건너면 안 됩니다.’|2:V:보세요!|3:S:not이 V:사라지고 있어요!'),
+        say('컴플리','M:Just like the driver’s note!|M:Now S:it V:tells O:everyone OC:to cross!','1:M:마부의 쪽지랑 C:똑같아!|2:M:이제 O:모두에게 OC:건너라고 V:명령하는 거잖아!'),
+        say('나','N:Will, V:warn O:the travelers.|S:We’ll V:go M:to Modalvale|N:and V:check O:the sign.','1:N:윌, O:여행객들에게 V:알려 주세요.|2:S:우리는 M:모달베일로 V:가서|3:O:경고문을 V:확인할게요.')
       ];
     }else return;
     show(title,lines,()=>{
@@ -1314,6 +1361,8 @@
       if(SV.sbArc!==arc||tnStep()!==step)return;
       if(step==='tick'){arc.clue=clue;arc.tense='plain';}
       else arc.tense={bakery:'meadow',ribbon:'cave',flour:'tick',return:'done'}[step];
+      // Commit page and scene together, only after the return dialogue finishes.
+      tnRecordPages();
       saveNow();refresh?.();
     },null,{dock:true,questTitle:title,confirm:true,skip:false,onLine:i=>director?.cue(i),cancel:director?.end});
   }
@@ -1332,12 +1381,25 @@
     // Each Korean segment starts with its matching English phrase number.
     const partyMember=party[speaker];
     const portrait=speaker==='다크나이트'?'art/fragment.webp':partyMember?NBUST[partyMember]:'art/npc/face/npc_'+town[speaker]+'.webp';
+    // Phrase numbers pair translations. Role tags within each phrase follow the battle legend.
+    function phrase(source,key){
+      const parts=[];
+      for(const match of source.matchAll(/(?:^| )([A-Z]+):(.+?)(?= [A-Z]+:|$)/g)){
+        const [,role,text]=match;
+        // Keep contractions intact in speech while distinguishing the subject and auxiliary.
+        const split=role==='S'&&/^(.+?)(’(?:m|re|ll|ve|d|s))$/i.exec(text);
+        if(split)parts.push({role,text:split[1]},{role:'V',text:split[2],joined:true});
+        else parts.push({text,role});
+      }
+      if(!parts.length)parts.push({text:source});
+      return {key,parts,text:parts.map((p,i)=>(i&&!p.joined?' ':'')+p.text).join('')};
+    }
     const phrases={
-      en:en.split('|').map((text,key)=>({text,key})),
-      ko:ko.split('|').map(part=>({key:Number(part.split(':',1)[0])-1,text:part.slice(part.indexOf(':')+1)}))
+      en:en.split('|').map(phrase),
+      ko:ko.split('|').map(part=>phrase(part.slice(part.indexOf(':')+1),Number(part.split(':',1)[0])-1))
     };
     const chunks=phrases.en.map(({text,key})=>({en:text,ko:phrases.ko.find(p=>p.key===key).text}));
-    return {speaker,speakerName:speaker,speakerId:speaker==='나'?'Subject':undefined,partyMember,portrait,
+    return {speaker,speakerName:speaker==='나'?'서브젝':speaker,speakerId:speaker==='나'?'Subject':undefined,partyMember,portrait,
       en:phrases.en.map(p=>p.text).join(' '),ko:phrases.ko.map(p=>p.text).join(' '),chunks,phrases};
   }
   function sbPlay(refresh,director){
@@ -1348,11 +1410,11 @@
     const stage=s.stage;
     const revisit=s.revisit;
     const [title,lines]=revisit==='d4'?['상점가에서 돌아온 길',[
-      ['상인','Thanks for checking.|Everyone got the right parcel.','1:확인해 줘서 고마워요.|2:다들 자기 짐을 받았어요.'],
-      ['인디','Good.|Let’s get back to our mission.','1:잘됐네.|2:우리 임무를 계속하자.']
+      ['상인','N:Thanks for checking.|S:Everyone V:got O:the right parcel.','1:N:확인해 줘서 고마워요.|2:S:다들 O:자기 짐을 V:받았어요.'],
+      ['인디','N:Good.|V:Let’s get M:back to our mission.','1:N:잘됐네.|2:M:우리 임무를 V:계속하자.']
     ]]:revisit==='d5'?['공방 점검 완료',[
-      ['연금술사','The tank is clean.|The fountain is safe.','1:수조가 깨끗해요.|2:분수도 안전해요.'],
-      ['나','Then|let’s check the seal at the castle.','1:그럼|2:성에서 인장을 확인하자.']
+      ['연금술사','S:The tank V:is C:clean.|S:The fountain V:is C:safe.','1:S:수조가 C:깨끗해요.|2:S:분수도 C:안전해요.'],
+      ['나','M:Then|V:let’s check O:the seal M:at the castle.','1:M:그럼|2:M:성에서 O:인장을 V:확인하자.']
     ]]:sbScenes[stage];
     const script=lines.map(row=>say(...row));
     let promise=s.promise;
@@ -1362,22 +1424,22 @@
       const routes=[
         ['다음',automatic],
         ['수레를 살핀다',[
-          say('나','A slip of paper|is caught|under the seat.','3:의자 밑에|1:종이 한 장이|2:끼어 있어.'),
-          say('버벨라','It’s a woodcutting permit.|It says|“Quiet Wood.”','1:벌목 허가증이야.|3:고요한 숲이라고|2:적혀 있어.'),
-          say('아이','That’s my drawing|on the back!','2:뒷면에|1:제가 그린 그림도 있어요!'),
-          say('버벨라','It’s dated today.|That’s where we should look first.','1:오늘 날짜네요.|2:그곳부터 찾아보는 게 좋겠어요.')
+          say('나','S:A slip of paper|V:is caught|M:under the seat.','3:M:의자 밑에|1:S:종이 한 장이|2:V:끼어 있어.'),
+          say('버벨라','S:It’s C:a woodcutting permit.|S:It V:says|O:“Quiet Wood.”','1:C:벌목 허가증이야.|3:O:고요한 숲이라고|2:V:적혀 있어.'),
+          say('아이','S:That’s C:my drawing|M:on the back!','2:M:뒷면에|1:C:제가 그린 그림도 V:있어요!'),
+          say('버벨라','S:It’s V:dated M:today.|S:That’s C:where S:we V:should look M:first.','1:M:오늘 C:날짜네요.|2:M:그곳부터 V:찾아보는 게 C:좋겠어요.')
         ]],
         ['아이에게 더 묻는다',[
-          say('나','Did your dad tell you|when he’d be back?','2:언제 돌아오실지|1:아빠가 얘기해 주셨니?'),
-          say('아이','Before lunch.|He said he’d wave from the hill with the two windmills.','1:점심 전이요.|2:풍차 두 개가 있는 언덕에서 손을 흔들어 주신댔어요.'),
-          say('녹스','Those mills|stand|at the entrance to the Quiet Wood.','1:그 풍차들은|3:고요한 숲 입구에|2:있어.'),
-          say('버벨라','Then|we can follow the path|past the mills.','1:그렇다면|3:풍차를 지나|2:숲으로 이어지는 길부터 살펴봐요.')
+          say('나','V:Did S:your dad V:tell IO:you|DO:when he’d be back?','2:DO:언제 돌아오실지|1:S:아빠가 V:얘기해 주셨니?'),
+          say('아이','M:Before lunch.|S:He V:said S:he’d V:wave M:from the hill with the two windmills.','1:M:점심 전이요.|2:M:풍차 두 개가 있는 언덕에서 O:손을 V:흔들어 주신댔어요.'),
+          say('녹스','S:Those mills|V:stand|M:at the entrance to the Quiet Wood.','1:S:그 풍차들은|3:M:고요한 숲 입구에|2:V:있어.'),
+          say('버벨라','M:Then|S:we V:can follow O:the path|M:past the mills.','1:M:그렇다면|3:M:풍차를 지나|2:O:숲으로 이어지는 길부터 V:살펴봐요.')
         ]],
         ['경비병에게 물어본다',[
-          say('나','Nox,|did you see|this cart|this morning?','1:녹스,|4:아침에|3:이 수레를|2:보셨나요?'),
-          say('녹스','Yes.|I tied that ribbon back on|at the west gate.','1:그럼.|3:서문에서|2:내가 저 리본을 다시 묶어 줬거든.'),
-          say('녹스','He asked|if the path to the Quiet Wood was clear.','2:고요한 숲으로 가는 길이 뚫렸냐고|1:묻더군.'),
-          say('버벨라','That gives us|a place to start.','2:어디부터 찾아봐야 할지|1:알겠네요.')
+          say('나','N:Nox,|V:did S:you V:see|O:this cart|M:this morning?','1:N:녹스,|4:M:아침에|3:O:이 수레를|2:V:보셨나요?'),
+          say('녹스','N:Yes.|S:I V:tied O:that ribbon M:back on|M:at the west gate.','1:N:그럼.|3:M:서문에서|2:S:내가 O:저 리본을 M:다시 V:묶어 줬거든.'),
+          say('녹스','S:He V:asked|O:if the path to the Quiet Wood was clear.','2:O:고요한 숲으로 가는 길이 뚫렸냐고|1:V:묻더군.'),
+          say('버벨라','S:That V:gives IO:us|DO:a place to start.','2:DO:어디부터 찾아봐야 할지|1:V:알겠네요.')
         ]]
       ];
       question.responses=routes.map(([label,branch])=>[label,()=>{
@@ -1388,20 +1450,20 @@
         promise=key;
         script[script.indexOf(decision)+1]=say('나',en,ko);
       };
-      script.splice(16,0,say('나','We’ll|help.','1:우리가|2:도와줄게.'));
+      script.splice(16,0,say('나','S:We’ll|V:help.','1:S:우리가|2:V:도와줄게.'));
       decision.responses=[
-        ['같이 타자고 약속한다',reply('ride','Let’s ride together|when he comes back.','2:아빠가 돌아오시면|1:같이 타자.')],
-        ['등불을 맡긴다',reply('lamp','Keep this light on.|Help us find our way home.','1:이 등불을 켜 두렴.|2:우리가 집을 찾을 수 있게.')]
+        ['같이 타자고 약속한다',reply('ride','V:Let’s ride M:together|M:when S:he V:comes M:back.','2:S:아빠가 V:돌아오시면|1:M:같이 V:타자.')],
+        ['등불을 맡긴다',reply('lamp','V:Keep O:this light OC:on.|V:Help O:us OC:find our way home.','1:O:이 등불을 V:켜 두렴.|2:O:우리가 OC:집을 찾을 수 있게.')]
       ];
     }
     if(stage===1&&promise==='lamp'){
-      script[1]=say('나무꾼','I saw|your light|through the trees.','3:나무 사이로|2:네 등불이|1:보였단다.');
+      script[1]=say('나무꾼','S:I V:saw|O:your light|M:through the trees.','3:M:나무 사이로|2:O:네 등불이|1:V:보였단다.');
     }
-    if(stage===1&&promise==='ride')script[1]=say('나무꾼','I hear|we need an extra seat!','2:수레에 자리가 하나 더|1:필요하다면서?');
-    if(stage===6&&promise==='lamp')script[12]=say('아이','Of course!|I’ll keep the light on|until you come home.','1:물론이죠!|3:돌아오실 때까지|2:등불을 켜 둘게요.');
+    if(stage===1&&promise==='ride')script[1]=say('나무꾼','S:I V:hear|S:we V:need O:an extra seat!','2:M:수레에 O:자리가 하나 더|1:V:필요하다면서?');
+    if(stage===6&&promise==='lamp')script[12]=say('아이','N:Of course!|S:I’ll V:keep O:the light OC:on|M:until S:you V:come M:home.','1:N:물론이죠!|3:M:돌아오실 때까지|2:O:등불을 V:켜 둘게요.');
     if(stage===5&&!revisit){
-      if(promise==='lamp')script[1]=say('아이','Look!|Our light|is on the cart!','1:보세요!|2:우리 등불을|3:수레에 달았어요!');
-      if(promise==='ride')script[1]=say('아이','You promised!|Get in.|I saved your seat.','1:같이 타자고 약속했죠?|2:어서 타세요.|3:자리 맡아 놨어요.');
+      if(promise==='lamp')script[1]=say('아이','V:Look!|S:Our light|V:is M:on the cart!','1:V:보세요!|2:O:우리 등불을|3:M:수레에 V:달았어요!');
+      if(promise==='ride')script[1]=say('아이','S:You V:promised!|V:Get M:in.|S:I V:saved O:your seat.','1:V:같이 타자고 약속했죠?|2:M:어서 V:타세요.|3:O:자리 V:맡아 놨어요.');
     }
     show(title,script,()=>{
       director?.end();
@@ -1420,9 +1482,10 @@
     closeDialogueIfOpen();
     const pos=G.c2VillagePositions ||= {};
     if(!pos.world)pos.world=window.chapterFields.world.points.tn_t.slice();
-    twOpen('tn');openTownField(episodes.get('tn'));
+    tnRecordPages();twOpen('tn');openTownField(episodes.get('tn'));
   }
   window.chapterTensefield={open:enterTensefield,resume(){
+    tnRecordPages();
     if(tnStep()!=='arrived'){enterTensefield();return;}
     const pos=G.c2VillagePositions ||= {};
     pos.world=window.chapterFields.world.points.md_t.slice();
@@ -1483,10 +1546,10 @@
       const replay=marketCleared();
       const ready=first||replay;
       const line=first
-        ?sbLine('상인','The edges match!|Shall I take you to the market?', '1:찢어진 자리가 딱 맞네요!|2:상점가로 안내해 드릴까요?')
+        ?sbLine('상인','S:The edges V:match!|V:Shall S:I V:take O:you M:to the market?','1:S:찢어진 자리가 M:딱 V:맞네요!|2:M:상점가로 V:안내해 드릴까요?')
         :replay
-          ?sbLine('상인','We have new orders today.|Would you like to help us again?', '1:오늘은 새 주문이 들어왔어요.|2:한 번 더 도와주시겠어요?')
-          :sbLine('상인','The stalls are quiet today.|We’re still waiting for the caravan.', '1:오늘은 좌판이 한산하죠.|2:아직 상인단을 기다리고 있어요.');
+          ?sbLine('상인','S:We V:have O:new orders M:today.|V:Would S:you V:like O:to help us M:again?','1:M:오늘은 O:새 주문이 V:들어왔어요.|2:M:한 번 더 V:도와주시겠어요?')
+          :sbLine('상인','S:The stalls V:are C:quiet M:today.|S:We’re M:still V:waiting M:for the caravan.','1:M:오늘은 S:좌판이 C:한산하죠.|2:M:아직 O:상인단을 V:기다리고 있어요.');
       let enter=false;
       if(ready)line.responses=[[replay?'상점가 전투 재도전 · 4형식':'상점가로 간다 · 4형식',()=>{enter=true;}],['나중에 갈게요',()=>{enter=false;}]];
       show('좌판 상인',[line],()=>{
@@ -1508,7 +1571,7 @@
       if(sbGoal())noticeSB.append(node('strong','📜 '+sbGoal()));
       if(!current&&tnGoal()&&mappedTown('tn')){
         const next=tnStep()==='done'?'md_t':'tn_t';
-        noticeSB.append(button(next==='md_t'?'모달밸리로 걸어가기':'텐스필드로 걸어가기',()=>overworldField(next)));
+        noticeSB.append(button(next==='md_t'?'모달베일로 걸어가기':'텐스필드로 걸어가기',()=>overworldField(next)));
       }
       if(current?.pending)noticeSB.append(button('이야기 이어보기',()=>sbPlay(refresh,director)));
       if(marketReady())noticeSB.append(button('좌판 상인에게 걸어가기',walkToVendor));
@@ -1603,9 +1666,9 @@
             openTownField(episodes.get(town));
             if(tnStep()==='done'){
               show('사라진 한 단어',[
-                sbLine('버벨라','There’s the bridge!|What does the sign say?', '1:저기 다리예요!|2:표지판에 뭐라고 쓰여 있죠?'),
-                sbLine('나','“You must cross the bridge.”|Will was right.|The word “not” is gone!', '1:‘다리를 건너야 합니다.’|2:윌의 말이 맞았어.|3:not이 사라졌어!'),
-                sbLine('경비대장 쿠든','Stop!|The bridge is unsafe.|Help me warn the others!', '1:멈추세요!|2:다리가 위험합니다.|3:사람들에게 알릴 수 있게 도와주세요!')
+                sbLine('버벨라','M:There V:is S:the bridge!|O:What V:does S:the sign V:say?','1:M:저기 S:다리예요!|2:O:표지판에 뭐라고 V:쓰여 있죠?'),
+                sbLine('나','S:“You V:must cross O:the bridge.”|S:Will V:was C:right.|S:The word “not” V:is C:gone!','1:O:‘다리를 V:건너야 합니다.’|2:S:윌의 말이 C:맞았어.|3:S:not이 V:사라졌어!'),
+                sbLine('경비대장 쿠든','V:Stop!|S:The bridge V:is C:unsafe.|V:Help O:me OC:warn the others!','1:V:멈추세요!|2:S:다리가 C:위험합니다.|3:OC:사람들에게 알릴 수 있게 V:도와주세요!')
               ],()=>{SV.sbArc.tense='arrived';saveNow();},null,{dock:true,questTitle:'사라진 한 단어',confirm:true,skip:false});
             }
           }

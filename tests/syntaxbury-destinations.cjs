@@ -2,9 +2,9 @@ const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/st
 const read=path=>fs.readFileSync(path,'utf8'),src=read('story/chapter2.js');
 const part=(a,b)=>src.slice(src.indexOf(a),src.indexOf(b,src.indexOf(a)));
 const ctx={window:{},SV:{mode:'story',cleared:['d6'],sbArc:{stage:6,pending:false,farewell:true}},G:{},NBUST:JSON.parse(read('index.html').match(/const NBUST=(.*);/)[1]),document:{querySelector:()=>null},
- saveNow(){},episodeState:()=>({}),update(id){assert.equal(id,'tn')},show(title,lines,finish){ctx.lines=lines;ctx.done=finish}};
+ saveNow(){},show(title,lines,finish){ctx.lines=lines;ctx.done=finish}};
 for(const file of ['fields','world'])vm.runInNewContext(read('story/maps/'+file+'.js'),ctx);
-vm.runInNewContext(part('const sbScenes','function syntaxburyField')+part('const OW_TOWNS','function overworldField')+part('function townDialogue','function activeMeadow'),ctx);
+vm.runInNewContext(part('function progress()', 'function rememberEpisode')+part('const sbScenes','function syntaxburyField')+part('const OW_TOWNS','function overworldField')+part('function townDialogue','function activeMeadow'),ctx);
 const {mappedTown,goal}=ctx.window.sbCampaign;
 const {world,villages}=ctx.window.chapterFields;
 const active=Object.keys(world.sites).filter(k=>world.sites[k].kind==='T').map(k=>k.slice(0,-2));
@@ -41,17 +41,19 @@ const check=()=>{
  }
 };
 for(const branch of [0,1]){
+ ctx.SV.cleared=["d6"];delete ctx.SV.chapter2;
  ctx.SV.sbArc={stage:6,farewell:true,letterDelivered:true};
  assert.equal(tense(),'bakery');assert(!allows('g1'));assert(!allows('md'));
  ctx.townDialogue(tn,tn.residents.find(r=>r.index===0));check();ctx.done();
  assert.equal(tense(),'meadow');assert(allows('g1'));assert(!allows('g2'));
  win('g2');ctx.G.owFight={};win('g1');ctx.G.owFight=null;assert.equal(tense(),'meadow');
- win('g1');win('g1');assert.equal(tense(),'ribbon');assert(!allows('g2'));
+ ctx.SV.cleared.push('g1');win('g1');win('g1');assert.equal(tense(),'ribbon');assert(!allows('g2'));
  ctx.SV=JSON.parse(JSON.stringify(ctx.SV));assert(ctx.window.sbCampaign.returning('g1'));
  ctx.tnStory();ctx.lines[4].responses[branch][1]();check();ctx.done();ctx.done();
  assert.equal(tense(),'cave');assert(allows('g2'));assert(!allows('tn'));
  win('g1');win('tn');assert.equal(tense(),'cave');
- win('g2');assert(ctx.window.sbCampaign.returning('g2'));
+ assert(ctx.episodeState('g1').registered);assert(!ctx.episodeState('g2').registered);
+ ctx.SV.cleared.push('g2');win('g2');assert(ctx.window.sbCampaign.returning('g2'));
  ctx.SV=JSON.parse(JSON.stringify(ctx.SV));ctx.tnStory();check();ctx.done();
  assert.equal(tense(),'tick');assert(!allows('tn'));
  win('tn');assert.equal(tense(),'tick');
@@ -62,11 +64,13 @@ for(const branch of [0,1]){
  assert(!allows('tn'));ctx.done();ctx.done();assert(allows('tn'));
  ctx.SV=JSON.parse(JSON.stringify(ctx.SV));assert.equal(tense(),'plain');
  ctx.G.owFight={};win('tn');ctx.G.owFight=null;win('md');assert.equal(tense(),'plain');
- win('tn');win('tn');assert.equal(tense(),'return');assert.match(goal(),/돌아가/);
+ assert(ctx.episodeState('g2').registered);assert(!ctx.episodeState('tn').registered);
+ ctx.SV.cleared.push('tn');win('tn');win('tn');assert.equal(tense(),'return');assert.match(goal(),/돌아가/);
  ctx.SV=JSON.parse(JSON.stringify(ctx.SV));ctx.tnStory();check();
  assert(ctx.lines[2].ko.includes(branch?'케이크':'도장'));
  assert(ctx.lines.some(l=>l.en.includes('must not')));
- ctx.done();assert.equal(tense(),'done');assert.match(goal(),/모달밸리/);
+ ctx.done();assert.equal(tense(),'done');assert.match(goal(),/모달베일/);
+ assert(ctx.episodeState('tn').registered);assert.equal(Object.keys(ctx.SV.chapter2.episodes).length,3);
  win('tn');assert.equal(tense(),'done');assert(allows('tn'));
 }
 console.log('PASS both clues, no early unlock, field battle, save/reload, birthday, Modalvale, replay');
