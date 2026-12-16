@@ -27,7 +27,7 @@ const countAfter=seen.length;window.sbPlay(()=>{});assert.equal(seen.length,coun
 SV.cleared=['d1','d2','d3','d4','d5','d6'];
 SV.sbArc={stage:6,pending:false};assert(window.sbState().pending);
 window.sbPlay(()=>{});finish();assert(window.sbCampaign.goal().includes('텐스필드'));
-SV.sbArc.letterDelivered=true;assert.equal(window.sbCampaign.goal(),'');
+SV.sbArc.letterDelivered=true;assert.match(window.sbCampaign.goal(),/틱/);
 delete SV.sbArc;SV.cleared=['d1','d2','d5'];assert.equal(window.sbState().stage,2);assert(!allows('d3'));
 SV.mode='rpg';win('d3');assert(allows('d6'));assert.equal(SV.sbArc.stage,2);
 console.log('PASS', [...new Set(seen)]);

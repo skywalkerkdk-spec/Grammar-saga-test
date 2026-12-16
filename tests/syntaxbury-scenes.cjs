@@ -1,15 +1,16 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const source=fs.readFileSync('story/chapter2.js','utf8');
 const window={};
-for(const file of ['npc-atlas','sb-field'])vm.runInNewContext(fs.readFileSync('story/maps/'+file+'.js','utf8'),{window});
-const map=window.chapterFields.sb;
+for(const file of ['fields','npc-atlas','sb-field'])vm.runInNewContext(fs.readFileSync('story/maps/'+file+'.js','utf8'),{window});
+
 const atlasFor=k=>window.NPC_ATLAS[k];
 function node(tag,value,kind){
  const set=new Set();
  return {kind,children:[],style:{},isConnected:true,classList:{add:k=>set.add(k),remove:k=>set.delete(k),contains:k=>set.has(k)},
    setAttribute(){},append(el){this.children.push(el)},replaceChildren(){this.children=[]},querySelector(){return null}};
 }
-for(const still of [false,true])for(let stage=0;stage<7;stage++){
+for(const still of [false,true])for(let stage=0;stage<8;stage++){
+ const map=stage===7?window.chapterFields.villages.tn:window.chapterFields.sb;
  let id=0,time=0;
  const queue=new Map();
  const ctx={window,atlasFor,node,performance:{now:()=>time},requestAnimationFrame:f=>{queue.set(++id,f);return id},cancelAnimationFrame:i=>queue.delete(i)};
@@ -25,23 +26,24 @@ for(const still of [false,true])for(let stage=0;stage<7;stage++){
    time+=80;
    for(const [k,f] of [...queue]){queue.delete(k);f(time)}
    for(const el of scene.children){
-     const x=Math.round(parseFloat(el.style.left)/30-.5),y=Math.round(parseFloat(el.style.top)/30-.72);
+     const x=Math.round(parseFloat(el.style.left)/map.displaySize-.5),y=Math.round(parseFloat(el.style.top)/map.displaySize-.72);
      assert.equal(map.tiles[y][x],'.',stage+' at '+x+','+y);
      if(el.kind.includes('guest'))assert(!el.style.backgroundPosition.includes('NaN'));
    }
  };
  d.cue(0);tick();d.cue(1);d.end();assert.equal(queue.size,0);
- for(let i=0;i<ctx.lines[stage][1].length;i++){
+ for(let i=0;i<(stage===7?10:ctx.lines[stage][1].length);i++){
    d.cue(i);for(let t=0;t<15;t++)tick();
    assert(scene.children.length>0);assert.equal(queue.size,0);
    assert.notEqual(view.scrollLeft,900);
  }
+ if(stage===7)assert.equal(decor.children.length,4);
  if(stage===5)assert.equal(decor.children.filter(n=>n.kind.includes('light')).length,12);
  d.end();assert.equal(view.scrollLeft,900);assert.equal(view.scrollTop,700);
  assert.equal(scene.children.length,0);assert(!body.classList.contains('sb-playing'));
  assert.equal(decor.children.length,0);assert(!world.classList.contains('sb-dusk'));
 }
-console.log('PASS 7 scenes × 2 motion settings: paths, camera, cancellation, cleanup, lights');
+console.log('PASS 8 scenes × 2 motion settings: paths, camera, cancellation, cleanup, lights');
 const NBUST=JSON.parse(fs.readFileSync('index.html','utf8').match(/const NBUST=(.*);/)[1]);
 function checkFaces(script){
   for(const line of script){

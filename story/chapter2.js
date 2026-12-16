@@ -608,7 +608,8 @@
     return label?{name:en.slice(boundary+1),job:label}:{name:en};
   }
 
-  function townDialogue(episode,resident,portrait) {
+  function townDialogue(episode,resident,portrait,refresh) {
+    if(episode.id==='tn'&&resident.index===2&&tnStep()==='tick'){tnStory(refresh);return;}
     if(episode.id==='tn'&&resident.index===3&&letterPending()){
       const arc=SV.sbArc;
       show('내일 찍힌 소인',[
@@ -616,13 +617,14 @@
         sbLine('우체부 윌','That’s my postmark.|But look at the date!', '1:제가 찍는 소인이 맞아요.|2:그런데 날짜를 보세요!'),
         sbLine('버벨라','Tomorrow?|How did it get here today?', '1:내일이라고요?|2:그런데 어떻게 오늘 여기 도착했죠?'),
         sbLine('우체부 윌','Yesterday,|I delivered a birthday cake.|Today,|the baker asked me to pick it up!', '1:어제|2:생일 케이크를 배달했어요.|3:오늘은|4:제빵사가 그걸 받으러 오라더군요!'),
-        sbLine('나','So the seal is real.|Someone changed the date.', '1:그럼 인장은 진짜군요.|2:누군가 날짜를 바꾼 거예요.'),
-        sbLine('우체부 윌','It all started|when the clock on the plain ran backward.|Ask Grandpa Tick.', '2:평원의 시계가 거꾸로 돌기 시작하면서|1:이런 일이 벌어졌어요.|3:시계 할아버지 틱에게 물어보세요.')
+        sbLine('나','The stamp is real.|But why is the date wrong?', '1:소인은 진짜군요.|2:그런데 왜 날짜가 틀렸을까요?'),
+        sbLine('우체부 윌','The seal won’t break|until the date on the letter arrives.', '2:편지에 찍힌 날짜가 되어야|1:봉인이 풀려요.'),
+        sbLine('우체부 윌','It started|when the clock on the plain ran backward.|Ask Grandpa Tick.', '2:평원의 시계가 거꾸로 돌기 시작하면서|1:이런 일이 벌어졌어요.|3:시계 할아버지 틱에게 물어보세요.')
       ],()=>{
         arc.letterDelivered=true;
         if(!episodeState('tn').accepted)update('tn',{accepted:true});
         saveNow();
-        document.querySelector('.sb-mail-guide')?.remove();
+        refresh?.();
       },null,{dock:true,questTitle:'내일 찍힌 소인',confirm:true,skip:false});
       return;
     }
@@ -829,50 +831,80 @@
   }
 
   function villageField(episode,map) {
-    const body=hubPanel(townFor(episode),closeDialogue);
-    body.querySelector('button').textContent='마을 이야기로';
+    const tense=episode.id==='tn'&&!!tnGoal();
+    const leave=()=>{closeDialogueIfOpen();G.scr='dsel';render();overworldField();};
+    const body=hubPanel(townFor(episode),tense?leave:closeDialogue);
+    body.querySelector('button').textContent=tense?'월드맵으로 나가기':'마을 이야기로';
     townFieldActions(body,episode,()=>villageField(episode,map));
-    if(episode.id==='tn'&&letterPending()){
-      const notice=node('div',undefined,'c2-next-step sb-mail-guide');
-      notice.append(button('우체부 윌에게 편지 전하러 가기',()=>{
+    const notice=node('div',undefined,'c2-next-step');
+    let birthday;
+    function refresh(){
+      notice.replaceChildren();
+      const step=tnStep();
+      const goal=tnGoal();
+      const toggle=body.querySelector('.c2-field-infobtn');
+      if(toggle)toggle.textContent=goal?'📜 '+goal:'📋 '+townFor(episode);
+      if(!goal)return;
+      notice.append(node('strong',goal));
+      const walk=id=>{
         const select=body.querySelector('select[aria-label="탐험 목적지"]');
         if(!select)return;
         body.querySelector('.c2-field-info').hidden=true;
-        select.value='npc3';select.dispatchEvent(new CustomEvent('change'));
-      }));
+        select.value=id;select.dispatchEvent(new CustomEvent('change'));
+      };
+      const route=(label,action)=>notice.append(button(label,action));
+      if(step==='will')route('우체부 윌에게 걸어가기',()=>walk('npc3'));
+      if(step==='tick')route('시계 할아버지 틱에게 걸어가기',()=>walk('npc2'));
+      if(step==='plain')route('텐스 평원으로 걸어가기',()=>overworldField('tn'));
+      if(step==='return')route('생일 종소리 다시 듣기',()=>{body.querySelector('.c2-field-info').hidden=true;tnStory(refresh,birthday);});
+      if(step==='done'&&mappedTown('md'))route('모달밸리로 걸어가기',()=>overworldField('md_t'));
+    }
+    if(tense){
+      if(SV.sbWalkBack&&tnStep()==='return')delete SV.sbWalkBack;
+      SV.sbArc.visitedTensefield=true;saveNow();
       body.append(notice);
     }else showTownGuidance(body,episode);
     const targets=residentTargets(episode,index=>`story/maps/villages/${episode.id}-${index}.webp`);
+    if(tense)for(const target of targets){
+      const resident=episode.residents.find(r=>'npc'+r.index===target.id);
+      target.action=()=>townDialogue(episode,resident,target.image,refresh);
+      if(resident.index===2||resident.index===3)target.walk=null;
+    }
     if (map.exits?.length) {
       const note=node('p','');
       note.setAttribute('role','status');
       body.append(note);
       map.exits.forEach((exit,index)=>targets.push({id:exit.id,label:exit.label,action:()=>{
-        if (index===0) closeDialogue();
+        if (index===0) leave();
         else if(!chapterWorld?.openRoute(episode.id,exit.id,()=>villageField(episode,map)))
           note.textContent=exit.label+'은(는) 아직 갈 일이 없는 길입니다. 마을 사람들에게 의뢰를 받아 보세요.';
       }}));
     }
     fullscreenField(body,townFor(episode),true);
-    // Keep the postman at the delivery point while the player walks over.
-    if(episode.id==='tn'&&letterPending())for(const target of targets)if(target.id==='npc3')target.walk=null;
+    if(tense)refresh();
     const layout=townResidentsOnMap(episode,map,targets,()=>villageField(episode,map));
     const positions=G.c2VillagePositions ||= {};
+    if(tense&&tnStep()==='return')positions.tn=[98,74,0];
     window.openChapterField(body,layout.map,isRpgM()?rhero():lhero(),layout.targets,{
       position:positions[episode.id],
       onStep(position){positions[episode.id]=position;},
     });
+    if(tense&&tnStep()==='return'){
+      birthday=sbDirector(body,map,7);
+      tnStory(refresh,birthday);
+    }
   }
 
   // ---- 신택스베리(서쪽 왕국 시장 마을): 길드·상점·대장간·물약 가게가 있는 걷기 마을 ----
   // Syntaxbury: only a completed town scene releases the next dungeon.
-  // Coordinates are on the open north/south lane of the 96 x 64 Syntaxbury map.
+  // Stages 0–6 use Syntaxbury's square. Stage 7 uses Tensefield's clock lane.
   // Scene actors have no collision and never replace an interactive resident.
   function sbDirector(body,map,stage){
     const world=body.querySelector('.c2-field-world');
     if(!world)return null;
     const vendor=(stage===3||stage===4)&&world.querySelector('.sb-vendor')?.closest?.('button');
     const view=world.parentElement, size=map.displaySize;
+    const [centerX,centerY]=stage===7?[98,74]:[47,38];
     const still=window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
     const scene=node('div',undefined,'sb-scene');
     const decor=node('div',undefined,'sb-decor');
@@ -896,7 +928,8 @@
       [[0,'ps_o1',48,42,48,37],[1,'crate',46,40,46,38,'?'],[2,'tn_o3',45,34,45,37]],
       [[0,'ps_o1',45,40,45,37],[2,'crystal',49,37,49,37],[3,'burst',49,37,49,37,'!']],
       [[0,'g1_o1',45,42,45,37],[1,'cart',46,42,46,37],[3,'g2_o0',49,34,49,38,'!']],
-      [[0,'g1_o1',45,42,45,37,'!'],[1,'cart',46,42,46,37],[3,'g2_extra_4',49,34,49,38,'!']]
+      [[0,'g1_o1',45,42,45,37,'!'],[1,'cart',46,42,46,37],[3,'g2_extra_4',49,34,49,38,'!']],
+      [[0,'tn_o1',94,81,94,74,'…'],[1,'tn_o2',102,81,102,74],[6,'tn_o3',98,81,98,78,'!']]
     ][stage];
     let raf=0,active=false,origin,previous=-1;
     function frame(el,a,p,walking){
@@ -904,7 +937,7 @@
       const walk=atlasFor(key)?.walk;
       put(el,x+(u-x)*p,y+(v-y)*p);
       if(walk){
-        const row=walking?(v<y?3:0):(u<47?2:1);
+        const row=walking?(v<y?3:0):(u<centerX?2:1);
         const col=walking?Math.floor(p*Math.abs(v-y)*2)%walk.cols:walk.idle;
         el.style.backgroundPosition=(100*col/(walk.cols-1))+'% '+(100*row/3)+'%';
       }
@@ -926,6 +959,13 @@
       }
       cancelAnimationFrame(raf);
       scene.replaceChildren();
+      if(stage===7){
+        decor.replaceChildren();
+        world.classList.add('sb-dusk');
+        if(index>=1)for(const x of [91,105])for(const y of [74,78])prop(decor,'light',x,y);
+        if(index===1&&previous<index&&typeof sfx==='function')sfx('bell');
+        if(index===4&&previous<index&&typeof sfx==='function')sfx('fanfare');
+      }
       const visible=cues.filter(a=>a[0]<=index);
       if(stage===5&&index>=2){
         visible[0]=[2,'g1_o1',46,37,46,35];
@@ -958,8 +998,8 @@
       const zoom=Number(world.style.zoom)||1;
       const fromX=previous<0?origin[0]:view.scrollLeft,fromY=previous<0?origin[1]:view.scrollTop;
       const closeUp=index===line;
-      const tx=((closeUp?u:47)+.5)*size*zoom-view.clientWidth*.5;
-      const ty=((closeUp?v:38)+.5)*size*zoom-view.clientHeight*.29;
+      const tx=((closeUp?u:centerX)+.5)*size*zoom-view.clientWidth*.5;
+      const ty=((closeUp?v:centerY)+.5)*size*zoom-view.clientHeight*.29;
       const start=performance.now(),forward=index>previous;
       previous=index;
       if(forward&&!still&&key==='burst'&&closeUp){
@@ -1124,11 +1164,16 @@
     return s.stage<6||s.stage===6&&s.pending?s:null;
   }
   function sbAllows(id){
+    if(id==='tn'&&SV.mode==='story'&&!G.dev)return ['plain','return','done','arrived'].includes(tnStep());
     if(!/^d[1-6]$/.test(id))return true;
     const s=sbState();
     return !s || Number(id.slice(1))<=s.stage+Number(!s.pending);
   }
   function sbWin(id){
+    if(id==='tn'&&!G.owFight&&tnStep()==='plain'){
+      SV.sbArc.tense='return';
+      return;
+    }
     const s=sbState();
     if(!s||s.pending||G.owFight)return;
     if((id==='d4'||id==='d5')&&Number(id[1])<=s.stage){
@@ -1140,18 +1185,90 @@
     s.stage++;
     s.pending=true;
   }
+  // Older saves only recorded delivery of the letter.
+  function tnStep(){
+    if(SV.mode!=='story'||G.dev||!SV.sbArc?.farewell)return '';
+    const arc=SV.sbArc;
+    return !arc.letterDelivered?'will':arc.tense||'tick';
+  }
+  function tnGoal(){
+    return ({
+      will:'텐스필드의 우체부 윌에게 편지 전하기',
+      tick:'텐스필드 · 시계 할아버지 틱 만나기',
+      plain:'텐스 평원에서 시제의 수문장 쓰러뜨리기',
+      return:'텐스필드로 돌아가 생일 시계 확인하기',
+      done:'모달밸리로 가서 다리의 경고문 확인하기'
+    })[tnStep()]||'';
+  }
+  function tnStory(refresh,director){
+    const arc=SV.sbArc,step=tnStep(),say=sbLine;
+    let clue=arc.clue,lines,title;
+    if(step==='tick'){
+      title='두 번 울린 생일 종';
+      lines=[
+        say('시계 할아버지 틱','Cover your ears.|The bell is about to ring again.', '1:귀를 막으렴.|2:종이 또 울릴 거야.'),
+        say('패스티','That’s my birthday bell!|But my birthday is tomorrow.', '1:제 생일 종이에요!|2:그런데 제 생일은 내일인데요.'),
+        say('제빵사 프레스턴','I baked her cake yesterday.|Now the flour is back in the bag!', '1:어제 이 아이의 케이크를 구웠어요.|2:그런데 밀가루가 다시 자루 안에 있어요!'),
+        say('나','Will’s letter says tomorrow, too.|Could his stamp be wrong?', '1:윌의 편지도 내일 날짜예요.|2:도장이 잘못된 걸까요?'),
+        say('시계 할아버지 틱','Let’s test that.|What should we look at first?', '1:확인해 보자꾸나.|2:뭐부터 살펴볼까?'),
+        say('옥시','Watch the shadow|of the clock on the plain.', '2:평원에 있는 시계의|1:그림자를 봐.'),
+        say('나','The shadow is moving forward.|The hands are moving backward!', '1:그림자는 앞으로 움직이는데|2:시곗바늘은 거꾸로 돌고 있어!'),
+        say('시계 할아버지 틱','The guardian turned the hourglass upside down.|Every time the bell rings,|yesterday comes back.', '1:수문장이 모래시계를 뒤집었구나.|2:종이 울릴 때마다|3:어제가 돌아오는 거야.'),
+        say('패스티','If today keeps starting over,|will I ever turn twelve?', '1:오늘이 자꾸 처음부터 시작되면|2:저는 열두 살이 될 수 있을까요?'),
+        say('나','Save me a slice.|We’ll stop the guardian|on the Tense Plain.', '1:케이크 한 조각 남겨 줘.|3:텐스 평원에서|2:우리가 수문장을 막을게.')
+      ];
+      const question=lines[4],tail=lines.slice(5);
+      const paths={
+        stamp:[
+          say('나','I’ll stamp a blank page.|It says today.', '1:빈 종이에 도장을 찍어 볼게요.|2:오늘 날짜네요.'),
+          say('우체부 윌','There goes the bell!|Look at the ink now.', '1:종이 울렸어요!|2:지금 잉크를 보세요.'),
+          say('버벨라','It says yesterday!|The ink changed|after the bell rang.', '1:어제 날짜잖아요!|3:종이 울린 뒤에|2:잉크가 바뀌었어요.')
+        ],
+        cake:[
+          say('제빵사 프레스턴','This is the order.|I just wrote “I baked the cake.”', '1:이게 주문서예요.|2:방금 ‘케이크를 구웠다’라고 썼어요.'),
+          say('패스티','Ding!|There it goes again!', '1:땡!|2:또 울렸어요!'),
+          say('버벨라','Now it says “I will bake the cake.”|The bell changed the tense!', '1:이제 ‘케이크를 구울 것이다’로 바뀌었어요.|2:종소리가 시제를 바꾼 거예요!')
+        ]
+      };
+      const choose=key=>()=>{clue=key;lines.splice(5,lines.length-5,...paths[key],...tail);};
+      question.responses=[['윌의 소인을 시험한다',choose('stamp')],['케이크 주문서를 읽는다',choose('cake')]];
+    }else if(step==='return'){
+      title='드디어 내일';
+      lines=[
+        say('패스티','Shh!|It’s almost midnight.', '1:쉿!|2:곧 자정이에요.'),
+        say('시계 할아버지 틱','Eleven… twelve!|The hands are still moving forward.', '1:열한 번… 열두 번!|2:시곗바늘이 계속 앞으로 가는구나.'),
+        clue==='cake'
+          ?say('제빵사 프레스턴','“I baked the cake.”|This time the words stayed on the page!', '1:‘케이크를 구웠다.’|2:이번엔 글씨가 그대로예요!')
+          :say('우체부 윌','I stamped the page again.|The date finally stayed put!', '1:다시 도장을 찍어 봤어요.|2:드디어 날짜가 바뀌지 않아요!'),
+        say('나','Yesterday you were eleven.|How old are you today?', '1:어제는 열한 살이었지.|2:오늘은 몇 살이야?'),
+        say('패스티','I’m twelve!|I’m finally twelve!', '1:열두 살이요!|2:드디어 열두 살이 됐어요!'),
+        say('패스티','Here’s your slice.|I saved the one with the biggest strawberry.', '1:약속한 한 조각이에요.|2:딸기가 제일 큰 걸로 남겨 뒀어요.'),
+        say('우체부 윌','Wait!|Today’s date matches the postmark.|The seal just broke!', '1:잠깐만요!|2:오늘 날짜가 소인과 일치해요.|3:봉인이 풀렸어요!'),
+        say('우체부 윌','“You must not cross the bridge in Modalvale.”|Look!|The word “not” is fading!', '1:‘모달밸리의 다리를 건너면 안 됩니다.’|2:보세요!|3:not이 사라지고 있어요!'),
+        say('컴플리','Without that word,|it tells everyone to cross!', '1:그 단어가 없으면|2:모두에게 건너라고 명령하는 거잖아!'),
+        say('나','Will, warn the travelers.|We’ll go to Modalvale|and check the sign.', '1:윌, 여행객들에게 알려 주세요.|2:우리는 모달밸리로 가서|3:경고문을 확인할게요.')
+      ];
+    }else return;
+    show(title,lines,()=>{
+      director?.end();
+      if(SV.sbArc!==arc||tnStep()!==step)return;
+      if(step==='tick'){arc.clue=clue;arc.tense='plain';}
+      else arc.tense='done';
+      saveNow();refresh?.();
+    },null,{dock:true,questTitle:title,confirm:true,skip:false,onLine:i=>director?.cue(i),cancel:director?.end});
+  }
   function letterPending(){
     return SV.mode==='story'&&!!SV.sbArc?.farewell&&!SV.sbArc.letterDelivered;
   }
   function sbGoal(){
     const s=sbState();
-    if(!s)return letterPending()?'텐스필드의 우체부 윌에게 편지 전하기':'';
+    if(!s)return tnGoal();
     if(s.pending)return s.stage?'신텍스베리로 돌아가세요.':'신텍스베리 광장으로 가세요.';
     return ['고요한 숲에서 실종자 찾기','슬라임 떼의 동굴에서 물의 근원 조사','골렘의 협곡에서 상인단 구출','4형식 상점가 · 길드와 펫 가게 사이 좌판 상인 만나기','5형식 · 필드의 연금술사 공방에서 검은 결정 깨기','다크나이트 성에서 인장의 주인 만나기'][s.stage];
   }
   function sbLine(speaker,en,ko){
     const party={'나':'tank','버벨라':'healer','컴플리':'paladin','오브':'dealer','인디':'trader','디렉':'item','옥시':'shaman'};
-    const town={'우체부 윌':'tn_o3','아이':'g1_o1','나무꾼':'g1_o0','녹스':'g2_extra_4','넬':'g2_extra_3','상인':'ps_o1','연금술사':'g2_o0'};
+    const town={'경비대장 쿠든':'md_o3','패스티':'tn_o1','제빵사 프레스턴':'tn_o0','시계 할아버지 틱':'tn_o2','우체부 윌':'tn_o3','아이':'g1_o1','나무꾼':'g1_o0','녹스':'g2_extra_4','넬':'g2_extra_3','상인':'ps_o1','연금술사':'g2_o0'};
     // Each Korean segment starts with its matching English phrase number.
     const partyMember=party[speaker];
     const portrait=speaker==='다크나이트'?'art/fragment.webp':partyMember?NBUST[partyMember]:'art/npc/face/npc_'+town[speaker]+'.webp';
@@ -1237,7 +1354,20 @@
       refresh();
     },null,{dock:true,questTitle:title,onLine:i=>director?.cue(stage===5&&i>3?3:i),cancel:director?.end,confirm:true,skip:false});
   }
-  window.sbCampaign={allows:sbAllows,win:sbWin,goal:sbGoal};
+  window.sbCampaign={allows:sbAllows,win:sbWin,goal:sbGoal,tense:tnStep};
+  function enterTensefield(){
+    if(!mappedTown('tn')||!episodes.has('tn'))return;
+    closeDialogueIfOpen();
+    const pos=G.c2VillagePositions ||= {};
+    if(!pos.world)pos.world=window.chapterFields.world.points.tn_t.slice();
+    twOpen('tn');openTownField(episodes.get('tn'));
+  }
+  window.chapterTensefield={open:enterTensefield,resume(){
+    if(tnStep()!=='arrived'){enterTensefield();return;}
+    const pos=G.c2VillagePositions ||= {};
+    pos.world=window.chapterFields.world.points.md_t.slice();
+    twOpen('md');openTownField(episodes.get('md'));
+  }};
   function syntaxburyField() {
     const map=window.chapterFields?.sb;
     if (!map || typeof window.openChapterField!=='function') return;
@@ -1316,7 +1446,10 @@
       const current=sbState();
       noticeSB.replaceChildren();
       if(sbGoal())noticeSB.append(node('strong','📜 '+sbGoal()));
-      if(!current&&letterPending()&&mappedTown('tn'))noticeSB.append(button('텐스필드로 걸어가기',()=>overworldField('tn_t')));
+      if(!current&&tnGoal()&&mappedTown('tn')){
+        const next=tnStep()==='done'?'md_t':'tn_t';
+        noticeSB.append(button(next==='md_t'?'모달밸리로 걸어가기':'텐스필드로 걸어가기',()=>overworldField(next)));
+      }
       if(current?.pending)noticeSB.append(button('이야기 이어보기',()=>sbPlay(refresh,director)));
       if(marketReady())noticeSB.append(button('좌판 상인에게 걸어가기',walkToVendor));
       if(current?.stage===4&&!current.pending)noticeSB.append(button('연금술사의 공방 · 5형식으로 걷기',()=>overworldField('d5')));
@@ -1378,6 +1511,13 @@
     const panel=node('div',undefined,'c2-world-confirm');
     body.append(panel);
     const sites=map.sites;
+    if(tnStep()==='return'){
+      const guide=button('🏘️ 텐스필드로 걸어가기',()=>{
+        const select=body.querySelector('select[aria-label="탐험 목적지"]');
+        if(select){select.value='tn_t';select.dispatchEvent(new CustomEvent('change'));}
+      });
+      guide.classList.add('c2-field-infobtn');body.append(guide);
+    }
     const targets=Object.keys(map.points).map(id=>{
       const m=sites[id]||{};
       const town=OW_TOWNS[id];
@@ -1393,8 +1533,18 @@
       if (town&&mappedTown(town)) {
         panel.append(node('b','🏘️ '+(townFor(episodes.get(town))||m.ko)));
         panel.append(button('마을에 들어가기',()=>{
+          if(town==='tn'&&tnStep()){enterTensefield();return;}
           closeDialogueIfOpen();twOpen(town);
-          if(town==='tn'&&letterPending())openTownField(episodes.get(town));
+          if(town==='md'&&['done','arrived'].includes(tnStep())){
+            openTownField(episodes.get(town));
+            if(tnStep()==='done'){
+              show('사라진 한 단어',[
+                sbLine('버벨라','There’s the bridge!|What does the sign say?', '1:저기 다리예요!|2:표지판에 뭐라고 쓰여 있죠?'),
+                sbLine('나','“You must cross the bridge.”|Will was right.|The word “not” is gone!', '1:‘다리를 건너야 합니다.’|2:윌의 말이 맞았어.|3:not이 사라졌어!'),
+                sbLine('경비대장 쿠든','Stop!|The bridge is unsafe.|Help me warn the others!', '1:멈추세요!|2:다리가 위험합니다.|3:사람들에게 알릴 수 있게 도와주세요!')
+              ],()=>{SV.sbArc.tense='arrived';saveNow();},null,{dock:true,questTitle:'사라진 한 단어',confirm:true,skip:false});
+            }
+          }
         }));
       } else {
         if (id==='d4') {
@@ -1418,7 +1568,7 @@
         panel.append(node('b',(unlocked?'⚔️ ':'🔒 ')+(d?.name||m.ko||id)));
         if (d?.desc) panel.append(node('span',d.desc.replace(/<[^>]+>/g,'')));
         if (unlocked) panel.append(button(id==='TEMPLE'?'신전에 들어가기':'던전에 들어가기',()=>{closeDialogueIfOpen();G.owDungeon=true;G.owHome=null;wmEnter(id);}));
-        else panel.append(node('span',!sbAllows(id)?sbGoal():'아직 잠겨 있습니다. 앞 단계의 던전을 먼저 클리어하세요.'));
+        else panel.append(node('span',!sbAllows(id)?(sbGoal()||'신택스베리 사건부터 해결하세요.'):'아직 잠겨 있습니다. 앞 단계의 던전을 먼저 클리어하세요.'));
       }
       panel.append(button('계속 걷기',()=>{panel.replaceChildren();}));
     }
@@ -1519,7 +1669,7 @@
         return encounter(next);
       },
     });
-    if((destination==='d5'&&sbAllows('d5'))||(destination==='tn_t'&&mappedTown('tn')&&letterPending())){
+    if((destination==='d5'&&sbAllows('d5'))||(destination==='tn_t'&&mappedTown('tn')&&tnGoal())||(destination==='tn'&&tnStep()==='plain')||(destination==='md_t'&&tnStep()==='done'&&mappedTown('md'))){
       const select=body.querySelector('select[aria-label="탐험 목적지"]');
       if(select){select.value=destination;select.dispatchEvent(new CustomEvent('change',{detail:{guide:true}}));}
     }

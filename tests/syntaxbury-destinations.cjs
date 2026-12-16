@@ -1,7 +1,7 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 const read=path=>fs.readFileSync(path,'utf8'),src=read('story/chapter2.js');
 const part=(a,b)=>src.slice(src.indexOf(a),src.indexOf(b,src.indexOf(a)));
-const ctx={window:{},SV:{mode:'story',cleared:['d6'],sbArc:{stage:6,pending:false,farewell:true}},G:{},NBUST:{tank:'hero',healer:'party'},document:{querySelector:()=>null},
+const ctx={window:{},SV:{mode:'story',cleared:['d6'],sbArc:{stage:6,pending:false,farewell:true}},G:{},NBUST:JSON.parse(read('index.html').match(/const NBUST=(.*);/)[1]),document:{querySelector:()=>null},
  saveNow(){},episodeState:()=>({}),update(id){assert.equal(id,'tn')},show(title,lines,finish){ctx.lines=lines;ctx.done=finish}};
 for(const file of ['fields','world'])vm.runInNewContext(read('story/maps/'+file+'.js'),ctx);
 vm.runInNewContext(part('const sbScenes','function syntaxburyField')+part('const OW_TOWNS','function overworldField')+part('function townDialogue','function activeMeadow'),ctx);
@@ -15,7 +15,7 @@ const will=tn.residents.find(r=>r.name_en==='Postman Will');
 ctx.townDialogue(tn,will);
 assert(ctx.lines.some(l=>l.speaker===will.name));
 for(const l of ctx.lines){assert(l.en&&l.ko);if(!l.partyMember)assert(fs.existsSync(l.portrait))}
-assert(!ctx.SV.sbArc.letterDelivered);ctx.done();assert.equal(goal(),'');assert(ctx.SV.sbArc.letterDelivered);
+assert(!ctx.SV.sbArc.letterDelivered);ctx.done();assert.match(goal(),/틱/);assert(ctx.SV.sbArc.letterDelivered);
 for(const [map,id] of [[world,'tn_t'],[villages.tn,'npc'+will.index]]){
  assert(fs.existsSync(map.image));
  const [a,b]=map.points[id],q=[map.spawn],blocked=new Set(Object.values(map.points).map(p=>p.join(',')));
@@ -31,3 +31,31 @@ for(const [map,id] of [[world,'tn_t'],[villages.tn,'npc'+will.index]]){
 }
 assert(!/bevilleField|toBeville|twOpen\('g1'\)/i.test(src));
 console.log('PASS towns, dungeon-only meadow, route to Tensefield and letter delivery to Will');
+const {allows,win,tense}=ctx.window.sbCampaign;
+const tick=tn.residents.find(r=>r.index===2);
+const check=()=>{
+ for(const l of ctx.lines){
+  assert(l.en&&l.ko&&l.portrait);
+  if(!l.partyMember)assert(fs.existsSync(l.portrait));
+  assert.deepEqual([...l.phrases.ko.map(p=>p.key)].sort(),[...l.phrases.en.map(p=>p.key)]);
+ }
+};
+for(const branch of [0,1]){
+ ctx.SV.sbArc={stage:6,farewell:true,letterDelivered:true};
+ assert.equal(tense(),'tick');assert(!allows('tn'));
+ win('tn');assert.equal(tense(),'tick');
+ ctx.townDialogue(tn,tick);
+ const pick=ctx.lines[4].responses;
+ pick[1-branch][1]();pick[branch][1]();
+ assert.equal(ctx.lines.length,13);check();
+ assert(!allows('tn'));ctx.done();ctx.done();assert(allows('tn'));
+ ctx.SV=JSON.parse(JSON.stringify(ctx.SV));assert.equal(tense(),'plain');
+ ctx.G.owFight={};win('tn');ctx.G.owFight=null;win('md');assert.equal(tense(),'plain');
+ win('tn');win('tn');assert.equal(tense(),'return');assert.match(goal(),/돌아가/);
+ ctx.SV=JSON.parse(JSON.stringify(ctx.SV));ctx.tnStory();check();
+ assert(ctx.lines[2].ko.includes(branch?'케이크':'도장'));
+ assert(ctx.lines.some(l=>l.en.includes('must not')));
+ ctx.done();assert.equal(tense(),'done');assert.match(goal(),/모달밸리/);
+ win('tn');assert.equal(tense(),'done');assert(allows('tn'));
+}
+console.log('PASS both clues, no early unlock, field battle, save/reload, birthday, Modalvale, replay');
