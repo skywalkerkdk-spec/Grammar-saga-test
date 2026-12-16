@@ -953,7 +953,6 @@
   function sbDirector(body,map,stage){
     const world=body.querySelector('.c2-field-world');
     if(!world)return null;
-    const vendor=(stage===3||stage===4)&&world.querySelector('.sb-vendor')?.closest?.('button');
     const view=world.parentElement, size=map.displaySize;
     const [centerX,centerY]=stage===7?[98,74]:[47,38];
     const still=window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
@@ -1005,7 +1004,6 @@
           world.classList.add('sb-dusk');
           for(const x of [43,45,49,51])for(const y of [35,40,45])prop(decor,'light',x,y);
         }
-        if(vendor)vendor.style.visibility='hidden';
         body.classList.add('sb-playing');
       }
       cancelAnimationFrame(raf);
@@ -1076,7 +1074,6 @@
       cancelAnimationFrame(raf);active=false;previous=-1;
       const hero=world.querySelector('.c2-field-hero');
       if(hero)hero.style.visibility='';
-      if(vendor)vendor.style.visibility='';
       decor.replaceChildren();world.classList.remove('sb-dusk');
       scene.replaceChildren();body.classList.remove('sb-playing');
       view.scrollLeft=origin[0];view.scrollTop=origin[1];
@@ -1146,8 +1143,8 @@
       ["상인","S:The shopkeepers|V:keep O:one half.|S:We|V:carry O:the other.","1:S:상점 주인들이|2:O:반쪽을 V:갖고,|3:S:저희가|4:O:나머지 반쪽을 V:가지고 다녀요."],
       ["인디","M:Then|S:the torn edges|V:should fit M:together.","1:M:그럼|2:S:찢어진 부분을|3:V:맞춰 보면 되겠네."],
       ["디렉","S:You|V:find O:the person.|S:I’ll|V:check O:the package.","1:S:인디는|2:O:받을 사람을 V:찾아요.|3:S:제가|4:O:물건을 V:확인할게요."],
-      ["상인","V:Meet O:me|M:at the stalls|M:between the guild and the pet shop.","3:M:길드와 펫 가게 사이|2:M:좌판 앞에서|1:V:만나요."],
-      ["상인","V:Bring O:your half of the order.|S:I’ll V:take O:you M:to the market.","1:O:주문서 반쪽을 V:가져오세요.|2:S:제가 M:상점가로 V:안내할게요."],
+      ["상인","S:The shopkeepers V:are waiting|M:at the caravan|M:east of town.","3:M:마을 동쪽|2:M:카라반에서|1:S:상점 주인들이 V:기다리고 있어요."],
+      ["상인","V:Bring O:your half of the order.|S:We’ll V:match O:the pieces M:there.","1:O:주문서 반쪽을 V:가져오세요.|2:S:우리가 M:거기서 O:두 조각을 V:맞춰 봐요."],
       ["넬","M:Please V:hurry.|S:I V:can’t make O:bread|M:out of horseshoes.","1:V:서둘러 줘요.|3:M:말편자로는|2:O:빵을 V:구울 수가 없거든요."]
     ]],
     ["공방에서 흘러온 보랏빛", [
@@ -1815,7 +1812,7 @@
     const s=sbState();
     if(!s)return regionGoal()||tnGoal();
     if(s.pending)return s.stage?'신텍스베리로 돌아가세요.':'신텍스베리 광장으로 가세요.';
-    return ['고요한 숲에서 실종자 찾기','슬라임 떼의 동굴에서 물의 근원 조사','골렘의 협곡에서 상인단 구출','4형식 상점가 · 길드와 펫 가게 사이 좌판 상인 만나기','5형식 · 필드의 연금술사 공방에서 검은 결정 깨기','다크나이트 성에서 인장의 주인 만나기'][s.stage];
+    return ['고요한 숲에서 실종자 찾기','슬라임 떼의 동굴에서 물의 근원 조사','골렘의 협곡에서 상인단 구출','4형식 상점가 · 마을 동쪽 카라반에서 주문서 맞추기','5형식 · 필드의 연금술사 공방에서 검은 결정 깨기','다크나이트 성에서 인장의 주인 만나기'][s.stage];
   }
   function sbLine(speaker,en,ko){
     const party={'나':'tank','버벨라':'healer','컴플리':'paladin','오브':'dealer','인디':'trader','디렉':'item','옥시':'shaman'};
@@ -1932,6 +1929,27 @@
     if(tnStep()!=='arrived'){enterTensefield();return;}
     enterRegion(journey().location||regionTown());
   }};
+  // The world pin d4 is Syntaxbury. Only the caravan (cv) hosts the d4 battle.
+  function marketOffer(){
+    if(SV.mode!=='story'||G.dev)return '';
+    const arc=sbState()||SV.sbArc;
+    if(arc?.stage>=4)return 'repeat';
+    return arc?.stage===3&&!arc.pending?'first':'';
+  }
+  function caravanMarket(){
+    const offer=marketOffer();
+    if(!offer)return;
+    const line=offer==='first'
+      ?sbLine('상인','S:The edges V:match!|V:Can S:you V:give IO:each customer DO:the right package?','1:S:찢어진 자리가 M:딱 V:맞네요!|2:IO:손님마다 DO:제 짐을 V:건네주시겠어요?')
+      :sbLine('상인','S:We V:have O:new orders M:today.|V:Would S:you V:like O:to help us M:again?','1:M:오늘은 O:새 주문이 V:들어왔어요.|2:M:한 번 더 V:도와주시겠어요?');
+    let enter=false;
+    line.responses=[[offer==='first'?'거래 시작 · 4형식':'다시 거래하기 · 4형식',()=>{enter=true;}],['나중에 할게요',()=>{enter=false;}]];
+    show('카라반 상인',[line],()=>{
+      if(!enter||marketOffer()!==offer)return;
+      closeDialogueIfOpen();
+      G.owDungeon=true;G.owHome=null;G.owAuto=false;wmEnter('d4');
+    },null,{dock:true,skip:false,questTitle:'카라반 상점가 · 4형식'});
+  }
   function syntaxburyField() {
     const map=window.chapterFields?.sb;
     if (!map || typeof window.openChapterField!=='function') return;
@@ -1942,7 +1960,7 @@
     // 폐기된 옛 마을(Queston·Perfect Oasis·Pronovia·Nounville)의 주민과 의뢰를 이 마을로 옮겨 왔습니다.
     const SB_TOWNS=['g2'];
     const spots=[[20,24],[34,24],[58,24],[76,24],[21,33],[36,33],[60,33],[75,33],[26,28],[68,28],[40,27],[56,34],[30,22],[46,22],[62,22],[50,34]];
-    const points={...map.points,exit_east_b:[95,28],sb_vendor:[48,22]};
+    const points={...map.points,exit_east_b:[95,28]};
     const folks=[];
     const place=entry=>{const spot=spots[folks.length];if(!spot)return;points[entry.id]=spot;folks.push(entry);};
     const back=()=>syntaxburyField();
@@ -1975,37 +1993,6 @@
     if (hub) townFieldActions(body,hub,back);
     let director;
     const noticeSB=node('div',undefined,'c2-next-step');
-    const marketReady=()=>{
-      const s=sbState();
-      return s?.stage===3&&!s.pending;
-    };
-    // The quest shortcut expires, but the vendor keeps offering repeat battles.
-    const marketCleared=()=>SV.mode==='story'&&!G.dev&&
-      (SV.sbArc ? SV.sbArc.stage>=4 : SV.cleared.includes('d4')&&SV.cleared.includes('d6'));
-    const meetVendor=()=>{
-      const first=marketReady();
-      const replay=marketCleared();
-      const ready=first||replay;
-      const line=first
-        ?sbLine('상인','S:The edges V:match!|V:Shall S:I V:take O:you M:to the market?','1:S:찢어진 자리가 M:딱 V:맞네요!|2:M:상점가로 V:안내해 드릴까요?')
-        :replay
-          ?sbLine('상인','S:We V:have O:new orders M:today.|V:Would S:you V:like O:to help us M:again?','1:M:오늘은 O:새 주문이 V:들어왔어요.|2:M:한 번 더 V:도와주시겠어요?')
-          :sbLine('상인','S:The stalls V:are C:quiet M:today.|S:We’re M:still V:waiting M:for the caravan.','1:M:오늘은 S:좌판이 C:한산하죠.|2:M:아직 O:상인단을 V:기다리고 있어요.');
-      let enter=false;
-      if(ready)line.responses=[[replay?'상점가 전투 재도전 · 4형식':'상점가로 간다 · 4형식',()=>{enter=true;}],['나중에 갈게요',()=>{enter=false;}]];
-      show('좌판 상인',[line],()=>{
-        if(!enter||!(marketReady()||marketCleared()))return;
-        closeDialogueIfOpen();
-        G.owDungeon=true;G.owHome='sb';G.owAuto=false;wmEnter('d4');
-      },null,{dock:true,skip:false,questTitle:ready?'상인의 상점가 · 4형식':undefined});
-    };
-    const walkToVendor=()=>{
-      const select=body.querySelector('select[aria-label="탐험 목적지"]');
-      if(!select||!marketReady())return;
-      body.querySelector('.c2-field-info').hidden=true;
-      select.value='sb_vendor';
-      select.dispatchEvent(new CustomEvent('change',{detail:{guide:true}}));
-    };
     const refresh=()=>{
       const current=sbState();
       noticeSB.replaceChildren();
@@ -2017,7 +2004,7 @@
         noticeSB.append(button(next==='md_t'?'모달베일로 걸어가기':'텐스필드로 걸어가기',()=>overworldField(next)));
       }
       if(current?.pending)noticeSB.append(button('이야기 이어보기',()=>sbPlay(refresh,director)));
-      if(marketReady())noticeSB.append(button('좌판 상인에게 걸어가기',walkToVendor));
+      if(marketOffer()==='first')noticeSB.append(button('동쪽 카라반으로 걸어가기',()=>overworldField('cv')));
       if(current?.stage===4&&!current.pending)noticeSB.append(button('연금술사의 공방 · 5형식으로 걷기',()=>overworldField('d5')));
       const toggle=body.querySelector('.c2-field-infobtn');
       if(toggle)toggle.textContent=sbGoal()?'📜 '+sbGoal():'📋 신택스베리';
@@ -2033,15 +2020,6 @@
     };
     const targets=[
       {id:'guild',label:'🏛️ 길드 (스토리 모드 허브)',action:go('dsel')},
-      {id:'sb_vendor',label:'좌판 상인 · 상점가 안내',caption:'좌판 상인',job:'상점가 안내',action:meetVendor,
-        art:()=>{
-          const sprite=node('div',undefined,'c2-npc-sprite sb-vendor');
-          const walk=atlasFor('ps_o1')?.walk;
-          sprite.style.backgroundImage='url('+(walk?.sheet||'art/npc/sprites/npc_ps_o1_walk.webp')+')';
-          sprite.style.backgroundSize='400% 400%';
-          sprite.style.backgroundPosition='33.333% 0';
-          return sprite;
-        }},
       {id:'shop',label:'🐾 펫 · 아이템 가게',action:go('shop',{shopTab:'adopt'})},
       {id:'smith',label:'⚒️ 대장간',action:go('forge',{forgeView:'gear',stoneBoot:0,enhRes:null})},
       {id:'potion',label:'🧪 물약 가게',action:go('shop',{shopTab:'potion'})},
@@ -2077,9 +2055,10 @@
     const panel=node('div',undefined,'c2-world-confirm');
     body.append(panel);
     const sites=map.sites;
-    if(tnReturning()||journey()){
-      const target=journey()?regionTarget():'tn_t';
-      const guide=button(journey()?'📜 '+regionGoal():'🏘️ 텐스필드로 걸어가기',()=>{
+    const marketTrip=marketOffer()==='first'?'cv':SV.mode==='story'&&SV.sbArc?.pending&&(SV.sbArc.stage===4||SV.sbArc.revisit==='d4')?'d4':null;
+    if(marketTrip||tnReturning()||journey()){
+      const target=marketTrip||(journey()?regionTarget():'tn_t');
+      const guide=button(marketTrip?(target==='cv'?'🛒 카라반으로 걸어가기':'🏘️ 신택스베리로 걸어가기'):journey()?'📜 '+regionGoal():'🏘️ 텐스필드로 걸어가기',()=>{
         const select=body.querySelector('select[aria-label="탐험 목적지"]');
         if(select){select.value=target;select.dispatchEvent(new CustomEvent('change'));}
       });
@@ -2124,6 +2103,9 @@
           const shopAt=(tab)=>()=>{closeDialogueIfOpen();G.owDungeon=true;G.owHome=null;G.owAuto=false;G.toast=null;Object.assign(G,{scr:'shop',shopTab:tab});sfx('select');render();};
           panel.append(node('b',"🛒 Merchants' Caravan · 상인의 카라반"));
           panel.append(node('span','길을 오가는 상인들의 마차 야영지입니다. 펫과 물약을 살 수 있어요.'));
+          const offer=marketOffer();
+          if(offer)panel.append(button(offer==='first'?'상점가에 들어가기 · 4형식':'상점가 전투 재도전 · 4형식',caravanMarket));
+          else if(SV.mode==='story'&&!G.dev)panel.append(node('span','🔒 상점가 · 신택스베리에서 상인단의 주문서 사건을 시작하세요.'));
           panel.append(button('🐾 펫 · 아이템 보기',shopAt('adopt')));
           panel.append(button('🧪 물약 사기',shopAt('potion')));
           panel.append(button('계속 걷기',()=>{panel.replaceChildren();}));
@@ -2247,7 +2229,7 @@
         return encounter(next);
       },
     });
-    if((destination&&journey()&&(destination===regionTarget()||!chapterEvent()&&['g1','g2','tn'].includes(destination)))||(destination==='d5'&&sbAllows('d5'))||(destination==='tn_t'&&mappedTown('tn')&&tnGoal())||(destination&&destination===tnDestination())||(destination==='md_t'&&tnStep()==='done'&&mappedTown('md'))){
+    if((destination&&journey()&&(destination===regionTarget()||!chapterEvent()&&['g1','g2','tn'].includes(destination)))||(destination==='cv'&&marketTrip==='cv')||(destination==='d5'&&sbAllows('d5'))||(destination==='tn_t'&&mappedTown('tn')&&tnGoal())||(destination&&destination===tnDestination())||(destination==='md_t'&&tnStep()==='done'&&mappedTown('md'))){
       const select=body.querySelector('select[aria-label="탐험 목적지"]');
       if(select){select.value=destination;select.dispatchEvent(new CustomEvent('change',{detail:{guide:true}}));}
     }

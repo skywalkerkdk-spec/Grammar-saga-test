@@ -2282,7 +2282,7 @@ function clear(){
   <textarea id="notetxt" class="notetxt hide" readonly></textarea>
  </div>
  ${d.daily?dailyReview():''}
- <div class="feedback ok"><b>다음 모험 예고</b><br>${SV.mode==='story'&&window.sbCampaign?.returning?.(d.id)?window.sbCampaign.goal():SV.mode==='story'&&/^d[1-5]$/.test(d.id)?(d.id==='d4'?'상점가 거래 완료! 신택스베리 광장으로 돌아가세요.':d.id==='d5'?'공방의 결정을 깨뜨렸습니다. 필드를 걸어 신택스베리로 돌아가 분수를 확인하세요.':'필드를 걸어 신택스베리로 돌아가세요.'):d.next}</div>
+ <div class="feedback ok"><b>다음 모험 예고</b><br>${SV.mode==='story'&&window.sbCampaign?.returning?.(d.id)?window.sbCampaign.goal():SV.mode==='story'&&/^d[1-5]$/.test(d.id)?(d.id==='d4'?'카라반 거래 완료! 필드를 걸어 신택스베리 광장으로 돌아가세요.':d.id==='d5'?'공방의 결정을 깨뜨렸습니다. 필드를 걸어 신택스베리로 돌아가 분수를 확인하세요.':'필드를 걸어 신택스베리로 돌아가세요.'):d.next}</div>
  <p class="hint">📋 <b>오답 노트 복사</b>를 누른 뒤 선생님이 알려 준 패들릿에 붙여 넣어 제출하세요.</p>
  ${d.full&&!d.mix?'<button class="next" id="replayEnd">🎬 엔딩 다시 보기</button>':''}<button class="ghost" id="dsel">🗺️ 던전 목록</button><button class="ghost" id="again">🔁 처음 화면</button></div>`;
  if(!(G.run&&G.run.bq&&G.run.bq.quiet))sfx('fanfare');
@@ -2292,12 +2292,12 @@ function clear(){
   try{navigator.clipboard.writeText(txt).then(done,fb);}catch(e){fb();}};
  const re=$('replayEnd');if(re)re.onclick=()=>{G.scr='ending';G.endPhase='roll';render();};
  $('dsel').onclick=()=>{G.clearPaid=false;G.fails=0;G.scr='dsel';render();};
- if(SV.mode==='story'&&(/^d[1235]$/.test(d.id)||(window.sbCampaign?.returning?.(d.id)))&&!G.owFight){
-   SV.sbWalkBack=G.c2VillagePositions?.world?.slice()||window.chapterFields?.world?.points[d.id]?.slice()||SV.sbWalkBack;
+ if(SV.mode==='story'&&(/^d[1-5]$/.test(d.id)||(window.sbCampaign?.returning?.(d.id)))&&!G.owFight){
+   SV.sbWalkBack=G.c2VillagePositions?.world?.slice()||window.chapterFields?.world?.points[d.id==='d4'?'cv':d.id]?.slice()||SV.sbWalkBack;
    saveNow();
-   $('dsel').textContent='🚶 던전 앞 필드로 나가기';
+   $('dsel').textContent=d.id==='d4'?'🚶 카라반 앞 필드로 나가기':'🚶 던전 앞 필드로 나가기';
    $('dsel').onclick=()=>{Object.assign(G,{owDungeon:false,owHome:null,owAuto:false,clearPaid:false,fails:0,scr:'dsel'});render();window.chapterOverworld.open();};
- }else if(SV.mode==='story'&&(d.id==='d4'||d.id==='d6')&&!G.owFight){
+ }else if(SV.mode==='story'&&d.id==='d6'&&!G.owFight){
    $('dsel').textContent='🏘️ 신택스베리로 귀환';
    $('dsel').onclick=window.sbGoHome;
  }
@@ -8203,7 +8203,7 @@ function rvDecorate(){const R=G.run,hud=document.querySelector('#app .hud .mut')
 <script src="story/maps/field.js"></script>
 <script src="story/chapter2-reading.js"></script>
 <script src="story/chapter2-world.js?v=ob1"></script>
-<script src="story/chapter2.js?v=regions1"></script>
+<script src="story/chapter2.js?v=caravan1"></script>
 <script src="classroom.js"></script>
 </body>
 </html>
