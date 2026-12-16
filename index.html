@@ -2455,7 +2455,7 @@ function ending(){
   <div class="end-skipw" id="eskipw"><button class="ghost end-skip" id="eskip">건너뛰기 ▶</button><div class="cookie">🍪 쿠키가 남아 있으니 끝까지 보세요!</div></div></div>`;
  fill($('endst'));['end1.jpg','end2.jpg','end3.jpg'].forEach(u=>{const i=new Image();i.src=u;});
  const est=$('endst');let stg=1;
- const lines=['…다크나이트(DK)가 쓰러졌다고?','크크크… 그 녀석은 우리 오독회가 꼭두각시로 쓴 말 중 하나일 뿐.','문장의 세계는 생각보다 넓다. 준동사의 힘을 얻은 자들이 너희를 기다리고 있지…','앞으로 너희의 모험에… 애로사항이 꽃필 것이다.','To be continued…?'];
+ const lines=['…다크나이트(DK)가 쓰러졌다고?','크크크… 그 녀석은 우리 망각의 교단이 조종한 꼭두각시에 불과하다.','문장의 세계는 생각보다 넓다. 준동사의 힘을 얻은 자들이 너희를 기다리고 있지…','앞으로 너희의 모험에… 애로사항이 꽃필 것이다.','To be continued…?'];
  const dark=()=>{endClear();G.endPhase='dark';syncBgm();const st=$('endst');st.classList.add('dusk','s2','s3');st.querySelector('.end-party').className='end-party gone';
   sfx('wipe');lines.forEach((l,i)=>endAt(2600+i*3200,()=>{const t=$('etalk');t.innerHTML=`<span>${i===lines.length-1?'':'<b>???</b>: '}${esc(l)}</span>`;t.classList.remove('show');void t.offsetWidth;t.classList.add('show');if(i===1)sfx('crit');}));
   endAt(2600+lines.length*3200+1200,fin);};
@@ -8191,8 +8191,8 @@ function rvDecorate(){const R=G.run,hud=document.querySelector('#app .hud .mut')
 <script src="story/maps/npc-walk.js"></script>
 <script src="story/maps/field.js"></script>
 <script src="story/chapter2-reading.js"></script>
-<script src="story/chapter2-world.js"></script>
-<script src="story/chapter2.js?v=tn3"></script>
+<script src="story/chapter2-world.js?v=ob1"></script>
+<script src="story/chapter2.js?v=ob1"></script>
 <script src="classroom.js"></script>
 </body>
 </html>
