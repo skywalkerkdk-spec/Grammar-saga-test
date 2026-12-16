@@ -2059,7 +2059,7 @@ function fmtParty(ks,mk,petH,full){
  return {html:cols.join(''),nc:cols.length};}
 function battle(){
  const R=G.run,e=R[G.ei];const bossHp=HP0(e);
- $('app').innerHTML=hud(`<span class="mut">${G.dg.name} · ${G.dg.full?'적':'몬스터'} ${G.ei+1}/${R.length}</span><button class="btn-s" id="saveout">${G.owFight?'🚶 필드로 돌아가기':'💾 저장하고 나가기'}</button>${G.dev?'<button class="btn-s" id="devskip">⏭ 건너뛰기</button><button class="btn-s" id="devout">🗺️ 나가기</button>':''}`)+`
+ $('app').innerHTML=hud(`<span class="mut">${G.dg.name} · ${G.dg.full?'적':'몬스터'} ${G.ei+1}/${R.length}</span><button class="btn-s" id="saveout">${G.owFight?'🚶 필드로 돌아가기':'💾 저장하고 나가기'}</button>${G.dev?'<button class="btn-s" id="devskip">⏭ 전투 스킵</button><button class="btn-s" id="devskipall">⏩ 던전 스킵</button><button class="btn-s" id="devout">🗺️ 나가기</button>':''}`)+`
  <div class="arena ${G.dg.bg||G.dg.id}" id="arena"><div class="ground"></div>
  <div class="pname">${esc(G.name)}<br>${heartsHTML()}</div>
  ${(()=>{const F=fmtParty(['tank'].concat(G.mates),k=>sp(k),petRow('pet'),!!G.dg.full);return `<div class="party ${G.dg.full?'fullp':''}${G.dg.id==='d4'&&e.boss?' bigp':''}" id="pty" style="--nc:${F.nc}">${F.html}</div>`;})()}
@@ -2068,7 +2068,7 @@ function battle(){
  <div class="card" id="qc">${qbody(G.pq||e)}</div>`;
  bindQ(G.pq||e);saveRun();if(!G.dev)markSeen(e);if(G.rvm)rvDecorate();
  $('saveout').onclick=()=>{if(G.owFight){G.owFight.finish();return;}saveRun();sfx('select');G.toastSave=true;G.scr='dsel';render();saveToast();};
- if(G.dev){$('devskip').onclick=()=>{G.ei++;G.done=false;G.b=null;G.pick=null;G.sel=null;G.first=true;if(G.ei>=G.run.length){clearRun();G.scr=(G.dg.full&&!G.dg.mix)?'ending':'clear';G.endPhase='roll';}render();};$('devout').onclick=()=>{G.scr='dsel';render();};}
+ if(G.dev){$('devskipall').onclick=()=>{if(G.owFight){G.owFight.finish();return;}G.ei=G.run.length;G.done=false;G.b=null;G.pick=null;G.sel=null;G.first=true;if(!G.tot){G.ok=1;G.tot=1;G.okw=1;G.totw=1;}clearRun();G.scr=(G.dg.full&&!G.dg.mix)?'ending':'clear';G.endPhase='roll';render();};$('devskip').onclick=()=>{if(G.owFight){G.owFight.finish();return;}G.ei++;G.done=false;G.b=null;G.pick=null;G.sel=null;G.first=true;if(G.ei>=G.run.length){clearRun();G.scr=(G.dg.full&&!G.dg.mix)?'ending':'clear';G.endPhase='roll';}render();};$('devout').onclick=()=>{G.scr='dsel';render();};}
 }
 function qlabel(t){return ({build:'⚔️ 성분 배치',pet:'🐾 수식어(펫) 떼어 내기',judge:'🤔 지금 파티로 잡을 수 있을까?',choose:'🎯 알맞은 말 고르기',deploy:'🏰 출전 동료 고르기',trait:'⛪ 특성 골라 출전'}[t])||(typeof QX!=='undefined'&&QX[t]&&QX[t].label)||t;}
 function partyTxt(){return ['tank'].concat(G.mates).map(k=>rtag(CL[k].r)).join(' + ');}
