@@ -52,7 +52,12 @@ window.openChapterField = function(container, map, hero, targets, options={}) {
     const paint=()=>{enc.textContent=window.c2Dev.encOn()?'⚔️ 적 조우 ON':'🚫 적 조우 OFF';};
     enc.onclick=()=>{window.c2Dev.toggleEnc();paint();};
     paint();
-    dev.append(go,enc);
+    const story=document.createElement('button');
+    story.type='button';story.className='btn-s';
+    const paintStory=()=>{story.textContent=window.c2Dev.storyOn()?'📖 스토리 진행 ON':'📖 스토리 진행 OFF';};
+    story.onclick=()=>{window.c2Dev.toggleStory();paintStory();};
+    paintStory();
+    dev.append(go,enc,story);
     container.append(dev);
   }
   container.append(destinations,viewport,zoomBar,controls,instructions);

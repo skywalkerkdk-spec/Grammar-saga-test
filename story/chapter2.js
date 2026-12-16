@@ -1616,8 +1616,10 @@
     for(const id of ['g1','g2','tn'])if(SV.cleared.includes(id))registerEvidence(id);
   }
 
+  // 개발자 모드에서도 '스토리 진행'을 켜면 실제 스토리 흐름(귀환·잠금·이벤트)이 그대로 동작합니다.
+  const devFree=()=>!!G.dev&&!G.devStory;
   function sbState(){
-    if(SV.mode!=='story'||G.dev) return null;
+    if(SV.mode!=='story'||devFree()) return null;
     if(!SV.sbArc){
       // Grandfather older saves, but do not import future free-mode clears.
       if(SV.cleared.includes('d6')){SV.sbArc={stage:6,pending:true};saveNow();return SV.sbArc;}
@@ -1631,14 +1633,14 @@
     return s.stage<6||s.stage===6&&s.pending?s:null;
   }
   function sbAllows(id){
-    if(SV.mode==='story'&&!G.dev&&id!=='g1'){
+    if(SV.mode==='story'&&!devFree()&&id!=='g1'){
       const index=regionBook.findIndex(e=>e.id===id);
       if(index>=0){
         const j=journey();
         return !!j&&(index<j.index||index===j.index&&['out','back'].includes(j.phase));
       }
     }
-    if(SV.mode==='story'&&!G.dev&&['g1','g2','tn','md'].includes(id)){
+    if(SV.mode==='story'&&!devFree()&&['g1','g2','tn','md'].includes(id)){
       const step=tnStep();
       const order=['will','bakery','meadow','ribbon','cave','flour','tick','plain','return','done','arrived'];
       return order.indexOf(step)>=order.indexOf({g1:'meadow',g2:'cave',tn:'plain',md:'done'}[id]);
@@ -1675,7 +1677,7 @@
     return !!cleared&&(!id||id===cleared);
   }
   function tnStep(){
-    if(SV.mode!=='story'||G.dev||!SV.sbArc?.farewell)return '';
+    if(SV.mode!=='story'||devFree()||!SV.sbArc?.farewell)return '';
     const arc=SV.sbArc;
     return !arc.letterDelivered?'will':arc.tense||'bakery';
   }
@@ -1935,7 +1937,7 @@
   }};
   // The world pin d4 is Syntaxbury. Only the caravan (cv) hosts the d4 battle.
   function marketOffer(){
-    if(SV.mode!=='story'||G.dev)return '';
+    if(SV.mode!=='story'||devFree())return '';
     const arc=sbState()||SV.sbArc;
     if(arc?.stage>=4)return 'repeat';
     return arc?.stage===3&&!arc.pending?'first':'';
@@ -2083,7 +2085,7 @@
       if (town&&mappedTown(town)) {
         panel.append(node('b','🏘️ '+(townFor(episodes.get(town))||m.ko)));
         const current=journey();
-        if(regionNames[town]&&SV.mode==='story'&&!G.dev){
+        if(regionNames[town]&&SV.mode==='story'&&!devFree()){
           const unlocked=current?regionBook.slice(0,current.index+1).some(e=>e.town===town):town==='md'&&tnStep()==='done';
           if(!unlocked){
             panel.append(node('span',sbGoal()||'이전 사건부터 해결하세요.'),button('계속 걷기',()=>panel.replaceChildren()));
@@ -2109,7 +2111,7 @@
           panel.append(node('span','길을 오가는 상인들의 마차 야영지입니다. 펫과 물약을 살 수 있어요.'));
           const offer=marketOffer();
           if(offer)panel.append(button(offer==='first'?'상점가에 들어가기 · 4형식':'상점가 전투 재도전 · 4형식',caravanMarket));
-          else if(SV.mode==='story'&&!G.dev)panel.append(node('span','🔒 상점가 · 신택스베리에서 상인단의 주문서 사건을 시작하세요.'));
+          else if(SV.mode==='story'&&!devFree())panel.append(node('span','🔒 상점가 · 신택스베리에서 상인단의 주문서 사건을 시작하세요.'));
           panel.append(button('🐾 펫 · 아이템 보기',shopAt('adopt')));
           panel.append(button('🧪 물약 사기',shopAt('potion')));
           panel.append(button('계속 걷기',()=>{panel.replaceChildren();}));
@@ -2266,6 +2268,13 @@
       if (id==='__world') overworldField();
       else if (id==='d4') syntaxburyField();
       else if(mappedTown(id))twOpen(id);
+    },
+    storyOn:()=>!!G.devStory,
+    toggleStory() {
+      G.devStory=!G.devStory;
+      try{localStorage.setItem('sg_devstory',G.devStory?'1':'');}catch(e){}
+      if(G.devStory){SV.mode='story';saveNow();}
+      return G.devStory;
     },
     encOn:()=>!G.devNoEnc,
     toggleEnc() {G.devNoEnc=!G.devNoEnc;return !G.devNoEnc;},

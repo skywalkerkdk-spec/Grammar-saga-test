@@ -1901,7 +1901,7 @@ function title(){
   <div class="xrow"><button class="btn-s" id="xcp">📋 복사</button><button class="btn-s" id="xin">📥 가져오기</button></div><div class="hint" id="xmsg"></div></details>
  </div>${CREDIT}</div>`;
  const lm=t=>{$('lmsg').innerHTML=t;};let _sure='';
- const begin=(n,dev)=>{G=fresh(n);G.started=true;G.dev=dev;SV=loadSave(G.name);if(dev){sfx('fanfare');if(!SV.level)SV.level='expert';G.introDone=true;G.opNext='dsel';}else G.opNext='level';G.opFirst=!dev&&!SV.openSeen;G.pendScr=G.opFirst?'opening':G.opNext;G.scr='modepick';render();};
+ const begin=(n,dev)=>{G=fresh(n);G.started=true;G.dev=dev;try{G.devStory=!!(dev&&localStorage.getItem('sg_devstory'));}catch(e){}SV=loadSave(G.name);if(dev){sfx('fanfare');if(!SV.level)SV.level='expert';G.introDone=true;G.opNext='dsel';}else G.opNext='level';G.opFirst=!dev&&!SV.openSeen;G.pendScr=G.opFirst?'opening':G.opNext;G.scr='modepick';render();};
  const go=async()=>{let n=($('nmi').value||'').trim(),p=($('pwi').value||'');const DEVID={zx:'Mr.KANG',qw:'Mr.KANG-Qw',as:'Mr.KANG-As'};const dev=Object.prototype.hasOwnProperty.call(DEVID,n.toLowerCase());
   if(dev){begin(DEVID[n.toLowerCase()],true);return;}
   if(!n){lm('이름을 입력하세요.');return;}
@@ -2312,7 +2312,7 @@ function devPanel(){
  return `<div class="devp"><b>🛠️ 개발자 모드</b> <span class="hint">학생 화면에는 보이지 않아요</span>
  <div class="devrow"><button class="btn-s" data-dx="ending">🎬 엔딩 바로 보기</button><button class="btn-s" data-dx="dark">🌑 흑막 장면</button><button class="btn-s" data-dx="final">📜 마지막 화면</button></div>
  <div class="devrow"><button class="btn-s" data-dj="d6:sc">👑 사천왕부터</button><button class="btn-s" data-dj="d6:king">👿 다크나이트(DK)전 바로</button><button class="btn-s" data-dx="grave">🪦 묘지 테스트</button><button class="btn-s" data-dx="gold">💎💰 +1000</button><button class="btn-s" data-dx="stone">⚒️ 강화석 +5</button><button class="btn-s" data-dx="gift">🎁 보상 코드 만들기</button></div>
- <div class="devrow"><b>📍 이동</b> ${window.c2Dev?`<select class="btn-s" id="dgosel" style="max-width:72vw"><option value="">🛠️ 마을·던전 바로 이동…</option>${window.c2Dev.places().map(([id,l])=>`<option value="${id}">${l}</option>`).join('')}</select>`:''}<button class="btn-s" data-dx="enc">${window.c2Dev&&!window.c2Dev.encOn()?'🚫 적 조우 OFF':'⚔️ 적 조우 ON'}</button></div>
+ <div class="devrow"><b>📍 이동</b> ${window.c2Dev?`<select class="btn-s" id="dgosel" style="max-width:72vw"><option value="">🛠️ 마을·던전 바로 이동…</option>${window.c2Dev.places().map(([id,l])=>`<option value="${id}">${l}</option>`).join('')}</select>`:''}<button class="btn-s" data-dx="enc">${window.c2Dev&&!window.c2Dev.encOn()?'🚫 적 조우 OFF':'⚔️ 적 조우 ON'}</button><button class="btn-s" data-dx="story">${window.c2Dev&&window.c2Dev.storyOn()?'📖 스토리 진행 ON':'📖 스토리 진행 OFF'}</button></div>
  <div class="devrow">${D}</div></div>`;}
 function devStart(id){G.rpg=false;const d=DUNGEONS.find(x=>x.id===id);G.dg=d;G.mates=d.full?d.need.slice():d.need.slice();G.pets=1;G.run=genRun(d);G.hp=3;G.deaths=0;G.streak=0;G.ei=0;G.done=false;G.first=true;G.b=null;G.pick=null;G.ok=0;G.tot=0;G.okw=0;G.totw=0;G.wrongs=[];G.goldRun=0;G.clearPaid=false;}
 function bindDev(){
@@ -2322,6 +2322,7 @@ function bindDev(){
   if(m==='sc')G.ei=4;if(m==='king')G.ei=G.run.length-3;G.scr='battle';render();});
  document.querySelectorAll('[data-dx]').forEach(b=>b.onclick=()=>{const x=b.dataset.dx;
   if(x==='enc'){window.c2Dev&&window.c2Dev.toggleEnc();render();return;}
+  if(x==='story'){window.c2Dev&&window.c2Dev.toggleStory();render();return;}
   if(x==='gift'){giftDevMake();return;}
   if(x==='stone'){SV.stone=(SV.stone||0)+5;saveNow();render();return;}
   if(x==='gold'){SV.cry+=1000;SV.rg=(SV.rg||0)+1000;saveNow();render();return;}
@@ -2460,7 +2461,7 @@ function ending(){
   sfx('wipe');lines.forEach((l,i)=>endAt(2600+i*3200,()=>{const t=$('etalk');t.innerHTML=`<span>${i===lines.length-1?'':'<b>???</b>: '}${esc(l)}</span>`;t.classList.remove('show');void t.offsetWidth;t.classList.add('show');if(i===1)sfx('crit');}));
   endAt(2600+lines.length*3200+1200,fin);};
  const fin=()=>{endClear();G.endPhase='final';syncBgm();const st=$('endst');st.classList.add('dusk','final','s2','s3');$('eskipw').style.display='none';sfx('bell');};
- const home=SV.mode==='story'&&G.dg?.id==='d6'&&!G.dev;
+ const home=SV.mode==='story'&&G.dg?.id==='d6'&&!(G.dev&&!G.devStory);
  if(home){
    const back=document.createElement('button');
    back.className='next';back.textContent='🏘️ 신택스베리로 귀환';
@@ -4906,7 +4907,7 @@ function preStory(then){const d=G.dg;if(!d||d.daily||d.exp||G.dev||G.rvm)return 
    const all=/^d[1-5]$/.test(d.id)&&n===5?`<div style="margin-top:8px">✨ 다섯 조각이 하나로 합쳐져 <b>피리어드 수정</b>이 빛난다! 멀리서 다크나이트(DK)성의 문이 열리는 소리가 들렸다…</div>`:'';
    const h=document.querySelector('#app .card h2');
    if(h)h.insertAdjacentHTML('afterend',`<div class="card" style="background:var(--bg2);margin:10px 0;border:2px solid #ffe27a55"><b>📖 이야기</b><div class="story" style="margin-top:6px">${t}${shard}${all}</div></div>`);}catch(e){}};
- ending=function(){const d=G.dg;if(d&&d.id==='d6'&&!G.dev&&!sSeen('post_d6')){
+ ending=function(){const d=G.dg;if(d&&d.id==='d6'&&!(G.dev&&!G.devStory)&&!sSeen('post_d6')){
    storyScene([L('sage','프래그먼트가 쓰러지고, 흩어진 조각들이 하나로 모였네. 마지막으로 필요한 건… 문장의 끝에 찍는 <b>마침표(Period, .)</b> 하나뿐일세.'),L('healer','{N}, 마지막 점을 찍어 주세요. 우리 모두의 문장이 여기서 완성돼요!'),L('sage','왕국에 문장이 돌아왔네. 정말 잘 해 주었어, {N}…')],'✨ 마침표를 찍는다',()=>{sMark('post_d6');render();},'nb_d6.jpg');return;}
   /* 엔딩이 열리는 순간 DK성 클리어를 저장 (버튼을 누르지 않고 나가도 DK가 다시 나오지 않게) */
   if(d&&d.id==='d6'&&!G.owFight&&!G.clearPaid&&!SV.cleared.includes('d6')){SV.cleared.push('d6');try{window.sbCampaign?.win('d6');}catch(e){}saveNow();}
@@ -5750,8 +5751,9 @@ window.sbGoHome=function(){G.owDungeon=false;G.owHome=null;G.owAuto=false;G.clea
   if(!G.dev||G.scr!=='dsel'||!window.c2Dev||document.querySelector('#app .devp'))return;
   const c=document.querySelector('#app .card')||document.querySelector('#app');
   const btns=`<select class="btn-s" id="dgosel2" style="max-width:72vw"><option value="">🛠️ 마을·던전 바로 이동…</option>${window.c2Dev.places().map(([id,l])=>`<option value="${id}">${l}</option>`).join('')}</select>`;
-  c.insertAdjacentHTML('afterbegin',`<div class="devp"><b>🛠️ 개발자 이동</b> <div class="devrow">${btns}<button class="btn-s" id="devenc2">${window.c2Dev.encOn()?'⚔️ 적 조우 ON':'🚫 적 조우 OFF'}</button></div></div>`);
+  c.insertAdjacentHTML('afterbegin',`<div class="devp"><b>🛠️ 개발자 이동</b> <div class="devrow">${btns}<button class="btn-s" id="devenc2">${window.c2Dev.encOn()?'⚔️ 적 조우 ON':'🚫 적 조우 OFF'}</button><button class="btn-s" id="devstory2">${window.c2Dev.storyOn()?'📖 스토리 진행 ON':'📖 스토리 진행 OFF'}</button></div></div>`);
   {const q=c.querySelector('#dgosel2');if(q)q.onchange=()=>{if(q.value)window.c2Dev.go(q.value);};}
+  {const t=c.querySelector('#devstory2');if(t)t.onclick=()=>{window.c2Dev.toggleStory();t.textContent=window.c2Dev.storyOn()?'📖 스토리 진행 ON':'📖 스토리 진행 OFF';};}
   const e=c.querySelector('#devenc2');if(e)e.onclick=()=>{window.c2Dev.toggleEnc();e.textContent=window.c2Dev.encOn()?'⚔️ 적 조우 ON':'🚫 적 조우 OFF';};
  };
 })();
