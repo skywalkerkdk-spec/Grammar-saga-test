@@ -777,7 +777,8 @@
   function townFieldActions(body,episode,back) {
     const actions=node('div',undefined,'c2-actions');
     if(chapterWorld)actions.append(button('다른 주민 만나기',()=>chapterWorld.town(episode.id,back)));
-    actions.append(button('다른 마을로 이동',()=>townTravel(episode,back)),button('대화 설정',()=>dialogueSettings(back)));
+    if(!journey())actions.append(button('다른 마을로 이동',()=>townTravel(episode,back)));
+    actions.append(button('대화 설정',()=>dialogueSettings(back)));
     body.append(actions);
   }
 
@@ -863,7 +864,8 @@
   }
 
   function villageField(episode,map) {
-    const tense=episode.id==='tn'&&!!tnGoal();
+    const regional=!!journey()&&!!regionNames[episode.id];
+    const tense=regional||episode.id==='tn'&&!!tnGoal();
     const leave=()=>{closeDialogueIfOpen();G.scr='dsel';render();overworldField();};
     const body=hubPanel(townFor(episode),tense?leave:closeDialogue);
     body.querySelector('button').textContent=tense?'월드맵으로 나가기':'마을 이야기로';
@@ -872,6 +874,7 @@
     let birthday;
     function refresh(){
       notice.replaceChildren();
+      if(regional){regionNotice(body,notice,episode.id,refresh);return;}
       const step=tnStep();
       const goal=tnGoal();
       const toggle=body.querySelector('.c2-field-infobtn');
@@ -896,14 +899,24 @@
       if(step==='done'&&mappedTown('md'))route('모달베일로 걸어가기',()=>overworldField('md_t'));
     }
     if(tense){
-      if(SV.sbWalkBack&&tnReturning())delete SV.sbWalkBack;
+      if(SV.sbWalkBack&&(tnReturning()||regionalReturn()&&episode.id===regionTown()))delete SV.sbWalkBack;
       SV.sbArc.visitedTensefield=true;saveNow();
       body.append(notice);
     }else showTownGuidance(body,episode);
     const targets=residentTargets(episode,index=>`story/maps/villages/${episode.id}-${index}.webp`);
     if(tense)for(const target of targets){
       const resident=episode.residents.find(r=>'npc'+r.index===target.id);
-      target.action=()=>townDialogue(episode,resident,target.image,refresh);
+      target.action=()=>{
+        if(regional&&episode.id===regionTown()&&chapterEvent()){
+          const e=chapterEvent();
+          if(['intro','back'].includes(journey().phase)){regionScene(refresh);return;}
+          const personal=e.opening.find(row=>row.startsWith(resident.index+' '));
+          const hint=[...(personal?[personal]:[]),...e.trail].map(row=>regionLine(e,row));
+          show(e.title,hint,null,null,{dock:true,questTitle:e.title,skip:false});
+          return;
+        }
+        townDialogue(episode,resident,target.image,refresh);
+      };
       if(resident.index===0||resident.index===2||resident.index===3)target.walk=null;
     }
     if (map.exits?.length) {
@@ -911,6 +924,7 @@
       note.setAttribute('role','status');
       body.append(note);
       map.exits.forEach((exit,index)=>targets.push({id:exit.id,label:exit.label,action:()=>{
+        if(regional){overworldField(index===0?undefined:regionTarget());return;}
         if (index===0) leave();
         else if(!chapterWorld?.openRoute(episode.id,exit.id,()=>villageField(episode,map)))
           note.textContent=exit.label+'은(는) 아직 갈 일이 없는 길입니다. 마을 사람들에게 의뢰를 받아 보세요.';
@@ -929,6 +943,7 @@
       birthday=sbDirector(body,map,7);
       tnStory(refresh,birthday);
     }else if(tense&&tnReturning())tnStory(refresh);
+    else if(regional&&episode.id===regionTown())regionScene(refresh);
   }
 
   // ---- 신택스베리(서쪽 왕국 시장 마을): 길드·상점·대장간·물약 가게가 있는 걷기 마을 ----
@@ -1185,6 +1200,421 @@
 
     ]]
   ];
+  // Each record has a town, a combat id and a physical entrance. A return is
+  // committed only on dismissal of the last line, never on a field victory.
+  const regionNames={md:'모달베일',rp:'렐라우드',ps:'패시브 레이크',rv:'웨어포트',sj:'이프헤이븐',cp:'컴페어 힐스'};
+  const regionBook=`
+@md md 3 무너진 다리의 명령
+3 S:The sign V:says O:“You must cross.” / S:표지판에 O:‘반드시 건너시오’라고 V:쓰여 있어요.
+1 S:Two beams V:are C:broken! / S:들보 두 개가 C:부러졌어요!
+나 S:Will V:was C:right. S:The word “not” V:is C:gone. / S:윌이 C:옳았어. S:not이 C:없어졌어.
+?표지판을 가린다~건너편에 신호한다
+인디 S:My coat V:covers O:the sign. / S:내 외투로 O:표지판을 V:가렸어.
+버벨라 S:The children V:see O:our flag. S:They V:have stopped. / S:아이들이 O:깃발을 V:봤어. S:다들 V:멈췄어.
+3 S:Every order V:comes M:from the bell in Modal Valley. / S:모든 명령이 M:모달 계곡의 종에서 V:나와요.
+나 V:Guard O:the bridge. S:We V:will silence O:the bell. / O:다리를 V:지켜 주세요. S:우리가 O:종을 V:멈출게요.
++
+2 S:You V:must not cross! N:Oh, S:I V:can say O:it! / V:건너면 안 돼요! N:와, S:제가 O:그 말을 V:할 수 있어요!
+3 S:Mustar V:released O:the warning. S:Everyone V:is C:safe. / S:머스타가 O:경고를 V:풀어 줬군요. S:모두 C:무사해요.
+@md pf 0 십 년째 도착하는 편지
+0 S:This letter V:came M:across the bridge. S:I V:get O:it M:every morning. / S:이 편지는 M:다리 건너에서 V:왔단다. M:매일 아침 O:같은 걸 V:받아.
+나 S:It V:says O:“I have waited for ten years.” / O:‘십 년 동안 기다려 왔어요’라고 V:쓰여 있어요.
+0 S:I V:thought O:the wait was over. / S:난 O:기다림이 끝났다고 V:생각했어.
+?소인의 날짜를 비교한다~봉투의 모래를 살핀다
+옥시 S:The dates V:change. S:The message V:stays C:the same. / S:날짜는 V:바뀌어. S:내용은 C:그대로야.
+오브 S:This sand V:sticks M:to my gloves. S:It V:is C:hot! / S:모래가 M:장갑에 V:붙네. V:뜨거워!
+2 S:The postmark V:shows O:a well in Perfect Desert. / S:소인에 O:퍼펙트 사막의 우물이 V:찍혀 있어요.
+나 S:Someone V:is still waiting M:there. / S:누군가 M:거기서 V:아직 기다리고 있어.
++
+0 S:The last line V:has changed. S:It V:says O:“I am home.” / S:마지막 줄이 V:바뀌었어. O:‘집에 왔어요’라고 V:쓰여 있구나.
+2 S:Someone V:is knocking! N:Grandma, V:open O:the door! / S:누가 V:노크해요! N:할머니, O:문을 V:열어 보세요!
+@md pc 1 움직이는 그림
+1 S:Our guest V:brought O:two sketches from Participle Canyon. / S:손님이 O:파티서플 협곡 그림 두 장을 V:가져왔어요.
+컴플리 S:One V:shows O:falling rocks. S:The other V:shows O:fallen rocks. / S:한 장엔 O:떨어지는 바위가 V:보여. S:다른 장엔 O:이미 떨어진 바위가 V:있어.
+1 S:My crew V:is working M:below that cliff! / S:우리 작업반이 M:그 절벽 아래에서 V:일하고 있어요!
+?그림 속 먼지를 본다~협곡의 메아리를 듣는다
+옥시 S:Dust V:is rising M:behind the workers. / S:먼지가 M:인부들 뒤에서 V:일고 있어.
+오브 S:I V:hear O:rocks OC:hitting the ground! / O:돌이 OC:땅에 부딪히는 소리가 V:들려!
+나 S:The rocks V:are still falling. V:Take O:the lower path! / S:바위가 V:아직 떨어지고 있어. O:아랫길로 V:가자!
++
+1 S:Every worker V:is C:back. S:One V:found O:a brass key. / S:인부들이 C:모두 돌아왔어요. S:한 사람이 O:황동 열쇠를 V:찾았어요.
+디렉 S:Two names V:are carved M:on it. / S:두 이름이 M:거기에 V:새겨져 있어.
+@md pn 2 내 것이라는 두 사람
+2 S:This key V:is C:mine. S:The foreman V:says O:it is his. / S:이 열쇠는 C:제 거예요. S:반장님은 O:자기 거라고 V:하세요.
+1 S:It V:opens O:my toolbox. S:I V:can prove O:it. / O:내 공구함을 V:열 수 있어요. V:증명해 보죠.
+오브 S:It V:fits O:both locks! / O:두 자물쇠에 다 V:맞아!
+?열쇠의 각인을 문지른다~두 상자의 바닥을 비교한다
+인디 S:A third name V:appears M:under the first two. / S:세 번째 이름이 M:두 이름 아래에 V:나타나.
+디렉 S:Both boxes V:bear O:the same stamp. / S:두 상자에 O:똑같은 도장이 V:있어.
+3 S:The old registry V:is M:in the Pronoun ruins. V:Find O:the original owner. / S:옛 장부는 M:프로나운 마을 유적에 V:있어요. O:원래 주인을 V:찾아 주세요.
++
+2 S:The key V:is C:ours! S:We V:share O:the rescue kit! / S:열쇠는 C:우리 거예요! S:우리가 O:구조 도구를 V:함께 쓰는 거였어요!
+1 M:Then S:we V:can open O:the emergency chest. / M:그럼 S:우리가 O:비상 상자를 V:열 수 있겠군요.
+@md iv 2 입을 열지 못한 전령
+2 S:I V:need O:to warn the forest guards. N:But… / O:숲지기들에게 경고를 V:해야 하는데… N:그런데…
+나 S:What V:is C:wrong? / S:무슨 일이 C:있어?
+2 S:The grammar V:is C:too hard. S:I V:am C:afraid to speak. / S:문법이 C:너무 어려워요. S:전 C:말하기가 무서워요.
+?짧은 문장부터 시작한다~같이 소리 내어 읽는다
+나 V:Try O:three words. S:We V:need O:help. / O:세 단어만 V:해 봐. S:우리는 O:도움이 V:필요해.
+버벨라 S:We V:can read M:together. S:We V:need O:help! / M:함께 V:읽자. S:우리에게 O:도움이 V:필요해!
+2 S:We V:need O:help! S:The signal fire V:is C:out M:on Verbal Heights! / S:우리는 O:도움이 V:필요해요! M:버벌 고원에서 S:봉홧불이 C:꺼졌어요!
+나 S:You V:did O:it. S:We V:will light O:the fire. / S:네가 V:해냈어. S:우리가 O:불을 V:밝힐게.
++
+다크나이트 S:Vesper V:hid O:the page M:at the forest altar. S:She V:protected O:it. / S:베스퍼는 O:페이지를 M:숲의 제단에 V:숨겼다. S:그녀는 O:그걸 V:지킨 거다.
+2 S:The guards in Relawood V:have answered! S:A child V:is C:missing! / S:렐라우드 숲지기들이 V:응답했어요! S:아이가 C:실종됐대요!
+@rp rp 0 빨간 망토를 입은 아이
+0 S:Two children V:took O:different paths. S:Only one V:came back. / S:두 아이가 O:서로 다른 길로 V:갔어요. S:한 명만 V:돌아왔어요.
+3 S:I V:saw O:the child who wore a red cape. / S:전 O:빨간 망토를 입은 아이를 V:봤어요.
+0 S:That V:is C:the child we need! / S:그 아이가 C:우리가 찾는 아이예요!
+?가시덤불을 살핀다~아이의 노래를 따라 부른다
+옥시 S:A red thread V:hangs M:on a thorn. / S:빨간 실이 M:가시에 V:걸려 있어.
+버벨라 S:A small voice V:answers M:from the trees. / S:작은 목소리가 M:나무 사이에서 V:답해.
+0 S:That trail V:leads M:into Relative Forest. V:Follow O:the red markers. / S:그 길이 M:렐러티브 숲으로 V:이어져요. O:빨간 표식을 V:따라가세요.
++
+0 S:You V:found O:her! S:She V:will not let go of O:my hand. / O:아이를 V:찾았군요! S:아이가 O:제 손을 V:놓지 않네요.
+3 S:Her cape V:has O:a black handprint. / S:망토에 O:검은 손자국이 V:있어요.
+@rp hideout_black_hand 3 가면의 창고
+1 S:Four pages V:show O:the same handprint. / S:네 페이지에 O:같은 손자국이 V:있어요.
+인디 S:Each finger V:points M:to a different tree. / S:손가락마다 M:다른 나무를 V:가리켜.
+?손자국을 겹친다~망토를 등불에 비춘다
+나 S:The thumbs V:form O:a door. / S:엄지 자국이 O:문 모양을 V:만들어.
+옥시 S:The cloth V:reveals O:a hidden doorway. / S:천에 O:숨은 문이 V:드러나.
+3 S:Raven V:stores O:his masks M:under the forest gate. / S:레이븐이 O:가면을 M:숲 입구 밑에 V:숨겨 뒀어요.
++
+1 S:Raven V:wanted O:to hide the children from the Order. / S:레이븐은 O:교단에서 아이들을 숨겨 주고 V:싶었대요.
+컴플리 S:He V:took O:their names M:instead. / M:그런데 오히려 S:그는 O:아이들의 이름을 V:빼앗았지.
+@rp ng 1 이름 없는 축제
+1 S:The festival list V:is C:blank. S:The children V:have lost O:their names. / S:축제 명단이 C:비었어요. S:아이들이 O:이름을 V:잃었어요.
+0 S:The girl V:remembers O:a song about a bell. / S:그 아이는 O:종에 관한 노래를 V:기억해요.
+?노래의 빈칸을 채운다~종에 적힌 글자를 읽는다
+나 S:A bell V:is C:a thing. S:A name V:is C:a noun. / S:종은 C:사물이지. S:이름은 C:명사야.
+디렉 S:The bell V:lists O:people, places and things. / S:종에 O:사람과 장소와 사물이 V:적혀 있어.
+1 S:The names V:are trapped M:in the old Noun ruins. / S:이름들이 M:노운 마을 유적에 V:갇혀 있어요.
++
+0 S:She V:just called O:her brother M:by name! / S:아이가 O:동생을 M:이름으로 V:불렀어요!
+다크나이트 S:The library gate V:leads M:to the sanctuary. V:Trust O:no copied message. / S:도서관의 문은 M:성역으로 V:이어진다. O:베낀 전갈은 V:믿지 마라.
+@rp rs 2 바뀐 구조 신호
+2 S:The girl V:said O:“Wait for me.” / S:아이가 O:‘나를 기다려 줘’라고 V:했어요.
+3 S:The messenger V:said O:she wanted us to leave! / S:전령은 O:우리가 떠나길 아이가 원한다고 V:했죠!
+?원문과 사본을 맞춘다~전령의 이동 경로를 묻는다
+인디 S:The copy V:has O:fresh ink. / S:사본에 O:새 잉크가 V:묻어 있어.
+나 S:He V:stopped M:at the harbor. / S:그는 M:항구에서 V:멈췄어.
+1 S:All copies V:come M:from Speech Harbor. V:Stop O:the next dispatch! / S:모든 사본은 M:화법 항구에서 V:와요. O:다음 발송을 V:막아 주세요!
++
+2 S:The real message V:says O:“A thief was seen at Passive Lake.” / S:진짜 전갈에는 O:‘패시브 레이크에서 도둑이 목격됐다’고 V:쓰여 있어요.
+나 S:Who V:saw O:the thief? S:The message V:never says. / S:누가 O:도둑을 V:봤지? S:전갈엔 V:안 나와.
+@ps ps 2 도둑으로 몰린 청소부
+2 S:The silver cup V:was stolen. S:Done V:was seen M:near the lake. / S:은잔이 V:도난당했어요. S:던이 M:호숫가에서 V:목격됐어요.
+3 S:I V:was cleaning O:the steps! / S:저는 O:계단을 V:청소하고 있었어요!
+컴플리 S:Nobody V:said O:Done took the cup. / S:아무도 O:던이 잔을 가져갔다고 V:말하지 않았어.
+?계단 아래를 살핀다~목격자의 위치를 확인한다
+나 S:The tracks V:end M:at the water. / S:발자국이 M:물가에서 V:끝나.
+버벨라 S:The witness V:could only see O:a reflection. / S:목격자는 O:물에 비친 모습만 V:볼 수 있었어.
+3 S:Something V:is shining M:under the lake gate. / S:뭔가 M:호수 관문 밑에서 V:빛나요.
++
+2 S:The cup V:was carried away M:by the current. N:Done, S:I V:am C:sorry. / S:잔은 M:물살에 V:떠내려갔군요. N:던, C:미안해요.
+3 S:There V:is S:a map M:inside the cup! / M:잔 안에 S:지도가 V:있어요!
+@ps ot 1 물 위에 그린 길
+1 S:The map V:says O:“Go under the bridge.” S:Our boat V:is C:too tall. / S:지도엔 O:‘다리 밑으로 가시오’라고 V:적혀 있어요. S:배가 C:너무 높아요.
+0 S:The bridge V:has O:no marks. S:The boat V:has O:three. / S:다리에는 O:표시가 V:없어요. S:배에는 O:세 개가 V:있어요.
+?지도를 뒤집는다~돛대의 눈금을 읽는다
+디렉 S:An arrow V:points M:along the shore. / S:화살표가 M:해안을 따라 V:뻗어 있어.
+인디 S:The third mark V:matches O:the low tide line. / S:세 번째 표시가 O:썰물 때의 수위와 V:맞아.
+1 S:We V:can walk M:along Preposition Causeway M:at low tide. / M:썰물 때 M:전치사 섬길을 따라 V:걸어갈 수 있어요.
++
+1 S:The ship V:passed M:under the bridge M:at low tide! / S:배가 M:썰물 때 다리 아래로 V:지나갔어요!
+0 S:The sailors V:heard O:someone OC:cry for help M:in the woods. / S:선원들이 M:숲에서 O:누군가 OC:살려 달라고 외치는 걸 V:들었대요.
+@ps pe 0 숲이 흉내 낸 목소리
+0 S:I V:heard O:my son OC:call my name. S:He V:was M:beside me. / S:저는 O:아들이 OC:절 부르는 소리를 V:들었어요. S:아이는 M:제 옆에 V:있었는데요.
+나 S:What V:made O:the trees OC:speak? / S:무엇이 O:나무들을 OC:말하게 V:했지?
+?메아리 사이를 센다~잎사귀가 떠는 방향을 본다
+오브 S:The voice V:repeats M:every seven seconds. / S:목소리가 M:7초마다 V:반복돼.
+옥시 S:Only one branch V:moves M:without wind. / S:가지 하나만 M:바람도 없이 V:움직여.
+다크나이트 V:Remember O:Vesper. V:Search O:the altar in Causative Wood. / O:베스퍼를 V:기억해라. O:코저티브 숲의 제단을 V:뒤져라.
++
+0 S:The voices V:have stopped. S:My son V:can sleep M:again. / S:목소리가 V:멎었어요. S:아이가 M:다시 V:잠들 수 있어요.
+옥시 S:Vesper V:left O:a tuning fork M:under the page. / S:베스퍼가 O:소리굽쇠를 M:페이지 밑에 V:남겼어.
+@ps hideout_false_tongue 3 메아리의 전당
+3 S:The fork V:rings M:near the lake. S:Five voices V:answer. / S:소리굽쇠가 M:호숫가에서 V:울려요. S:다섯 목소리가 V:대답해요.
+버벨라 S:Mendax V:copied O:the voices of five guardians. / S:멘닥스가 O:수호자 다섯의 목소리를 V:베꼈어.
+?낮은 음을 낸다~소리굽쇠를 물에 댄다
+나 S:A hidden stair V:shakes. / S:숨겨진 계단이 V:흔들려.
+디렉 S:The ripples V:reveal O:steps. / S:물결이 O:계단을 V:드러내.
+3 S:The hall V:is M:below the lake gate. V:Stop O:the false voices. / S:전당은 M:호수 관문 아래에 V:있어요. O:가짜 목소리를 V:막아 주세요.
++
+3 S:One message V:was C:real. S:A boat V:is drifting M:near Whereport. / S:전갈 하나는 C:진짜였어요. S:배가 M:웨어포트 근처에서 V:표류하고 있어요.
+나 S:Its captain V:needs O:a lighthouse. V:Pack O:the lanterns! / S:선장에게 O:등대가 V:필요해. O:등불을 V:챙기자!
+@rv rv 0 등대가 있던 곳
+0 S:I V:know O:the place where the lighthouse stood. S:It V:is C:empty. / S:나는 O:등대가 있던 곳을 V:알아요. S:그곳은 C:텅 비었어요.
+1 S:The ship V:needs O:our light M:before sunset! / S:그 배에는 M:해가 지기 전에 O:우리 불빛이 V:필요해요!
+?낡은 항해 일지를 읽는다~바닷새의 둥지를 찾는다
+나 S:The log V:mentions O:a tower by the harbor gate. / S:일지에 O:항구 관문 옆 탑이 V:나와.
+옥시 S:The gulls V:circle M:above an invisible tower. / S:갈매기들이 M:보이지 않는 탑 위를 V:돌아.
+0 V:Take O:this lens M:to Relative Adverb Harbor. S:It V:will restore O:the light. / O:이 렌즈를 M:관계부사 항구로 V:가져가세요. S:렌즈가 O:빛을 V:되살릴 거예요.
++
+1 S:The captain V:sees O:us! S:The ship V:is turning. / S:선장이 O:우리를 V:봤어요! S:배가 V:방향을 바꿔요.
+3 S:His flag V:says O:“Raise the bridge.” / S:신호기에 O:‘다리를 올려라’라고 V:쓰여 있어요.
+@rv cj 3 동시에 울린 두 종
+3 S:The bridge V:must rise M:for boats. S:It V:must stay down M:for carts. / M:배를 위해 S:다리를 V:올려야 해요. M:수레를 위해서는 S:다리를 V:내려 둬야 하죠.
+오브 S:The order V:says O:“Boats AND carts.” N:At once? / S:명령서엔 O:‘배와 수레’라고 V:쓰여 있어. N:동시에?
+?수레를 먼저 세운다~배에 대기 신호를 보낸다
+컴플리 S:The carts V:have stopped. S:The ship V:can pass. / S:수레가 V:멈췄어. S:배가 V:지나갈 수 있어.
+버벨라 S:The ship V:will wait M:until the carts pass. / S:배는 M:수레가 지나갈 때까지 V:기다릴 거야.
+3 V:Reset O:the signal M:at Conjunction Bridge. V:Use O:“before” and “after.” / M:컨정션 다리에서 O:신호를 V:고쳐 주세요. O:‘전에’와 ‘후에’를 V:써 보세요.
++
+0 S:The ship V:has docked M:safely. / S:배가 M:무사히 V:정박했어요.
+2 S:The captain V:just shouted O:“Break a leg!” / S:선장이 O:‘다리를 부러뜨려!’라고 V:외쳤어요!
+@rv id 2 다리를 부러뜨리라고?
+2 S:He V:wants O:me OC:to break my leg! / S:그 사람이 O:내가 OC:다리를 부러뜨리길 V:원해요!
+인디 S:He V:said O:it M:before your show. S:It V:means O:“Good luck!” / M:공연 전에 O:그 말을 V:했잖아. O:‘행운을 빌어’라는 V:뜻이야!
+?공연 초대장을 살핀다~선장의 몸짓을 따라 한다
+나 S:The ticket V:shows O:a smiling actor. / S:표에는 O:웃는 배우가 V:그려져 있어.
+오브 S:He V:is bowing M:to the audience! / S:선장이 M:관객에게 V:인사하잖아!
+2 S:The interpreter V:is trapped M:at Idiom Harbor. V:Bring O:her OC:back! / S:통역사가 M:이디엄 항구에 V:갇혔어요. O:그분을 OC:다시 V:데려와 주세요!
++
+2 S:She V:translated O:the captain’s warning. S:Inversion Castle V:is C:sealed. / S:통역사가 O:선장의 경고를 V:통역했어요. S:인버전 성은 C:봉인됐대요.
+다크나이트 V:Leave O:that gate OC:shut. S:You V:need O:two more seals. / O:그 문은 OC:닫힌 채로 V:둬라. O:인장 두 개가 더 V:필요하다.
+@rv hideout_broken_quill 1 잉크의 금고
+1 S:The captain’s log V:has O:a torn corner. / S:선장의 일지에 O:찢어진 모서리가 V:있어요.
+디렉 S:It V:fits O:the sketch from the canyon! / S:그게 O:협곡에서 가져온 그림에 V:딱 맞아!
+?찢어진 선을 따라 접는다~등대 불빛에 비춘다
+나 S:The paper V:forms O:a key. / S:종이가 O:열쇠 모양이 V:돼.
+옥시 S:The ink V:reveals O:a keyhole. / S:잉크가 O:열쇠 구멍을 V:드러내.
+1 S:Palim V:keeps O:the stolen endings M:below our lighthouse. / S:팔림이 O:훔친 결말을 M:우리 등대 밑에 V:보관해요.
++
+1 S:The missing ending V:mentions O:a wish in Ifhaven. / S:사라졌던 결말에 O:이프헤이븐의 소원이 V:나와요.
+다크나이트 S:Corectus V:changed O:one line M:three centuries ago. V:Find O:the original. / S:코렉투스가 O:한 줄을 M:300년 전에 V:바꿨다. O:원문을 V:찾아라.
+@sj sj 2 날개 없는 소원
+2 M:If I had wings, S:I V:would fly M:home. / M:내게 날개가 있다면 S:난 M:집으로 V:날아갈 텐데.
+0 S:She V:says O:that M:every night. S:Her home V:is M:next door. / S:아이는 O:그 말을 M:매일 밤 V:해요. S:집은 M:바로 옆인데요.
+?위샤의 꿈을 그려 본다~창밖의 그림자를 살핀다
+버벨라 S:The house in her dream V:floats M:above the citadel. / S:꿈속의 집이 M:성채 위에 V:떠 있어.
+나 S:Her shadow V:has O:wings. S:It V:points M:to the citadel. / S:그림자에는 O:날개가 V:있어. S:그림자가 M:성채를 V:가리켜.
+0 S:Wishra V:has confused O:dreams and memories. V:Wake O:her M:at the citadel! / S:위슈라가 O:꿈과 기억을 V:뒤섞었어요. M:성채에서 O:여왕을 V:깨워 주세요!
++
+2 S:I V:remember O:my real wish. S:I V:wanted O:to help an injured bird. / S:전 O:진짜 소원이 V:기억나요. O:다친 새를 돕고 V:싶었어요.
+0 S:Its leg V:carries O:a tiny scroll. / S:새의 다리에 O:작은 두루마리가 V:달려 있어요.
+@sj d7 3 끝나지 않은 약속
+3 S:The scroll V:says O:“I promise to…” S:The rest V:is C:missing. / S:두루마리에 O:‘나는 …하기로 약속한다’라고 V:적혀 있어요. S:뒷부분이 C:없어요.
+컴플리 S:A promise V:needs O:an action. / S:약속에는 O:행동이 V:필요해.
+?새의 발찌를 푼다~두루마리를 펼쳐 빛에 댄다
+인디 S:The band V:bears O:the temple seal. / S:발찌에 O:신전 인장이 V:찍혀 있어.
+옥시 S:A temple V:appears M:behind the ink. / S:신전이 M:잉크 뒤에 V:나타나.
+3 S:The Infinitive Temple V:holds O:the missing verb. / S:인피니티브 신전에 O:사라진 동사가 V:있어요.
++
+2 S:I V:promise O:to return. N:That was it! / S:나는 O:돌아오기로 V:약속한다. N:그거였어요!
+0 S:The bird V:flew M:toward Be Meadow. / S:새가 M:비 초원 쪽으로 V:날아갔어요.
+@sj g1 0 다시 만난 비이
+0 S:Bee V:sent O:a white feather. S:It V:is C:a distress signal. / S:비이가 O:하얀 깃털을 V:보냈어요. S:그건 C:구조 신호예요.
+나 S:We V:already have O:his page. M:This time S:he V:needs O:our help. / S:우리는 O:비이의 페이지를 V:이미 얻었어. M:이번엔 S:비이에게 O:도움이 V:필요해.
+?깃털 끝의 밀랍을 본다~비이의 페이지를 펼친다
+옥시 S:The wax V:holds O:a tiny footprint. / S:밀랍에 O:작은 발자국이 V:남았어.
+버벨라 S:A nest V:appears M:beside Bee’s name. / S:둥지가 M:비이의 이름 옆에 V:나타나.
+2 S:The Order V:has surrounded O:the nest. V:Help O:Bee OC:protect the chicks! / S:교단이 O:둥지를 V:포위했어요. O:비이가 OC:새끼들을 지키도록 V:도와주세요!
++
+2 S:The family V:is C:together again! S:Bee V:sent IO:us DO:the first seal. / S:새 가족이 C:다시 모였어요! S:비이가 IO:우리에게 DO:첫 번째 인장을 V:보냈어요.
+3 S:The second seal V:is C:the prize at Compare Hills. / S:두 번째 인장은 C:컴페어 힐스 대회의 상품이에요.
+@cp cp 0 결승선이 달아난 날
+0 S:I V:ran M:faster than yesterday. S:The finish line V:moved M:even faster! / S:전 M:어제보다 빨리 V:달렸어요. S:결승선이 M:더 빨리 V:움직였어요!
+3 S:The fastest runner V:is C:last. S:Everyone V:is C:exhausted. / S:가장 빠른 선수가 C:꼴찌예요. S:모두 C:지쳤어요.
+?발자국 수를 비교한다~결승선의 그림자를 잰다
+디렉 S:The footprints V:stop M:at the hill. / S:발자국이 M:언덕에서 V:끊겨.
+나 S:The shadow V:stretches M:from the hilltop. / S:그림자가 M:언덕 꼭대기에서 V:뻗어 와.
+3 S:Maximus V:moves O:the line M:from Comparative Hill. V:Break O:his curse! / S:막시무스가 O:결승선을 M:컴패러티브 언덕에서 V:움직여요. O:저주를 V:풀어 주세요!
++
+0 S:We V:crossed O:the line M:together. S:We V:all won! / M:함께 O:결승선을 V:넘었어요. S:우리 모두 V:이겼어요!
+다크나이트 V:Get M:behind me! S:That chain V:is moving! / M:내 뒤로 V:와라! S:저 사슬이 V:움직인다!
+@cp hideout_iron_chain 1 사슬의 요새
+다크나이트 S:I V:owe IO:you DO:my freedom. M:Today S:I V:repay O:that debt. / S:난 IO:너희에게 DO:자유를 V:빚졌다. M:오늘 S:내가 O:그 빚을 V:갚겠다.
+1 S:Ferron V:chained O:the prize M:to the hill gate. / S:페론이 O:상품을 M:언덕 관문에 V:묶었어요.
+?사슬의 고리를 센다~다크나이트에게 문양을 보여 준다
+인디 S:Three links V:match O:our evidence. / S:고리 세 개가 O:우리 증거와 V:일치해.
+다크나이트 S:That mark V:opens O:the fortress. / S:그 표식이 O:요새를 V:연다.
+나 V:Follow O:the chain M:under the hill. / O:사슬을 M:언덕 아래까지 V:따라가자.
++
+1 S:The chest V:is C:open. S:The prize V:is C:a seed! / S:상자가 C:열렸어요. S:상품이 C:씨앗이에요!
+3 S:It V:needs O:running water. / S:씨앗에는 O:흐르는 물이 V:필요해요.
+@cp d8 2 달리는 물의 수수께끼
+2 S:I V:tried O:running with a bucket. S:Nothing V:happened. / S:저는 O:물통을 들고 달려 V:봤어요. S:아무 일도 V:없었어요.
+오브 S:Running V:is C:fun. N:But S:running water V:means O:a stream! / S:달리기는 C:재밌지. N:하지만 S:흐르는 물은 O:시냇물을 V:뜻해!
+?씨앗을 물에 띄운다~뿌리가 향하는 곳을 본다
+나 S:The seed V:floats M:upstream. / S:씨앗이 M:상류로 V:떠올라.
+옥시 S:The roots V:point M:to the forest. / S:뿌리가 M:숲 쪽을 V:가리켜.
+2 S:The stream V:starts M:in Gerund Wood. V:Clear O:the spring. / S:개울은 M:제룬드 숲에서 V:시작해요. O:샘을 V:뚫어 주세요.
++
+2 S:The seed V:has opened! S:It V:holds O:a tiny boat. / S:씨앗이 V:열렸어요! S:안에 O:작은 배가 V:들어 있어요.
+1 S:A proverb V:is carved M:on its side. / S:속담이 M:옆면에 V:새겨져 있네요.
+@cp pv 1 한 배를 젓는 법
+1 M:“Where N:there V:is S:a will, N:there V:is S:a way.” / S:뜻이 V:있는 M:곳에 S:길이 V:있다.
+오브 S:The boat V:has O:no oars. S:My will V:is C:strong enough! / S:배에 O:노가 V:없어. S:내 의지는 C:충분히 강한데!
+?함께 밀어 본다~배를 뒤집어 본다
+컴플리 S:Two hidden oars V:slide M:out. / S:숨은 노 두 개가 M:밖으로 V:미끄러져 나와.
+나 S:Two oars V:are tied M:under the boat. / S:노 두 개가 M:배 밑에 V:묶여 있어.
+3 S:Both rowers V:must work M:together. V:Reach O:Proverb Island. / S:두 사람이 M:함께 V:노를 저어야 해요. O:속담 섬에 V:도착하세요.
++
+0 S:We V:won O:the second seal M:together. / S:우리가 O:두 번째 인장을 M:함께 V:얻었어요.
+다크나이트 V:Return M:to Whereport. S:The two seals V:will open O:Inversion Castle. / M:웨어포트로 V:돌아가라. S:두 인장이 O:인버전 성을 V:열 것이다.
+@rv sx 3 거꾸로 읽는 성문
+3 S:The seals V:fit. S:The door V:still refuses O:to open. / S:인장은 V:맞아요. S:문은 O:열리기를 V:거부하네요.
+다크나이트 M:Only then V:will S:the gate V:open. V:Read O:the first line. / M:그때야 S:문이 V:열리리라. O:첫 줄을 V:읽어라.
+?비문을 아래에서 읽는다~거울로 비춰 본다
+디렉 S:The words V:change M:in reverse order. / S:단어들이 M:역순으로 V:바뀌어.
+옥시 S:A command V:appears M:in the glass. / S:명령문이 M:거울에 V:나타나.
+나 V:Call O:each other M:by name. M:Only then V:will S:the gate V:open! / M:이름으로 O:서로를 V:불러. M:그때야 S:문이 V:열릴 거야!
+다크나이트 S:I V:will hold O:the gate. V:Keep calling O:each other! / S:내가 O:문을 V:지키겠다. O:서로를 V:계속 불러라!
++
+나 S:The last page V:is C:back. S:The original message V:says O:“Until I return.” / S:마지막 페이지가 C:돌아왔어. S:원문에는 O:‘내가 돌아올 때까지’라고 V:적혀 있어.
+1 S:The copy V:says O:“Never again.” S:Who V:changed O:it? / S:사본에는 O:‘다시는’이라고 V:쓰여 있어요. S:누가 O:그걸 V:바꿨죠?
+@rv hideout_silent_order 1 하나의 목소리 예배당
+1 S:This ink V:matches O:the assistant librarian’s notes. / S:이 잉크는 O:부사서의 기록과 V:일치해요.
+다크나이트 S:Absol V:guards O:the last witness M:below Inversion Castle. / S:앱솔은 O:마지막 증인을 M:인버전 성 아래에서 V:지키고 있다.
+?원문을 소리 내어 읽는다~동료의 이름을 부른다
+버벨라 S:I V:hear O:another voice OC:answering. / S:난 O:다른 목소리가 OC:대답하는 걸 V:들었어.
+컴플리 S:That voice V:is C:Silentius! / S:저 목소리는 C:사일렌티우스야!
+나 V:Break O:the silence. V:Free O:the witness! / O:침묵을 V:깨자. O:증인을 V:풀어 주자!
++
+1 S:The witness V:named O:Corectus. S:He V:was C:the assistant librarian. / S:증인이 O:코렉투스를 V:지목했어요. S:그가 C:부사서였어요.
+다크나이트 V:Speak M:clearly. S:Miscom V:twists O:every doubtful word. / M:분명하게 V:말해라. S:미스콤은 O:애매한 말 하나하나를 V:뒤튼다.
+나 S:We V:have O:all eighteen pages. V:Open O:the sanctuary! / S:우리는 O:열여덟 페이지를 모두 V:모았어. O:성역을 V:열자!
+`.trim().split(/^@/m).filter(Boolean).map(block=>{
+    const [header,...rows]=block.trim().split('\n');
+    const [town,id,npc,...words]=header.split(' ');
+    const gate=({hideout_black_hand:'rp',hideout_false_tongue:'ps',hideout_broken_quill:'rv',hideout_iron_chain:'cp',hideout_silent_order:'sx'})[id]||id;
+    const split=rows.indexOf('+'),q=rows.findIndex(x=>x.startsWith('?'));
+    return {town,id,gate,npc:+npc,title:words.join(' '),opening:rows.slice(0,q),choices:rows[q].slice(1).split('~'),
+      answers:rows.slice(q+1,q+3),trail:rows.slice(q+3,split),ending:rows.slice(split+1)};
+  });
+  function journey(){
+    if(tnStep()!=='arrived')return null;
+    return SV.sbArc.journey ||= {index:0,phase:'intro'};
+  }
+  function chapterEvent(){return regionBook[journey()?.index];}
+  function regionTown(){return chapterEvent()?.town||'rv';}
+  function regionPlace(e){return e.id===e.gate?window.chapterFields.world.sites[e.gate].ko:e.title;}
+  function regionGoal(){
+    const j=journey(),e=chapterEvent();
+    if(!j)return '';
+    if(!e)return '웨어포트 · 침묵의 성역';
+    const town=regionNames[e.town];
+    return j.phase==='back'?town+'로 돌아가 사건 마무리하기':j.phase==='travel'?town+'에서 단서 확인하기':
+      j.phase==='out'?regionPlace(e)+' 공략 · '+e.title:town+' · '+e.title;
+  }
+  function regionalReturn(id){
+    const e=chapterEvent();
+    return !!e&&journey().phase==='back'&&(!id||e.id===id);
+  }
+  function regionTarget(){
+    const e=chapterEvent();
+    return e&&journey().phase==='out'?e.gate:regionTown()+'_t';
+  }
+  function regionLine(e,row){
+    const space=row.indexOf(' '),who=row.slice(0,space);
+    const [en,ko]=row.slice(space+1).split(' / ');
+    const npc=/^\d$/.test(who)?episodes.get(e.town).residents.find(r=>r.index===+who):null;
+    const line=sbLine(npc?.name||who,en,'1:'+ko);
+    if(npc)line.portrait='art/npc/face/npc_'+e.town+'_o'+who+'.webp';
+    return line;
+  }
+  // The selected clue is acknowledged after the walk back, including after a reload.
+  const regionEcho={
+    md:['2 S:The children V:made IO:you DO:a new coat. / S:아이들이 IO:당신에게 DO:새 외투를 V:만들어 줬어요.',
+        '2 S:We V:kept O:your flag M:above the bridge. / S:우리는 O:그 깃발을 M:다리 위에 V:걸어 뒀어요.'],
+    rp:['0 S:I V:fixed O:the tear in her red cape. / S:제가 O:빨간 망토의 찢어진 곳을 V:기웠어요.',
+        '0 S:She V:is still singing O:your song. / S:아이는 O:당신의 노래를 V:아직 부르고 있어요.'],
+    ps:['3 S:Those tracks V:belonged M:to a duck! / S:그 발자국은 C:오리의 것이었어요!',
+        '3 S:The witness V:saw O:my reflection M:again. / S:목격자가 O:물에 비친 제 모습을 M:다시 V:봤대요.'],
+    rv:['0 S:The log V:has O:a new entry. N:Safe at last! / S:항해 일지에 O:한 줄이 V:추가됐어요. N:드디어 무사 도착!',
+        '0 S:The gulls V:are nesting M:on the tower again. / S:갈매기가 M:다시 탑에 V:둥지를 틀어요.'],
+    sj:['2 S:I V:will keep O:your drawing M:above my bed. / S:제가 O:그 그림을 M:침대 위에 V:걸어 둘게요.',
+        '2 S:My shadow V:has O:two feet M:again! / S:제 그림자에 M:다시 O:두 발이 V:생겼어요!'],
+    cp:['3 S:We V:marked O:the finish M:with those footprints. / S:우리는 M:그 발자국으로 O:결승선을 V:표시했어요.',
+        '3 S:The shadow V:stays M:in one place now. / S:그림자가 M:이제 한곳에 V:머물러요.']
+  };
+  function regionReport(e){
+    const ep=episodes.get(e.id),lair=hideoutDungeons.get(e.id);
+    if(ep&&e.id!=='g1')return regionLine(e,'나 S:We V:recovered O:the '+ep.page_name_en+'! / S:우리가 O:'+ep.page_name+'를 V:되찾았어!');
+    if(lair)return regionLine(e,'나 S:We V:defeated O:'+lair.lair.boss.name_en+'! / S:우리가 O:'+lair.lair.boss.name_ko+(/(멘닥스|레이븐|페론|팔림|앱솔)$/.test(lair.lair.boss.name_ko)?'을':'를')+' V:물리쳤어!');
+    return null;
+  }
+  function registerEvidence(id){
+    if(episodes.has(id)){
+      worldProgress().flags[id+'_infiltration_verified']=true;
+      if(!episodeState(id).registered)update(id,{accepted:true,rewardClaimed:true,registered:true});
+    }
+    const hide=hideoutDungeons.get(id);
+    if(hide)worldProgress().flags[hide.lair.reward.id]=true;
+  }
+  function finishRegion(e,refresh){
+    const j=journey();
+    if(!j||chapterEvent()!==e||j.phase!=='back'||!SV.cleared.includes(e.id))return;
+    j.index++;
+    j.phase=chapterEvent()&&chapterEvent().town!==e.town?'travel':'intro';
+    delete j.choice;
+    registerEvidence(e.id);
+    saveNow();refresh();
+    if(chapterEvent()&&j.phase==='intro')regionScene(refresh);
+  }
+  function regionScene(refresh){
+    const j=journey(),e=chapterEvent();
+    if(!e||!['intro','back'].includes(j.phase))return;
+    const phase=j.phase,read=row=>regionLine(e,row);
+    const lines=(phase==='back'?e.ending:e.opening).map(read);
+    if(phase==='back'){
+      const echo=regionEcho[e.id]?.[j.choice];
+      if(echo)lines.splice(1,0,read(echo));
+      const report=regionReport(e);
+      if(report)lines.unshift(report);
+    }else{
+      const at=lines.length;
+      lines[at-1].responses=e.choices.map((label,k)=>[label,()=>{
+        j.choice=k;
+        lines.splice(at,lines.length-at,read(e.answers[k]),...e.trail.map(read));
+      }]);
+      // Keep a next line present so the dialogue advance button never ends on a choice.
+      lines.push(...e.trail.map(read));
+    }
+    show(e.title,lines,()=>{
+      if(journey()!==j||chapterEvent()!==e||j.phase!==phase)return;
+      if(phase==='back'){finishRegion(e,refresh);return;}
+      const hide=hideoutDungeons.get(e.id);
+      if(hide&&hide.lair.unlock.all_verified.every(worldFlag))worldProgress().flags[e.id+'_briefing_complete']=true;
+      j.phase='out';saveNow();refresh();
+    },null,{dock:true,questTitle:e.title,confirm:true,skip:false});
+  }
+  function enterRegion(town){
+    if(tnStep()==='done')SV.sbArc.tense='arrived';
+    regionRecovery();
+    const j=journey();
+    if(!j)return;
+    if(town===regionTown()&&j.phase==='travel')j.phase='intro';
+    j.location=town;
+    const pos=G.c2VillagePositions ||= {};
+    if(!pos.world)pos.world=window.chapterFields.world.points[town+'_t'].slice();
+    saveNow();closeDialogueIfOpen();twOpen(town);openTownField(episodes.get(town));
+  }
+  function regionNotice(body,notice,town,refresh){
+    const j=journey(),e=chapterEvent(),here=town===regionTown();
+    const goal=regionGoal();
+    const toggle=body.querySelector('.c2-field-infobtn');
+    if(toggle)toggle.textContent='📜 '+goal;
+    notice.append(node('strong',goal),node('p','그라마티카 '+registeredCount()+'/18 · 간부 '+regionBook.filter(x=>x.gate!==x.id&&worldFlag(x.id+'_cleared')).length+'/5'));
+    function route(label,action){notice.append(button(label,()=>{body.querySelector('.c2-field-info').hidden=true;action();}));}
+    if(!here)route(regionNames[regionTown()]+'로 걸어가기',()=>overworldField(regionTown()+'_t'));
+    else if(!e){
+      const missing=['g1','g2','tn'].filter(id=>!episodeState(id).registered);
+      if(missing.length){
+        const id=missing[0];
+        route(window.chapterFields.world.sites[id].ko+' · 이전 기록의 빠진 페이지 찾기',()=>overworldField(id));
+      }else route('침묵의 성역 입장 준비',()=>startFinale(()=>openTownField(episodes.get(town))));
+    }else if(j.phase==='out'){
+      route(window.chapterFields.world.sites[e.gate].ko+' 입구로 걸어가기',()=>overworldField(e.gate));
+      if(e.id!==e.gate)notice.append(node('p','입구에서 '+e.title+' 선택'));
+    }else route('이야기 이어보기',()=>regionScene(refresh));
+  }
+  function regionRecovery(){
+    for(const id of ['g1','g2','tn'])if(SV.cleared.includes(id))registerEvidence(id);
+  }
+
   function sbState(){
     if(SV.mode!=='story'||G.dev) return null;
     if(!SV.sbArc){
@@ -1200,6 +1630,13 @@
     return s.stage<6||s.stage===6&&s.pending?s:null;
   }
   function sbAllows(id){
+    if(SV.mode==='story'&&!G.dev&&id!=='g1'){
+      const index=regionBook.findIndex(e=>e.id===id);
+      if(index>=0){
+        const j=journey();
+        return !!j&&(index<j.index||index===j.index&&['out','back'].includes(j.phase));
+      }
+    }
     if(SV.mode==='story'&&!G.dev&&['g1','g2','tn','md'].includes(id)){
       const step=tnStep();
       const order=['will','bakery','meadow','ribbon','cave','flour','tick','plain','return','done','arrived'];
@@ -1210,6 +1647,11 @@
     return !s || Number(id.slice(1))<=s.stage+Number(!s.pending);
   }
   function sbWin(id){
+    const j=journey();
+    if(j&&j.phase==='out'&&!G.owFight&&chapterEvent()?.id===id){
+      j.phase='back';
+      return;
+    }
     if(!G.owFight&&id&&id===tnDestination()){
       SV.sbArc.tense={g1:'ribbon',g2:'flour',tn:'return'}[id];
       return;
@@ -1371,7 +1813,7 @@
   }
   function sbGoal(){
     const s=sbState();
-    if(!s)return tnGoal();
+    if(!s)return regionGoal()||tnGoal();
     if(s.pending)return s.stage?'신텍스베리로 돌아가세요.':'신텍스베리 광장으로 가세요.';
     return ['고요한 숲에서 실종자 찾기','슬라임 떼의 동굴에서 물의 근원 조사','골렘의 협곡에서 상인단 구출','4형식 상점가 · 길드와 펫 가게 사이 좌판 상인 만나기','5형식 · 필드의 연금술사 공방에서 검은 결정 깨기','다크나이트 성에서 인장의 주인 만나기'][s.stage];
   }
@@ -1476,7 +1918,8 @@
       refresh();
     },null,{dock:true,questTitle:title,onLine:i=>director?.cue(stage===5&&i>3?3:i),cancel:director?.end,confirm:true,skip:false});
   }
-  window.sbCampaign={allows:sbAllows,win:sbWin,goal:sbGoal,tense:tnStep,returning:tnReturning};
+  window.sbCampaign={allows:sbAllows,win:sbWin,goal:sbGoal,tense:tnStep,returning:id=>tnReturning(id)||regionalReturn(id),
+    regionActive:()=>!!journey(),regionBook,regionNames};
   function enterTensefield(){
     if(!mappedTown('tn')||!episodes.has('tn'))return;
     closeDialogueIfOpen();
@@ -1487,9 +1930,7 @@
   window.chapterTensefield={open:enterTensefield,resume(){
     tnRecordPages();
     if(tnStep()!=='arrived'){enterTensefield();return;}
-    const pos=G.c2VillagePositions ||= {};
-    pos.world=window.chapterFields.world.points.md_t.slice();
-    twOpen('md');openTownField(episodes.get('md'));
+    enterRegion(journey().location||regionTown());
   }};
   function syntaxburyField() {
     const map=window.chapterFields?.sb;
@@ -1569,7 +2010,9 @@
       const current=sbState();
       noticeSB.replaceChildren();
       if(sbGoal())noticeSB.append(node('strong','📜 '+sbGoal()));
-      if(!current&&tnGoal()&&mappedTown('tn')){
+      if(!current&&journey()){
+        noticeSB.append(button(regionGoal(),()=>overworldField(regionTarget())));
+      }else if(!current&&tnGoal()&&mappedTown('tn')){
         const next=tnStep()==='done'?'md_t':'tn_t';
         noticeSB.append(button(next==='md_t'?'모달베일로 걸어가기':'텐스필드로 걸어가기',()=>overworldField(next)));
       }
@@ -1634,10 +2077,11 @@
     const panel=node('div',undefined,'c2-world-confirm');
     body.append(panel);
     const sites=map.sites;
-    if(tnReturning()){
-      const guide=button('🏘️ 텐스필드로 걸어가기',()=>{
+    if(tnReturning()||journey()){
+      const target=journey()?regionTarget():'tn_t';
+      const guide=button(journey()?'📜 '+regionGoal():'🏘️ 텐스필드로 걸어가기',()=>{
         const select=body.querySelector('select[aria-label="탐험 목적지"]');
-        if(select){select.value='tn_t';select.dispatchEvent(new CustomEvent('change'));}
+        if(select){select.value=target;select.dispatchEvent(new CustomEvent('change'));}
       });
       guide.classList.add('c2-field-infobtn');body.append(guide);
     }
@@ -1655,23 +2099,18 @@
       const m=sites[id]||{};
       if (town&&mappedTown(town)) {
         panel.append(node('b','🏘️ '+(townFor(episodes.get(town))||m.ko)));
-        if(town==='md'&&tnStep()&&!['done','arrived'].includes(tnStep())){
-          panel.append(node('span',tnGoal()),button('계속 걷기',()=>panel.replaceChildren()));
-          return;
+        const current=journey();
+        if(regionNames[town]&&SV.mode==='story'&&!G.dev){
+          const unlocked=current?regionBook.slice(0,current.index+1).some(e=>e.town===town):town==='md'&&tnStep()==='done';
+          if(!unlocked){
+            panel.append(node('span',sbGoal()||'이전 사건부터 해결하세요.'),button('계속 걷기',()=>panel.replaceChildren()));
+            return;
+          }
         }
         panel.append(button('마을에 들어가기',()=>{
           if(town==='tn'&&tnStep()){enterTensefield();return;}
+          if(regionNames[town]&&(current||tnStep()==='done')){enterRegion(town);return;}
           closeDialogueIfOpen();twOpen(town);
-          if(town==='md'&&['done','arrived'].includes(tnStep())){
-            openTownField(episodes.get(town));
-            if(tnStep()==='done'){
-              show('사라진 한 단어',[
-                sbLine('버벨라','M:There V:is S:the bridge!|O:What V:does S:the sign V:say?','1:M:저기 S:다리예요!|2:O:표지판에 뭐라고 V:쓰여 있죠?'),
-                sbLine('나','S:“You V:must cross O:the bridge.”|S:Will V:was C:right.|S:The word “not” V:is C:gone!','1:O:‘다리를 V:건너야 합니다.’|2:S:윌의 말이 C:맞았어.|3:S:not이 V:사라졌어!'),
-                sbLine('경비대장 쿠든','V:Stop!|S:The bridge V:is C:unsafe.|V:Help O:me OC:warn the others!','1:V:멈추세요!|2:S:다리가 C:위험합니다.|3:OC:사람들에게 알릴 수 있게 V:도와주세요!')
-              ],()=>{SV.sbArc.tense='arrived';saveNow();},null,{dock:true,questTitle:'사라진 한 단어',confirm:true,skip:false});
-            }
-          }
         }));
       } else {
         if (id==='d4') {
@@ -1690,10 +2129,22 @@
           panel.append(button('계속 걷기',()=>{panel.replaceChildren();}));
           return;
         }
+        const e=chapterEvent();
+        if(e&&journey().phase==='out'&&e.gate===id&&e.gate!==e.id){
+          const entry=hideoutDungeons.get(e.id);
+          panel.append(node('b','¿ '+e.title));
+          if(entry&&entry.lair.unlock.all_verified.every(worldFlag)){
+            panel.append(button(e.title+' 진입',()=>{
+              G.owDungeon=true;G.owHome=null;
+              startHideout(e.id,()=>overworldField());
+            }));
+          }else panel.append(node('span','아지트 단서를 확인하지 못했습니다.'));
+        }
         const unlocked=wmUnlocked(id);
         const d=typeof wmDg==='function'?wmDg(id):null;
         panel.append(node('b',(unlocked?'⚔️ ':'🔒 ')+(d?.name||m.ko||id)));
-        if (d?.desc) panel.append(node('span',d.desc.replace(/<[^>]+>/g,'')));
+        if(e&&e.gate===id&&journey().phase==='out')panel.append(node('span',e.id==='g1'?'비이와 함께 둥지를 지키세요.':e.title));
+        else if (d?.desc) panel.append(node('span',d.desc.replace(/<[^>]+>/g,'')));
         if (unlocked) panel.append(button(id==='TEMPLE'?'신전에 들어가기':'던전에 들어가기',()=>{closeDialogueIfOpen();G.owDungeon=true;G.owHome=null;wmEnter(id);}));
         else panel.append(node('span',!sbAllows(id)?(sbGoal()||'신택스베리 사건부터 해결하세요.'):'아직 잠겨 있습니다. 앞 단계의 던전을 먼저 클리어하세요.'));
       }
@@ -1796,7 +2247,7 @@
         return encounter(next);
       },
     });
-    if((destination==='d5'&&sbAllows('d5'))||(destination==='tn_t'&&mappedTown('tn')&&tnGoal())||(destination&&destination===tnDestination())||(destination==='md_t'&&tnStep()==='done'&&mappedTown('md'))){
+    if((destination&&journey()&&(destination===regionTarget()||!chapterEvent()&&['g1','g2','tn'].includes(destination)))||(destination==='d5'&&sbAllows('d5'))||(destination==='tn_t'&&mappedTown('tn')&&tnGoal())||(destination&&destination===tnDestination())||(destination==='md_t'&&tnStep()==='done'&&mappedTown('md'))){
       const select=body.querySelector('select[aria-label="탐험 목적지"]');
       if(select){select.value=destination;select.dispatchEvent(new CustomEvent('change',{detail:{guide:true}}));}
     }
@@ -1974,13 +2425,13 @@
       if (serialReading) entry.after(button('모험가의 수첩',()=>serialReading.notebook()));
     }
     const episode=episodes.get(G.scr==='town' ? G.tw?.id : G.dg?.id);
-    if (!episode || app.querySelector('[data-c2]')) return;
+    if (!episode || app.querySelector('[data-c2]')||journey()&&G.scr==='clear') return;
     if (G.scr==='town') {
       decorateTown(episode);
       app.querySelector('.twn')?.setAttribute('data-c2','');
     }
     const boss=G.scr==='battle' ? G.run?.[G.ei]?.boss : G.scr==='rbattle' && G.rp?.en?.[G.rp.ei]?.boss;
-    if (boss && !G.rvm) {
+    if (boss && !G.rvm && !(episode.id==='g1'&&chapterEvent()?.id==='g1')) {
       const entry=button(episodeState(episode.id).seenEvents?.boss?'보스 대화 다시 보기':'보스 대화',
         ()=>show(titleFor(episode),[...episode.boss_intro,...sceneLines(scenesByTown.get(episode.id)?.boss.lines||[])],
           ()=>rememberEpisode(episode.id,'boss'),null,{art:sceneArt(episode,true)}));
@@ -2391,7 +2842,16 @@
     const previous=genRun;
     genRun=function(dungeon){
       const entry=hideoutDungeons.get(dungeon.id);
-      if(!entry)return previous.apply(this,arguments);
+      if(!entry){
+        const run=previous.apply(this,arguments);
+        if(dungeon.id==='g1'&&chapterEvent()?.id==='g1'&&journey().phase==='out'&&!G.owFight){
+          for(const enemy of run)if(enemy.boss)Object.assign(enemy,{
+            mon:'forgeimp',mname:'망각의 교단 · 둥지 약탈자',filter:'',
+            talk:'그 깃털을 내놔!',taunt:'둥지를 지킬 수 있을까?',kill:'비이가 새끼들을 구해 냈다!'
+          });
+        }
+        return run;
+      }
       return entry.townIds.map((id,i)=>{
         const question=genRunG({id}).find(item=>item.type==='gq'&&!item.boss);
         return {...question,boss:true,big:true,mon:dungeon.mon,
@@ -2442,7 +2902,7 @@
   }
 
   function startFinale(back) {
-    if (!finaleDungeon || registeredCount()!==18) return;
+    if (!finaleDungeon || registeredCount()!==18||(journey()&&chapterEvent())) return;
     const finale=expansion.finale;
     const ready=hubPanel('Sanctuary of Silence · 침묵의 성역',back);
     ready.lastElementChild.textContent='비밀 기록실로';
