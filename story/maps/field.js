@@ -28,7 +28,7 @@ window.openChapterField = function(container, map, hero, targets, options={}) {
   for (const target of targets) destinations.add(new Option(target.label,target.id));
   destinations.onchange=event=>{
     const target=targets.find(item=>item.id===destinations.value);
-    if (target) moveTo(...live[target.id],()=>target.action(event.detail));
+    if (target) moveTo(...live[target.id],target.id,event.detail);
     destinations.value='';
   };
   const zoomBar=document.createElement('div');
@@ -122,7 +122,8 @@ window.openChapterField = function(container, map, hero, targets, options={}) {
   };
   let segment=null;
   let route=[];
-  let arrival=null;
+  // Keep only the destination. A rebuilt field must use its own pins and callbacks.
+  let trip=null;
   let held=null;
   let requested=null;
   const pressedKeys=[];
@@ -183,7 +184,12 @@ window.openChapterField = function(container, map, hero, targets, options={}) {
       if (completed) {x=segment.x;y=segment.y;}
       start=Math.max(now-30,segment.start+duration);
       segment=null;
-      if (completed && options.onStep?.([x,y,face])) return;
+      if (completed && options.onStep) {
+        const paused=trip;
+        if (options.onStep([x,y,face],paused,()=>{
+          if (paused && trip===paused && world.isConnected) schedule();
+        })) return;
+      }
     }
     if (!segment) {
       const queued=requested??route.shift();
@@ -210,13 +216,20 @@ window.openChapterField = function(container, map, hero, targets, options={}) {
     } else {
       began=null;
       paint(x,y,2);
-      const action=arrival;
-      arrival=null;
-      action?.();
+      const reached=trip;
+      trip=null;
+      if(reached?.id!=null){
+        const target=targets.find(t=>t.id===reached.id);
+        const ddx=reached.tx-x,ddy=reached.ty-y;
+        if(ddx||ddy) face=Math.abs(ddx)>=Math.abs(ddy) ? (ddx<0?1:2) : (ddy<0?3:0);
+        paint(x,y,2);
+        target?.action(reached.detail);
+      }
     }
   }
 
-  function moveTo(tx,ty,action=null) {
+  function moveTo(tx,ty,id=null,detail) {
+    const action=id!=null;
     const distanceLimit=action || !walkable(tx,ty) ? 1 : 0;
     const start=segment && !segment.returning ? {x:segment.x,y:segment.y} : {x,y};
     const queue=[{...start,path:[]}];
@@ -226,12 +239,7 @@ window.openChapterField = function(container, map, hero, targets, options={}) {
       if (distance<=distanceLimit) {
         route=current.path;
         held=requested=null;
-        arrival=action ? ()=>{
-          const ddx=tx-x,ddy=ty-y;
-          if (ddx||ddy) face=Math.abs(ddx)>=Math.abs(ddy) ? (ddx<0?1:2) : (ddy<0?3:0);
-          paint(x,y,2);
-          action();
-        } : null;
+        trip={tx,ty,id,detail};
         schedule();
         return;
       }
@@ -246,7 +254,7 @@ window.openChapterField = function(container, map, hero, targets, options={}) {
 
   function move(direction,token) {
     route=[];
-    arrival=null;
+    trip=null;
     held=token ? {direction,token} : null;
     requested=direction;
     schedule();
@@ -265,7 +273,7 @@ window.openChapterField = function(container, map, hero, targets, options={}) {
   for (const target of targets) {
     const [tx,ty]=map.points[target.id];
     live[target.id]=[tx,ty];
-    const pin=control('',()=>moveTo(...live[target.id],target.action));
+    const pin=control('',()=>moveTo(...live[target.id],target.id));
     pins[target.id]=pin;
     pin.classList.add('c2-field-pin');
     pin.setAttribute('aria-label',target.label);
@@ -434,5 +442,10 @@ window.openChapterField = function(container, map, hero, targets, options={}) {
     setZoom(zoom*(event.deltaY<0?1.1:.9));
   },{passive:false});
   world.style.zoom=zoom;
+  const resume=options.resumeTrip;
+  if(resume){
+    if(resume.id==null) moveTo(resume.tx,resume.ty);
+    else if(live[resume.id]) moveTo(...live[resume.id],resume.id,resume.detail);
+  }
   schedule();
 };

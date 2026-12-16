@@ -699,11 +699,14 @@
     } else saveRun();
   }
 
-  function beginMeadowFight(position, guardian) {
+  const meadowTrips=new WeakMap();
+  function beginMeadowFight(position, guardian, trip) {
     const state=activeMeadow();
     if (guardian && (!state || meadowRemaining(state)!==0)) return false;
     closeDialogue();
     if (state) {
+      if(trip)meadowTrips.set(state,trip);
+      else meadowTrips.delete(state);
       state.position=position;
       state.onField=false;
       state.lastFight=meadowIndex(state);
@@ -715,6 +718,7 @@
     }
     const rpg=isRpgM();
     G.c2Meadow={rpg,pending:true,onField:false,lastFight:0,position,steps:drawEncounterDistance()};
+    if(trip)meadowTrips.set(G.c2Meadow,trip);
     G.tw=null;
     const dungeon=DUNGEONS.find(d=>d.id===meadowId);
     if (rpg) rpgStart(dungeon);
@@ -2047,7 +2051,7 @@
     return OW_TOWNS[key]===id&&world?.sites?.[key]?.kind==='T'&&!!world.points[key];
   }
   window.sbCampaign.mappedTown=mappedTown;
-  function overworldField(destination) {
+  function overworldField(destination,resumeTrip) {
     const map=window.chapterFields?.world;
     if (!map || typeof window.openChapterField!=='function') return;
     const body=hubPanel('월드맵 · 그래머 대륙');
@@ -2153,7 +2157,7 @@
       return near[0].id;
     };
     const encounterDistance=()=>8+Math.floor(Math.random()*7);
-    function fightInBattleScreen(id) {
+    function fightInBattleScreen(id,trip) {
       const dungeon=wmDg(id);
       const mobs=dungeon?genRunG({id}).filter(item=>!item.boss):[];
       if (!mobs.length) return false;
@@ -2163,7 +2167,7 @@
         G.owFight=null;
         Object.assign(G,keep);
         render();
-        overworldField();
+        overworldField(null,trip);
       };
       closeDialogueIfOpen();
       Object.assign(G,{rpg:false,dg:dungeon,mates:dungeon.need.slice(),pets:1,run:[pick(mobs)],ei:0,hp:3,deaths:0,streak:0,done:false,first:true,b:null,pick:null,sel:null,ok:0,tot:0,okw:0,totw:0,wrongs:[],goldRun:0,clearPaid:false,fails:0,t0:Date.now(),maxCmb:0,cmb:0,owFight:{finish},scr:'battle'});
@@ -2171,10 +2175,10 @@
       render();
       return true;
     }
-    function encounter(at) {
+    function encounter(at,trip,resume) {
       const id=mixedSite(at);
       if (!id) return false;
-      if (!isRpgM() && fightInBattleScreen(id)) return true;
+      if (!isRpgM() && fightInBattleScreen(id,trip)) return true;
       const X=GRMAP[id];
       const all=GQD[X.pool].map(gqItem);
       const level=LV();
@@ -2192,7 +2196,7 @@
       fill(portrait);
       if (variant[1]) portrait.style.filter=variant[1];
       panel.append(portrait,node('b','⚔️ '+name+'이(가) 나타났다!'),node('span',item.s.replace(/____/g,'＿＿＿')));
-      const done=button('계속 걷기',()=>{panel.replaceChildren();delete panel.dataset.answer;});
+      const done=button('계속 걷기',()=>{panel.replaceChildren();delete panel.dataset.answer;resume?.();});
       for (const option of shuffle(item.o)) {
         const choice=button(option,()=>{
           panel.querySelectorAll('button').forEach(b=>{b.disabled=true;});
@@ -2210,8 +2214,8 @@
       return true;
     }
     window.openChapterField(body,map,isRpgM()?rhero():lhero(),targets,{
-      position:positions.world||SV.sbWalkBack,
-      onStep(next) {
+      position:positions.world||SV.sbWalkBack,resumeTrip,
+      onStep(next,trip,resume) {
         positions.world=next;
         if(SV.sbWalkBack)SV.sbWalkBack=next.slice();
         const id=siteAt.get(next[0]+','+next[1]);
@@ -2226,7 +2230,7 @@
         if (G.c2OwSteps>0) return false;
         G.c2OwSteps=encounterDistance();
         if (G.dev&&G.devNoEnc) return false;
-        return encounter(next);
+        return encounter(next,trip,resume);
       },
     });
     if((destination&&journey()&&(destination===regionTarget()||!chapterEvent()&&['g1','g2','tn'].includes(destination)))||(destination==='cv'&&marketTrip==='cv')||(destination==='d5'&&sbAllows('d5'))||(destination==='tn_t'&&mappedTown('tn')&&tnGoal())||(destination&&destination===tnDestination())||(destination==='md_t'&&tnStep()==='done'&&mappedTown('md'))){
@@ -2263,6 +2267,8 @@
     body.querySelector('button').textContent='월드맵으로 돌아가기';
     const start=map.spawn;
     const position=state?.position;
+    const resumeTrip=meadowTrips.get(state);
+    meadowTrips.delete(state);
     let at=position||start;
     let steps=G.c2MeadowSteps??(G.c2MeadowSteps=drawEncounterDistance());
     const status=node('p',remaining===null?'초원 길을 걷다 보면 몬스터와 만납니다.':remaining?
@@ -2282,15 +2288,15 @@
     ];
     fullscreenField(body,'Be Meadow · 비 초원',false);
     window.openChapterField(body,map,state?.rpg||isRpgM()?rhero():lhero(),targets,{
-      position,
-      onStep(next) {
+      position,resumeTrip,
+      onStep(next,trip) {
         at=next;
         if (state) state.position=next;
         if (remaining===0 || Math.abs(next[0]-start[0])+Math.abs(next[1]-start[1])<=2) return false;
         if (G.dev&&G.devNoEnc) return false;
-        if (state) return --state.steps<=0 && beginMeadowFight(next,false);
+        if (state) return --state.steps<=0 && beginMeadowFight(next,false,trip);
         G.c2MeadowSteps=--steps;
-        return steps<=0 && beginMeadowFight(next,false);
+        return steps<=0 && beginMeadowFight(next,false,trip);
       },
     });
   }
