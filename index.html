@@ -4908,6 +4908,8 @@ function preStory(then){const d=G.dg;if(!d||d.daily||d.exp||G.dev||G.rvm)return 
    if(h)h.insertAdjacentHTML('afterend',`<div class="card" style="background:var(--bg2);margin:10px 0;border:2px solid #ffe27a55"><b>📖 이야기</b><div class="story" style="margin-top:6px">${t}${shard}${all}</div></div>`);}catch(e){}};
  ending=function(){const d=G.dg;if(d&&d.id==='d6'&&!G.dev&&!sSeen('post_d6')){
    storyScene([L('sage','프래그먼트가 쓰러지고, 흩어진 조각들이 하나로 모였네. 마지막으로 필요한 건… 문장의 끝에 찍는 <b>마침표(Period, .)</b> 하나뿐일세.'),L('healer','{N}, 마지막 점을 찍어 주세요. 우리 모두의 문장이 여기서 완성돼요!'),L('sage','왕국에 문장이 돌아왔네. 정말 잘 해 주었어, {N}…')],'✨ 마침표를 찍는다',()=>{sMark('post_d6');render();},'nb_d6.jpg');return;}
+  /* 엔딩이 열리는 순간 DK성 클리어를 저장 (버튼을 누르지 않고 나가도 DK가 다시 나오지 않게) */
+  if(d&&d.id==='d6'&&!G.owFight&&!G.clearPaid&&!SV.cleared.includes('d6')){SV.cleared.push('d6');try{window.sbCampaign?.win('d6');}catch(e){}saveNow();}
   _e();};
 })();
 
