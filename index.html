@@ -4846,7 +4846,7 @@ const SN=t=>t.replace(/\{N\}/g,esc(G.name||'모험가'));
 function por(w){const c=CAST[w]||CAST.sage;
  if(w==='king')return '<span class="dk-face"><img src="art/fragment.webp" alt="흑기사 프래그먼트"></span>';
  if(c.k||w==='pet')return `<img alt="${c.nm||'주인공'}" src="${NBUST[c.k]||c.img}" style="width:104px;height:104px;object-fit:contain;transform:scaleX(-1);flex:none;margin-left:auto;order:1">`;
- if(c.img)return `<img src="${c.img}" alt="${c.nm}" style="width:104px;height:104px;flex:none;object-fit:cover;border-radius:16px;border:2px solid #ffd866;box-shadow:0 2px 8px #0006" onerror="this.outerHTML='<div style=&quot;font-size:64px;flex:none;width:104px;text-align:center&quot;>${c.em}</div>'">`;
+ if(c.img)return `<img src="${c.img}" alt="${c.nm}" style="${w==='sage'?'transform:scaleX(-1);':''}width:104px;height:104px;flex:none;object-fit:cover;border-radius:16px;border:2px solid #ffd866;box-shadow:0 2px 8px #0006" onerror="this.outerHTML='<div style=&quot;font-size:64px;flex:none;width:104px;text-align:center&quot;>${c.em}</div>'">`;
  return `<div style="font-size:64px;flex:none;width:104px;text-align:center">${c.em}</div>`;}
 function whoNm(w){return w==='tank'?esc(G.name||'모험가'):CAST[w].nm+(CAST[w].ttl?` <small class="hint">· ${CAST[w].ttl}</small>`:'');}
 function storyScene(lines,btn,done,bg){let i=0;
