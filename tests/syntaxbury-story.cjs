@@ -20,7 +20,14 @@ for(let n=1;n<=6;n++){
  assert.equal(SV.sbArc.stage,n);
  if(n<6)assert(!allows('d'+(n+1)));
 }
-assert.equal(window.sbState(),null);
+assert(window.sbState().pending);
+window.sbPlay(()=>{});assert(seen.at(-1).includes('편지'));finish();
+assert.equal(window.sbState(),null);assert(SV.sbArc.farewell);
+const countAfter=seen.length;window.sbPlay(()=>{});assert.equal(seen.length,countAfter);
+SV.cleared=['d1','d2','d3','d4','d5','d6'];
+SV.sbArc={stage:6,pending:false};assert(window.sbState().pending);
+window.sbPlay(()=>{});finish();assert(window.sbCampaign.goal().includes('비빌'));
+SV.sbArc.letterDelivered=true;assert.equal(window.sbCampaign.goal(),'');
 delete SV.sbArc;SV.cleared=['d1','d2','d5'];assert.equal(window.sbState().stage,2);assert(!allows('d3'));
 SV.mode='rpg';win('d3');assert(allows('d6'));assert.equal(SV.sbArc.stage,2);
 console.log('PASS', [...new Set(seen)]);

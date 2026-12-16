@@ -237,6 +237,7 @@
           const art=/art\/npc\/sprites\/(npc_[\w]+)\.webp$/.exec(source);
           portrait.src=art?'art/npc/face/'+art[1]+'.webp':source;
           portrait.alt=line.portrait?line.speaker:'';
+          if(source==='art/fragment.webp')Object.assign(portrait.style,{objectFit:'cover',objectPosition:'top',transform:'scale(1.85)',transformOrigin:'57% 3%'});
           const frame=node('div',undefined,'c2-speaker-photo'+(art?' is-art':'')+(isHero?' is-hero-photo':''));
           if(line.portrait||partyKey)frame.classList.add('sb-portrait',isHero?'sb-party':'sb-local');
           frame.append(portrait);
@@ -598,6 +599,22 @@
   }
 
   function townDialogue(episode,resident,portrait) {
+    if(episode.id==='g1'&&resident.index===0&&SV.mode==='story'&&SV.sbArc?.farewell&&!SV.sbArc.letterDelivered){
+      const arc=SV.sbArc;
+      show('비빌에 도착한 편지',[
+        sbLine('나','Are you Farmer Am?|This letter is for you.', '1:농부 앰이세요?|2:편지를 전해 드리러 왔어요.'),
+        sbLine('농부 앰','I am.|Wait…|How did you know my name?', '1:맞아요.|2:잠깐…|3:제 이름을 어떻게 아셨죠?'),
+        sbLine('나','It’s on the envelope.|Do you know this seal?', '1:봉투에 쓰여 있어요.|2:이 인장을 아세요?'),
+        sbLine('농부 앰','Yes!|I saw it on a sign in the meadow.|Look at the letter now!', '1:네!|2:초원의 표지판에서 봤어요.|3:지금 편지를 보세요!'),
+        sbLine('버벨라','“I am a farmer.”|The word “am” is fading!', '1:‘나는 농부입니다.’|2:am이 사라지고 있어요!'),
+        sbLine('농부 앰','First my name,|now my words…|Please check the meadow.', '1:처음엔 제 이름이,|2:이제는 말까지…|3:비 초원을 조사해 주세요.')
+      ],()=>{
+        arc.letterDelivered=true;
+        if(!episodeState('g1').accepted)update('g1',{accepted:true});
+        saveNow();
+      },null,{dock:true,questTitle:'비빌에 도착한 편지',confirm:true,skip:false});
+      return;
+    }
     const recovered=twCleared(episode.id)||SV.town?.[episode.id]?.q?.[resident.index];
     const identity=originalResidentIdentity(resident);
     const line=recovered?resident.after_recovery:resident.before_problem;
@@ -858,7 +875,8 @@
       [[0,'g1_o0',46,37,46,37],[0,'g1_o1',45,37,45,37],[2,'ps_o2',49,43,49,38,'!']],
       [[0,'ps_o1',48,42,48,37],[1,'crate',46,40,46,38,'?'],[2,'tn_o3',45,34,45,37]],
       [[0,'ps_o1',45,40,45,37],[2,'crystal',49,37,49,37],[3,'burst',49,37,49,37,'!']],
-      [[0,'g1_o1',45,42,45,37],[1,'cart',46,42,46,37],[3,'g2_o0',49,34,49,38,'!']]
+      [[0,'g1_o1',45,42,45,37],[1,'cart',46,42,46,37],[3,'g2_o0',49,34,49,38,'!']],
+      [[0,'g1_o1',45,42,45,37,'!'],[1,'cart',46,42,46,37],[3,'g2_extra_4',49,34,49,38,'!']]
     ][stage];
     let raf=0,active=false,origin,previous=-1;
     function frame(el,a,p,walking){
@@ -1053,19 +1071,37 @@
       ["컴플리", "Then|we go to the castle|and ask to see that book.", "1:그럼|2:성으로 가서|3:그 장부를 보여 달라고 하자."],
       ["아이", "Can we finish our ride first?|Just one more turn?", "1:그전에 수레 한 바퀴만 더 돌면 안 돼요?|2:딱 한 바퀴만요."],
       ["나", "One more turn.|Then|we leave|for the Dark Knight’s castle.", "1:한 바퀴만 더.|2:그러고 나서|4:다크나이트 성으로|3:출발하자."]
+    ]],
+    ["수레에 실린 마지막 편지", [
+      ["아이","You’re back!|Did you find the last piece?", "1:돌아오셨네요!|2:마지막 조각을 찾았어요?"],
+      ["나","We did.|Read the words on your cart.", "1:찾았지.|2:수레에 적힌 글을 읽어 봐."],
+      ["아이","“Dad is home.”|Even the little dot is back!", "1:‘아빠가 돌아왔다.’|2:작은 마침표까지 돌아왔어요!"],
+      ["녹스","You brought the gatekeeper’s book.|Did the Dark Knight send the crystal?", "1:성문 관리인의 장부를 가져왔구나.|2:그 결정을 보낸 게 다크나이트였니?"],
+      ["버벨라","Look at the date.|His seal was stolen|the night before the festival.", "1:날짜를 보세요.|3:축제 전날 밤에|2:그의 인장을 도둑맞았어요."],
+      ["나","Before he fell,|he told me one thing.", "1:쓰러지기 직전에|2:그가 한마디 했어요."],
+      ["다크나이트","Find the letter|I never sent.|It bears my seal.", "2:내가 보낸 적 없는|1:편지를 찾아라.|3:거기 내 인장이 찍혀 있다."],
+      ["아이","A letter?|I found one|under the seat!", "1:편지요?|3:의자 밑에서|2:한 통 찾았어요!"],
+      ["인디","The same seal!|Who’s it for?", "1:같은 인장이야!|2:받는 사람이 누구지?"],
+      ["아이","It says,|“To Farmer Am in Beville.”", "2:‘비빌 마을의 농부 앰에게’라고|1:쓰여 있어요."],
+      ["녹스","Then go to Beville.|Ask the farmer|who else knows about this letter.", "1:그럼 비빌 마을로 가거라.|3:이 편지에 대해 또 누가 아는지|2:그 농부에게 물어봐."],
+      ["나","I’ll take it to him.|Can you look after the cart?", "1:제가 직접 전할게요.|2:수레를 잘 지켜 줄래?"],
+      ["아이","Of course!|I’ll save you a seat|for the ride home.", "1:물론이죠!|3:돌아오실 때 타시게|2:자리 하나 비워 둘게요."]
+
     ]]
   ];
   function sbState(){
     if(SV.mode!=='story'||G.dev) return null;
     if(!SV.sbArc){
       // Grandfather older saves, but do not import future free-mode clears.
-      if(SV.cleared.includes('d6')) return null;
+      if(SV.cleared.includes('d6')){SV.sbArc={stage:6,pending:true};saveNow();return SV.sbArc;}
       let n=0;
       while(n<5 && SV.cleared.includes('d'+(n+1))) n++;
       SV.sbArc={stage:n,pending:true};
       saveNow();
     }
-    return SV.sbArc.stage<6?SV.sbArc:null;
+    const s=SV.sbArc;
+    if(s.stage===6&&!s.farewell&&!s.pending&&SV.cleared.includes('d6')){s.pending=true;saveNow();}
+    return s.stage<6||s.stage===6&&s.pending?s:null;
   }
   function sbAllows(id){
     if(!/^d[1-6]$/.test(id))return true;
@@ -1082,20 +1118,20 @@
     }
     if(id!=='d'+(s.stage+1))return;
     s.stage++;
-    s.pending=s.stage<6;
+    s.pending=true;
   }
   function sbGoal(){
     const s=sbState();
-    if(!s)return '';
+    if(!s)return SV.mode==='story'&&SV.sbArc?.farewell&&!SV.sbArc.letterDelivered?'비빌 마을의 농부 앰에게 편지 전하기':'';
     if(s.pending)return s.stage?'신텍스베리로 돌아가세요.':'신텍스베리 광장으로 가세요.';
     return ['고요한 숲에서 실종자 찾기','슬라임 떼의 동굴에서 물의 근원 조사','골렘의 협곡에서 상인단 구출','4형식 상점가 · 길드와 펫 가게 사이 좌판 상인 만나기','5형식 · 필드의 연금술사 공방에서 검은 결정 깨기','다크나이트 성에서 인장의 주인 만나기'][s.stage];
   }
   function sbLine(speaker,en,ko){
     const party={'나':'tank','버벨라':'healer','컴플리':'paladin','오브':'dealer','인디':'trader','디렉':'item','옥시':'shaman'};
-    const town={'아이':'g1_o1','나무꾼':'g1_o0','녹스':'g2_extra_4','넬':'g2_extra_3','상인':'ps_o1','연금술사':'g2_o0'};
+    const town={'농부 앰':'g1_o0','아이':'g1_o1','나무꾼':'g1_o0','녹스':'g2_extra_4','넬':'g2_extra_3','상인':'ps_o1','연금술사':'g2_o0'};
     // Each Korean segment starts with its matching English phrase number.
     const partyMember=party[speaker];
-    const portrait=partyMember?NBUST[partyMember]:'art/npc/face/npc_'+town[speaker]+'.webp';
+    const portrait=speaker==='다크나이트'?'art/fragment.webp':partyMember?NBUST[partyMember]:'art/npc/face/npc_'+town[speaker]+'.webp';
     const phrases={
       en:en.split('|').map((text,key)=>({text,key})),
       ko:ko.split('|').map(part=>({key:Number(part.split(':',1)[0])-1,text:part.slice(part.indexOf(':')+1)}))
@@ -1162,6 +1198,7 @@
       script[1]=say('나무꾼','I saw|your light|through the trees.','3:나무 사이로|2:네 등불이|1:보였단다.');
     }
     if(stage===1&&promise==='ride')script[1]=say('나무꾼','I hear|we need an extra seat!','2:수레에 자리가 하나 더|1:필요하다면서?');
+    if(stage===6&&promise==='lamp')script[12]=say('아이','Of course!|I’ll keep the light on|until you come home.','1:물론이죠!|3:돌아오실 때까지|2:등불을 켜 둘게요.');
     if(stage===5&&!revisit){
       if(promise==='lamp')script[1]=say('아이','Look!|Our light|is on the cart!','1:보세요!|2:우리 등불을|3:수레에 달았어요!');
       if(promise==='ride')script[1]=say('아이','You promised!|Get in.|I saved your seat.','1:같이 타자고 약속했죠?|2:어서 타세요.|3:자리 맡아 놨어요.');
@@ -1170,6 +1207,7 @@
       director?.end();
       if(SV.sbArc!==s||s.stage!==stage||s.revisit!==revisit||!s.pending)return;
       if(stage===0&&promise)s.promise=promise;
+      if(stage===6)s.farewell=true;
       delete s.revisit;
       s.pending=false;
       saveNow();
@@ -1254,12 +1292,13 @@
     const refresh=()=>{
       const current=sbState();
       noticeSB.replaceChildren();
-      if(current)noticeSB.append(node('strong','📜 '+sbGoal()));
+      if(sbGoal())noticeSB.append(node('strong','📜 '+sbGoal()));
+      if(!current&&SV.sbArc?.farewell&&!SV.sbArc.letterDelivered)noticeSB.append(button('비빌 마을로 걸어가기',()=>overworldField('g1')));
       if(current?.pending)noticeSB.append(button('이야기 이어보기',()=>sbPlay(refresh,director)));
       if(marketReady())noticeSB.append(button('좌판 상인에게 걸어가기',walkToVendor));
       if(current?.stage===4&&!current.pending)noticeSB.append(button('연금술사의 공방 · 5형식으로 걷기',()=>overworldField('d5')));
       const toggle=body.querySelector('.c2-field-infobtn');
-      if(toggle&&current)toggle.textContent='📜 '+sbGoal();
+      if(toggle)toggle.textContent=sbGoal()?'📜 '+sbGoal():'📋 신택스베리';
     };
     if(SV.mode==='story')body.append(noticeSB);
     fullscreenField(body,'Syntaxbury · 신택스베리',!!guideId||!!sbState());
@@ -1310,11 +1349,12 @@
     const panel=node('div',undefined,'c2-world-confirm');
     body.append(panel);
     const sites=map.sites;
+    const toBeville=SV.mode==='story'&&SV.sbArc?.farewell&&episodes.has('g1');
     const targets=Object.keys(map.points).map(id=>{
       const m=sites[id]||{};
       const town=OW_TOWNS[id];
       const episode=town&&episodes.get(town);
-      return {id,label:town&&episode?townFor(episode):(id==='d4'?'🏘️ Syntaxbury · 신택스베리':(m.ko||id)),action:()=>askSite(id)};
+      return {id,label:id==='g1'&&toBeville?'🏘️ 비빌 마을 · 비 초원':town&&episode?townFor(episode):(id==='d4'?'🏘️ Syntaxbury · 신택스베리':(m.ko||id)),action:()=>askSite(id)};
     });
     const siteAt=new Map(Object.entries(map.points).map(([id,p])=>[p[0]+','+p[1],id]));
     let ignore=null;
@@ -1326,6 +1366,10 @@
         panel.append(node('b','🏘️ '+(townFor(episodes.get(town))||m.ko)));
         panel.append(button('마을에 들어가기',()=>{closeDialogueIfOpen();twOpen(town);}));
       } else {
+        if(id==='g1'&&toBeville){
+          panel.append(node('b','🏘️ 비빌 마을 · 비 초원'));
+          panel.append(button('비빌 마을에 들어가기',()=>{closeDialogueIfOpen();twOpen('g1');bevilleField('town');}));
+        }
         if (id==='d4') {
           panel.append(node('b','🏘️ Syntaxbury · 신택스베리'));
           panel.append(node('span','신택스 왕국의 시장 마을입니다. 길드·상점·대장간·물약 가게가 있어요.'));
@@ -1448,7 +1492,7 @@
         return encounter(next);
       },
     });
-    if(destination==='d5'&&sbAllows('d5')){
+    if((destination==='d5'&&sbAllows('d5'))||(destination==='g1'&&toBeville)){
       const select=body.querySelector('select[aria-label="탐험 목적지"]');
       if(select){select.value=destination;select.dispatchEvent(new CustomEvent('change',{detail:{guide:true}}));}
     }
@@ -1485,7 +1529,20 @@
       } else closeDialogue();
     });
     body.querySelector('button').textContent=isTown?'비빌 이야기로':'비빌로 돌아가기';
-    if(isTown){townFieldActions(body,episode,()=>bevilleField('town'));showTownGuidance(body,episode);}
+    if(isTown){
+      townFieldActions(body,episode,()=>bevilleField('town'));
+      showTownGuidance(body,episode);
+      if(SV.mode==='story'&&SV.sbArc?.farewell&&!SV.sbArc.letterDelivered){
+        const note=node('div',undefined,'c2-next-step');
+        note.append(button('농부 앰에게 편지 전하러 가기',()=>{
+          const select=body.querySelector('select[aria-label="탐험 목적지"]');
+          if(!select)return;
+          body.querySelector('.c2-field-info').hidden=true;
+          select.value='npc0';select.dispatchEvent(new CustomEvent('change'));
+        }));
+        body.append(note);
+      }
+    }
     const start=window.chapterFields.meadow.spawn;
     const position=isTown ? G.c2TownPosition : state?.position;
     let at=position||map.spawn;

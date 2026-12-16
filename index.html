@@ -238,7 +238,11 @@ body.muted-wait .sndhint{display:block}
 
 .lvb{background:#2b2240;border:1px solid var(--line);border-radius:10px;padding:2px 10px;font-weight:700;font-size:15px}
 .lvgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px}
-#mon canvas[data-k="banshee"]{transform:scaleX(-1)}
+/* These source sprites face right already. Keep the field and arena aligned. */
+.arena .monster canvas:is([data-k="goblin"],[data-k="banshee"],[data-k="dkboss"],[data-k="sproutrabbit"]){transform:none!important}
+.dk-face{display:inline-block;overflow:hidden;vertical-align:middle;background:radial-gradient(#603046,#15121e);border:2px solid #d0a367;border-radius:14px;flex:none;width:104px;height:104px}
+.dk-face img{display:block;width:190%;max-width:none;height:auto;margin:-1% 0 0 -52%}
+.bubble .dk-face{width:40px;height:40px;float:left;margin:0 6px 2px 0;border-radius:9px}
 .hudtog{display:block;margin:0 0 6px auto;padding:4px 12px;font:inherit;font-size:.82em;color:#cfc8ee;background:rgba(40,34,70,.75);border:1px solid #5b5390;border-radius:999px;cursor:pointer}
 .hud.hudc:not(.open):not(.keepg){display:none!important}
 .hud.keepg:not(.open)>*:not(.gauge){display:none!important}
@@ -1373,7 +1377,7 @@ const DUNGEONS=[
   desc:'모든 동료를 이끌고 가는 마지막 결전! 적이 외치는 문장을 보고 <b>필요한 동료만 골라 출전</b>시켜라. 1~5형식이 무작위로 나온다. 마지막은 <b>사천왕</b>과 <b>다크나이트(DK)</b>!',
   formed:'다크나이트(DK)성에서는 <b>모든 동료</b>가 함께 갑니다. 탱커(주어)와 사제(동사)는 항상 출전! 나머지 동료는 적이 외치는 문장에 필요한 성분만 골라 출전시키세요.<br>· 주격보어 → 기사 · 목적어 → 딜러 · 목적격보어 → 주술사 · 간접목적어 → 트레이더 · 직접목적어 → 아이템 · 수식어 → 펫 (인원 외)<br>필요 없는 동료를 내보내도, 필요한 동료를 빠뜨려도 공격 실패! 수식어가 있는 문장이면 펫도 함께 내보내세요.',
   sample:'The news made <b>me</b> <b>happy</b>. → 딜러 + 주술사 출전!',
-  next:'다크나이트(DK)를 쓰러뜨렸어요! 🎉 다른 난이도로 다시 도전해 보세요. 사천왕은… 정말 넷뿐일까요?'}];
+  next:'다크나이트를 쓰러뜨렸습니다! 신택스베리 광장으로 돌아가 녹스에게 성문 장부를 보여 주세요.'}];
 const DEFEAT1={
  paladin:['Birds '+BL+' happy.','서브탱커(주격보어)는 탱커를 도울 수는 있지만 회복은 못 해요. 동사 없이 보어만으로는 문장이 안 돼요.'],
  dealer:['Birds '+BL+' the forest.','딜러(목적어)는 공격할 목표일 뿐, 파티를 살릴 수 없어요. 동사가 없으면 무엇을 "어떻게" 하는지 알 수 없죠.'],
@@ -2182,7 +2186,7 @@ function bubbleSync(){const qc=$('qc'),ar=$('arena');if(!qc||!ar)return;const ts
  if(!t)return;
  const h=t.innerHTML.replace(/^💬\s*<b>[\s\S]*?<\/b>:\s*/,'').replace(/^"|"$/g,'');t.remove();bqSeen(h);
  if(!h.trim()||h==='""'){b.classList.remove('on');return;}
- b.innerHTML=h;b.classList.remove('on');void b.offsetWidth;b.classList.add('on');}
+ b.innerHTML=(ar.querySelector('#mon canvas[data-k="dkboss"]')?por('king'):'')+h;b.classList.remove('on');void b.offsetWidth;b.classList.add('on');}
 function bindQ(e){flav();bubbleSync();
  if(G.done){if(G.rpg||pvOn()||rdOn())return;
   const nx=$('nx'),rt=$('rt');
@@ -2293,7 +2297,7 @@ function clear(){
    saveNow();
    $('dsel').textContent='🚶 던전 앞 필드로 나가기';
    $('dsel').onclick=()=>{Object.assign(G,{owDungeon:false,owHome:null,owAuto:false,clearPaid:false,fails:0,scr:'dsel'});render();window.chapterOverworld.open();};
- }else if(SV.mode==='story'&&d.id==='d4'&&!G.owFight){
+ }else if(SV.mode==='story'&&(d.id==='d4'||d.id==='d6')&&!G.owFight){
    $('dsel').textContent='🏘️ 신택스베리로 귀환';
    $('dsel').onclick=window.sbGoHome;
  }
@@ -2456,6 +2460,16 @@ function ending(){
   sfx('wipe');lines.forEach((l,i)=>endAt(2600+i*3200,()=>{const t=$('etalk');t.innerHTML=`<span>${i===lines.length-1?'':'<b>???</b>: '}${esc(l)}</span>`;t.classList.remove('show');void t.offsetWidth;t.classList.add('show');if(i===1)sfx('crit');}));
   endAt(2600+lines.length*3200+1200,fin);};
  const fin=()=>{endClear();G.endPhase='final';syncBgm();const st=$('endst');st.classList.add('dusk','final','s2','s3');$('eskipw').style.display='none';sfx('bell');};
+ const home=SV.mode==='story'&&G.dg?.id==='d6'&&!G.dev;
+ if(home){
+   const back=document.createElement('button');
+   back.className='next';back.textContent='🏘️ 신택스베리로 귀환';
+   back.onclick=()=>{
+     endClear();G.scr='clear';render();
+     if(G.scr==='clear'&&G.clearPaid)window.sbGoHome();
+   };
+   $('toRec').className='ghost';$('toRec').before(back);
+ }
  $('toRec').onclick=()=>{endClear();G.scr='clear';render();};
  $('reEnd').onclick=()=>{G.endPhase='roll';render();};
  if(ph==='roll'){const D=62000;$('croll').style.animationDuration=D+'ms';
@@ -4799,7 +4813,7 @@ const CAST={
  trader:{nm:'인디(Indirect Object)',k:'trader',ttl:'상인'},
  item:{nm:'디렉(Direct Object)',k:'item',ttl:'보물상자'},
  pet:{nm:'모디(Modifier)',em:'🐱',ttl:'고양이',img:'face_modi.jpg'},
- king:{nm:'다크나이트(DK) 프래그먼트(Fragment)',em:'👿'}
+ king:{nm:'다크나이트(DK) 프래그먼트(Fragment)',img:'art/fragment.webp'}
 };
 const L=(w,t)=>({w,t});
 INTRO.length=0;
@@ -4819,6 +4833,7 @@ INTRO.push(
 );
 const SN=t=>t.replace(/\{N\}/g,esc(G.name||'모험가'));
 function por(w){const c=CAST[w]||CAST.sage;
+ if(w==='king')return '<span class="dk-face"><img src="art/fragment.webp" alt="흑기사 프래그먼트"></span>';
  if(c.k||w==='pet')return `<img alt="${c.nm||'주인공'}" src="${NBUST[c.k]||c.img}" style="width:104px;height:104px;object-fit:contain;transform:scaleX(-1);flex:none;margin-left:auto;order:1">`;
  if(c.img)return `<img src="${c.img}" alt="${c.nm}" style="width:104px;height:104px;flex:none;object-fit:cover;border-radius:16px;border:2px solid #ffd866;box-shadow:0 2px 8px #0006" onerror="this.outerHTML='<div style=&quot;font-size:64px;flex:none;width:104px;text-align:center&quot;>${c.em}</div>'">`;
  return `<div style="font-size:64px;flex:none;width:104px;text-align:center">${c.em}</div>`;}
@@ -7047,7 +7062,9 @@ function gqDetailHTML(e,reveal){try{if(!e||e.type!=='gq')return '';const pool=gq
  return (top||h)?`<div class="dt-box"><div class="dt-h">📖 풀이 <small>(${reveal?'몰라서 틀렸다면 천천히 읽어 보세요':'정답은 직접 찾아보세요! 규칙을 보고 다시 도전'})</small></div>${top}${h?`<details class="dt-more" ${(G.rvm||G.rvWk)?'open':''}><summary>🔽 더 자세히 보기</summary>${h}</details>`:''}</div>`:'';}catch(err){return '';}}
 
 /* DK 전용 검은 기사 스프라이트(dkboss) 분리 · 일반 '기사' 몬스터는 청기사/적기사/황기사로 */
-MON.dkboss=MON.darkknight;MON.darkknight=MON.hauntedarmor;VAR.darkknight=[['청',''],['적','hue-rotate(125deg) saturate(1.7)'],['녹','hue-rotate(-130deg) saturate(1.3)']];
+MON.dkboss={r:_emptyRows(320),p:{},img:_imgOf('art/fragment.webp'),flip:true,lf:true};
+MON.sproutrabbit.lf=true;
+MON.darkknight=MON.hauntedarmor;VAR.darkknight=[['청',''],['적','hue-rotate(125deg) saturate(1.7)'],['녹','hue-rotate(-130deg) saturate(1.3)']];
 try{MDEB.dkboss=['silence','confuse','weak','fog'];}catch(e){}
 /* ===== 📘 문법 용어 퀴즈: 그래머 대륙 던전에서 '그 던전 + 앞선 던전'의 영어 문법 용어를 묻는다 (뒤쪽 던전 용어는 안 나옴) ===== */
 const GTERMS={
@@ -8173,7 +8190,7 @@ function rvDecorate(){const R=G.run,hud=document.querySelector('#app .hud .mut')
 <script src="story/maps/field.js"></script>
 <script src="story/chapter2-reading.js"></script>
 <script src="story/chapter2-world.js"></script>
-<script src="story/chapter2.js?v=sb6"></script>
+<script src="story/chapter2.js?v=sb9"></script>
 <script src="classroom.js"></script>
 </body>
 </html>
