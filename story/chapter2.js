@@ -609,6 +609,7 @@
   }
 
   function townDialogue(episode,resident,portrait,refresh) {
+    if(episode.id==='tn'&&resident.index===0&&tnStep()==='bakery'){tnStory(refresh);return;}
     if(episode.id==='tn'&&resident.index===2&&tnStep()==='tick'){tnStory(refresh);return;}
     if(episode.id==='tn'&&resident.index===3&&letterPending()){
       const arc=SV.sbArc;
@@ -616,10 +617,10 @@
         sbLine('나','Are you Will?|We found this letter in Syntaxbury.', '1:윌 씨세요?|2:신택스베리에서 이 편지를 찾았어요.'),
         sbLine('우체부 윌','That’s my postmark.|But look at the date!', '1:제가 찍는 소인이 맞아요.|2:그런데 날짜를 보세요!'),
         sbLine('버벨라','Tomorrow?|How did it get here today?', '1:내일이라고요?|2:그런데 어떻게 오늘 여기 도착했죠?'),
-        sbLine('우체부 윌','Yesterday,|I delivered a birthday cake.|Today,|the baker asked me to pick it up!', '1:어제|2:생일 케이크를 배달했어요.|3:오늘은|4:제빵사가 그걸 받으러 오라더군요!'),
-        sbLine('나','The stamp is real.|But why is the date wrong?', '1:소인은 진짜군요.|2:그런데 왜 날짜가 틀렸을까요?'),
-        sbLine('우체부 윌','The seal won’t break|until the date on the letter arrives.', '2:편지에 찍힌 날짜가 되어야|1:봉인이 풀려요.'),
-        sbLine('우체부 윌','It started|when the clock on the plain ran backward.|Ask Grandpa Tick.', '2:평원의 시계가 거꾸로 돌기 시작하면서|1:이런 일이 벌어졌어요.|3:시계 할아버지 틱에게 물어보세요.')
+        sbLine('우체부 윌','This seal will open tomorrow.|At least, I hope so.', '1:이 봉인은 내일 풀릴 거예요.|2:그래야 할 텐데요.'),
+        sbLine('나','Why?|What happened?', '1:왜요?|2:무슨 일이 있었나요?'),
+        sbLine('우체부 윌','Yesterday I delivered Pasty’s cake.|Today Preston says|he still needs flour!', '1:어제 패스티의 케이크를 배달했거든요.|2:그런데 오늘 프레스턴이|3:아직 밀가루가 필요하대요!'),
+        sbLine('버벨라','Two cakes for one birthday?|Let’s ask Preston at the bakery.', '1:생일 한 번에 케이크가 두 개라고요?|2:빵집에 가서 프레스턴에게 물어봐요.')
       ],()=>{
         arc.letterDelivered=true;
         if(!episodeState('tn').accepted)update('tn',{accepted:true});
@@ -854,13 +855,17 @@
       };
       const route=(label,action)=>notice.append(button(label,action));
       if(step==='will')route('우체부 윌에게 걸어가기',()=>walk('npc3'));
+      if(step==='bakery')route('제빵사 프레스턴에게 걸어가기',()=>walk('npc0'));
+      if(step==='meadow')route('비 초원으로 걸어가기',()=>overworldField('g1'));
+      if(step==='cave')route('퀘스천 동굴로 걸어가기',()=>overworldField('g2'));
+      if(step==='ribbon'||step==='flour')route('배송 사건 이어보기',()=>{body.querySelector('.c2-field-info').hidden=true;tnStory(refresh);});
       if(step==='tick')route('시계 할아버지 틱에게 걸어가기',()=>walk('npc2'));
       if(step==='plain')route('텐스 평원으로 걸어가기',()=>overworldField('tn'));
       if(step==='return')route('생일 종소리 다시 듣기',()=>{body.querySelector('.c2-field-info').hidden=true;tnStory(refresh,birthday);});
       if(step==='done'&&mappedTown('md'))route('모달밸리로 걸어가기',()=>overworldField('md_t'));
     }
     if(tense){
-      if(SV.sbWalkBack&&tnStep()==='return')delete SV.sbWalkBack;
+      if(SV.sbWalkBack&&tnReturning())delete SV.sbWalkBack;
       SV.sbArc.visitedTensefield=true;saveNow();
       body.append(notice);
     }else showTownGuidance(body,episode);
@@ -868,7 +873,7 @@
     if(tense)for(const target of targets){
       const resident=episode.residents.find(r=>'npc'+r.index===target.id);
       target.action=()=>townDialogue(episode,resident,target.image,refresh);
-      if(resident.index===2||resident.index===3)target.walk=null;
+      if(resident.index===0||resident.index===2||resident.index===3)target.walk=null;
     }
     if (map.exits?.length) {
       const note=node('p','');
@@ -892,7 +897,7 @@
     if(tense&&tnStep()==='return'){
       birthday=sbDirector(body,map,7);
       tnStory(refresh,birthday);
-    }
+    }else if(tense&&tnReturning())tnStory(refresh);
   }
 
   // ---- 신택스베리(서쪽 왕국 시장 마을): 길드·상점·대장간·물약 가게가 있는 걷기 마을 ----
@@ -1164,14 +1169,18 @@
     return s.stage<6||s.stage===6&&s.pending?s:null;
   }
   function sbAllows(id){
-    if(id==='tn'&&SV.mode==='story'&&!G.dev)return ['plain','return','done','arrived'].includes(tnStep());
+    if(SV.mode==='story'&&!G.dev&&['g1','g2','tn','md'].includes(id)){
+      const step=tnStep();
+      const order=['will','bakery','meadow','ribbon','cave','flour','tick','plain','return','done','arrived'];
+      return order.indexOf(step)>=order.indexOf({g1:'meadow',g2:'cave',tn:'plain',md:'done'}[id]);
+    }
     if(!/^d[1-6]$/.test(id))return true;
     const s=sbState();
     return !s || Number(id.slice(1))<=s.stage+Number(!s.pending);
   }
   function sbWin(id){
-    if(id==='tn'&&!G.owFight&&tnStep()==='plain'){
-      SV.sbArc.tense='return';
+    if(!G.owFight&&id&&id===tnDestination()){
+      SV.sbArc.tense={g1:'ribbon',g2:'flour',tn:'return'}[id];
       return;
     }
     const s=sbState();
@@ -1185,15 +1194,25 @@
     s.stage++;
     s.pending=true;
   }
-  // Older saves only recorded delivery of the letter.
+  // regional_1 from REGIONAL_STORIES_REVISED. The former towns are dungeon sites.
+  function tnDestination(){return {meadow:'g1',cave:'g2',plain:'tn'}[tnStep()];}
+  function tnReturning(id){
+    const cleared={ribbon:'g1',flour:'g2',return:'tn'}[tnStep()];
+    return !!cleared&&(!id||id===cleared);
+  }
   function tnStep(){
     if(SV.mode!=='story'||G.dev||!SV.sbArc?.farewell)return '';
     const arc=SV.sbArc;
-    return !arc.letterDelivered?'will':arc.tense||'tick';
+    return !arc.letterDelivered?'will':arc.tense||'bakery';
   }
   function tnGoal(){
     return ({
       will:'텐스필드의 우체부 윌에게 편지 전하기',
+      bakery:'텐스필드 · 프레스턴에게 케이크 이야기 듣기',
+      meadow:'비 초원에서 애쉬의 수레와 배송표 찾기',
+      ribbon:'텐스필드로 돌아가 애쉬와 배송표 확인하기',
+      cave:'퀘스천 동굴에서 빨간 리본이 묶인 상자 구하기',
+      flour:'텐스필드로 돌아가 벨에게 밀가루 전하기',
       tick:'텐스필드 · 시계 할아버지 틱 만나기',
       plain:'텐스 평원에서 시제의 수문장 쓰러뜨리기',
       return:'텐스필드로 돌아가 생일 시계 확인하기',
@@ -1203,12 +1222,53 @@
   function tnStory(refresh,director){
     const arc=SV.sbArc,step=tnStep(),say=sbLine;
     let clue=arc.clue,lines,title;
-    if(step==='tick'){
+    if(step==='bakery'){
+      title='사라진 식재료';
+      lines=[
+        say('제빵사 프레스턴','Belle,|did you order carrots?', '1:벨,|2:당근을 주문했어요?'),
+        say('제빵사 벨','No!|I ordered flour for Pasty’s cake.|These are for the restaurant.', '1:아뇨!|2:패스티 케이크에 쓸 밀가루를 주문했죠.|3:이건 식당에 갈 거예요.'),
+        say('오브','Carrot cake?|I like carrot cake.', '1:당근 케이크?|2:난 당근 케이크 좋은데.'),
+        say('컴플리','We still need flour.', '1:그래도 밀가루는 필요해.'),
+        say('배달원 애쉬','It was raining in Be Meadow.|Both labels fell off.', '1:비 초원에 비가 내렸어요.|2:배송표가 둘 다 떨어졌죠.'),
+        say('배달원 애쉬','I went back for them,|but monsters surrounded my cart.', '1:배송표를 주우러 돌아갔는데|2:괴물들이 수레를 에워쌌어요.'),
+        say('나','Where did the second box go?', '1:두 번째 상자는 어디로 갔어요?'),
+        say('배달원 애쉬','The next driver took it.|His route is on the back of the label.', '1:다른 마부가 가져갔어요.|2:그 마부의 경로는 배송표 뒷면에 있어요.'),
+        say('버벨라','Then we need that label.|Let’s clear the road in Be Meadow.', '1:그럼 그 배송표가 필요하네.|2:비 초원으로 가서 길을 뚫자.')
+      ];
+    }else if(step==='ribbon'){
+      title='빨간 리본의 행방';
+      lines=[
+        say('나','We found both labels under the cart.|Only one is still readable.', '1:수레 밑에서 배송표 두 장을 찾았어요.|2:한 장만 아직 읽을 수 있어요.'),
+        say('배달원 애쉬','“These vegetables are for Chef Dot.”|That’s the box we have here!', '1:‘이 채소는 도트 요리사님께 갑니다.’|2:그럼 그게 여기 있는 상자잖아요!'),
+        say('디렉','Turn it over.|“Kitchen supplies via Question Cave.”', '1:뒤집어 봐.|2:‘주방 물품은 퀘스천 동굴을 경유할 것.’'),
+        say('종업원 바질','Our cart is stuck inside the cave.|The bats are back.|There are twenty boxes in there!', '1:우리 수레가 동굴 안에 갇혔어요.|2:박쥐들이 돌아왔거든요.|3:거기 상자가 스무 개나 돼요!'),
+        say('나','How can we tell which box is ours?', '1:어떤 게 우리 상자인지 어떻게 알지?'),
+        say('배달원 애쉬','Wait!|I tied a red ribbon around the flour box.|It was Pasty’s favorite color.', '1:잠깐만요!|2:밀가루 상자에 빨간 리본을 묶었어요.|3:패스티가 가장 좋아하는 색이었거든요.'),
+        say('컴플리','Basil, take these vegetables to Dot.|We’ll get the box with the red ribbon from Question Cave.', '1:바질, 이 채소는 도트에게 전해 주세요.|2:우린 퀘스천 동굴에서 빨간 리본이 달린 상자를 찾아올게요.')
+      ];
+      lines[4].responses=[
+        ['애쉬에게 포장을 묻는다',()=>{lines.splice(5,lines.length-7,say('나','Ash,|did you wrap the box yourself?', '1:애쉬,|2:상자를 직접 포장하셨나요?'));}],
+        ['일행과 단서를 맞춰 본다',()=>{lines.splice(5,lines.length-7,say('옥시','There’s a red thread on the label.|Was it part of a ribbon?', '1:배송표에 빨간 실이 있어.|2:리본에서 나온 걸까?'));}]
+      ];
+    }else if(step==='flour'){
+      title='한 조각 더';
+      lines=[
+        say('나','Here’s the box with the red ribbon.|Is this your flour?', '1:빨간 리본이 달린 상자예요.|2:이게 벨의 밀가루인가요?'),
+        say('제빵사 벨','Yes!|Preston, heat the oven.|Ash, stay for the party.', '1:맞아요!|2:프레스턴, 오븐을 데워 주세요.|3:애쉬, 파티에 꼭 와요.'),
+        say('배달원 애쉬','Me?|I thought everyone was angry with me.', '1:제가요?|2:다들 저한테 화난 줄 알았어요.'),
+        say('패스티','I saved you a seat.|Can you tie that ribbon around my chair?', '1:제가 자리도 남겨 뒀어요.|2:그 리본을 제 의자에 묶어 주실래요?'),
+        say('제빵사 프레스턴','There!|The cake is ready.|Who wants the first slice?', '1:자!|2:케이크 완성입니다.|3:첫 조각은 누가 먹을래요?'),
+        say('오브','Me!|Wait…|Why is there flour on my fork?', '1:저요!|2:어라…|3:왜 포크에 밀가루가 묻어 있지?'),
+        say('배달원 애쉬','The ribbon’s back on the box!|I just tied it to the chair!', '1:리본이 다시 상자에 달려 있어요!|2:방금 의자에 묶었는데요!'),
+        say('버벨라','It happened when the bell rang.|That explains Will’s second delivery!', '1:종이 울릴 때 그렇게 됐어.|2:윌이 케이크를 두 번 배달하게 된 이유가 이거였구나!'),
+        say('패스티','Grandpa Tick looks after that clock.|Let’s ask him before it rings again!', '1:그 시계는 틱 할아버지가 관리하세요.|2:다시 울리기 전에 가서 물어봐요!')
+      ];
+    }else if(step==='tick'){
       title='두 번 울린 생일 종';
       lines=[
         say('시계 할아버지 틱','Cover your ears.|The bell is about to ring again.', '1:귀를 막으렴.|2:종이 또 울릴 거야.'),
         say('패스티','That’s my birthday bell!|But my birthday is tomorrow.', '1:제 생일 종이에요!|2:그런데 제 생일은 내일인데요.'),
-        say('제빵사 프레스턴','I baked her cake yesterday.|Now the flour is back in the bag!', '1:어제 이 아이의 케이크를 구웠어요.|2:그런데 밀가루가 다시 자루 안에 있어요!'),
+        say('제빵사 프레스턴','I just baked her cake.|Now the flour is back in the bag!', '1:방금 이 아이의 케이크를 구웠어요.|2:그런데 밀가루가 다시 자루 안에 있어요!'),
         say('나','Will’s letter says tomorrow, too.|Could his stamp be wrong?', '1:윌의 편지도 내일 날짜예요.|2:도장이 잘못된 걸까요?'),
         say('시계 할아버지 틱','Let’s test that.|What should we look at first?', '1:확인해 보자꾸나.|2:뭐부터 살펴볼까?'),
         say('옥시','Watch the shadow|of the clock on the plain.', '2:평원에 있는 시계의|1:그림자를 봐.'),
@@ -1253,7 +1313,7 @@
       director?.end();
       if(SV.sbArc!==arc||tnStep()!==step)return;
       if(step==='tick'){arc.clue=clue;arc.tense='plain';}
-      else arc.tense='done';
+      else arc.tense={bakery:'meadow',ribbon:'cave',flour:'tick',return:'done'}[step];
       saveNow();refresh?.();
     },null,{dock:true,questTitle:title,confirm:true,skip:false,onLine:i=>director?.cue(i),cancel:director?.end});
   }
@@ -1268,7 +1328,7 @@
   }
   function sbLine(speaker,en,ko){
     const party={'나':'tank','버벨라':'healer','컴플리':'paladin','오브':'dealer','인디':'trader','디렉':'item','옥시':'shaman'};
-    const town={'경비대장 쿠든':'md_o3','패스티':'tn_o1','제빵사 프레스턴':'tn_o0','시계 할아버지 틱':'tn_o2','우체부 윌':'tn_o3','아이':'g1_o1','나무꾼':'g1_o0','녹스':'g2_extra_4','넬':'g2_extra_3','상인':'ps_o1','연금술사':'g2_o0'};
+    const town={'제빵사 벨':'g1_extra_6','배달원 애쉬':'g1_extra_9','종업원 바질':'g2_extra_5','경비대장 쿠든':'md_o3','패스티':'tn_o1','제빵사 프레스턴':'tn_o0','시계 할아버지 틱':'tn_o2','우체부 윌':'tn_o3','아이':'g1_o1','나무꾼':'g1_o0','녹스':'g2_extra_4','넬':'g2_extra_3','상인':'ps_o1','연금술사':'g2_o0'};
     // Each Korean segment starts with its matching English phrase number.
     const partyMember=party[speaker];
     const portrait=speaker==='다크나이트'?'art/fragment.webp':partyMember?NBUST[partyMember]:'art/npc/face/npc_'+town[speaker]+'.webp';
@@ -1354,7 +1414,7 @@
       refresh();
     },null,{dock:true,questTitle:title,onLine:i=>director?.cue(stage===5&&i>3?3:i),cancel:director?.end,confirm:true,skip:false});
   }
-  window.sbCampaign={allows:sbAllows,win:sbWin,goal:sbGoal,tense:tnStep};
+  window.sbCampaign={allows:sbAllows,win:sbWin,goal:sbGoal,tense:tnStep,returning:tnReturning};
   function enterTensefield(){
     if(!mappedTown('tn')||!episodes.has('tn'))return;
     closeDialogueIfOpen();
@@ -1511,7 +1571,7 @@
     const panel=node('div',undefined,'c2-world-confirm');
     body.append(panel);
     const sites=map.sites;
-    if(tnStep()==='return'){
+    if(tnReturning()){
       const guide=button('🏘️ 텐스필드로 걸어가기',()=>{
         const select=body.querySelector('select[aria-label="탐험 목적지"]');
         if(select){select.value='tn_t';select.dispatchEvent(new CustomEvent('change'));}
@@ -1532,6 +1592,10 @@
       const m=sites[id]||{};
       if (town&&mappedTown(town)) {
         panel.append(node('b','🏘️ '+(townFor(episodes.get(town))||m.ko)));
+        if(town==='md'&&tnStep()&&!['done','arrived'].includes(tnStep())){
+          panel.append(node('span',tnGoal()),button('계속 걷기',()=>panel.replaceChildren()));
+          return;
+        }
         panel.append(button('마을에 들어가기',()=>{
           if(town==='tn'&&tnStep()){enterTensefield();return;}
           closeDialogueIfOpen();twOpen(town);
@@ -1669,7 +1733,7 @@
         return encounter(next);
       },
     });
-    if((destination==='d5'&&sbAllows('d5'))||(destination==='tn_t'&&mappedTown('tn')&&tnGoal())||(destination==='tn'&&tnStep()==='plain')||(destination==='md_t'&&tnStep()==='done'&&mappedTown('md'))){
+    if((destination==='d5'&&sbAllows('d5'))||(destination==='tn_t'&&mappedTown('tn')&&tnGoal())||(destination&&destination===tnDestination())||(destination==='md_t'&&tnStep()==='done'&&mappedTown('md'))){
       const select=body.querySelector('select[aria-label="탐험 목적지"]');
       if(select){select.value=destination;select.dispatchEvent(new CustomEvent('change',{detail:{guide:true}}));}
     }

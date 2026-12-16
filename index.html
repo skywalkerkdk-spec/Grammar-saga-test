@@ -2282,7 +2282,7 @@ function clear(){
   <textarea id="notetxt" class="notetxt hide" readonly></textarea>
  </div>
  ${d.daily?dailyReview():''}
- <div class="feedback ok"><b>다음 모험 예고</b><br>${SV.mode==='story'&&d.id==='tn'&&window.sbCampaign?.tense()==='return'?'종소리가 멎었습니다. 필드에서 텐스필드로 돌아가 패스티를 만나세요.':SV.mode==='story'&&/^d[1-5]$/.test(d.id)?(d.id==='d4'?'상점가 거래 완료! 신택스베리 광장으로 돌아가세요.':d.id==='d5'?'공방의 결정을 깨뜨렸습니다. 필드를 걸어 신택스베리로 돌아가 분수를 확인하세요.':'필드를 걸어 신택스베리로 돌아가세요.'):d.next}</div>
+ <div class="feedback ok"><b>다음 모험 예고</b><br>${SV.mode==='story'&&window.sbCampaign?.returning?.(d.id)?window.sbCampaign.goal():SV.mode==='story'&&/^d[1-5]$/.test(d.id)?(d.id==='d4'?'상점가 거래 완료! 신택스베리 광장으로 돌아가세요.':d.id==='d5'?'공방의 결정을 깨뜨렸습니다. 필드를 걸어 신택스베리로 돌아가 분수를 확인하세요.':'필드를 걸어 신택스베리로 돌아가세요.'):d.next}</div>
  <p class="hint">📋 <b>오답 노트 복사</b>를 누른 뒤 선생님이 알려 준 패들릿에 붙여 넣어 제출하세요.</p>
  ${d.full&&!d.mix?'<button class="next" id="replayEnd">🎬 엔딩 다시 보기</button>':''}<button class="ghost" id="dsel">🗺️ 던전 목록</button><button class="ghost" id="again">🔁 처음 화면</button></div>`;
  if(!(G.run&&G.run.bq&&G.run.bq.quiet))sfx('fanfare');
@@ -2292,7 +2292,7 @@ function clear(){
   try{navigator.clipboard.writeText(txt).then(done,fb);}catch(e){fb();}};
  const re=$('replayEnd');if(re)re.onclick=()=>{G.scr='ending';G.endPhase='roll';render();};
  $('dsel').onclick=()=>{G.clearPaid=false;G.fails=0;G.scr='dsel';render();};
- if(SV.mode==='story'&&(/^d[1235]$/.test(d.id)||(d.id==='tn'&&window.sbCampaign?.tense()==='return'))&&!G.owFight){
+ if(SV.mode==='story'&&(/^d[1235]$/.test(d.id)||(window.sbCampaign?.returning?.(d.id)))&&!G.owFight){
    SV.sbWalkBack=G.c2VillagePositions?.world?.slice()||window.chapterFields?.world?.points[d.id]?.slice()||SV.sbWalkBack;
    saveNow();
    $('dsel').textContent='🚶 던전 앞 필드로 나가기';
@@ -7902,7 +7902,7 @@ function townScreen(){const W=G.tw;if(!W||!TOWN[W.id]){G.scr='dsel';return rende
 (function(){const _s=rpgStart;rpgStart=function(d){if(d&&twGate(d.id,()=>rpgStart(d)))return;return _s.apply(this,arguments);};})();
 (function(){const _f=formed;formed=function(){const d=G.dg;if(d&&twGate(d.id,()=>{G.scr='formed';render();}))return;return _f.apply(this,arguments);};})();
 /* ----- 클리어 화면 · RPG 지도 팝업에서 마을 보러 가기 ----- */
-(function(){const _c=clear;clear=function(){_c.apply(this,arguments);try{const d=G.dg;if(!d||!twHas(d.id)||(d.id==='tn'&&window.sbCampaign?.tense()==='return'))return;const h=document.querySelector('#app .card h2');
+(function(){const _c=clear;clear=function(){_c.apply(this,arguments);try{const d=G.dg;if(!d||!twHas(d.id)||(window.sbCampaign?.returning?.(d.id)))return;const h=document.querySelector('#app .card h2');
  if(h&&!document.getElementById('twvis'))h.insertAdjacentHTML('afterend',`<div id="twvis" style="margin:8px 0"><button class="btn-s" id="twvb">🏘️ ${esc(twLabel(d.id))}의 말이 돌아왔는지 보러 가기</button></div>`);
  const b=document.getElementById('twvb');if(b)b.onclick=()=>twOpen(d.id);}catch(e){}};})();
 (function(){const _r=rresult;rresult=function(){_r.apply(this,arguments);try{const R=G.rp,d=G.dg;if(!R||!R.win||!d||!twHas(d.id))return;const a=document.getElementById('again');
@@ -8192,7 +8192,7 @@ function rvDecorate(){const R=G.run,hud=document.querySelector('#app .hud .mut')
 <script src="story/maps/field.js"></script>
 <script src="story/chapter2-reading.js"></script>
 <script src="story/chapter2-world.js"></script>
-<script src="story/chapter2.js?v=tn1"></script>
+<script src="story/chapter2.js?v=tn2"></script>
 <script src="classroom.js"></script>
 </body>
 </html>

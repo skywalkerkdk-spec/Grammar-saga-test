@@ -15,8 +15,8 @@ const will=tn.residents.find(r=>r.name_en==='Postman Will');
 ctx.townDialogue(tn,will);
 assert(ctx.lines.some(l=>l.speaker===will.name));
 for(const l of ctx.lines){assert(l.en&&l.ko);if(!l.partyMember)assert(fs.existsSync(l.portrait))}
-assert(!ctx.SV.sbArc.letterDelivered);ctx.done();assert.match(goal(),/틱/);assert(ctx.SV.sbArc.letterDelivered);
-for(const [map,id] of [[world,'tn_t'],[villages.tn,'npc'+will.index]]){
+assert(!ctx.SV.sbArc.letterDelivered);ctx.done();assert.match(goal(),/프레스턴/);assert(ctx.SV.sbArc.letterDelivered);
+for(const [map,id] of [[world,'g1'],[world,'g2'],[villages.tn,'npc0'],[world,'tn_t'],[villages.tn,'npc'+will.index]]){
  assert(fs.existsSync(map.image));
  const [a,b]=map.points[id],q=[map.spawn],blocked=new Set(Object.values(map.points).map(p=>p.join(',')));
  let reached=false;
@@ -42,6 +42,17 @@ const check=()=>{
 };
 for(const branch of [0,1]){
  ctx.SV.sbArc={stage:6,farewell:true,letterDelivered:true};
+ assert.equal(tense(),'bakery');assert(!allows('g1'));assert(!allows('md'));
+ ctx.townDialogue(tn,tn.residents.find(r=>r.index===0));check();ctx.done();
+ assert.equal(tense(),'meadow');assert(allows('g1'));assert(!allows('g2'));
+ win('g2');ctx.G.owFight={};win('g1');ctx.G.owFight=null;assert.equal(tense(),'meadow');
+ win('g1');win('g1');assert.equal(tense(),'ribbon');assert(!allows('g2'));
+ ctx.SV=JSON.parse(JSON.stringify(ctx.SV));assert(ctx.window.sbCampaign.returning('g1'));
+ ctx.tnStory();ctx.lines[4].responses[branch][1]();check();ctx.done();ctx.done();
+ assert.equal(tense(),'cave');assert(allows('g2'));assert(!allows('tn'));
+ win('g1');win('tn');assert.equal(tense(),'cave');
+ win('g2');assert(ctx.window.sbCampaign.returning('g2'));
+ ctx.SV=JSON.parse(JSON.stringify(ctx.SV));ctx.tnStory();check();ctx.done();
  assert.equal(tense(),'tick');assert(!allows('tn'));
  win('tn');assert.equal(tense(),'tick');
  ctx.townDialogue(tn,tick);
