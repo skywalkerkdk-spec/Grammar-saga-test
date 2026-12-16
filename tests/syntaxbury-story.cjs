@@ -26,7 +26,7 @@ assert.equal(window.sbState(),null);assert(SV.sbArc.farewell);
 const countAfter=seen.length;window.sbPlay(()=>{});assert.equal(seen.length,countAfter);
 SV.cleared=['d1','d2','d3','d4','d5','d6'];
 SV.sbArc={stage:6,pending:false};assert(window.sbState().pending);
-window.sbPlay(()=>{});finish();assert(window.sbCampaign.goal().includes('비빌'));
+window.sbPlay(()=>{});finish();assert(window.sbCampaign.goal().includes('텐스필드'));
 SV.sbArc.letterDelivered=true;assert.equal(window.sbCampaign.goal(),'');
 delete SV.sbArc;SV.cleared=['d1','d2','d5'];assert.equal(window.sbState().stage,2);assert(!allows('d3'));
 SV.mode='rpg';win('d3');assert(allows('d6'));assert.equal(SV.sbArc.stage,2);

@@ -28,7 +28,10 @@
   }
 
   const titleFor=episode=>displayName(episode.title_en,episode.title);
-  const townFor=episode=>displayName(episode.town_en,episode.town);
+  const townFor=episode=>{
+    const site=window.chapterFields?.world?.sites?.[episode.id+'_t'];
+    return site?.kind==='T'?displayName(site.en,site.ko):displayName(episode.town_en,episode.town);
+  };
 
   function node(tag, value, className) {
     const el = document.createElement(tag);
@@ -429,7 +432,7 @@
     const data=Object.fromEntries(await Promise.all(files.map(async key=>[key,await loadData('story/'+key+'.json')])));
     chapterWorld=window.createChapterWorld({
       node,button,show,chunkedLine,panel:worldPanel,save:saveWorld,reward:grantQuestReward,state:worldProgress,flag:worldFlag,
-      recovered:twCleared,available:wmUnlocked,visit:visitTown,shuffle,pages:registeredCount,
+      recovered:twCleared,available:id=>mappedTown(id)&&wmUnlocked(id),visit:visitTown,shuffle,pages:registeredCount,
       speakerName:key=>naming.characters[key]||Object.values(naming.characters).find(name=>name.en===key)||
         (key==='Subject'?{en:G.name,ko:'모험가'}:null),
       townName:id=>id==='library'?'그래머 대도서관':(id==='sb'||id==='g2')?'Syntaxbury · 신택스베리':townFor(episodes.get(id)),
@@ -478,7 +481,8 @@
 
   function visitTown(id) {
     closeDialogue();
-    twOpen(id);
+    if(id==='g2'||id==='sb'){syntaxburyField();return;}
+    if(mappedTown(id))twOpen(id);
   }
 
   function libraryRoom(id) {
@@ -500,7 +504,13 @@
         const item=node('li',displayName(page.en,page.ko)+' · '+(saved.registered?'등록됨':saved.rewardClaimed?'등록 가능':'미수집'));
         if (saved.registered) item.append(' ',button('회복 기록 보기',()=>show(displayName(page.en,page.ko),[episode.completion],null,back)));
         else if (saved.rewardClaimed) item.append(' ',button('등록',()=>{update(page.town_id,{registered:true});back();}));
-        item.append(' ',button(townFor(episode)+' 방문',()=>visitTown(episode.id)));
+        if(mappedTown(episode.id))item.append(' ',button(townFor(episode)+' 방문',()=>visitTown(episode.id)));
+        else if(twCleared(episode.id)&&!saved.rewardClaimed)item.append(' ',button('던전 회복 기록과 보상 받기',()=>{
+          show(titleFor(episode),[episode.completion],()=>{
+            if(!episodeState(episode.id).rewardClaimed)update(episode.id,{accepted:true,rewardClaimed:true});
+            back();
+          });
+        }));
         pages.append(item);
       }
       body.append(pages);
@@ -533,7 +543,7 @@
           const premise=specialQuests.get(item.town_id)?.premise_ko;
           if (premise) entry.append(node('p',premise));
         }
-        entry.append(button('마을 방문',()=>visitTown(item.town_id)));
+        if(mappedTown(item.town_id))entry.append(button('마을 방문',()=>visitTown(item.town_id)));
         body.append(entry);
       }
     } else if (id==='monsters') {
@@ -599,20 +609,21 @@
   }
 
   function townDialogue(episode,resident,portrait) {
-    if(episode.id==='g1'&&resident.index===0&&SV.mode==='story'&&SV.sbArc?.farewell&&!SV.sbArc.letterDelivered){
+    if(episode.id==='tn'&&resident.index===3&&letterPending()){
       const arc=SV.sbArc;
-      show('비빌에 도착한 편지',[
-        sbLine('나','Are you Farmer Am?|This letter is for you.', '1:농부 앰이세요?|2:편지를 전해 드리러 왔어요.'),
-        sbLine('농부 앰','I am.|Wait…|How did you know my name?', '1:맞아요.|2:잠깐…|3:제 이름을 어떻게 아셨죠?'),
-        sbLine('나','It’s on the envelope.|Do you know this seal?', '1:봉투에 쓰여 있어요.|2:이 인장을 아세요?'),
-        sbLine('농부 앰','Yes!|I saw it on a sign in the meadow.|Look at the letter now!', '1:네!|2:초원의 표지판에서 봤어요.|3:지금 편지를 보세요!'),
-        sbLine('버벨라','“I am a farmer.”|The word “am” is fading!', '1:‘나는 농부입니다.’|2:am이 사라지고 있어요!'),
-        sbLine('농부 앰','First my name,|now my words…|Please check the meadow.', '1:처음엔 제 이름이,|2:이제는 말까지…|3:비 초원을 조사해 주세요.')
+      show('내일 찍힌 소인',[
+        sbLine('나','Are you Will?|We found this letter in Syntaxbury.', '1:윌 씨세요?|2:신택스베리에서 이 편지를 찾았어요.'),
+        sbLine('우체부 윌','That’s my postmark.|But look at the date!', '1:제가 찍는 소인이 맞아요.|2:그런데 날짜를 보세요!'),
+        sbLine('버벨라','Tomorrow?|How did it get here today?', '1:내일이라고요?|2:그런데 어떻게 오늘 여기 도착했죠?'),
+        sbLine('우체부 윌','Yesterday,|I delivered a birthday cake.|Today,|the baker asked me to pick it up!', '1:어제|2:생일 케이크를 배달했어요.|3:오늘은|4:제빵사가 그걸 받으러 오라더군요!'),
+        sbLine('나','So the seal is real.|Someone changed the date.', '1:그럼 인장은 진짜군요.|2:누군가 날짜를 바꾼 거예요.'),
+        sbLine('우체부 윌','It all started|when the clock on the plain ran backward.|Ask Grandpa Tick.', '2:평원의 시계가 거꾸로 돌기 시작하면서|1:이런 일이 벌어졌어요.|3:시계 할아버지 틱에게 물어보세요.')
       ],()=>{
         arc.letterDelivered=true;
-        if(!episodeState('g1').accepted)update('g1',{accepted:true});
+        if(!episodeState('tn').accepted)update('tn',{accepted:true});
         saveNow();
-      },null,{dock:true,questTitle:'비빌에 도착한 편지',confirm:true,skip:false});
+        document.querySelector('.sb-mail-guide')?.remove();
+      },null,{dock:true,questTitle:'내일 찍힌 소인',confirm:true,skip:false});
       return;
     }
     const recovered=twCleared(episode.id)||SV.town?.[episode.id]?.q?.[resident.index];
@@ -708,17 +719,15 @@
   }
 
   function openTownField(episode) {
-    if (episode.id===meadowId) bevilleField('town');
-    else {
-      const map=window.chapterFields?.villages?.[episode.id];
-      if(map)villageField(episode,map);
-    }
+    if(!episode||!mappedTown(episode.id))return;
+    const map=window.chapterFields?.villages?.[episode.id];
+    if(map)villageField(episode,map);
   }
 
   function townTravel(current,back) {
     const list=worldPanel('다른 마을로 이동',back,'현재 마을로');
     for(const episode of episodes.values()){
-      if(episode.id===current.id)continue;
+      if(episode.id===current.id||!mappedTown(episode.id))continue;
       const access=wmUnlocked(episode.id);
       const entry=button(townFor(episode)+(access?'':' · 잠김'),()=>{
         if(!wmUnlocked(episode.id))return;
@@ -740,7 +749,7 @@
 
   function showTownGuidance(body,episode) {
     const guide=chapterWorld?.guidance();
-    if(!guide)return;
+    if(!guide||!(mappedTown(guide.town)||['sb','g2','library'].includes(guide.town)))return;
     const notice=node('div',undefined,'c2-next-step');
     notice.append(node('strong',guide.title),node('p',guide.text));
     if(guide.locked)notice.append(node('p','이 마을을 개방하면 계속할 수 있어요.'));
@@ -755,7 +764,7 @@
       notice.append(button('대도서관으로',library));
     }else if(guide.town!==episode.id){
       const target=episodes.get(guide.town);
-      if(target)notice.append(button('다음 마을로 이동',()=>{
+      if(target&&mappedTown(target.id))notice.append(button('다음 마을로 이동',()=>{
         if(!wmUnlocked(target.id))return;
         closeDialogue();twOpen(target.id);openTownField(target);
       }));
@@ -823,7 +832,16 @@
     const body=hubPanel(townFor(episode),closeDialogue);
     body.querySelector('button').textContent='마을 이야기로';
     townFieldActions(body,episode,()=>villageField(episode,map));
-    showTownGuidance(body,episode);
+    if(episode.id==='tn'&&letterPending()){
+      const notice=node('div',undefined,'c2-next-step sb-mail-guide');
+      notice.append(button('우체부 윌에게 편지 전하러 가기',()=>{
+        const select=body.querySelector('select[aria-label="탐험 목적지"]');
+        if(!select)return;
+        body.querySelector('.c2-field-info').hidden=true;
+        select.value='npc3';select.dispatchEvent(new CustomEvent('change'));
+      }));
+      body.append(notice);
+    }else showTownGuidance(body,episode);
     const targets=residentTargets(episode,index=>`story/maps/villages/${episode.id}-${index}.webp`);
     if (map.exits?.length) {
       const note=node('p','');
@@ -836,6 +854,8 @@
       }}));
     }
     fullscreenField(body,townFor(episode),true);
+    // Keep the postman at the delivery point while the player walks over.
+    if(episode.id==='tn'&&letterPending())for(const target of targets)if(target.id==='npc3')target.walk=null;
     const layout=townResidentsOnMap(episode,map,targets,()=>villageField(episode,map));
     const positions=G.c2VillagePositions ||= {};
     window.openChapterField(body,layout.map,isRpgM()?rhero():lhero(),layout.targets,{
@@ -1082,8 +1102,8 @@
       ["다크나이트","Find the letter|I never sent.|It bears my seal.", "2:내가 보낸 적 없는|1:편지를 찾아라.|3:거기 내 인장이 찍혀 있다."],
       ["아이","A letter?|I found one|under the seat!", "1:편지요?|3:의자 밑에서|2:한 통 찾았어요!"],
       ["인디","The same seal!|Who’s it for?", "1:같은 인장이야!|2:받는 사람이 누구지?"],
-      ["아이","It says,|“To Farmer Am in Beville.”", "2:‘비빌 마을의 농부 앰에게’라고|1:쓰여 있어요."],
-      ["녹스","Then go to Beville.|Ask the farmer|who else knows about this letter.", "1:그럼 비빌 마을로 가거라.|3:이 편지에 대해 또 누가 아는지|2:그 농부에게 물어봐."],
+      ["아이","It says,|“To Will, the postman in Tensefield.”", "2:‘텐스필드의 우체부 윌에게’라고|1:쓰여 있어요."],
+      ["녹스","Then go to Tensefield.|Ask Will|when he mailed this letter.", "1:그럼 텐스필드로 가거라.|3:이 편지를 언제 부쳤는지|2:윌에게 물어봐."],
       ["나","I’ll take it to him.|Can you look after the cart?", "1:제가 직접 전할게요.|2:수레를 잘 지켜 줄래?"],
       ["아이","Of course!|I’ll save you a seat|for the ride home.", "1:물론이죠!|3:돌아오실 때 타시게|2:자리 하나 비워 둘게요."]
 
@@ -1120,15 +1140,18 @@
     s.stage++;
     s.pending=true;
   }
+  function letterPending(){
+    return SV.mode==='story'&&!!SV.sbArc?.farewell&&!SV.sbArc.letterDelivered;
+  }
   function sbGoal(){
     const s=sbState();
-    if(!s)return SV.mode==='story'&&SV.sbArc?.farewell&&!SV.sbArc.letterDelivered?'비빌 마을의 농부 앰에게 편지 전하기':'';
+    if(!s)return letterPending()?'텐스필드의 우체부 윌에게 편지 전하기':'';
     if(s.pending)return s.stage?'신텍스베리로 돌아가세요.':'신텍스베리 광장으로 가세요.';
     return ['고요한 숲에서 실종자 찾기','슬라임 떼의 동굴에서 물의 근원 조사','골렘의 협곡에서 상인단 구출','4형식 상점가 · 길드와 펫 가게 사이 좌판 상인 만나기','5형식 · 필드의 연금술사 공방에서 검은 결정 깨기','다크나이트 성에서 인장의 주인 만나기'][s.stage];
   }
   function sbLine(speaker,en,ko){
     const party={'나':'tank','버벨라':'healer','컴플리':'paladin','오브':'dealer','인디':'trader','디렉':'item','옥시':'shaman'};
-    const town={'농부 앰':'g1_o0','아이':'g1_o1','나무꾼':'g1_o0','녹스':'g2_extra_4','넬':'g2_extra_3','상인':'ps_o1','연금술사':'g2_o0'};
+    const town={'우체부 윌':'tn_o3','아이':'g1_o1','나무꾼':'g1_o0','녹스':'g2_extra_4','넬':'g2_extra_3','상인':'ps_o1','연금술사':'g2_o0'};
     // Each Korean segment starts with its matching English phrase number.
     const partyMember=party[speaker];
     const portrait=speaker==='다크나이트'?'art/fragment.webp':partyMember?NBUST[partyMember]:'art/npc/face/npc_'+town[speaker]+'.webp';
@@ -1293,7 +1316,7 @@
       const current=sbState();
       noticeSB.replaceChildren();
       if(sbGoal())noticeSB.append(node('strong','📜 '+sbGoal()));
-      if(!current&&SV.sbArc?.farewell&&!SV.sbArc.letterDelivered)noticeSB.append(button('비빌 마을로 걸어가기',()=>overworldField('g1')));
+      if(!current&&letterPending()&&mappedTown('tn'))noticeSB.append(button('텐스필드로 걸어가기',()=>overworldField('tn_t')));
       if(current?.pending)noticeSB.append(button('이야기 이어보기',()=>sbPlay(refresh,director)));
       if(marketReady())noticeSB.append(button('좌판 상인에게 걸어가기',walkToVendor));
       if(current?.stage===4&&!current.pending)noticeSB.append(button('연금술사의 공방 · 5형식으로 걷기',()=>overworldField('d5')));
@@ -1341,6 +1364,12 @@
 
   // ---- 월드맵 걷기: 큰 대륙 지도를 걸어 다니며 마을·던전 아이콘으로 들어갑니다 ----
   const OW_TOWNS={tn_t:'tn',md_t:'md',rp_t:'rp',ps_t:'ps',rv_t:'rv',sj_t:'sj',cp_t:'cp'};
+  function mappedTown(id){
+    const world=window.chapterFields?.world;
+    const key=id+'_t';
+    return OW_TOWNS[key]===id&&world?.sites?.[key]?.kind==='T'&&!!world.points[key];
+  }
+  window.sbCampaign.mappedTown=mappedTown;
   function overworldField(destination) {
     const map=window.chapterFields?.world;
     if (!map || typeof window.openChapterField!=='function') return;
@@ -1349,12 +1378,11 @@
     const panel=node('div',undefined,'c2-world-confirm');
     body.append(panel);
     const sites=map.sites;
-    const toBeville=SV.mode==='story'&&SV.sbArc?.farewell&&episodes.has('g1');
     const targets=Object.keys(map.points).map(id=>{
       const m=sites[id]||{};
       const town=OW_TOWNS[id];
       const episode=town&&episodes.get(town);
-      return {id,label:id==='g1'&&toBeville?'🏘️ 비빌 마을 · 비 초원':town&&episode?townFor(episode):(id==='d4'?'🏘️ Syntaxbury · 신택스베리':(m.ko||id)),action:()=>askSite(id)};
+      return {id,label:town&&episode?townFor(episode):(id==='d4'?'🏘️ Syntaxbury · 신택스베리':(m.ko||id)),action:()=>askSite(id)};
     });
     const siteAt=new Map(Object.entries(map.points).map(([id,p])=>[p[0]+','+p[1],id]));
     let ignore=null;
@@ -1362,14 +1390,13 @@
       panel.replaceChildren();
       const town=OW_TOWNS[id];
       const m=sites[id]||{};
-      if (town) {
+      if (town&&mappedTown(town)) {
         panel.append(node('b','🏘️ '+(townFor(episodes.get(town))||m.ko)));
-        panel.append(button('마을에 들어가기',()=>{closeDialogueIfOpen();twOpen(town);}));
+        panel.append(button('마을에 들어가기',()=>{
+          closeDialogueIfOpen();twOpen(town);
+          if(town==='tn'&&letterPending())openTownField(episodes.get(town));
+        }));
       } else {
-        if(id==='g1'&&toBeville){
-          panel.append(node('b','🏘️ 비빌 마을 · 비 초원'));
-          panel.append(button('비빌 마을에 들어가기',()=>{closeDialogueIfOpen();twOpen('g1');bevilleField('town');}));
-        }
         if (id==='d4') {
           panel.append(node('b','🏘️ Syntaxbury · 신택스베리'));
           panel.append(node('span','신택스 왕국의 시장 마을입니다. 길드·상점·대장간·물약 가게가 있어요.'));
@@ -1492,7 +1519,7 @@
         return encounter(next);
       },
     });
-    if((destination==='d5'&&sbAllows('d5'))||(destination==='g1'&&toBeville)){
+    if((destination==='d5'&&sbAllows('d5'))||(destination==='tn_t'&&mappedTown('tn')&&letterPending())){
       const select=body.querySelector('select[aria-label="탐험 목적지"]');
       if(select){select.value=destination;select.dispatchEvent(new CustomEvent('change',{detail:{guide:true}}));}
     }
@@ -1500,13 +1527,13 @@
   window.chapterOverworld={open:overworldField};
   // 개발자 모드 전용: 마을·월드맵 바로 이동, 적 조우 켜기/끄기
   window.c2Dev={
-    places:()=>[['__world','🗺️ 월드맵'],['d4','🏘️ 신택스베리'],...Object.keys(TOWN).map(id=>[id,'🏘️ '+TOWN[id].nm])],
+    places:()=>[['__world','🗺️ 월드맵'],['d4','🏘️ 신택스베리'],...Object.keys(TOWN).filter(mappedTown).map(id=>[id,'🏘️ '+townFor(episodes.get(id))])],
     go(id) {
       closeDialogueIfOpen();
       G.owDungeon=false;
       if (id==='__world') overworldField();
       else if (id==='d4') syntaxburyField();
-      else twOpen(id);
+      else if(mappedTown(id))twOpen(id);
     },
     encOn:()=>!G.devNoEnc,
     toggleEnc() {G.devNoEnc=!G.devNoEnc;return !G.devNoEnc;},
@@ -1515,66 +1542,25 @@
     if (event.target.closest?.('#wmwalk')) overworldField();
   });
 
-  function bevilleField(area) {
-    const map=window.chapterFields?.[area];
-    if (!map || typeof window.openChapterField!=='function') return;
+  function meadowField() {
+    const map=window.chapterFields?.meadow;
+    if(!map||typeof window.openChapterField!=='function')return;
     const episode=episodes.get(meadowId);
-    const isTown=area==='town';
     const state=activeMeadow();
     const remaining=meadowRemaining(state);
-    const body=hubPanel(isTown?townFor(episode):'Be Meadow · 비 초원',()=>{
-      if (!isTown) {
-        if (G.scr!=='town') twOpen(meadowId);
-        bevilleField('town');
-      } else closeDialogue();
-    });
-    body.querySelector('button').textContent=isTown?'비빌 이야기로':'비빌로 돌아가기';
-    if(isTown){
-      townFieldActions(body,episode,()=>bevilleField('town'));
-      showTownGuidance(body,episode);
-      if(SV.mode==='story'&&SV.sbArc?.farewell&&!SV.sbArc.letterDelivered){
-        const note=node('div',undefined,'c2-next-step');
-        note.append(button('농부 앰에게 편지 전하러 가기',()=>{
-          const select=body.querySelector('select[aria-label="탐험 목적지"]');
-          if(!select)return;
-          body.querySelector('.c2-field-info').hidden=true;
-          select.value='npc0';select.dispatchEvent(new CustomEvent('change'));
-        }));
-        body.append(note);
-      }
-    }
-    const start=window.chapterFields.meadow.spawn;
-    const position=isTown ? G.c2TownPosition : state?.position;
-    let at=position||map.spawn;
+    const leave=()=>{closeDialogueIfOpen();G.scr='dsel';render();overworldField();};
+    const body=hubPanel('Be Meadow · 비 초원',leave);
+    body.querySelector('button').textContent='월드맵으로 돌아가기';
+    const start=map.spawn;
+    const position=state?.position;
+    let at=position||start;
     let steps=G.c2MeadowSteps??(G.c2MeadowSteps=drawEncounterDistance());
-    const status=node('p',isTown?'':remaining===null ?
-      '초원 길을 걷다 보면 몬스터와 만납니다.' : remaining ?
-      `남은 일반 몬스터 ${remaining}마리 · 계속 탐험하세요.` : '일반 몬스터를 모두 쓰러뜨렸습니다. 수호자 제단으로 가세요.');
+    const status=node('p',remaining===null?'초원 길을 걷다 보면 몬스터와 만납니다.':remaining?
+      `남은 일반 몬스터 ${remaining}마리 · 계속 탐험하세요.`:'일반 몬스터를 모두 쓰러뜨렸습니다. 수호자 제단으로 가세요.');
     status.setAttribute('role','status');
-    if (!isTown) body.append(status);
-
-    const openMeadow=()=>{
-      const rpg=isRpgM();
-      if (!activeMeadow() && !wmUnlocked(meadowId)) {
-        body.append(node('p','비 초원 던전이 아직 잠겨 있습니다.'));
-        return;
-      }
-      const continued=rpg?rpgPeek():peekRun();
-      if (!activeMeadow() && continued) {
-        body.append(node('p','이어하기 기록이 있습니다. 그 모험을 이어서 진행하거나 정리한 뒤 초원에 입장하세요.'));
-        return;
-      }
-      bevilleField('meadow');
-    };
-    const npcImages=['farmer','guide','grandmother','dogkeeper'];
-    const targets=isTown ? [
-      ...residentTargets(episode,index=>`story/maps/${npcImages[index]}.webp`),
-      {id:'meadow',label:'비 초원 입구',action:openMeadow},
-    ] : [
-      {id:'town',label:'마을 출구',action:()=>{
-        if (G.scr!=='town') twOpen(meadowId);
-        bevilleField('town');
-      }},
+    body.append(status);
+    const targets=[
+      {id:'town',label:'월드맵 출구',action:leave},
       {id:'guardian',label:displayName(episode.boss_en,episode.boss),art:()=>{
         const portrait=node('div',undefined,'c2-field-monster');
         portrait.innerHTML=sp(GRMAP.g1.boss.mon,'','MON');
@@ -1584,13 +1570,11 @@
         if (!beginMeadowFight(at,true)) status.textContent='수호자는 아직 길을 막고 있습니다. 초원을 더 탐험하세요.';
       }},
     ];
-    fullscreenField(body,isTown?townFor(episode):'Be Meadow · 비 초원',isTown);
-    const layout=isTown?townResidentsOnMap(episode,map,targets,()=>bevilleField('town')):{map,targets};
-    window.openChapterField(body,layout.map,state?.rpg||isRpgM()?rhero():lhero(),layout.targets,{
+    fullscreenField(body,'Be Meadow · 비 초원',false);
+    window.openChapterField(body,map,state?.rpg||isRpgM()?rhero():lhero(),targets,{
       position,
       onStep(next) {
         at=next;
-        if (isTown) {G.c2TownPosition=next;return false;}
         if (state) state.position=next;
         if (remaining===0 || Math.abs(next[0]-start[0])+Math.abs(next[1]-start[1])<=2) return false;
         if (G.dev&&G.devNoEnc) return false;
@@ -1625,7 +1609,7 @@
     G.scr='c2meadow';
     syncBgm();
     saveMeadow(state);
-    bevilleField('meadow');
+    meadowField();
     return true;
   }
 
@@ -1643,12 +1627,9 @@
       if (name) name.textContent=displayName(resident.name_en,resident.name);
       card.append(button('스토리 대화',()=>townDialogue(episode,resident)));
     }
-    const map=episode.id===meadowId ? window.chapterFields?.town : window.chapterFields?.villages?.[episode.id];
+    const map=mappedTown(episode.id)&&window.chapterFields?.villages?.[episode.id];
     if (map && typeof window.openChapterField==='function') {
-      const entry=button(episode.id===meadowId?'비빌 마을 탐험':'마을 탐험',()=>{
-        if (episode.id===meadowId) bevilleField('town');
-        else villageField(episode,map);
-      });
+      const entry=button('마을 탐험',()=>villageField(episode,map));
       document.querySelector('#app .speaker')?.after(entry);
     }
     if (chapterWorld) {
@@ -1688,6 +1669,19 @@
         entry.id='c2-dialogue-settings';
         entry.style.marginTop='10px';
         container.append(entry);
+      }
+    }
+    if(dataReady&&!worldOpen()&&G.scr==='town'&&G.tw?.id==='tn'&&SV.sbArc?.farewell){
+      const title=document.querySelector('#app .speaker');
+      if(title&&!document.querySelector('#tn-entry')){
+        const episode=episodes.get('tn');
+        title.textContent=townFor(episode);
+        const entry=button('텐스필드 마을 탐험',()=>openTownField(episode));
+        entry.id='tn-entry';title.after(entry);
+        document.querySelectorAll('#app .twn .twh b').forEach((label,i)=>{
+          const resident=episode.residents[i];
+          if(resident)label.textContent=displayName(resident.name_en,resident.name);
+        });
       }
     }
     if (!dataReady || !worldOpen()) return;
@@ -1970,7 +1964,7 @@
       body.append(evidence);
       if (count<quest.clues.length) {
         body.append(node('p','마을에서 주민의 말을 고치거나 관련 던전을 클리어한 후, 주민에게 단서를 들을 수 있어요.'));
-        if (G.scr!=='town' || G.tw?.id!==townId) {
+        if (mappedTown(townId)&&(G.scr!=='town' || G.tw?.id!==townId)) {
           body.append(button('마을 방문',()=>{closeDialogue();twOpen(townId);}));
         }
       } else {
@@ -2410,7 +2404,8 @@
       // 퀘스턴 마을은 없어지고 그 주민이 신택스베리에 살므로, 대화 속 마을 이름도 신택스베리로 바꿉니다.
       .then(text=>JSON.parse(text
         .replace(/퀘스턴(은|이(?!라|다|에|었)|을|과|으로)/g,(m,p)=>'신택스베리'+({'은':'는','이':'가','을':'를','과':'와','으로':'로'}[p]))
-        .replace(/퀘스턴/g,'신택스베리').replace(/Queston/g,'Syntaxbury')));
+        .replace(/퀘스턴/g,'신택스베리').replace(/Queston/g,'Syntaxbury')
+        .replace(/비빌/g,'비 초원').replace(/Beville/g,'Be Meadow')));
   }
 
   Promise.all([loadData('story/STORY_DATA.json'),loadData('story/NAMING_REGISTRY.json')])

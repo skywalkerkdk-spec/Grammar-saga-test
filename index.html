@@ -7868,10 +7868,12 @@ const TOWN={
   {ic:'🏹',who:'사냥꾼 한',b:'I know the boy who you met [[him]] yesterday.',f:'I know the boy who you met yesterday.',ko:'나는 네가 어제 만난 소년을 알아요.',o:['I know the boy who you met him yesterday.','I know the boy whose you met yesterday.'],th:'관계대명사가 이미 목적어 역할을 하는군. 고맙네!'}]}
 };
 const twSV=id=>{SV.town=SV.town||{};return SV.town[id]||(SV.town[id]={b:0,h:0,q:{}});};
-const twHas=id=>!!TOWN[id];
+const twHas=id=>!!TOWN[id]&&!!window.sbCampaign?.mappedTown?.(id);
+const twDestinations=()=>Object.keys(TOWN).filter(twHas);
+const twLabel=id=>window.chapterFields?.world?.sites?.[id+'_t']?.ko||TOWN[id].nm;
 const twCleared=id=>SV.cleared.includes(id)||(SV.rcleared||[]).includes(id);
 function twGate(id,cont){if(!twHas(id))return false;const st=twCleared(id)?'h':'b',T=twSV(id);if(T[st])return false;T[st]=1;saveNow();G.tw={id,cont,back:'dsel'};G.scr='town';render();return true;}
-function twOpen(id){twSV(id)[twCleared(id)?'h':'b']=1;saveNow();G.tw={id,cont:null,back:'dsel'};G.scr='town';sfx('select');render();}
+function twOpen(id){if(!twHas(id))return;twSV(id)[twCleared(id)?'h':'b']=1;saveNow();G.tw={id,cont:null,back:'dsel'};G.scr='town';sfx('select');render();}
 const twPlain=s=>s.replace(/\[\[|\]\]/g,'');
 const twMark=s=>esc(s).replace(/\[\[(.*?)\]\]/g,'<mark class="twm">$1</mark>');
 function townScreen(){const W=G.tw;if(!W||!TOWN[W.id]){G.scr='dsel';return render();}
@@ -7884,7 +7886,7 @@ function townScreen(){const W=G.tw;if(!W||!TOWN[W.id]){G.scr='dsel';return rende
   ${fixed?`<div class="twth">${esc(n.th)}</div>`:`${open?`<div class="twq"><div class="hint">어느 말이 자연스러운가요?</div>${(W.ord&&W.ord[i]||[]).map(k=>`<button class="choice" data-twp="${i}" data-k="${k}">${esc(k==='f'?n.f:n.o[+k])}</button>`).join('')}${fx[i]?`<div class="feedback bad">${esc(fx[i])}</div>`:''}</div>`:`<button class="btn-s" data-two="${i}">🛠️ 말 고쳐 주기 (💎 +2)</button>`}`}</div>`;};
  const fixedN=h?D.n.length:D.n.filter((_,i)=>T.q[i]).length;
  $('app').innerHTML=hud()+`<div class="card"><div class="gbanner twban ${h?'':'twgray'}" style="background-image:url(nb_${dg.bg||'d1'}.jpg)"></div>
- <div class="speaker">🏘️ ${esc(D.nm)}</div><div class="hint" style="margin-bottom:4px">${esc(D.sub)}</div>
+ <div class="speaker">🏘️ ${esc(twLabel(id))}</div><div class="hint" style="margin-bottom:4px">${esc(D.sub)}</div>
  <div class="story">${h?D.hi:D.bi}</div>
  ${h?'<div class="feedback ok">🌈 던전을 클리어해서 마을의 말이 모두 돌아왔어요!</div>':`<div class="hint" style="margin:4px 0">🗣️ 말이 돌아온 주민: <b>${fixedN} / ${D.n.length}</b> · 던전을 클리어하면 모두 돌아와요.</div><div class="dtools"><button class="btn-s" id="twhint">${W.hint?'🙈 힌트 끄기':'🔍 어디가 이상해요? (힌트)'}</button></div>`}
  ${D.n.map(card).join('')}
@@ -7901,15 +7903,15 @@ function townScreen(){const W=G.tw;if(!W||!TOWN[W.id]){G.scr='dsel';return rende
 (function(){const _f=formed;formed=function(){const d=G.dg;if(d&&twGate(d.id,()=>{G.scr='formed';render();}))return;return _f.apply(this,arguments);};})();
 /* ----- 클리어 화면 · RPG 지도 팝업에서 마을 보러 가기 ----- */
 (function(){const _c=clear;clear=function(){_c.apply(this,arguments);try{const d=G.dg;if(!d||!twHas(d.id))return;const h=document.querySelector('#app .card h2');
- if(h&&!document.getElementById('twvis'))h.insertAdjacentHTML('afterend',`<div id="twvis" style="margin:8px 0"><button class="btn-s" id="twvb">🏘️ ${esc(TOWN[d.id].nm)}의 말이 돌아왔는지 보러 가기</button></div>`);
+ if(h&&!document.getElementById('twvis'))h.insertAdjacentHTML('afterend',`<div id="twvis" style="margin:8px 0"><button class="btn-s" id="twvb">🏘️ ${esc(twLabel(d.id))}의 말이 돌아왔는지 보러 가기</button></div>`);
  const b=document.getElementById('twvb');if(b)b.onclick=()=>twOpen(d.id);}catch(e){}};})();
 (function(){const _r=rresult;rresult=function(){_r.apply(this,arguments);try{const R=G.rp,d=G.dg;if(!R||!R.win||!d||!twHas(d.id))return;const a=document.getElementById('again');
- if(a&&!document.getElementById('twvb')){a.parentNode.insertAdjacentHTML('beforebegin',`<div style="margin:8px 0"><button class="btn-s" id="twvb">🏘️ ${esc(TOWN[d.id].nm)}의 말이 돌아왔는지 보러 가기</button></div>`);document.getElementById('twvb').onclick=()=>twOpen(d.id);}}catch(e){}};})();
+ if(a&&!document.getElementById('twvb')){a.parentNode.insertAdjacentHTML('beforebegin',`<div style="margin:8px 0"><button class="btn-s" id="twvb">🏘️ ${esc(twLabel(d.id))}의 말이 돌아왔는지 보러 가기</button></div>`);document.getElementById('twvb').onclick=()=>twOpen(d.id);}}catch(e){}};})();
 (function(){const _w=wmOpen;wmOpen=function(id){_w.apply(this,arguments);try{if(!twHas(id))return;const bx=document.querySelector('#wmpop .bpbtn');if(!bx||!document.getElementById('wmgo'))return;
  const b=document.createElement('button');b.className='ghost';b.id='wmtw';b.textContent='🏘️ 마을 보기';b.onclick=()=>{wmClosePop();twOpen(id);};bx.insertBefore(b,document.getElementById('wmx'));}catch(e){}};})();
 
 /* ----- 언제든 찾아갈 수 있게: 던전 목록 위에 마을 바로가기 ----- */
-const twRow=()=>`<details id="twrow" class="twrow"><summary class="hint">🏘️ 마을 둘러보기 (${Object.keys(TOWN).length}곳) <small>· 던전 때문에 말이 망가진 마을</small></summary><div class="sdchips">${Object.keys(TOWN).map(id=>`<button class="sdchip" data-twv="${id}">${twCleared(id)?'🌈':'🌫️'} ${esc(TOWN[id].nm)}</button>`).join('')}</div></details>`;
+const twRow=()=>`<details id="twrow" class="twrow"><summary class="hint">🏘️ 마을 둘러보기 (${twDestinations().length}곳) <small>· 던전 때문에 말이 망가진 마을</small></summary><div class="sdchips">${twDestinations().map(id=>`<button class="sdchip" data-twv="${id}">${twCleared(id)?'🌈':'🌫️'} ${esc(twLabel(id))}</button>`).join('')}</div></details>`;
 function twBindRow(){document.querySelectorAll('[data-twv]').forEach(b=>b.onclick=()=>twOpen(b.dataset.twv));}
 (function(){const _g=regionScreen;regionScreen=function(k){_g.apply(this,arguments);try{if(k!=='gram'||document.getElementById('twrow'))return;const t=document.getElementById('tomap'),host=t?t.parentNode:document.querySelector('#app .card');
  if(t)t.insertAdjacentHTML('afterend',twRow());else if(host)host.insertAdjacentHTML('afterbegin',twRow());twBindRow();}catch(e){}};})();
@@ -8190,7 +8192,7 @@ function rvDecorate(){const R=G.run,hud=document.querySelector('#app .hud .mut')
 <script src="story/maps/field.js"></script>
 <script src="story/chapter2-reading.js"></script>
 <script src="story/chapter2-world.js"></script>
-<script src="story/chapter2.js?v=sb9"></script>
+<script src="story/chapter2.js?v=sb10"></script>
 <script src="classroom.js"></script>
 </body>
 </html>

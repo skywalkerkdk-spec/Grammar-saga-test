@@ -80,7 +80,7 @@ for(const route of [0,1,2,3])for(const branch of [0,1]){
     if(i===1&&branch===1)assert(script[1].ko.includes('등불'));
     if(i===6){
       assert(script.some(line=>line.portrait==='art/fragment.webp'));
-      assert(script.some(line=>line.ko.includes('비빌')));
+      assert(script.some(line=>line.ko.includes('텐스필드')));
       assert(script.at(-1).ko.includes(branch?'등불':'자리'));
     }
     if(i===5)assert(script[1].ko.includes(branch?'등불':'약속'));
