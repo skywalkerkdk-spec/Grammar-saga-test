@@ -2239,12 +2239,30 @@
     }
   }
   window.chapterOverworld={open:overworldField};
+  // 개발자 이동 목록: 월드맵의 던전을 마을별로 묶어서 바로 들어갑니다.
+  function devDungeons() {
+    const sites=window.chapterFields.world.sites;
+    const owner={g1:'tn',g2:'tn',tn:'tn',d1:'sb',d2:'sb',d3:'sb',d4:'sb',d5:'sb',d6:'sb',d7:'sj',d8:'cp',TEMPLE:'sb'};
+    for(const e of regionBook)if(e.id===e.gate)owner[e.gate]=e.town;
+    const label={sb:'신택스베리 1장',tn:'텐스필드',...regionNames};
+    const order=['sb','tn','md','rp','ps','rv','sj','cp','etc'];
+    const rows=[];
+    for(const id of Object.keys(sites)){
+      if(sites[id].kind!=='D'||id==='d4'||id==='cv')continue;
+      if(id!=='TEMPLE'&&!(typeof wmDg==='function'&&wmDg(id)))continue;
+      const o=owner[id]||'etc';
+      const dg=id==='TEMPLE'?null:wmDg(id);
+      rows.push([order.indexOf(o),'dg:'+id,'⚔️ ['+(label[o]||'기타')+'] '+(dg?.name||sites[id].ko)]);
+    }
+    return rows.sort((a,b)=>a[0]-b[0]).map(r=>[r[1],r[2]]);
+  }
   // 개발자 모드 전용: 마을·월드맵 바로 이동, 적 조우 켜기/끄기
   window.c2Dev={
-    places:()=>[['__world','🗺️ 월드맵'],['d4','🏘️ 신택스베리'],...Object.keys(TOWN).filter(mappedTown).map(id=>[id,'🏘️ '+townFor(episodes.get(id))])],
+    places:()=>[['__world','🗺️ 월드맵'],['d4','🏘️ 신택스베리'],...Object.keys(TOWN).filter(mappedTown).map(id=>[id,'🏘️ '+townFor(episodes.get(id))]),...devDungeons()],
     go(id) {
       closeDialogueIfOpen();
       G.owDungeon=false;
+      if (id.startsWith('dg:')) {G.owDungeon=true;G.owHome=null;G.owAuto=false;wmEnter(id.slice(3));return;}
       if (id==='__world') overworldField();
       else if (id==='d4') syntaxburyField();
       else if(mappedTown(id))twOpen(id);
