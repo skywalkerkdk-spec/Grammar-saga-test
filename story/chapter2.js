@@ -1875,7 +1875,8 @@
       sbLine('오브','S:You M:just V:gave IO:her DO:that letter!','1:S:네가 M:방금 IO:저 아이한테 DO:그 편지를 V:줬잖아!'),
       sbLine('패스티','N:Just now?|S:I V:got M:here M:a second ago.','1:N:방금요?|2:S:전 M:이제 막 여기 V:왔는데요.'),
       sbLine('나','S:Our letter V:has O:the same stamp.|S:Who V:gave IO:you DO:yours?','1:S:우리 편지에도 O:같은 도장이 V:있어.|2:S:누가 IO:네게 DO:그 편지를 V:줬니?'),
-      sbLine('패스티','S:Will V:gave IO:me DO:the letter.|S:He V:is M:east of the square.','1:S:윌 아저씨가 IO:제게 DO:편지를 V:주셨어요.|2:M:광장 동쪽에 V:계세요.')
+      sbLine('패스티','S:Will V:gave IO:me DO:the letter.|S:He V:is M:east of the square.','1:S:윌 아저씨가 IO:제게 DO:편지를 V:주셨어요.|2:M:광장 동쪽에 V:계세요.'),
+      sbLine('버벨라','N:Will?|S:That V:is C:the name on our envelope!|V:Let’s go find O:Postman Will.','1:N:윌?|2:S:그거 C:우리 편지 봉투에 적힌 이름이잖아!|3:N:그럼 O:우체부 윌을 V:찾아가 보자.')
     ];
     lines[2].proof={label:'TENSEFIELD',motion:'rewind',rows:[[['M','11:59'],['',' → '],['M','11:58']]]};
     show('두 번 만난 아이',lines,()=>{
