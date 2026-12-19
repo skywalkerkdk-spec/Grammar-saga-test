@@ -291,3 +291,14 @@
 .c2-reader .meadow-face{border:2px solid #d6b16b;background:radial-gradient(#607952,#182e30)}
 @keyframes meadowBreath{50%{transform:translateY(-4px)}}
 @media(prefers-reduced-motion:reduce){.meadow-quest .meadow-sprite,.meadow-loot{animation:none}}
+
+.story-trail .c2-field-world{filter:none}
+.story-trail .c2-field-infobtn.trail-guide-lower{top:calc(max(8px,env(safe-area-inset-top)) + 98px)}
+.trail-token{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:#192443;border:2px solid #fbd486;font:bold 28px Georgia;color:#fff4cb;box-shadow:0 0 15px #ffd47799}
+.trail-bridge,.trail-tree{position:absolute;pointer-events:none;z-index:-1}
+.trail-bridge{left:29.3%;top:55.7%;width:10.9%;height:5.9%;background:repeating-linear-gradient(2deg,#48211422 0 1px,transparent 1px 4px),repeating-linear-gradient(90deg,#492e1c 0 2px,#e1ac6d 2px 4px,#b57848 4px 15px,#774325 15px 17px,#db995d 17px 28px,#985834 28px 30px);box-sizing:border-box;border-block:5px ridge #995833;box-shadow:0 7px 6px #0008}
+.trail-tree{left:60.8%;top:57%;width:14%;height:21%;transform:translate(-50%,-100%);transform-origin:center bottom;background:url(maps/time-tree.webp) center bottom/contain no-repeat;filter:drop-shadow(0 5px 8px #30261666)}
+.c2-field-world:has(.trail-bridge){isolation:isolate}
+@media(prefers-reduced-motion:no-preference){.story-trail .trail-tree.growing{animation:trailGrow 1s ease-out}.story-trail .trail-bridge.building{animation:trailBuild .85s ease-out}}
+@keyframes trailGrow{from{transform:translate(-50%,-100%) scale(.05)}}
+@keyframes trailBuild{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}

@@ -2531,11 +2531,204 @@
   // The first Tensefield visit is a story scene. Field ambushes, later
   // regional stories and RPG runs must keep their own battle sequences.
   function firstMeadow(){
-    return G.dg?.id===meadowId&&!G.owFight&&!G.rvm&&!isRpgM()&&tnStep()==='meadow';
+    const key=G.dg?.id===meadowId?'meadow':trailInfo[G.dg?.id]?.key;
+    return !!key&&!G.owFight&&!G.rvm&&!isRpgM()&&tnStep()===key;
+  }
+  // Coordinates are shared by the painted paths, collision grid and story pins.
+  const trailInfo={
+    g2:{key:'cave',name:'퀘스천 동굴',file:'question-cave',spawn:[4,36,3],boss:'다우트',title:'동굴 심문관 다우트',
+      points:{town:[3,37],owl:[15,22],sign:[19,25],upper:[17,15],lower:[31,29],guard:[28,8],driver:[37,9],boss:[51,20],chest:[21,7]}},
+    tn:{key:'plain',name:'텐스 평원',file:'tense-plain',spawn:[4,36,3],boss:'크로노스',title:'시간의 수문장 크로노스',
+      points:{town:[3,37],bridge:[17,23],guard:[28,23],seed:[36,23],dial:[48,14],boss:[50,9],chest:[10,26]}}
+  };
+  function trailMap(id,q){
+    const info=trailInfo[id],rows=Array.from({length:40},()=>Array(60).fill('#'));
+    function path(...points){
+      for(let i=1;i<points.length;i++){
+        const [x,y]=points[i-1],[u,v]=points[i],n=Math.max(Math.abs(x-u),Math.abs(y-v));
+        for(let j=0;j<=n;j++){
+          const a=Math.round(x+(u-x)*j/n),b=Math.round(y+(v-y)*j/n);
+          for(let k=b-1;k<=b+1;k++)rows[k].fill('.',a-1,a+2);
+        }
+      }
+    }
+    if(id==='g2'){
+      path([3,37],[7,33],[8,28],[11,25],[16,23],[18,23],[19,25]);
+      if(q.sign){
+        path([18,23],[18,18],[16,14],[17,11],[20,7],[28,8]);
+        path([19,25],[21,28],[24,29],[38,29]);
+      }
+      if(q.guard)path([28,8],[33,8],[38,10],[41,12],[42,16],[45,18],[51,20]);
+    }else{
+      path([3,37],[6,34],[5,30],[7,28],[11,27],[12,24],[15,23],[17,23]);
+      if(q.bridge)path([17,23],[25,23],[28,23]);
+      if(q.guard)path([28,23],[32,24],[36,23]);
+      if(q.seed)path([36,23],[40,22],[42,21],[41,19],[42,18],[48,15],[50,9]);
+    }
+    return {...info,image:'story/maps/'+info.file+'.webp',tiles:rows.map(r=>r.join('')),displaySize:26,stepMs:86};
+  }
+  function trailLine(who,en,ko){
+    const l=sbLine(who,en,ko);
+    const identity={'마부':['Driver'],'석상':['Stone Owl','owl'],'다우트':['Doubt',GRMAP.g2.boss.mon],'크로노스':['Chronos','demonking']}[who];
+    if(identity){
+      l.speaker_en=identity[0];
+      if(who==='마부')l.portrait='art/npc/face/npc_ps_extra_6.webp';
+      else{delete l.portrait;l.meadowArt=identity[1];}
+    }
+    return l;
+  }
+  function trailRiddle(title,question,words,answer,hint,success,done){
+    const attempt=()=>{
+      let passed=false;
+      const lines=[question,hint];
+      hint.advanceLabel='다시 도전';
+      question.responses=words.map(word=>[word,()=>{
+        passed=word===answer;
+        lines.splice(1,Infinity,...(passed?success:[hint]));
+      }]);
+      meadowTalk(title,lines,()=>passed?done():attempt());
+    };
+    attempt();
+  }
+  function trailPhase(id,q){
+    const order=id==='g2'?['owl','sign','upper','guard','driver']:['bridge','guard','seed','dial'];
+    return order.find(key=>!q[key])||'boss';
+  }
+  function trailScene(id,key,next){
+    const l=trailLine,talk=meadowTalk,ask=trailRiddle;
+    switch(key){
+      case 'owl':return ask('대답만 하는 석상',l('컴플리','V:___ S:this path V:lead M:to the cart?','1:S:이 길이 M:수레까지 V:이어질까?'),
+        ['Do','Does','Is'],'Does',l('버벨라','S:“This path” V:is C:singular.|V:Use O:the base form “lead.”','1:S:this path는 C:단수야.|2:O:동사원형 lead를 V:써 봐.'),
+        [l('석상','N:Yes.|S:Two paths V:start M:here.|S:Only one V:reaches O:the cart.','1:N:그렇다.|2:S:두 길이 M:여기서 V:시작된다.|3:S:한 길만 O:수레에 V:닿는다.'),
+         l('오브','S:I V:hear O:rocks M:below us.|V:Check O:the sign M:at the fork.','1:M:아래에서 O:돌이 떨어지는 소리가 V:들려.|2:M:갈림길의 O:표지판을 V:살펴보자.'),
+         l('나','S:The driver V:crossed out O:“safe” M:six times!|S:One word V:is C:missing M:before it.','1:S:마부가 O:‘안전하다’에 M:여섯 번이나 V:줄을 그었어!|2:M:그 앞에 S:단어 하나가 C:빠져 있어.')],next);
+      case 'sign':return ask('마부가 여섯 번 그은 줄',l('버벨라','S:The lower path V:is M:___ C:safe.','1:S:아랫길은 C:안전하지 V:___.'),
+        ['very','always','not'],'not',l('컴플리','S:Both “very safe” and “always safe” V:sound C:good.|S:He V:was warning O:us!','1:S:‘매우 안전하다’와 ‘항상 안전하다’는 V:둘 다 C:좋은 말이야.|2:O:우리에게 V:경고한 거야!'),
+        [l('나','S:The lower path V:is M:not C:safe.|S:The missing word V:is C:back!','1:S:아랫길은 C:안전하지 M:않아.|2:S:사라진 단어가 C:돌아왔어!'),
+         l('컴플리','O:Which path V:should S:we V:take?','1:O:어느 길로 S:우리가 V:가야 할까?')],next);
+      case 'lower':return talk('벼랑 끝의 바퀴 자국',[
+        l('오브','V:Stop!|S:The tracks V:end M:at the cliff!','1:V:멈춰!|2:S:바퀴 자국이 M:절벽에서 V:끊겼어!'),
+        l('나','S:The sign V:was C:right.|V:Let’s take O:the upper path.','1:S:표지판이 C:맞았어.|2:O:윗길로 V:가자.')]);
+      case 'upper':return talk('메아리 사이의 목소리',[
+        l('마부','N:Help!|S:Something V:is pulling O:my cart M:backward!','1:N:살려 주세요!|2:S:뭔가가 O:수레를 M:뒤로 V:끌어당겨요!'),
+        l('나','S:That V:is C:the driver!|V:Let’s chase O:that monster M:away.','1:S:저건 C:마부 목소리야!|2:O:저 괴물을 V:쫓아내자.')],next);
+      case 'driver':return ask('빨간 리본의 행방',l('나','V:___ S:you V:see O:a red ribbon M:yesterday?','1:M:어제 O:빨간 리본을 V:보셨나요?'),
+        ['Did','Do','Does'],'Did',l('컴플리','V:Look at O:“yesterday.”|S:The question V:is M:about the past.','1:O:yesterday를 V:봐.|2:S:과거에 대해 V:묻고 있잖아.'),
+        [l('마부','N:Yes!|S:I V:tied O:it M:to the flour sack.|S:The cart V:is C:safe M:now!','1:N:네!|2:S:제가 O:그걸 M:밀가루 포대에 V:묶었어요.|3:S:수레도 M:이제 C:안전해요!'),
+         l('마부','S:Doubt V:tried to warn O:me.|M:Then S:his voice V:changed.','1:S:다우트가 O:제게 V:경고하려 했어요.|2:M:그런데 S:목소리가 V:바뀌었죠.'),
+         l('버벨라','V:Take O:the cart M:home.|S:We V:will find O:Doubt M:at the gate.','1:O:수레를 M:집으로 V:몰고 가세요.|2:S:우리가 M:문 앞에서 O:다우트를 V:찾을게요.')],next);
+      case 'bridge':return ask('어제의 다리',l('옥시','M:Yesterday S:a bridge V:___ O:this river.','1:M:어제는 S:다리가 O:이 강을 V:가로질렀어.'),
+        ['crosses','crossed','will cross'],'crossed',l('버벨라','S:Yesterday V:is C:over.|V:Turn O:the clock M:back.','1:S:어제는 C:이미 끝난 시간이야.|2:O:시계를 M:뒤로 V:돌려 봐.'),
+        [l('옥시','S:I V:can hear O:wooden planks!|V:Cross O:the bridge N:and V:stop O:the monster M:on the far bank.','1:O:나무판자 소리가 V:들려!|2:O:다리를 V:건너서 M:건너편 강둑의 O:괴물을 V:막자.')],next);
+      case 'seed':return ask('아직 자라지 않은 나무',l('버벨라','M:In ten years, S:this seed V:___ M:into a tall tree.','1:M:10년 뒤 S:이 씨앗은 M:큰 나무로 V:자랄 거야.'),
+        ['grew','will grow','is growing'],'will grow',l('옥시','S:The tree V:is M:in the future.|V:Move O:time M:forward.','1:S:나무는 M:미래에 V:있어.|2:O:시간을 M:앞으로 V:돌려 봐.'),
+        [l('오브','S:A golden key V:is falling M:from the branches!','1:S:황금 열쇠가 M:나뭇가지에서 V:떨어져!'),
+         l('나','V:Take O:the key M:to the clock.|S:We V:need O:our own time M:back.','1:O:열쇠를 들고 M:시계로 V:가자.|2:S:우리는 O:우리 시간을 M:다시 V:찾아야 해.')],next);
+      case 'dial':return ask('오늘로 돌아가는 열쇠',l('나','M:Right now, S:the clock V:___ M:backward.','1:M:바로 지금 S:시계가 M:거꾸로 V:돌고 있어.'),
+        ['ran','will run','is running'],'is running',l('옥시','V:Watch O:the hands.|S:What V:is happening M:right now?','1:O:시곗바늘을 V:봐.|2:M:바로 지금 S:무슨 일이 V:일어나고 있지?'),
+        [l('버벨라','S:The key V:fits!|S:We V:are M:back in the present.','1:S:열쇠가 V:맞아!|2:S:우린 M:현재로 V:돌아왔어.'),
+         l('나','S:The sand V:is still rising.|V:Let’s reach O:Chronos M:before the next bell.','1:S:모래가 V:아직도 올라가고 있어.|2:M:다음 종이 울리기 전에 O:크로노스에게 V:가자.')],next);
+      case 'boss':return id==='g2'?talk('자기 질문을 잃은 심문관',[
+        l('다우트','S:I V:must ask O:a question.|S:I V:must …|S:I V:cannot remember O:it!','1:S:나는 O:질문을 V:해야 한다.|2:S:나는 V:해야…|3:O:그 질문이 V:기억나지 않아!'),
+        l('컴플리','S:That mark V:is stealing O:his words!|V:Break O:the spell!','1:S:저 표식이 O:그의 말을 V:빼앗고 있어!|2:O:주문을 V:깨자!')],next):
+        talk('끝나지 않는 생일 전날',[
+          l('크로노스','S:I V:can keep O:today M:forever.|S:No one V:will ever grow old.','1:S:나는 O:오늘을 M:영원히 V:지킬 수 있다.|2:S:아무도 V:늙지 않을 거야.'),
+          l('나','S:Pasty V:wants to turn C:twelve.|V:Give IO:her DO:tomorrow M:back!','1:S:패스티는 C:열두 살이 V:되고 싶어 해.|2:IO:그 아이에게 DO:내일을 M:다시 V:돌려줘!')],next);
+    }
+  }
+  function trailScenery(body,id,q){
+    if(id!=='tn')return;
+    const world=body.querySelector('.c2-field-world');
+    if(q.bridge)world.append(node('div',undefined,'trail-bridge'));
+    if(q.seed)world.append(node('div',undefined,'trail-tree'));
+  }
+  function trailField(state,changed){
+    const id=G.dg.id,info=trailInfo[id],q=SV.sbArc[info.key],l=trailLine;
+    const cave=id==='g2',phase=trailPhase(id,q),map=trailMap(id,q);
+    const leave=()=>{
+      closeDialogueIfOpen();q.position=state.position;
+      clearRun();G.c2Meadow=null;
+      Object.assign(G,{scr:'dsel',owDungeon:false,owAuto:false});
+      saveNow();render();overworldField();
+    };
+    const body=hubPanel(info.name,leave);
+    body.parentElement.classList.add('c2-fullfield','meadow-quest','story-trail');
+    body.querySelector('button').textContent='월드맵으로';
+
+    const save=()=>{q.position=state.position;saveNow();saveMeadow(state);};
+    const advance=()=>{
+      if(phase==='boss'||phase==='guard'){save();beginMeadowFight(state.position,phase==='boss');return;}
+      q[phase]=true;save();trailField(state,phase);
+    };
+    const goals={owl:'부엉이 석상',sign:'갈림길 표지판',upper:'윗길',lower:'아랫길',guard:cave?'수레를 끄는 괴물':'강둑의 괴물',driver:'마부의 수레',bridge:'사라진 다리',seed:'황금 씨앗',dial:'멈춘 시계',boss:info.title};
+    const tip=node('p',phase==='upper'?'표지판의 경고를 떠올려 길을 고르세요.':(cave?'':q.dial?'현재 · ':q.seed?'미래 · ':q.bridge?'과거 · ':'현재 · ')+'▸ 버튼으로 목표까지 이동하세요.');
+    tip.setAttribute('role','status');body.append(tip);
+    const interact=()=>{
+      if(phase!=='guard')return trailScene(id,phase,advance);
+      meadowTalk(goals.guard,[cave?
+        l('오브','S:That rope V:is C:tight!|V:Cut O:it M:before the cart falls!','1:S:밧줄이 C:팽팽해!|2:M:수레가 떨어지기 전에 O:밧줄을 V:끊자!'):
+        l('옥시','S:The monster V:is digging up O:a golden seed!|V:Stop O:it!','1:S:괴물이 O:황금 씨앗을 V:파내고 있어!|2:O:저 녀석을 V:막자!')],advance);
+    };
+    const art=()=>{
+      if(phase==='owl')return meadowSprite('owl');
+      if(phase==='guard'||phase==='boss')return meadowSprite(G.run[G.ei].mon);
+      if(phase==='driver')return node('div',undefined,'sb-cart meadow-loot');
+      return node('div',({sign:'!',upper:'↖',bridge:'⏳',seed:'🌱',dial:'🗝️'})[phase],'trail-token');
+    };
+    const targets=[{id:'town',label:'출구',action:leave},{id:phase,label:goals[phase],art,action:interact}];
+    const guide=key=>{
+      const b=button('▸ '+goals[key],()=>{
+        const select=body.querySelector('select[aria-label="탐험 목적지"]');
+        select.value=key;select.dispatchEvent(new Event('change'));
+      });
+      b.classList.add('c2-field-infobtn','has-news','trail-guide-'+key);body.append(b);
+    };
+    guide(phase);
+    if(phase==='upper'){
+      targets.push({id:'lower',label:goals.lower,art:()=>node('div','↘','trail-token'),action:()=>trailScene(id,'lower')});
+      guide('lower');
+    }
+    if(!q.chest&&(!cave||q.sign))targets.push({id:'chest',label:'보물 상자',art:()=>node('div',undefined,'c2-chest-art meadow-loot'),action:()=>{
+      if(q.chest)return;
+      q.chest=true;SV.cry=(SV.cry||0)+2;save();trailField(state);
+      meadowTalk('숨은 보물 · 💎 +2',[l('오브','S:These crystals V:glow M:in my hand!','1:S:수정이 M:내 손에서 V:빛나!')]);
+    }});
+    window.openChapterField(body,map,lhero(),targets,{position:state.position,onStep(next){state.position=next;return false;}});
+    trailScenery(body,id,q);
+    if(changed==="seed")body.querySelector(".trail-tree").classList.add("growing");
+    if(changed==="bridge")body.querySelector(".trail-bridge").classList.add("building");
+    if(!q.intro){
+      const intro=()=>{q.intro=true;save();};
+      meadowTalk(cave?'끝맺지 못한 질문':'거꾸로 흐르는 강',cave?[
+        l('마부','N:Can …|N:Can …|S:My words V:keep disappearing!','1:N:혹시…|2:N:혹시…|3:S:말이 V:자꾸 사라져요!'),
+        l('나','S:That voice V:is coming M:from two directions!','1:S:저 목소리가 M:두 방향에서 V:들려!'),
+        l('컴플리','S:The stone owl V:only answers O:questions.|V:Let’s ask O:it M:about the cart.','1:S:부엉이 석상은 O:질문에만 V:답해.|2:M:수레에 대해 O:석상에게 V:물어보자.')
+      ]:[
+        l('오브','S:The water V:is flowing M:uphill!|S:The bridge V:is C:gone!','1:S:물이 M:언덕 위로 V:흘러!|2:S:다리도 C:사라졌어!'),
+        l('옥시','S:This stone V:shows O:yesterday’s bridge.|V:Let’s turn O:the clock M:back one day.','1:S:이 돌에 O:어제의 다리가 V:보여.|2:O:시계를 M:하루만 뒤로 V:돌려 보자.')
+      ],intro,intro);
+    }
+  }
+  function trailAftermath(id){
+    const cave=id==='g2',l=trailLine,finish=()=>closeDialogueIfOpen();
+    const body=hubPanel(trailInfo[id].name,finish),q={sign:true,bridge:true,guard:true,seed:true};
+    body.parentElement.classList.add('c2-fullfield');
+    window.openChapterField(body,trailMap(id,q),lhero(),[],{position:cave?[50,20,3]:[50,10,0]});
+    trailScenery(body,id,q);
+    meadowTalk(cave?'되찾은 첫 질문':'열두 번째 종소리',cave?[
+      l('다우트','V:Is S:the driver C:safe?','1:S:마부는 C:무사한가?'),
+      l('나','N:Yes!|S:That V:was C:a question!','1:N:네!|2:S:방금 그거 C:질문이었어요!'),
+      l('다우트','S:A hooded man V:stole O:my questions.|V:Take O:the Page of Questions.','1:S:두건을 쓴 남자가 O:내 질문을 V:훔쳤다.|2:O:질문의 페이지를 V:받아라.'),
+      l('버벨라','S:The red ribbon V:is M:still on the sack.|V:Let’s take O:the flour M:back to Belle in Tensefield.','1:S:빨간 리본이 M:아직 포대에 V:있어.|2:M:텐스필드의 벨에게 O:밀가루를 V:가져다주자.')
+    ]:[
+      l('크로노스','S:I V:feared O:tomorrow.|S:I V:almost erased O:her birthday.','1:S:나는 O:내일이 V:두려웠다.|2:O:그 아이의 생일을 M:하마터면 V:지워 버릴 뻔했구나.'),
+      l('크로노스','V:Take O:the Page of Time.|S:The sand V:is falling M:again.','1:O:시간의 페이지를 V:받아라.|2:S:모래가 M:다시 V:떨어지고 있다.'),
+      l('오브','S:That V:was C:the eleventh bell!|V:Let’s hurry M:back to Tensefield M:for Pasty’s birthday!','1:S:방금 C:열한 번째 종소리였어!|2:M:패스티 생일에 맞춰 M:텐스필드로 V:서둘러 돌아가자!')
+    ],finish,finish);
   }
   function meadowSprite(key){
     const frame=node('div',undefined,'c2-field-monster meadow-sprite');
-    frame.innerHTML=key==='rabbit'?petc('','pet:rabbit'):sp(key,'','MON');
+    frame.innerHTML=(key==='rabbit'||key==='owl')?petc('','pet:'+key):sp(key,'','MON');
     fill(frame);
     return frame;
   }
@@ -2705,19 +2898,27 @@
   }
 
   function meadowBeforeRender() {
-    if (G.dg?.id!==meadowId || G.rvm) return false;
+    if(G.rvm||G.owFight||(G.dg?.id!==meadowId&&!firstMeadow()))return false;
+    const id=G.dg.id,info=trailInfo[id],openTrail=info?trailField:storyMeadow;
     const rpg=G.scr==='rbattle';
     if (!rpg && G.scr!=='battle') return false;
     const source=rpg?G.rp:G.run?.[0];
     if (!source) return false;
     if(!rpg&&firstMeadow()&&!source.c2Meadow&&G.ei===0&&window.chapterFields?.meadow){
-      const q=SV.sbArc.meadow ||= {};
+      const q=SV.sbArc[info?.key||'meadow'] ||= {};
       // Keep one guard and all three existing guardian phases.
       G.run=G.run.filter((enemy,i)=>enemy.boss||(!q.guard&&i===0));
+      if(info){
+        const words=id==='g2'?['Where …?','Who …?','What was my question?']:['Stay here forever.','Tomorrow can wait.','I hear the bell!'];
+        G.run.filter(e=>e.boss).forEach((enemy,i)=>{
+          enemy.mname=info.title;enemy.talk=words[i];enemy.kill=id==='g2'?'I remember!':'Time flows again.';
+          if(id==='tn')enemy.mon='demonking';
+        });
+      }
       const initial={storyTrail:true,rpg:false,onField:true,lastFight:0,steps:0,
-        position:q.position||window.chapterFields.meadow.spawn.slice()};
+        position:q.position||(info||window.chapterFields.meadow).spawn.slice()};
       G.c2Meadow=G.run[0].c2Meadow=initial;
-      G.scr='c2meadow';syncBgm();saveMeadow(initial);storyMeadow(initial);
+      G.scr='c2meadow';syncBgm();saveMeadow(initial);openTrail(initial);
       return true;
     }
     let state=G.c2Meadow;
@@ -2734,10 +2935,10 @@
     if (!state.onField && (!advanced || !previous || previous.boss)) return false;
     if(state.storyTrail){
       if(!firstMeadow())return false;
-      const q=SV.sbArc.meadow ||= {};
+      const q=SV.sbArc[info?.key||'meadow'] ||= {};
       if(advanced&&previous&&!previous.boss){q.guard=true;q.position=state.position;saveNow();}
       state.lastFight=G.ei;state.onField=true;G.scr='c2meadow';
-      syncBgm();saveMeadow(state);storyMeadow(state);return true;
+      syncBgm();saveMeadow(state);openTrail(state);return true;
     }
     state.onField=true;
     state.lastFight=meadowIndex(state);
@@ -3530,18 +3731,19 @@
 
   const originalRender=render;
   render=function() {
-    if (G.dg?.id===meadowId && ['clear','rresult','fail'].includes(G.scr)) {
+    if ((G.dg?.id===meadowId||trailInfo[G.dg?.id]) && ['clear','rresult','fail'].includes(G.scr)) {
       G.c2Meadow=null;
       G.c2MeadowSteps=null;
     }
     if (dataReady && meadowBeforeRender()) return;
     const result=originalRender.apply(this,arguments);
     decorate();
-    if(G.scr==='clear'&&G.clearPaid&&SV.mode==='story'&&G.dg?.id===meadowId&&!G.owFight&&tnReturning('g1')&&G.run?.[0]?.c2Meadow?.storyTrail&&!G.run[0].c2Meadow.celebrated){
+    if(G.scr==='clear'&&G.clearPaid&&SV.mode==='story'&&G.dg?.id&&!G.owFight&&tnReturning(G.dg.id)&&G.run?.[0]?.c2Meadow?.storyTrail&&!G.run[0].c2Meadow.celebrated){
       G.run[0].c2Meadow.celebrated=true;
-      delete SV.sbArc.meadow;saveNow();meadowAftermath();
+      delete SV.sbArc[trailInfo[G.dg.id]?.key||'meadow'];saveNow();
+      if(G.dg.id===meadowId)meadowAftermath();else trailAftermath(G.dg.id);
     }
-    if (G.scr==='formed' && G.dg?.id===meadowId && ((G.c2Meadow?.pending&&!G.c2Meadow.rpg)||firstMeadow())) {
+    if (G.scr==='formed' && ((G.dg?.id===meadowId&&G.c2Meadow?.pending&&!G.c2Meadow.rpg)||firstMeadow())) {
       document.getElementById('enter')?.click();
     }
     return result;
