@@ -1106,11 +1106,11 @@
     // Each cue specifies a line, a sprite or prop, and the start/end of a shot.
     const cues=[
       [[0,'g1_o1',45,41,45,38,'!'],[1,'cart',48,43,48,36,'…']],
-      [[0,'g1_o0',46,34,46,37],[0,'g1_o1',45,41,45,37,'!'],[2,'curse',46,37,46,37]],
-      [[0,'g1_o0',46,37,46,37],[0,'g1_o1',45,37,45,37],[2,'ps_o2',49,43,49,38,'!']],
-      [[0,'ps_o1',48,42,48,37],[1,'crate',46,40,46,38,'?'],[2,'tn_o3',45,34,45,37]],
-      [[0,'ps_o1',45,40,45,37],[2,'crystal',49,37,49,37],[3,'burst',49,37,49,37,'!']],
-      [[0,'g1_o1',45,42,45,37],[1,'cart',46,42,46,37],[3,'g2_o0',49,34,49,38,'!']],
+      [[0,'rv_extra_7',46,34,46,37],[0,'g1_o1',45,41,45,37,'!'],[2,'curse',46,37,46,37]],
+      [[0,'rv_extra_7',46,37,46,37],[0,'g1_o1',45,37,45,37],[2,'g2_extra_4',49,43,49,38,'!']],
+      [[0,'sj_o1',48,42,48,37],[1,'crate',46,40,46,38,'?'],[1,'sb_nell',45,34,45,37]],
+      [[0,'sj_o1',45,40,45,37],[2,'crystal',49,37,49,37],[3,'burst',49,37,49,37,'!'],[6,'sb_alchemist',50,34,50,38]],
+      [[0,'g1_o1',45,42,45,37],[1,'cart',46,42,46,37],[3,'sb_alchemist',49,34,49,38,'!']],
       [[0,'g1_o1',45,42,45,37,'!'],[1,'cart',46,42,46,37],[3,'g2_extra_4',49,34,49,38,'!']],
       [[0,'tn_o1',94,81,94,74,'…'],[1,'tn_o2',102,81,102,74],[6,'tn_o3',98,81,98,78,'!']],
       [[0,'cart',94,81,94,74],[3,'tn_o3',102,81,102,74,'!'],[5,'tnParcel',98,79,98,79]],
@@ -1174,7 +1174,10 @@
       const actors=visible.map(a=>{
         const [,key,x,y]=a;
         const walk=atlasFor(key)?.walk;
-        const el=prop(scene,walk?'guest':key,x,y);
+        // A guest without a walk sheet still needs a visible sprite during the cue.
+        const stillGuest=!walk&&(atlasFor(key)?.front?.ready||key.startsWith('sb_'));
+        const el=prop(scene,walk||stillGuest?'guest':key,x,y);
+        if(stillGuest)Object.assign(el.style,{backgroundImage:'url(art/npc/face/npc_'+key+'.webp)',backgroundPosition:'center',backgroundSize:'contain',backgroundRepeat:'no-repeat'});
         if(walk){
           el.style.backgroundImage='url('+walk.sheet+')';
           el.style.backgroundSize=walk.cols*100+'% 400%';
@@ -2053,7 +2056,7 @@
   }
   function sbLine(speaker,en,ko){
     const party={'나':'tank','버벨라':'healer','컴플리':'paladin','오브':'dealer','인디':'trader','디렉':'item','옥시':'shaman'};
-    const town={'제빵사 벨':'g1_extra_6','배달원 애쉬':'g1_extra_9','종업원 바질':'g2_extra_5','경비대장 쿠든':'md_o3','패스티':'tn_o1','제빵사 프레스턴':'tn_o0','시계 할아버지 틱':'tn_o2','우체부 윌':'tn_o3','아이':'g1_o1','나무꾼':'g1_o0','녹스':'g2_extra_4','넬':'g2_extra_3','상인':'ps_o1','연금술사':'g2_o0'};
+    const town={'제빵사 벨':'g1_extra_6','배달원 애쉬':'g1_extra_9','종업원 바질':'g2_extra_5','경비대장 쿠든':'md_o3','패스티':'tn_o1','제빵사 프레스턴':'tn_o0','시계 할아버지 틱':'tn_o2','우체부 윌':'tn_o3','아이':'g1_o1','나무꾼':'rv_extra_7','녹스':'g2_extra_4','넬':'sb_nell','상인':'sj_o1','연금술사':'sb_alchemist'};
     // Each Korean segment starts with its matching English phrase number.
     const partyMember=party[speaker];
     const portrait=speaker==='다크나이트'?'art/fragment.webp':partyMember?NBUST[partyMember]:'art/npc/face/npc_'+town[speaker]+'.webp';
