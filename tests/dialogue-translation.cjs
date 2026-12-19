@@ -50,3 +50,10 @@ for(const match of src.matchAll(/['"]([^'"\n]+)['"],\s*['"]([A-Z]+:[^'"\n]+)['"]
 }
 assert(count>=198);
 console.log('PASS',count,'tagged dialogues, role colors, English only, translation, contractions');
+const proof={label:'BAKERY',motion:'rewind',rows:[[['S','I '],['V','baked '],['O','the cake.']],[['S','I '],['V','will bake '],['O','the cake.']]]};
+ctx.reading.mode='literal';
+ctx.show('test',[{...sample,proof}],null,null,{dock:true});
+assert.equal(color('baked '),ctx.colors.V);assert.equal(color('will bake '),ctx.colors.V);
+assert(!has('줬어.'));press('색상');assert(!color('will bake '));press('색상');
+cover().click();assert(has('줬어.'));assert.equal(color('I '),ctx.colors.S);
+console.log('PASS Tensefield evidence colors and covered translation');

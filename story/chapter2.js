@@ -187,6 +187,26 @@
     return cover;
   }
 
+  function tnEvidence(proof){
+    const strip=node('div',undefined,'tn-evidence '+proof.motion);
+    const dial=node('span',undefined,'tn-dial');
+    dial.setAttribute('aria-hidden','true');
+    strip.append(dial);
+    const page=node('div');
+    page.append(node('small',proof.label));
+    for(const parts of proof.rows){
+      const row=node('div');
+      for(const [role,txt] of parts){
+        const word=node('span',txt);
+        if(reading.color&&role)word.style.color=roleColor(role,story.palette,0);
+        row.append(word);
+      }
+      page.append(row);
+    }
+    strip.append(page);
+    return strip;
+  }
+
   function show(title, lines, done, back, options = {}) {
     const docked=!!(options.field||options.dock);
     const field=docked ? dialogue : null;
@@ -321,8 +341,9 @@
       }else actions.append(advance);
       if (options.skip!==false) actions.append(button('건너뛰기',finish));
       if (!docked || options.confirm || index<lines.length-1) actions.append(button('닫기',leave));
-      if (docked) section.replaceChildren(content,controls,actions);
+      if (docked) section.replaceChildren(...(line.proof?[tnEvidence(line.proof)]:[]),content,controls,actions);
       else section.replaceChildren(node('h2',title),node('p',`${index+1} / ${lines.length}`),controls,content,actions);
+      if(line.proof)dialogue.scrollTop=0;
       if (options.nextHint && index===lines.length-1) {
         const hint=node('p',options.nextHint,'c2-next-step');
         hint.setAttribute('aria-label','다음 이야기 안내');
@@ -876,6 +897,29 @@
     townFieldActions(body,episode,()=>villageField(episode,map));
     const notice=node('div',undefined,'c2-next-step');
     let birthday;
+    function square(){
+      if(!tense||episode.id!=='tn')return;
+      const world=body.querySelector('.c2-field-world');
+      if(!world)return;
+      world.querySelector('.tn-square')?.remove();
+      const layer=node('div',undefined,'sb-decor tn-square');
+      layer.setAttribute('aria-hidden','true');
+      const fixed=['done','arrived'].includes(tnStep());
+      const place=(kind,x,y)=>{
+        const el=node('div',undefined,'sb-prop '+kind);
+        el.style.left=(x+.5)*map.displaySize+'px';el.style.top=(y+.72)*map.displaySize+'px';
+        layer.append(el);
+      };
+      place('tn-dial '+(fixed?'tn-fixed':'tn-loop'),98,72);
+      if(fixed){
+        for(const x of [91,105])for(const y of [74,78])place('sb-light',x,y);
+        place('sb-tnCake',102,78);
+      }
+      world.append(layer);
+    }
+    const townStage=episode.id==='tn'&&({will:10,ribbon:8,flour:9,return:7})[tnStep()];
+    const arrived=townStage===10&&!SV.sbArc.tnArrival;
+    const playReturn=()=>tnStory(refresh,birthday);
     function refresh(){
       notice.replaceChildren();
       if(regional){regionNotice(body,notice,episode.id,refresh);return;}
@@ -885,6 +929,16 @@
       if(toggle)toggle.textContent=goal?'📜 '+goal:'📋 '+townFor(episode);
       if(!goal)return;
       notice.append(node('strong',goal));
+      if(episode.id==='tn'){
+        square();
+        const notes=tnNotes(step,SV.sbArc);
+        if(notes.length){
+          const log=node('details',undefined,'tn-log');
+          log.append(node('summary','사건 수첩 · '+notes.length));
+          for(const note of notes)log.append(node('p',note));
+          notice.append(log);
+        }
+      }
       const walk=id=>{
         const select=body.querySelector('select[aria-label="탐험 목적지"]');
         if(!select)return;
@@ -896,10 +950,10 @@
       if(step==='bakery')route('제빵사 프레스턴에게 걸어가기',()=>walk('npc0'));
       if(step==='meadow')route('비 초원으로 걸어가기',()=>overworldField('g1'));
       if(step==='cave')route('퀘스천 동굴로 걸어가기',()=>overworldField('g2'));
-      if(step==='ribbon'||step==='flour')route('배송 사건 이어보기',()=>{body.querySelector('.c2-field-info').hidden=true;tnStory(refresh);});
+      if(step==='ribbon'||step==='flour')route('배송 사건 이어보기',()=>{body.querySelector('.c2-field-info').hidden=true;playReturn();});
       if(step==='tick')route('시계 할아버지 틱에게 걸어가기',()=>walk('npc2'));
       if(step==='plain')route('텐스 평원으로 걸어가기',()=>overworldField('tn'));
-      if(step==='return')route('생일 종소리 다시 듣기',()=>{body.querySelector('.c2-field-info').hidden=true;tnStory(refresh,birthday);});
+      if(step==='return')route('생일 종소리 다시 듣기',()=>{body.querySelector('.c2-field-info').hidden=true;playReturn();});
       if(step==='done'&&mappedTown('md'))route('모달베일로 걸어가기',()=>overworldField('md_t'));
     }
     if(tense){
@@ -938,15 +992,18 @@
     if(tense)refresh();
     const layout=townResidentsOnMap(episode,map,targets,()=>villageField(episode,map));
     const positions=G.c2VillagePositions ||= {};
-    if(tense&&tnStep()==='return')positions.tn=[98,74,0];
+    if(tense&&townStage&&(townStage!==10||arrived))positions.tn=[98,74,0];
     window.openChapterField(body,layout.map,isRpgM()?rhero():lhero(),layout.targets,{
       position:positions[episode.id],
       onStep(position){positions[episode.id]=position;},
     });
-    if(tense&&tnStep()==='return'){
-      birthday=sbDirector(body,map,7);
-      tnStory(refresh,birthday);
-    }else if(tense&&tnReturning())tnStory(refresh);
+    square();
+    if(tense&&arrived){
+      tnArrival(refresh,sbDirector(body,map,10));
+    }else if(tense&&tnReturning()){
+      birthday=sbDirector(body,map,townStage);
+      playReturn();
+    }
     else if(regional&&episode.id===regionTown())regionScene(refresh);
   }
 
@@ -958,7 +1015,7 @@
     const world=body.querySelector('.c2-field-world');
     if(!world)return null;
     const view=world.parentElement, size=map.displaySize;
-    const [centerX,centerY]=stage===7?[98,74]:[47,38];
+    const [centerX,centerY]=stage>=7?[98,74]:[47,38];
     const still=window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
     const scene=node('div',undefined,'sb-scene');
     const decor=node('div',undefined,'sb-decor');
@@ -983,7 +1040,10 @@
       [[0,'ps_o1',45,40,45,37],[2,'crystal',49,37,49,37],[3,'burst',49,37,49,37,'!']],
       [[0,'g1_o1',45,42,45,37],[1,'cart',46,42,46,37],[3,'g2_o0',49,34,49,38,'!']],
       [[0,'g1_o1',45,42,45,37,'!'],[1,'cart',46,42,46,37],[3,'g2_extra_4',49,34,49,38,'!']],
-      [[0,'tn_o1',94,81,94,74,'…'],[1,'tn_o2',102,81,102,74],[6,'tn_o3',98,81,98,78,'!']]
+      [[0,'tn_o1',94,81,94,74,'…'],[1,'tn_o2',102,81,102,74],[6,'tn_o3',98,81,98,78,'!']],
+      [[0,'cart',94,81,94,74],[3,'tn_o3',102,81,102,74,'!'],[5,'tnParcel',98,79,98,79]],
+      [[0,'tn_o1',94,81,94,74,'?'],[1,'tnParcel',102,75,102,75],[5,'tnCake',98,79,98,79]],
+      [[0,'tn_o1',94,81,94,74,'!']]
     ][stage];
     let raf=0,active=false,origin,previous=-1;
     function frame(el,a,p,walking){
@@ -1020,6 +1080,18 @@
         if(index===4&&previous<index&&typeof sfx==='function')sfx('fanfare');
       }
       const visible=cues.filter(a=>a[0]<=index);
+      if(stage===10&&index===2)visible[0]=[2,'tn_o1',94,74,94,81,'?'];
+      if(stage===10&&index>=3)visible[0]=[3,'tn_o1',94,81,94,74,'!'];
+      if(stage===10&&index<=4){
+        const flight=index===0||index===3;
+        visible.push([flight?index:-1,'tnLetter',96,flight?80:76,96,index===2?81:76]);
+      }
+      if(stage===9&&index>=6)visible[2]=[6,'tnFlour',98,79,98,79];
+      if(stage===7&&index>=4)visible.unshift([4,'tnCake',102,78,102,78]);
+      if(((stage===10&&index===2)||(stage===9&&index===6))&&index>previous){
+        if(typeof sfx==='function')sfx('bell');
+        if(!still)view.animate?.([{filter:'none'},{filter:'sepia(.6) hue-rotate(165deg) brightness(1.4)'},{filter:'none'}],{duration:750});
+      }
       if(stage===5&&index>=2){
         visible[0]=[2,'g1_o1',46,37,46,35];
         visible[1]=[2,'cart',46,37,46,35];
@@ -1712,9 +1784,41 @@
       done:'모달베일로 가서 다리의 경고문 확인하기'
     })[tnStep()]||'';
   }
+  function tnNotes(step,arc){
+    const order=['will','bakery','meadow','ribbon','cave','flour','tick','plain','return','done','arrived'];
+    const i=order.indexOf(step),notes=[];
+    if(arc.tnArrival)notes.push('광장 · 종이 울리자 패스티가 똑같은 말을 두 번 했다.');
+    if(i>=1)notes.push('우체국 · 처음 편지를 받았을 때 소인에는 다음 날 날짜가 찍혀 있었다.');
+    if(i>=2)notes.push('빵집 · 제빵사의 앞치마에 농부라고 쓰였다. 비 초원의 표지판도 바뀌었다.');
+    if(i>=4)notes.push('배송표 · 밀가루는 퀘스천 동굴에 있다. 마부의 경고에서 not이 사라졌다.');
+    if(i>=6)notes.push('생일상 · 종이 울리자 케이크가 밀가루로 돌아갔다.');
+    if(i>=7)notes.push(arc.clue==='cake'?'주문서 · baked가 will bake로 바뀌었다.':'소인 · 오늘 찍은 도장이 어제 날짜로 바뀌었다.');
+    if(i>=9)notes.push('자정 · 봉인이 풀렸다. 모달베일 다리의 경고문에서 not이 지워지고 있다.');
+    return notes;
+  }
+  function tnArrival(refresh,director){
+    const arc=SV.sbArc;
+    const hello=()=>sbLine('패스티','V:Catch O:that letter!|S:It V:flew M:out of my bag!','1:O:저 편지 좀 V:잡아 주세요!|2:S:편지가 M:제 가방에서 V:날아갔어요!');
+    const lines=[
+      hello(),
+      sbLine('나','N:Here you go.|V:Hold O:it M:tight.','1:N:여기 있어.|2:M:꼭 V:잡아.'),
+      sbLine('버벨라','V:Wait.|S:She V:is M:back by the clock!','1:V:잠깐.|2:S:저 아이가 M:다시 시계 옆에 V:있어!'),
+      hello(),
+      sbLine('오브','S:You M:just V:gave IO:her DO:that letter!','1:S:네가 M:방금 IO:저 아이한테 DO:그 편지를 V:줬잖아!'),
+      sbLine('패스티','N:Just now?|S:I V:got M:here M:a second ago.','1:N:방금요?|2:S:전 M:이제 막 여기 V:왔는데요.'),
+      sbLine('나','S:Our letter V:has O:the same stamp.|S:Who V:gave IO:you DO:yours?','1:S:우리 편지에도 O:같은 도장이 V:있어.|2:S:누가 IO:네게 DO:그 편지를 V:줬니?'),
+      sbLine('패스티','S:Will V:gave IO:me DO:the letter.|S:He V:is M:east of the square.','1:S:윌 아저씨가 IO:제게 DO:편지를 V:주셨어요.|2:M:광장 동쪽에 V:계세요.')
+    ];
+    lines[2].proof={label:'TENSEFIELD',motion:'rewind',rows:[[['M','11:59'],['',' → '],['M','11:58']]]};
+    show('두 번 만난 아이',lines,()=>{
+      director?.end();
+      if(arc!==SV.sbArc||tnStep()!=='will')return;
+      arc.tnArrival=true;saveNow();refresh();
+    },null,{dock:true,questTitle:'두 번 만난 아이',confirm:true,skip:false,onLine:i=>director?.cue(i),cancel:director?.end});
+  }
   function tnStory(refresh,director){
     const arc=SV.sbArc,step=tnStep(),say=sbLine;
-    let clue=arc.clue,lines,title;
+    let clue=arc.clue,reason=arc.tnReason,lines,title,lastLine=-1;
     if(step==='bakery'){
       title='제빵사는 누구일까?';
       lines=[
@@ -1776,6 +1880,10 @@
         say('나','V:Save IO:me DO:a slice.|S:We’ll V:stop O:the guardian|M:on the Tense Plain.','1:DO:케이크 한 조각 V:남겨 줘.|3:M:텐스 평원에서|2:S:우리가 O:수문장을 V:막을게.')
       ];
       const question=lines[4],tail=lines.slice(5);
+      tail.splice(2,0,
+        say('시계 할아버지 틱','S:My clock V:follows O:the hourglass M:on Tense Plain.|S:Chronos V:guards O:it.','1:S:내 시계는 M:텐스 평원의 O:모래시계를 V:따라간단다.|2:S:크로노스가 O:그걸 V:지키지.'),
+        say('버벨라','V:Look M:through this lens!|S:The sand V:is falling M:up!','1:M:이 렌즈로 V:보세요!|2:S:모래가 M:위로 V:떨어져요!')
+      );
       const paths={
         stamp:[
           say('나','S:I’ll V:stamp O:a blank page.|S:It V:says O:today.','1:O:빈 종이에 도장을 V:찍어 볼게요.|2:O:오늘 C:날짜네요.'),
@@ -1788,7 +1896,29 @@
           say('버벨라','M:Now S:it V:says S:“I V:will bake O:the cake.”|S:The bell V:changed O:the tense!','1:M:이제 O:‘케이크를 V:구울 것이다’로 바뀌었어요.|2:S:종소리가 O:시제를 V:바꾼 거예요!')
         ]
       };
-      const choose=key=>()=>{clue=key;lines.splice(5,lines.length-5,...paths[key],...tail);};
+      const choose=key=>()=>{
+        clue=key;reason=null;
+        const cake=key==='cake';
+        const before=cake?[['S','I '],['V','baked '],['O','the cake.']]:[['M','TODAY']];
+        const after=cake?[['S','I '],['V','will bake '],['O','the cake.']]:[['M','YESTERDAY']];
+        const label=cake?'BAKERY  /  ORDER 12':'POST OFFICE  /  WILL';
+        paths[key][0].proof={label,motion:'',rows:[before]};
+        paths[key][1].proof={label,motion:'rewind',rows:[before,after]};
+        paths[key][2].proof={label,motion:'past',rows:[before,after]};
+        const ask=say('나','S:What V:changed M:when S:the bell V:rang?','1:S:종이 V:울릴 M:때 S:무엇이 V:바뀌었지?');
+        ask.proof=paths[key][2].proof;
+        const deduce=why=>()=>{
+          reason=why;
+          const reply=why==='time'
+            ?say('옥시','S:You V:noticed O:it M:too!|S:The cake V:turned M:back into flour.','1:S:너도 O:그걸 V:알아챘구나!|2:S:케이크도 M:다시 밀가루로 V:돌아갔잖아.')
+            :why==='ink'
+              ?say('오브','S:Ink V:can change.|N:But S:my fork V:was C:full of cake!|M:Now S:it V:is C:full of flour.','1:S:잉크는 V:변할 수 있어.|2:N:그런데 S:내 포크에는 C:케이크가 가득 V:얹혀 있었어!|3:M:지금은 C:밀가루투성이야.')
+              :say('버벨라','V:Let’s compare O:the two clocks.|S:One V:is M:here.|S:The other V:is M:on the plain.','1:O:시계 두 개를 V:비교해 보자.|2:S:하나는 M:여기 V:있고,|3:S:다른 하나는 M:평원에 V:있어.');
+          lines.splice(9,lines.length-9,reply,...tail);
+        };
+        ask.responses=[['잉크만 변했다',deduce('ink')],['마을의 시간이 되감겼다',deduce('time')],['일행과 함께 확인한다',deduce('party')]];
+        lines.splice(5,lines.length-5,...paths[key],ask,...tail);
+      };
       question.responses=[['윌의 소인을 시험한다',choose('stamp')],['케이크 주문서를 읽는다',choose('cake')]];
     }else if(step==='return'){
       title='드디어 내일';
@@ -1811,15 +1941,30 @@
         say('나','N:Will, V:warn O:the travelers.|S:We’ll V:go M:to Modalvale|N:and V:check O:the sign.','1:N:윌, O:여행객들에게 V:알려 주세요.|2:S:우리는 M:모달베일로 V:가서|3:O:경고문을 V:확인할게요.')
       ];
     }else return;
+    if(step==='flour'){
+      lines[5].proof={label:'BIRTHDAY  /  11:59',motion:'',rows:[[['S','The cake '],['V','is '],['C','ready.']]]};
+      lines[6].proof={label:'BIRTHDAY  /  11:58',motion:'rewind',rows:[[['S','The flour '],['V','is '],['M','back in the bag.']]]};
+    }
+    if(step==='return'){
+      lines[1].proof={label:'TENSEFIELD',motion:'forward',rows:[[['M','11:59'],['',' → '],['M','12:00']]]};
+      lines[11].proof={label:'MODALVALE',motion:'warning',rows:[[['S','You '],['V','must '],['V','not '],['V','cross '],['O','the bridge.']]]};
+      if(reason==='time')lines.splice(6,0,say('패스티','S:You V:gave IO:me DO:tomorrow.|S:That V:is C:my favorite present.','1:S:언니 오빠들이 IO:제게 DO:내일을 V:선물했어요.|2:S:그게 C:제일 좋은 선물이에요.'));
+      if(reason==='ink')lines.splice(6,0,say('오브','S:I V:checked O:my fork.|S:It V:has O:chocolate M:this time!','1:S:내가 O:포크를 V:확인했어.|2:M:이번에는 C:초콜릿이야!'));
+      if(reason==='party')lines.splice(6,0,say('버벨라','S:Both clocks V:say O:midnight.|S:They M:finally V:agree!','1:S:두 시계가 O:자정을 V:가리켜.|2:M:드디어 V:일치해!'));
+    }
     show(title,lines,()=>{
       director?.end();
       if(SV.sbArc!==arc||tnStep()!==step)return;
-      if(step==='tick'){arc.clue=clue;arc.tense='plain';}
+      if(step==='tick'){if(!reason)return;arc.clue=clue;arc.tnReason=reason;arc.tense='plain';}
       else arc.tense={bakery:'meadow',ribbon:'cave',flour:'tick',return:'done'}[step];
       // Commit page and scene together, only after the return dialogue finishes.
       tnRecordPages();
       saveNow();refresh?.();
-    },null,{dock:true,questTitle:title,confirm:true,skip:false,onLine:i=>director?.cue(i),cancel:director?.end});
+    },null,{dock:true,questTitle:title,confirm:true,skip:false,onLine:i=>{
+      director?.cue(i);
+      if(step==='tick'&&i===6&&lastLine<i&&typeof sfx==='function')sfx('bell');
+      lastLine=i;
+    },cancel:director?.end});
   }
   function letterPending(){
     return SV.mode==='story'&&!!SV.sbArc?.farewell&&!SV.sbArc.letterDelivered;

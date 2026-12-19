@@ -12,6 +12,9 @@ assert(active.includes('tn'));assert(active.every(mappedTown));assert(!mappedTow
 assert.match(goal(),/텐스필드.*윌/);
 const tn=JSON.parse(read('story/STORY_DATA.json')).episodes.find(e=>e.id==='tn');
 const will=tn.residents.find(r=>r.name_en==='Postman Will');
+ctx.tnArrival(()=>{});assert.equal(ctx.lines[0].en,ctx.lines[3].en);assert.equal(ctx.lines[2].proof.motion,'rewind');
+assert(!ctx.SV.sbArc.tnArrival);ctx.done();assert(ctx.SV.sbArc.tnArrival);
+assert.equal(ctx.tnNotes('will',ctx.SV.sbArc).length,1);
 ctx.townDialogue(tn,will);
 assert(ctx.lines.some(l=>l.speaker===will.name));
 for(const l of ctx.lines){assert(l.en&&l.ko);if(!l.partyMember)assert(fs.existsSync(l.portrait))}
@@ -40,7 +43,7 @@ const check=()=>{
   assert.deepEqual([...l.phrases.ko.map(p=>p.key)].sort(),[...l.phrases.en.map(p=>p.key)]);
  }
 };
-for(const branch of [0,1]){
+for(const branch of [0,1])for(const reason of [0,1,2]){
  ctx.SV.cleared=["d6"];delete ctx.SV.chapter2;
  ctx.SV.sbArc={stage:6,farewell:true,letterDelivered:true};
  assert.equal(tense(),'bakery');assert(!allows('g1'));assert(!allows('md'));
@@ -60,15 +63,18 @@ for(const branch of [0,1]){
  ctx.townDialogue(tn,tick);
  const pick=ctx.lines[4].responses;
  pick[1-branch][1]();pick[branch][1]();
- assert.equal(ctx.lines.length,13);check();
+ assert.equal(ctx.lines[6].proof.motion,'rewind');assert(!allows('tn'));
+ ctx.lines[8].responses[reason][1]();assert.equal(ctx.lines.length,17);check();
  assert(!allows('tn'));ctx.done();ctx.done();assert(allows('tn'));
- ctx.SV=JSON.parse(JSON.stringify(ctx.SV));assert.equal(tense(),'plain');
- ctx.G.owFight={};win('tn');ctx.G.owFight=null;win('md');assert.equal(tense(),'plain');
+ ctx.SV=JSON.parse(JSON.stringify(ctx.SV));assert.equal(tense(),'plain');assert.equal(ctx.SV.sbArc.tnReason,['ink','time','party'][reason]);
+ ctx.G.owFight={};win('tn');ctx.G.owFight=null;win('md');assert.equal(tense(),'plain');assert.equal(ctx.SV.sbArc.tnReason,['ink','time','party'][reason]);
  assert(ctx.episodeState('g2').registered);assert(!ctx.episodeState('tn').registered);
  ctx.SV.cleared.push('tn');win('tn');win('tn');assert.equal(tense(),'return');assert.match(goal(),/돌아가/);
  ctx.SV=JSON.parse(JSON.stringify(ctx.SV));ctx.tnStory();check();
  assert(ctx.lines[2].ko.includes(branch?'케이크':'도장'));
  assert(ctx.lines.some(l=>l.en.includes('must not')));
+ assert(ctx.lines[6].en.includes(['fork','present','clocks'][reason]));
+ assert(ctx.tnNotes('return',ctx.SV.sbArc).at(-1).includes(branch?'baked':'도장'));
  ctx.done();assert.equal(tense(),'done');assert.match(goal(),/모달베일/);
  assert(ctx.episodeState('tn').registered);assert.equal(Object.keys(ctx.SV.chapter2.episodes).length,3);
  win('tn');assert.equal(tense(),'done');assert(allows('tn'));

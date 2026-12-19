@@ -9,8 +9,8 @@ function node(tag,value,kind){
  return {kind,children:[],style:{},isConnected:true,classList:{add:k=>set.add(k),remove:k=>set.delete(k),contains:k=>set.has(k)},
    setAttribute(){},append(el){this.children.push(el)},replaceChildren(){this.children=[]},querySelector(){return null}};
 }
-for(const still of [false,true])for(let stage=0;stage<8;stage++){
- const map=stage===7?window.chapterFields.villages.tn:window.chapterFields.sb;
+for(const still of [false,true])for(let stage=0;stage<11;stage++){
+ const map=stage>=7?window.chapterFields.villages.tn:window.chapterFields.sb;
  let id=0,time=0;
  const queue=new Map();
  const ctx={window,atlasFor,node,performance:{now:()=>time},requestAnimationFrame:f=>{queue.set(++id,f);return id},cancelAnimationFrame:i=>queue.delete(i)};
@@ -32,7 +32,7 @@ for(const still of [false,true])for(let stage=0;stage<8;stage++){
    }
  };
  d.cue(0);tick();d.cue(1);d.end();assert.equal(queue.size,0);
- for(let i=0;i<(stage===7?10:ctx.lines[stage][1].length);i++){
+ for(let i=0;i<(stage>=7?14:ctx.lines[stage][1].length);i++){
    d.cue(i);for(let t=0;t<15;t++)tick();
    assert(scene.children.length>0);assert.equal(queue.size,0);
    assert.notEqual(view.scrollLeft,900);
@@ -43,7 +43,7 @@ for(const still of [false,true])for(let stage=0;stage<8;stage++){
  assert.equal(scene.children.length,0);assert(!body.classList.contains('sb-playing'));
  assert.equal(decor.children.length,0);assert(!world.classList.contains('sb-dusk'));
 }
-console.log('PASS 8 scenes × 2 motion settings: paths, camera, cancellation, cleanup, lights');
+console.log('PASS 11 scenes × 2 motion settings: paths, camera, cancellation, cleanup, lights');
 const NBUST=JSON.parse(fs.readFileSync('index.html','utf8').match(/const NBUST=(.*);/)[1]);
 function checkFaces(script){
   for(const line of script){
