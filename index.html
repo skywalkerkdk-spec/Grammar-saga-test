@@ -2058,7 +2058,16 @@ function fmtParty(ks,mk,petH,full){
  cols=cols.filter(Boolean);
  return {html:cols.join(''),nc:cols.length};}
 function battle(){
- const R=G.run,e=R[G.ei];const bossHp=HP0(e);
+ const R=G.run,e=R[G.ei];
+ if(G.dkReview){
+   $('app').innerHTML=hud()+`<div class="card"><h2>📖 마지막 전투 오답 복습 · ${G.ei+1} / ${R.length}</h2>
+    <p>다크나이트를 쓰러뜨렸습니다. 틀린 문제를 복습하면 클리어 보너스를 받습니다.</p>
+    <button class="ghost" id="saveout">복습 건너뛰기 (보너스 포기)</button></div><div class="card" id="qc">${qbody(e)}</div>`;
+   bindQ(e);
+   $('saveout').onclick=()=>{if(confirm('클리어 보너스 없이 엔딩을 볼까요?'))rvEnd(true);};
+   return;
+ }
+ const bossHp=HP0(e);
  $('app').innerHTML=hud(`<span class="mut">${G.dg.name} · ${G.dg.full?'적':'몬스터'} ${G.ei+1}/${R.length}</span><button class="btn-s" id="saveout">${G.owFight?'🚶 필드로 돌아가기':'💾 저장하고 나가기'}</button>${G.dev?'<button class="btn-s" id="devskip">⏭ 전투 스킵</button><button class="btn-s" id="devskipall">⏩ 던전 스킵</button><button class="btn-s" id="devout">🗺️ 나가기</button>':''}`)+`
  <div class="arena ${G.dg.bg||G.dg.id}" id="arena"><div class="ground"></div>
  <div class="pname">${esc(G.name)}<br>${heartsHTML()}</div>
@@ -2158,18 +2167,23 @@ function qbody(e){
   <div class="tpick">${TORD.map(k=>{const t=J.tr[k];let cls='cand tbtn';if(G.done){if(G.pick==='ok'&&k===ans)cls+=' good';else if(k===G.sel)cls+=' bad';}return `<button class="${cls}" data-t="${k}" ${G.done?'disabled':''}>${traitCard(job,k)}<div><b>${t.ic} ${t.nm}</b><span>${t.role}</span></div></button>`;}).join('')}</div>`;
  } else if(e.type==='deploy'){
   if(!G.b)G.b={on:[]};const B=G.b;
-  h+=`<div class="talk">💬 <b>${esc(e.mname)}</b>: "${esc(e.talk||'')}"</div><div class="story nar">적이 문장을 외친다! 이 문장에 필요한 동료만 골라 출전시키자.</div><div class="sentence">${esc(e.sentence)}</div>
+  h+=G.dkReview?'<div class="story nar">이 문장에 필요한 동료를 골라 보세요.</div>':'<div class="talk">💬 <b>'+esc(e.mname)+'</b>: "'+esc(e.talk||'')+'"</div><div class="story nar">적이 문장을 외친다! 이 문장에 필요한 동료만 골라 출전시키자.</div>';
+  h+=`<div class="sentence">${esc(e.sentence)}</div>
   <div class="deploy"><div class="fixed">${sp('tank')}${sp('healer')}<span class="hint">탱커(주어)·사제(동사)는<br>항상 출전</span></div>
   ${DEPLOY.map(k=>{let cls='cand dep'+(B.on.includes(k)?' on':'');if(G.done&&G.pick==='ok'&&B.on.includes(k))cls+=' good';
    return `<button class="${cls}" data-k="${k}" ${G.done?'disabled':''}>${sp(k)}<div><b>${full(k)}</b><span>${RK[CL[k].r]}</span></div></button>`;}).join('')}
   ${(()=>{let cls='cand dep petdep'+(B.pet?' on':'');if(G.done&&G.pick==='ok'&&B.pet)cls+=' good';return `<button class="${cls}" data-k="pet" ${G.done?'disabled':''}>${petc()}<div><b>펫</b><span>수식어 · 인원 외</span></div></button>`;})()}</div>`;
-  if(!G.done)h+=`<button class="next" id="sub">⚔️ 출전!</button>`;
+  if(!G.done)h+=`<button class="next" id="sub">${G.dkReview?'정답 확인':'⚔️ 출전!'}</button>`;
  } else {
   h+=`<div class="story nar">몬스터가 문장을 외치며 다가온다! <span class="hint">(지금 파티: ${partyTxt()})</span></div><div class="sentence">${esc(e.sentence)}</div>`;
   if(!G.done) h+=`<div class="judge"><button data-a="attack">⚔️ 공격!<br><span class="hint" style="font-size:14px">지금 파티로 충분해</span></button><button data-a="retreat">🏃 후퇴!<br><span class="hint" style="font-size:14px">다른 동료가 필요해</span></button></div>`;
  }
  if(G.done){if(G.rpg)return h+rpgAfterAtk(e);if(pvOn())return h+pvAfter(e);if(rdOn())return h;
   const ok=G.pick==='ok';
+  if(G.dkReview){
+    const label=G.ei+1<G.run.length?'다음 문제':'엔딩 보기';
+    return h+`<div class="feedback ${ok?'ok':'no'}"><b>${ok?'정답입니다!':'정답 · '+esc(rightAns(e))}</b>${glossHTML(e)}<div class="exp">${explainHTML(e)}</div></div><button class="next" id="${ok?'nx':'rt'}">${ok?label:'다시 풀기'}</button>`;
+  }
   const head=ok?(e.type==='judge'&&e.answer==='retreat'?'🏃 현명한 후퇴! 이 몬스터는 다른 파티의 몫.':(HP1(e)>0?'⚔️ 명중! '+(e.mname||'보스')+'의 체력이 '+HP1(e)+'%로!':'⚔️ 명중! '+(G.dg.full?'적':'몬스터')+' 격파!')):'💥 공격 실패! '+(G.dg.full?'적이':'몬스터가')+' 버텼다.';
   const heal=ok&&G.healed?` <span class="healpop">🔥${lhNeed()}연속 정답! +❤️</span>`:(ok&&G.hp<3?` <span class="hint">🔥 ${G.streak}/${lhNeed()}</span>`:'');const hurt=!ok&&G.guarded?` <span class="healpop">🛡️ ${HWORD[lhero()]}의 힘으로 하트를 지켰어요!</span>`:!ok&&!G.rvm?` <span class="hurtpop">-❤️ (남은 하트 ${Math.max(0,G.hp)})</span>`:'';
   const gold=ok&&G.gotGold?` <span class="goldpop">+💎${G.gotGold}</span>`:'';
@@ -2262,11 +2276,26 @@ function noteHTML(){
   <div class="wnh"><b>${i+1}.</b> <span class="qtype">${w.t}</span> <span class="wq">${esc(w.q)}</span></div>
   <div class="wna"><span class="mine">❌ 내 답: ${esc(w.mine)}</span><span class="right">✅ 정답: ${esc(rightAns(e))}</span></div>
   ${glossHTML(e)}<div class="exp">${explainHTML(e)}</div></div>`;}).join('');}
-function clear(){
- if(G.wrongs.length&&G.rvFor!==G.wrongs&&!G.rvm&&!G.dev){startReview(G.wrongs.map(w=>w.e),skip=>{G.rvFor=G.wrongs;if(skip)G.rvSkipFor=G.wrongs;G.scr='clear';render();});return;}
- const d=G.dg,rate=G.tot?Math.round(G.ok/G.tot*100):0;
+function dkStory(){return SV.mode==='story'&&G.dg?.id==='d6'&&(!G.dev||G.devStory)&&!G.owFight;}
+function reviewBefore(next){
+ if(!G.wrongs.length||G.rvFor===G.wrongs||G.rvm||G.dev)return false;
+ G.dkReview=next==='ending';
+ startReview(G.wrongs.map(w=>w.e),skip=>{
+   G.dkReview=false;G.rvFor=G.wrongs;if(skip)G.rvSkipFor=G.wrongs;
+   G.scr=next;render();
+ });
+ return true;
+}
+function settleDungeon(){
+ const d=G.dg;
  const first=!SV.cleared.includes(d.id);const bonus=d.storyRewardOnly?0:Math.max(1,bonusC(Math.round(LEVELS[LV()].b)));
  const rvSk=G.rvSkipFor===G.wrongs;if(!G.clearPaid){if(!rvSk){SV.cry+=bonus;G.goldRun+=bonus;}if(first)SV.cleared.push(d.id);if(!G.owFight)window.sbCampaign?.win(d.id);G.stoneMsg=[];if(!rvSk&&!d.storyRewardOnly)stoneOnClear(d,false);promoClear(d,false);saveNow();G.clearPaid=true;if(!rvSk&&!d.storyRewardOnly)rankDgLearn();}
+ return {rvSk,bonus};
+}
+function clear(){
+ if(!dkStory()&&reviewBefore('clear'))return;
+ const d=G.dg,rate=G.tot?Math.round(G.ok/G.tot*100):0;
+ const {rvSk,bonus}=settleDungeon();
  let title,em;if(rate>=90){title='전설의 파티 리더';em='👑';}else if(rate>=70){title='믿음직한 탱커';em='🛡️';}else{title='성장 중인 견습 탱커';em='🌱';}
  $('app').innerHTML=hud()+`<div class="card">
  <div class="big-emoji">${em}</div><h2 class="tf" style="text-align:center;font-size:34px;margin:0;color:var(--gold)">${d.name} 클리어!</h2>
@@ -2461,13 +2490,13 @@ function ending(){
   sfx('wipe');lines.forEach((l,i)=>endAt(2600+i*3200,()=>{const t=$('etalk');t.innerHTML=`<span>${i===lines.length-1?'':'<b>???</b>: '}${esc(l)}</span>`;t.classList.remove('show');void t.offsetWidth;t.classList.add('show');if(i===1)sfx('crit');}));
   endAt(2600+lines.length*3200+1200,fin);};
  const fin=()=>{endClear();G.endPhase='final';syncBgm();const st=$('endst');st.classList.add('dusk','final','s2','s3');$('eskipw').style.display='none';sfx('bell');};
- const home=SV.mode==='story'&&G.dg?.id==='d6'&&!(G.dev&&!G.devStory);
+ const home=dkStory();
  if(home){
    const back=document.createElement('button');
    back.className='next';back.textContent='🏘️ 신택스베리로 귀환';
    back.onclick=()=>{
-     endClear();G.scr='clear';render();
-     if(G.scr==='clear'&&G.clearPaid)window.sbGoHome();
+     if(G.scr!=='ending')return;
+     endClear();window.sbGoHome();
    };
    $('toRec').className='ghost';$('toRec').before(back);
  }
@@ -4907,10 +4936,15 @@ function preStory(then){const d=G.dg;if(!d||d.daily||d.exp||G.dev||G.rvm)return 
    const all=/^d[1-5]$/.test(d.id)&&n===5?`<div style="margin-top:8px">✨ 다섯 조각이 하나로 합쳐져 <b>피리어드 수정</b>이 빛난다! 멀리서 다크나이트(DK)성의 문이 열리는 소리가 들렸다…</div>`:'';
    const h=document.querySelector('#app .card h2');
    if(h)h.insertAdjacentHTML('afterend',`<div class="card" style="background:var(--bg2);margin:10px 0;border:2px solid #ffe27a55"><b>📖 이야기</b><div class="story" style="margin-top:6px">${t}${shard}${all}</div></div>`);}catch(e){}};
- ending=function(){const d=G.dg;if(d&&d.id==='d6'&&!(G.dev&&!G.devStory)&&!sSeen('post_d6')){
+ ending=function(){const d=G.dg;
+   if(dkStory()&&!G.clearPaid){
+     if(reviewBefore('ending'))return;
+     settleDungeon();
+   }
+   if(d&&d.id==='d6'&&(!G.dev||G.devStory)&&!sSeen('post_d6')){
    storyScene([L('sage','프래그먼트가 쓰러지고, 흩어진 조각들이 하나로 모였네. 마지막으로 필요한 건… 문장의 끝에 찍는 <b>마침표(Period, .)</b> 하나뿐일세.'),L('healer','{N}, 마지막 점을 찍어 주세요. 우리 모두의 문장이 여기서 완성돼요!'),L('sage','왕국에 문장이 돌아왔네. 정말 잘 해 주었어, {N}…')],'✨ 마침표를 찍는다',()=>{sMark('post_d6');render();},'nb_d6.jpg');return;}
   /* 엔딩이 열리는 순간 DK성 클리어를 저장 (버튼을 누르지 않고 나가도 DK가 다시 나오지 않게) */
-  if(d&&d.id==='d6'&&!G.owFight&&!G.clearPaid&&!SV.cleared.includes('d6')){SV.cleared.push('d6');try{window.sbCampaign?.win('d6');}catch(e){}saveNow();}
+  if(!dkStory()&&d&&d.id==='d6'&&!G.owFight&&!G.clearPaid&&!SV.cleared.includes('d6')){SV.cleared.push('d6');try{window.sbCampaign?.win('d6');}catch(e){}saveNow();}
   _e();};
 })();
 
@@ -5708,7 +5742,14 @@ function regionScreen(k){
  document.querySelectorAll('.dcard[data-id]').forEach(b=>b.onclick=()=>{G.dg=DUNGEONS.find(d=>d.id===b.dataset.id);G.mates=G.dg.need.slice();G.pets=1;G.scr='formed';render();});
  mapBtns();}
 
-window.sbGoHome=function(){G.owDungeon=false;G.owHome=null;G.owAuto=false;G.clearPaid=false;G.fails=0;G.scr='dsel';SV.sbStart=true;render();setTimeout(()=>{if(window.chapterSyntaxbury&&G.scr==='dsel')window.chapterSyntaxbury.open();},0);};
+window.sbGoHome=function(){
+ if(dkStory()){
+   delete SV.sbWalkBack;
+   const home=window.chapterFields?.world?.points.d4;
+   if(home)(G.c2VillagePositions||={}).world=home.slice();
+   G.sbEnter=false;
+ }
+ G.owDungeon=false;G.owHome=null;G.owAuto=false;G.clearPaid=false;G.fails=0;G.scr='dsel';SV.sbStart=true;render();setTimeout(()=>{if(window.chapterSyntaxbury&&G.scr==='dsel')window.chapterSyntaxbury.open();},0);};
 (function(){const _d=dsel;
  dsel=function(){
   if(SV.mode==='rpg'&&rpgOpen())return _d();
@@ -8187,7 +8228,7 @@ function startReview(list,cb){
  G.rvm=true;G.rvCb=cb;G.rvRunBak=G.run;G.rvRpgBak=G.rpg;G.rpg=false;
  G.run=list.map(e=>Object.assign({},e,{hp0:100,hp1:0,boss:false,phase:0,talk:''}));
  G.ei=0;G.done=false;G.b=null;G.pick=null;G.sel=null;G.first=false;G.hp=3;G.gotGold=0;G.scr='battle';sfx('formed');render();}
-function rvResolve(e,ok){if(G.rvWk&&!e._sim)G.rvWk.res.push({id:e._wid,ok});G.done=true;G.pick=ok?'ok':'no';G.healed=false;G.gotGold=0;
+function rvResolve(e,ok){if(G.dkReview){G.done=true;G.pick=ok?'ok':'no';sfx(ok?'select':'wrong');rerQ(e);return;}if(G.rvWk&&!e._sim)G.rvWk.res.push({id:e._wid,ok});G.done=true;G.pick=ok?'ok':'no';G.healed=false;G.gotGold=0;
  const pty=$('pty'),mon=$('mon'),ar=$('arena');
  if(ok){sfx('slash');atkFx(pty,mon,ar,{});setTimeout(()=>{sfx('hit');if(mon)mon.classList.add('hit');},220);setTimeout(()=>{if(mon)mon.classList.add('dead2');sfx('kill');},800);}
  else{sfx('wrong');atkMiss();if(mon)mon.classList.add('matk');if(pty)pty.classList.add('shake');}
@@ -8204,10 +8245,10 @@ function rvDecorate(){const R=G.run,hud=document.querySelector('#app .hud .mut')
 <script src="story/maps/sb-field.js"></script>
 <script src="story/maps/npc-atlas.js"></script>
 <script src="story/maps/npc-walk.js"></script>
-<script src="story/maps/field.js?v=walk2"></script>
+<script src="story/maps/field.js?v=dev19"></script>
 <script src="story/chapter2-reading.js"></script>
 <script src="story/chapter2-world.js?v=ob1"></script>
-<script src="story/chapter2.js?v=walk2"></script>
+<script src="story/chapter2.js?v=dev19"></script>
 <script src="classroom.js"></script>
 </body>
 </html>

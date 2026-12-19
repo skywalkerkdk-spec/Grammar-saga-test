@@ -46,3 +46,20 @@ for(const n of [4,5]){
  const count=seen.length;window.sbPlay(()=>{});assert.equal(seen.length,count);
 }
 console.log('PASS d4/d5 field encounters, save, return, replay');
+
+// A pre-fix save may have finished the credits but stopped in the review.
+SV.sbArc={stage:5,pending:false};SV.story=['post_d6'];
+SV.cleared=['d1','d2','d3','d4','d5'];
+window.sbPlay(()=>{});assert.equal(SV.sbArc.stage,6);assert.equal(SV.cleared.at(-1),'d6');
+assert.match(seen.at(-1),/편지/);finish();assert(SV.sbArc.farewell);
+assert.match(window.sbCampaign.goal(),/텐스필드/);
+console.log('PASS interrupted DK return recovery');
+G.dev=true;G.devStory=false;
+SV.sbArc={stage:2,pending:false};SV.story=[];SV.cleared=['d1','d2'];
+win('d6');assert.equal(SV.sbArc.stage,2);
+G.devStory=true;G.owFight={};win('d6');assert.equal(SV.sbArc.stage,2);
+G.owFight=null;win('d6');assert(SV.sbArc.pending);assert.equal(SV.sbArc.stage,6);
+window.sbPlay(()=>{});assert.match(seen.at(-1),/편지/);finish();
+assert.match(window.sbCampaign.goal(),/텐스필드/);
+win('d6');assert(!SV.sbArc.pending);
+console.log('PASS developer story toggle, ending jump and single homecoming');

@@ -1629,6 +1629,10 @@
       saveNow();
     }
     const s=SV.sbArc;
+    // Old endings could save the final scene but interrupt progress in the review screen.
+    if(s.stage===5&&!s.pending&&!s.revisit&&SV.story?.includes('post_d6')&&!SV.cleared.includes('d6')){
+      SV.cleared.push('d6');s.stage=6;s.pending=true;saveNow();
+    }
     if(s.stage===6&&!s.farewell&&!s.pending&&SV.cleared.includes('d6')){s.pending=true;saveNow();}
     return s.stage<6||s.stage===6&&s.pending?s:null;
   }
@@ -1650,6 +1654,12 @@
     return !s || Number(id.slice(1))<=s.stage+Number(!s.pending);
   }
   function sbWin(id){
+    // A developer can jump straight to the ending before collecting the five shards.
+    if(id==='d6'&&G.dev&&G.devStory&&SV.mode==='story'&&!G.owFight){
+      const arc=SV.sbArc||={};
+      if(!arc.farewell){arc.stage=6;arc.pending=true;delete arc.revisit;}
+      return;
+    }
     const j=journey();
     if(j&&j.phase==='out'&&!G.owFight&&chapterEvent()?.id===id){
       j.phase='back';
@@ -1937,7 +1947,8 @@
   }};
   // The world pin d4 is Syntaxbury. Only the caravan (cv) hosts the d4 battle.
   function marketOffer(){
-    if(SV.mode!=='story'||devFree())return '';
+    if(devFree())return 'repeat';
+    if(SV.mode!=='story')return '';
     const arc=sbState()||SV.sbArc;
     if(arc?.stage>=4)return 'repeat';
     return arc?.stage===3&&!arc.pending?'first':'';
@@ -2235,7 +2246,7 @@
         return encounter(next,trip,resume);
       },
     });
-    if((destination&&journey()&&(destination===regionTarget()||!chapterEvent()&&['g1','g2','tn'].includes(destination)))||(destination==='cv'&&marketTrip==='cv')||(destination==='d5'&&sbAllows('d5'))||(destination==='tn_t'&&mappedTown('tn')&&tnGoal())||(destination&&destination===tnDestination())||(destination==='md_t'&&tnStep()==='done'&&mappedTown('md'))){
+    if((destination&&journey()&&(destination===regionTarget()||!chapterEvent()&&['g1','g2','tn'].includes(destination)))||(destination==='cv'&&(marketTrip==='cv'||G.dev))||(destination==='d5'&&sbAllows('d5'))||(destination==='tn_t'&&mappedTown('tn')&&tnGoal())||(destination&&destination===tnDestination())||(destination==='md_t'&&tnStep()==='done'&&mappedTown('md'))){
       const select=body.querySelector('select[aria-label="탐험 목적지"]');
       if(select){select.value=destination;select.dispatchEvent(new CustomEvent('change',{detail:{guide:true}}));}
     }
@@ -2243,9 +2254,9 @@
   window.chapterOverworld={open:overworldField};
   // 개발자 이동 목록: 월드맵의 던전을 마을별로 묶어서 바로 들어갑니다.
   function devDungeons() {
-    const sites=window.chapterFields.world.sites;
+    const sites=window.chapterFields?.world?.sites||{};
     const owner={g1:'tn',g2:'tn',tn:'tn',d1:'sb',d2:'sb',d3:'sb',d4:'sb',d5:'sb',d6:'sb',d7:'sj',d8:'cp',TEMPLE:'sb'};
-    for(const e of regionBook)if(e.id===e.gate)owner[e.gate]=e.town;
+    for(const e of regionBook)if(e.id===e.gate&&!owner[e.gate])owner[e.gate]=e.town;
     const label={sb:'신택스베리 1장',tn:'텐스필드',...regionNames};
     const order=['sb','tn','md','rp','ps','rv','sj','cp','etc'];
     const rows=[];
@@ -2260,11 +2271,19 @@
   }
   // 개발자 모드 전용: 마을·월드맵 바로 이동, 적 조우 켜기/끄기
   window.c2Dev={
-    places:()=>[['__world','🗺️ 월드맵'],['d4','🏘️ 신택스베리'],...Object.keys(TOWN).filter(mappedTown).map(id=>[id,'🏘️ '+townFor(episodes.get(id))]),...devDungeons()],
+    places:()=>[['__world','🗺️ 월드맵'],['d4','🏘️ 신택스베리'],['cv','🛒 카라반 · 4형식 상점가'],...Object.keys(TOWN).filter(mappedTown).map(id=>[id,'🏘️ '+townFor(episodes.get(id))]),...devDungeons()],
     go(id) {
+      const gate=id.startsWith('dg:')?id.slice(3):id;
+      const point=window.chapterFields?.world?.points[gate];
+      if(id.startsWith('dg:')&&!sbAllows(gate)){
+        alert(sbGoal()||'먼저 앞선 사건을 해결하세요.');
+        return;
+      }
       closeDialogueIfOpen();
       G.owDungeon=false;
-      if (id.startsWith('dg:')) {G.owDungeon=true;G.owHome=null;G.owAuto=false;wmEnter(id.slice(3));return;}
+      if(point)(G.c2VillagePositions||={}).world=point.slice();
+      if(id==='cv'){overworldField('cv');return;}
+      if(id.startsWith('dg:')){G.owDungeon=true;G.owHome=null;G.owAuto=false;wmEnter(gate);return;}
       if (id==='__world') overworldField();
       else if (id==='d4') syntaxburyField();
       else if(mappedTown(id))twOpen(id);
