@@ -207,6 +207,61 @@
     return strip;
   }
 
+  // Extra residents have only a role in the Korean field of TOWN_NETWORK.
+  const residentReadings={
+    Abel:'에이블', Ago:'어고', Aloe:'알로에', Amber:'앰버', Amy:'에이미',
+    Anchor:'앵커', Apple:'애플', Arch:'아치', Arden:'아든', Aroma:'아로마',
+    Ash:'애쉬', Atlas:'아틀라스', Axel:'액슬', Balm:'밤', Bark:'바크',
+    Basil:'바질', Bastion:'배스천', Bay:'베이', Beacon:'비컨', Beam:'빔',
+    Bean:'빈', Belle:'벨', Berry:'베리', Birch:'버치', Bran:'브랜',
+    Brook:'브룩', Cheer:'치어', Chestnut:'체스넛', Chime:'차임', Clementine:'클레멘타인',
+    Cliff:'클리프', Clover:'클로버', Coral:'코랄', Cove:'코브', Crag:'크래그',
+    Crest:'크레스트', Crown:'크라운', Cue:'큐', Daisy:'데이지', Dash:'대시',
+    Date:'데이트', Dawn:'돈', Dispatch:'디스패치', Dove:'도브', Dream:'드림',
+    Dreama:'드리마', Dune:'듄', Dust:'더스트', Echo:'에코', Feather:'페더',
+    Fern:'펀', Fernie:'퍼니', Ferry:'페리', Fest:'페스트', Fig:'피그',
+    Finnick:'피닉', Fleet:'플리트', Flint:'플린트', Flintlock:'플린트록', Gate:'게이트',
+    Gloss:'글로스', Goldie:'골디', Grace:'그레이스', Grant:'그랜트', Havenly:'헤이븐리',
+    Hazel:'헤이즐', Hem:'햄', Herald:'헤럴드', Honey:'허니', Hope:'호프',
+    Hour:'아워', Hull:'헐', Ivy:'아이비', Journey:'저니', Joy:'조이',
+    June:'준', Keel:'킬', Kit:'킷', Knox:'녹스', Lake:'레이크',
+    Lark:'라크', Leaf:'리프', Lex:'렉스', Lime:'라임', Locke:'로크',
+    Loom:'룸', Marlin:'말린', Mason:'메이슨', Melody:'멜로디', Mercy:'머시',
+    Merit:'메리트', Merry:'메리', Mint:'민트', Mist:'미스트', Moor:'무어',
+    Moss:'모스', Nell:'넬', Net:'넷', North:'노스', Note:'노트',
+    Oak:'오크', Oasis:'오아시스', Olive:'올리브', Order:'오더', Pace:'페이스',
+    Page:'페이지', Palm:'팜', Parcel:'파슬', Patience:'페이션스', Peach:'피치',
+    Peak:'피크', Pearl:'펄', Pebble:'페블', Pen:'펜', Pendle:'펜들',
+    Penny:'페니', Pepper:'페퍼', Pike:'파이크', Pikeford:'파이크포드', Pip:'핍',
+    Plum:'플럼', Portia:'포르시아', Possy:'포시', Proper:'프로퍼', Quest:'퀘스트',
+    Quill:'퀼', Quinn:'퀸', Rain:'레인', Reed:'리드', Reedley:'리들리',
+    Rest:'레스트', Ribbon:'리본', Ridge:'리지', Ridgeway:'리지웨이', Ring:'링',
+    Ripple:'리플', Robin:'로빈', Rowan:'로완', Rumor:'루머', Rune:'룬',
+    Rye:'라이', Sable:'세이블', Sage:'세이지', Sandor:'샌더', Seal:'실',
+    Shade:'셰이드', Shell:'셸', Silk:'실크', Silver:'실버', Skipper:'스키퍼',
+    Slate:'슬레이트', Spine:'스파인', Sprint:'스프린트', Star:'스타', Stitch:'스티치',
+    Stone:'스톤', Strait:'스트레이트', Summit:'서밋', Sunny:'서니', Swiftly:'스위프틀리',
+    Tag:'태그', Tempo:'템포', Thorn:'쏜', Thyme:'타임', Tide:'타이드',
+    Trail:'트레일', Trek:'트렉', Trout:'트라우트', Vale:'베일', Valor:'밸러',
+    Verba:'버바', Verse:'벌스', Vista:'비스타', Wake:'웨이크', Watch:'워치',
+    Wax:'왁스', Whisper:'위스퍼', Willow:'윌로', Wishwell:'위시웰', Wren:'렌'
+  };
+  const storyNames={
+    '서브젝':'Subject','버벨라':'Verbella','컴플리':'Comple','오브':'Ob','옥시':'Oxy','인디':'Indy','디렉':'Direct','모디':'Modi',
+    '다크나이트':'Dark Knight','그래머 할아버지':'Grandpa Grammar','아이':'Child','상인':'Merchant','나무꾼':'Woodcutter',
+    '연금술사':'Alchemist','녹스':'Knox','넬':'Nell','제빵사 벨':'Baker Belle','배달원 애쉬':'Courier Ash',
+    '종업원 바질':'Waiter Basil','제빵사 프레스턴':'Baker Preston','패스티':'Pasty','우체부 윌':'Postman Will',
+    '시계 할아버지 틱':'Grandpa Tick','경비대장 쿠든':'Captain Coulden'
+  };
+  function speakerLabel(line){
+    const label=line.speakerName||line.speaker||'';
+    if(line.speakerId==='Subject'||line.speaker==='나')return 'Subject · 서브젝';
+    const en=line.speaker_en||storyNames[label]||(/^[A-Za-z]/.test(label)?label:'');
+    const ko=/_extra_[0-9]+$/.test(line.speakerId||'')?residentReadings[label]||line.speaker:
+      (/[가-힣]/.test(label)?label:line.speaker);
+    return en&&ko&&en!==ko?en+' · '+ko:en||ko||label;
+  }
+
   function show(title, lines, done, back, options = {}) {
     const docked=!!(options.field||options.dock);
     const field=docked ? dialogue : null;
@@ -214,7 +269,7 @@
     dialogue=node('dialog',undefined,docked?'c2-dialog c2-field-dialogue':'c2-dialog');
     dialogue.classList.add('c2-reader');
     if(docked&&options.questTitle)dialogue.classList.add('c2-quest-dialogue');
-    dialogue.setAttribute('aria-label',docked ? displayName(lines[0].speaker_en,lines[0].speaker) : title);
+    dialogue.setAttribute('aria-label',docked ? speakerLabel(lines[0]) : title);
     document.body.append(dialogue);
     let index=0;
     const dismiss=()=>{
@@ -242,6 +297,7 @@
     let translatedLine=null;
     function renderLine() {
       const line=lines[index];
+      if(docked)dialogue.setAttribute('aria-label',speakerLabel(line));
       if(translatedLine!==index)translatedLine=null;
       options.onLine?.(index);
       const mode=reading.mode;
@@ -258,7 +314,7 @@
       }
       const content=node('div',undefined,'c2-lines');
       content.setAttribute('aria-live','polite');
-      const speaker=node('strong',line.speakerName||displayName(line.speaker_en,line.speaker),'c2-speaker-name');
+      const speaker=node('strong',speakerLabel(line),'c2-speaker-name');
       if (docked||companionIds[line.speakerId]||companionIds[line.speaker_en]) {
         const partyKey=companionIds[line.speakerId]||companionIds[line.speaker_en];
         const isHero=!!(line.partyMember||partyKey);
@@ -694,7 +750,7 @@
     const recovered=twCleared(episode.id)||SV.town?.[episode.id]?.q?.[resident.index];
     const identity=originalResidentIdentity(resident);
     const line=recovered?resident.after_recovery:resident.before_problem;
-    show(titleFor(episode),[{...line,speakerName:identity.name,speakerJob:identity.job}],()=>{
+    show(titleFor(episode),[{...line,speaker:resident.name,speaker_en:resident.name_en,speakerName:identity.name,speakerJob:identity.job}],()=>{
       if (!episodeState(episode.id).accepted) update(episode.id,{accepted:true});
       rememberEpisode(episode.id,`resident-${resident.index}-${recovered?'after':'before'}`);
     },undefined,{skip:false,field:portrait,dock:true});
@@ -1596,6 +1652,7 @@
     const [en,ko]=row.slice(space+1).split(' / ');
     const npc=/^\d$/.test(who)?episodes.get(e.town).residents.find(r=>r.index===+who):null;
     const line=sbLine(npc?.name||who,en,'1:'+ko);
+    if(npc)line.speaker_en=npc.name_en;
     if(npc)line.portrait='art/npc/face/npc_'+e.town+'_o'+who+'.webp';
     return line;
   }
