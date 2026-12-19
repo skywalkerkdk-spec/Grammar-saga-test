@@ -49,3 +49,32 @@ for(const id of ['g1','g2','tn']){
 for(const map of [maps.sb,...['md','rp','ps','rv','sj','cp'].map(k=>maps.villages[k])])load(map,map.spawn,'tank');
 assert(requests.length>=12);
 console.log('PASS dungeon returns, world pin separation and embedded sprites/maps with failed image loads');
+
+const hd='story/maps/villages/sb-2x.webp';
+const data=fs.readFileSync(hd);
+assert.equal(data.subarray(8,16).toString(),'WEBPVP8 ');
+assert.equal(data.readUInt16LE(26)&16383,3072);
+assert.equal(data.readUInt16LE(28)&16383,2048);
+for(const failures of [0,1,2]){
+  const nodes=[],timers=[],attempts=[];
+  ctx.setTimeout=f=>timers.push(f);
+  ctx.document.createElement=()=>{const n=el();nodes.push(n);return n};
+  ctx.Image=class{set src(url){
+    attempts.push(url);
+    if(attempts.length<=failures)this.onerror();
+    else{this.naturalWidth=3072;this.onload()}
+  }};
+  open(el(),maps.sb,null,[]);
+  const world=nodes.find(n=>n.className==='c2-field-world');
+  assert.deepEqual([world.style.width,world.style.height],['2880px','1920px']);
+  if(failures){
+    assert(world.style.backgroundImage.includes(maps.sb.image));
+    checkData(world.style.backgroundImage);
+    timers.shift()();
+  }
+  assert.equal(timers.length,0);
+  assert.deepEqual(attempts,failures?[hd,hd+'?retry=1']:[hd]);
+  assert(world.style.backgroundImage.includes([hd,hd+'?retry=1',maps.sb.image][failures]));
+  world.isConnected=false;
+}
+console.log('PASS Syntaxbury HD dimensions, retry, original and embedded fallback');
