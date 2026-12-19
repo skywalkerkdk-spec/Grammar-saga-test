@@ -306,3 +306,22 @@
 .arena .monster canvas[data-k="slimeking"]{transform:none!important}
 .arena .monster canvas.big4[data-k="slimeking"]{transform:scale(1.15)!important}
 @media(max-width:640px){.arena .monster canvas.big4[data-k="slimeking"]{transform:scale(1.05)!important}}
+
+/* Quiet Wood: navigation is local to the current fork. */
+.wood-quest .wood-away{visibility:hidden;pointer-events:none}
+.wood-quest .wood-past span{opacity:.72}
+.wood-quest .c2-field-pin span{font-size:13px;padding:4px 7px}
+.wood-quest .c2-field-hero{z-index:3000!important}
+.wood-quest .c2-body>p[role=status]:not(:empty){width:max-content;max-width:min(85vw,460px);top:calc(max(8px,env(safe-area-inset-top)) + 99px);word-break:keep-all;pointer-events:none}
+.wood-actions{position:absolute;left:50%;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 118px);transform:translateX(-50%);z-index:6;display:flex;gap:6px;justify-content:center;max-width:68vw}
+.wood-actions button,.wood-list button,.wood-journal>button{min-height:44px;border-radius:10px;border:1px solid #e4c27b;background:#142c29ed;color:#fff3ca;font-weight:bold;font-size:15px;padding:7px 11px;word-break:keep-all;margin:0}
+.wood-actions button:first-child{background:#70402a}
+.wood-journal{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);z-index:20;box-sizing:border-box;width:min(94vw,620px);max-height:89dvh;overflow:auto;background:#142627fa;border:2px solid #b69961;box-shadow:0 10px 54px #000a;border-radius:18px;color:#fff2d5;padding:14px;text-align:left;font-size:15px}
+.wood-journal>button{float:right;min-height:34px}
+.wood-journal>strong{line-height:36px;font-size:17px}
+.wood-journal p{margin:7px 0;color:#d1dec5;font-size:14px}
+.wood-chart{clear:both;position:relative;margin:10px 0;aspect-ratio:3/2;background-size:100% 100%;border-radius:9px;box-shadow:inset 0 0 15px #0006}
+.wood-chart i{position:absolute;transform:translate(-50%,-50%);font:normal bold 13px/1 sans-serif;color:white;text-shadow:0 1px 3px #000,1px 0 3px #000}
+.wood-chart .here{font-size:21px;color:#ffcf53;z-index:2;-webkit-text-stroke:1.5px #572609}
+.wood-list{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+@media(max-height:510px){.wood-actions{bottom:20px}.wood-quest .c2-body>p[role=status]:not(:empty){top:10px;max-width:39vw}}
