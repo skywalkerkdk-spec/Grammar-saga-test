@@ -97,7 +97,7 @@
 .c2-field-speaker.is-hero .c2-speaker-identity{justify-items:end}
 .c2-speaker-photo.is-hero-photo{background:radial-gradient(ellipse at 50% 38%,#cfe6ff,#7ea6d6 80%)}
 .c2-field-speaker .c2-speaker-photo.is-hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 8%;transform:scale(1.55);transform-origin:50% 18%}
-.c2-world .c2-field-hero{width:28px}
+.c2-world .c2-field-hero{width:48px;filter:drop-shadow(0 0 2px #ffefad) drop-shadow(0 3px 3px #1b120c)}
 .c2-world .c2-field-pin{opacity:.92}
 .c2-world .c2-field-pin span{font-size:10px;padding:1px 4px;opacity:.9;position:absolute;top:100%;margin-top:4px}
 .c2-world-confirm{display:grid;gap:6px;margin:4px 0;position:absolute;left:50%;bottom:calc(max(14px,env(safe-area-inset-bottom)) + 132px);transform:translateX(-50%);width:min(86vw,380px);z-index:6;padding:10px 12px;background:#141d2bf2;border:1px solid #dec191;border-radius:10px;box-shadow:0 6px 22px #080b13b3}
