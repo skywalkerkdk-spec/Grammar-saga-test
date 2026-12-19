@@ -227,3 +227,32 @@
  .tn-loop:before{animation:tn-loop 5s ease-in-out infinite}
  @keyframes tn-loop{0%,100%{transform:rotate(-12deg)}75%{transform:rotate(-6deg)}}
 }
+
+/* Keep the advance target in the same thumb position as each line changes. */
+.c2-dialog.c2-reader{overflow:hidden;max-height:88dvh}
+.c2-reader .c2-body{box-sizing:border-box;display:flex;flex-direction:column;gap:8px;max-height:87dvh;padding:10px}
+.c2-reader-text{overflow:auto;overscroll-behavior:contain;min-height:0}
+.c2-reader .c2-actions{flex:none;display:flex;flex-wrap:nowrap;gap:5px;overflow-x:auto;margin:0;padding:2px;scrollbar-width:thin}
+.c2-reader .c2-actions .c2-actions{display:contents}
+.c2-reader .c2-actions button{flex:1 0 auto;min-height:40px;margin:0;padding:6px 10px;font-size:14px;white-space:nowrap}
+.c2-boss-note{display:block;margin-top:4px;color:#abe4ef;font-size:14px;font-weight:600;line-height:1.4}
+.c2-advance{display:flex;flex:none;gap:6px;flex-wrap:wrap;max-height:32dvh;overflow:auto}
+.c2-advance button.btn-s{flex:1 1 130px;min-height:48px;margin:0;white-space:normal;touch-action:manipulation;font-size:16px}
+.c2-reader .c2-advance:not(.has-choices) button.btn-s{min-height:56px;background:linear-gradient(#ffe4a4,#e9ae50);border:1px solid #ffedbb;color:#281b12;font-size:22px;line-height:1.2;font-weight:800;text-shadow:none;border-radius:11px}
+.c2-advance:not(.has-choices) button:after{content:' ›';margin-left:6px}
+.c2-advance button:active{filter:brightness(.9)}
+.c2-dialog.c2-atlas{box-sizing:border-box;width:min(96vw,1100px);padding:12px;max-height:94dvh;text-align:center}
+.c2-atlas header{display:flex;align-items:center;justify-content:space-between;color:#ffdfa5;font-weight:700;font-size:19px}
+.c2-atlas>div{margin:10px auto;position:relative;max-width:146dvh}
+.c2-atlas img{display:block;width:100%;border-radius:8px}
+.c2-atlas span{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;font-size:12px;font-weight:bold;background:#142138;border:2px solid #88e6fc;border-radius:6px;padding:2px 5px}
+.c2-atlas span.there{border-color:#ffe19d;transform:translate(-50%,0)}
+.c2-atlas select{max-width:65%;background:#252e46;color:#fff;border-radius:8px;padding:8px;margin-right:6px}
+.c2-atlas :is(select,button){min-height:44px}
+.c2-fullfield .c2-body>h2+button,.c2-fullfield select[aria-label="탐험 목적지"],.c2-fullfield .c2-field-infobtn,.c2-fullfield .sb-home-btn{box-sizing:border-box;max-width:47vw;min-height:42px;margin:0;border-radius:10px}
+@media(max-height:530px){
+ .c2-reader .c2-body{padding:5px;gap:4px}
+ .c2-reader .c2-actions button{min-height:34px}
+ .c2-reader .c2-advance:not(.has-choices) button.btn-s{min-height:46px}
+ .c2-fullfield .c2-field-zoom{flex-direction:row;gap:4px;bottom:104px}
+}

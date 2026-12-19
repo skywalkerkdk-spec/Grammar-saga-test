@@ -1,3 +1,45 @@
+// The embedded overview remains available even when the full map is offline.
+window.showWorldOverview=function(position,targets=[],travel){
+  const map=window.chapterFields.world;
+  const dlg=document.createElement('dialog');
+  dlg.className='c2-dialog c2-atlas';
+  dlg.setAttribute('aria-label','그래머 대륙 전체 지도');
+  const header=document.createElement('header');
+  const close=document.createElement('button');
+  close.type='button';close.className='btn-s';close.textContent='닫기';close.onclick=()=>dlg.close();
+  header.append('그래머 대륙',close);
+  const paper=document.createElement('div');
+  const img=document.createElement('img');
+  img.alt='그래머 대륙 월드맵';img.src=window.worldPreview||map.image;
+  paper.append(img);
+  dlg.append(header,paper);
+  const mark=(p,label,cls)=>{
+    const dot=document.createElement('span');
+    dot.textContent=label;dot.className=cls;
+    dot.style.left=(p[0]+.5)*100/map.tiles[0].length+'%';
+    dot.style.top=(p[1]+.5)*100/map.tiles.length+'%';
+    paper.append(dot);
+  };
+  if(position)mark(position,'현재 위치','here');
+  else mark(map.points.d4,'신택스베리','here');
+  if(travel){
+    const select=document.createElement('select');
+    select.setAttribute('aria-label','전체 지도 목적지');
+    select.add(new Option('목적지를 골라 위치 확인',''));
+    for(const t of targets)select.add(new Option(t.label,t.id));
+    const go=document.createElement('button');
+    go.className='btn-s';go.textContent='걸어가기';go.disabled=true;
+    select.onchange=()=>{
+      paper.querySelector('.there')?.remove();
+      go.disabled=!select.value;
+      if(select.value)mark(map.points[select.value],'목적지','there');
+    };
+    go.onclick=()=>{dlg.close();travel(select.value)};
+    dlg.append(select,go);
+  }
+  dlg.onclose=()=>dlg.remove();
+  document.body.append(dlg);dlg.showModal();
+};
 /* Walkable illustrated fields for Chapter II. Movement is local to the open map. */
 window.openChapterField = function(container, map, hero, targets, options={}) {
   const live={};
@@ -9,7 +51,13 @@ window.openChapterField = function(container, map, hero, targets, options={}) {
   world.className='c2-field-world';
   world.style.width=map.tiles[0].length*size+'px';
   world.style.height=map.tiles.length*size+'px';
-  world.style.backgroundImage=`url(${map.image})`;
+  const isWorld=map===window.chapterFields?.world&&!!map.image;
+  if(isWorld&&window.worldPreview){
+    world.style.backgroundImage='url("'+window.worldPreview+'")';
+    const original=new Image();
+    original.onload=()=>{world.style.backgroundImage='url("'+original.src+'")';};
+    original.src=map.image+'?v=ui23';
+  }else world.style.backgroundImage=`url(${map.image})`;
   if (map.displaySize) world.style.backgroundSize='100% 100%';
   const viewport=document.createElement('div');
   viewport.className='c2-field-viewport';
@@ -62,6 +110,12 @@ window.openChapterField = function(container, map, hero, targets, options={}) {
   }
   container.append(destinations,viewport,zoomBar,controls,instructions);
   let [x,y,initialFace]=options.position||map.spawn;
+  if(isWorld){
+    const overview=document.createElement('button');
+    overview.type='button';overview.className='btn-s';overview.textContent='전체 지도';
+    overview.onclick=()=>window.showWorldOverview([x,y],targets,id=>moveTo(...live[id],id));
+    zoomBar.append(overview);
+  }
   let face=initialFace??0;
 
   // ---- 주민 배치 검증: 주인공이 주민 칸에 올라가지 못하므로, 주민이 길목을 막아 다른 곳을 못 가게 만들지 않게 합니다 ----

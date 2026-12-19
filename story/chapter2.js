@@ -212,6 +212,7 @@
     const field=docked ? dialogue : null;
     if (!field && dialogue?.open) closeDialogue();
     dialogue=node('dialog',undefined,docked?'c2-dialog c2-field-dialogue':'c2-dialog');
+    dialogue.classList.add('c2-reader');
     if(docked&&options.questTitle)dialogue.classList.add('c2-quest-dialogue');
     dialogue.setAttribute('aria-label',docked ? displayName(lines[0].speaker_en,lines[0].speaker) : title);
     document.body.append(dialogue);
@@ -283,6 +284,11 @@
         if(options.questTitle)identity.append(node('span',options.questTitle,'c2-dialogue-quest-title'));
         // job label is shown on the map only
         identity.append(speaker);
+        const words=new Set((line.en||'').match(/[A-Za-z]+/g));
+        if(typeof episodes!=='undefined')for(const boss of episodes.values()){
+          const name=boss.boss_en?.split(',')[0];
+          if(name&&boss.boss&&words.has(name))identity.append(node('span',name+' ('+boss.boss+')','c2-boss-note'));
+        }
         header.append(identity);
         content.append(header);
       } else content.append(speaker);
@@ -329,35 +335,39 @@
         else {index++;window.speechSynthesis?.cancel();renderLine();section.querySelector('[data-advance]').focus();}
       });
       advance.dataset.advance='';
-      actions.append(audio);
+      const primary=node('div',undefined,line.responses?'c2-advance has-choices':'c2-advance');
+      actions.append(controls,audio);
       if (!docked || lines.length>1) actions.append(previous);
       if(line.responses){
         line.responses.forEach(([label,reply],i)=>{
           const choice=button(label,()=>{reply();advance.click();});
           if(!i)choice.dataset.advance='';
           if(line.responses.length>2)choice.classList.add('sb-option');
-          actions.append(choice);
+          primary.append(choice);
         });
-      }else actions.append(advance);
+      }else primary.append(advance);
       if (options.skip!==false) actions.append(button('건너뛰기',finish));
       if (!docked || options.confirm || index<lines.length-1) actions.append(button('닫기',leave));
-      if (docked) section.replaceChildren(...(line.proof?[tnEvidence(line.proof)]:[]),content,controls,actions);
-      else section.replaceChildren(node('h2',title),node('p',`${index+1} / ${lines.length}`),controls,content,actions);
+      const scroll=node('div',undefined,'c2-reader-text');
+      if(!docked)scroll.append(node('h2',title),node('p',`${index+1} / ${lines.length}`));
+      if(line.proof)scroll.append(tnEvidence(line.proof));
+      scroll.append(content);
+      section.replaceChildren(scroll,primary,actions);
       if(line.proof)dialogue.scrollTop=0;
       if (options.nextHint && index===lines.length-1) {
         const hint=node('p',options.nextHint,'c2-next-step');
         hint.setAttribute('aria-label','다음 이야기 안내');
-        actions.before(hint);
+        scroll.append(hint);
       }
       if (options.art?.image) {
         const art=node('img',undefined,'c2-scene-art');
         art.alt='';
         art.src=options.art.image;
-        controls.before(art);
+        content.before(art);
       } else if (options.art?.mon) {
         const art=node('div',undefined,'c2-portrait');
         art.innerHTML=sp(options.art.mon,'','MON');
-        controls.before(art);
+        content.before(art);
         fill(art);
       }
     }
@@ -989,6 +999,7 @@
       }}));
     }
     fullscreenField(body,townFor(episode),true);
+    syncBgm();
     if(tense)refresh();
     const layout=townResidentsOnMap(episode,map,targets,()=>villageField(episode,map));
     const positions=G.c2VillagePositions ||= {};
@@ -1827,7 +1838,7 @@
         say('제빵사 벨','S:He V:knew O:his name M:this morning.|M:Now S:even his apron V:says O:“Farmer.”','1:M:아침에는 O:자기 이름도 V:기억했어요.|2:M:이젠 S:앞치마에도 O:‘농부’라고 V:쓰여 있어요.'),
         say('배달원 애쉬','S:It V:started M:in Be Meadow.|S:I V:saw O:a strange mark M:on the gate.','1:M:비 초원에서 V:시작됐어요.|2:M:문에서 O:이상한 표식을 V:봤어요.'),
         say('배달원 애쉬','S:The sign V:said S:“I V:am C:Bee.”|M:Then S:it V:said S:“I V:am C:nobody.”','1:S:표지판에 ‘나는 C:비이다’라고 V:적혀 있었죠.|2:M:그러더니 S:‘나는 C:아무도 아니다’로 V:바뀌었어요.'),
-        say('버벨라','S:Bee V:guards O:the meadow.|S:Someone V:changed O:his spell!','1:S:비이는 O:그 초원을 V:지켜.|2:S:누가 O:그의 주문을 V:바꿨어!'),
+        say('버벨라','S:Bee V:is C:the guardian of Be Meadow.|S:He V:protects O:our names.|S:Someone V:changed O:his spell!','1:S:비이는 C:비 초원의 수호자야.|2:S:그가 O:우리 이름을 V:지켜 줘.|3:S:누가 O:그의 주문을 V:바꿨어!'),
         say('배달원 애쉬','S:My cart V:is M:still there.|S:The rain V:washed O:both labels M:off the boxes.','1:S:제 수레도 M:아직 거기 V:있어요.|2:S:비에 O:상자 배송표가 둘 다 V:떨어졌어요.'),
         say('제빵사 벨','S:I V:ordered O:flour M:for the birthday cake.|S:I V:got O:carrots M:instead.','1:M:생일 케이크에 쓸 O:밀가루를 V:주문했어요.|2:M:대신 O:당근이 V:왔죠.'),
         say('나','S:We V:will free O:Bee M:first.|M:Then S:we V:can check O:the labels M:under the cart.','1:S:우리가 M:먼저 O:비이를 V:구할게요.|2:M:그러고 나면 수레 밑의 O:배송표도 V:확인할 수 있어요.'),
@@ -1842,7 +1853,7 @@
         say('나','V:Is S:the road…?|S:My question M:just V:disappeared!','1:S:길이…?|2:M:방금 S:내 질문이 V:사라졌어!'),
         say('배달원 애쉬','S:The flour box V:has O:a red ribbon.|S:It V:is M:on his cart.','1:S:밀가루 상자에는 O:빨간 리본이 V:달렸어요.|2:M:그 마부의 수레에 V:있어요.'),
         say('버벨라','V:Look at O:his note.|N:There V:is S:a gap M:before “safe.”|S:He V:wrote O:“not”!','1:O:쪽지를 V:봐.|2:M:‘안전하다’ 앞에 S:빈칸이 V:있어.|3:O:‘아니다’라고 V:썼던 거야!'),
-        say('컴플리','S:The driver V:needs O:help.|S:Doubt V:guards O:that cave.|S:His spell V:has taken O:our questions and our “not.”','1:S:마부는 O:도움이 V:필요해.|2:S:다우트가 O:그 동굴을 V:지키잖아.|3:S:그의 주문이 O:질문과 부정어를 V:빼앗았어.'),
+        say('컴플리','S:The driver V:needs O:help.|S:Doubt V:is C:the inquisitor of Question Cave.|S:His spell V:has taken O:our questions and our “not.”','1:S:마부는 O:도움이 V:필요해.|2:S:다우트는 C:퀘스천 동굴에서 질문을 던지는 심문관이야.|3:S:그의 주문이 O:질문과 부정어를 V:빼앗았어.'),
         say('나','V:Stop O:the next cart!|S:We V:will go M:into Question Cave on foot.','1:O:다음 수레를 V:막아 주세요!|2:S:우리는 M:걸어서 퀘스천 동굴에 V:들어갈게요.'),
       ];
       const tail=lines.slice(5);
@@ -1875,7 +1886,7 @@
         say('시계 할아버지 틱','V:Let’s test O:that.|O:What V:should S:we V:look at M:first?','1:V:확인해 보자꾸나.|2:O:뭐부터 V:살펴볼까?'),
         say('옥시','V:Watch O:the shadow|O:of the clock on the plain.','2:O:평원에 있는 시계의|1:O:그림자를 V:봐.'),
         say('나','S:The shadow V:is moving M:forward.|S:The hands V:are moving M:backward!','1:S:그림자는 M:앞으로 V:움직이는데|2:S:시곗바늘은 M:거꾸로 V:돌고 있어!'),
-        say('시계 할아버지 틱','S:Chronos V:turned O:the hourglass OC:upside down.|M:Every time S:the bell V:rings,|S:yesterday V:comes M:back.','1:S:크로노스가 O:모래시계를 V:뒤집었구나.|2:S:종이 V:울릴 M:때마다|3:S:어제가 V:돌아오는 거야.'),
+        say('시계 할아버지 틱','S:Chronos, the keeper of time, V:turned O:the hourglass OC:upside down.|M:Every time S:the bell V:rings,|S:yesterday V:comes M:back.','1:S:시간의 수문장 크로노스가 O:모래시계를 V:뒤집었구나.|2:S:종이 V:울릴 M:때마다|3:S:어제가 V:돌아오는 거야.'),
         say('패스티','M:If S:today V:keeps starting M:over,|V:will S:I M:ever V:turn C:twelve?','1:S:오늘이 M:자꾸 처음부터 V:시작되면|2:S:저는 C:열두 살이 V:될 수 있을까요?'),
         say('나','V:Save IO:me DO:a slice.|S:We’ll V:stop O:the guardian|M:on the Tense Plain.','1:DO:케이크 한 조각 V:남겨 줘.|3:M:텐스 평원에서|2:S:우리가 O:수문장을 V:막을게.')
       ];
@@ -2173,6 +2184,7 @@
     };
     if(SV.mode==='story')body.append(noticeSB);
     fullscreenField(body,'Syntaxbury · 신택스베리',!!guideId||!!sbState());
+    syncBgm();
     refresh();
     const go=(scr,extra)=>()=>{closeDialogueIfOpen();G.owDungeon=true;G.owHome='sb';G.owAuto=false;G.toast=null;Object.assign(G,{scr},extra||{});sfx('select');render();};
     // 길마다 받아 둔 의뢰가 있으면 그 길로, 없으면 월드맵 필드로 나갑니다.
@@ -2214,6 +2226,7 @@
     if (!map || typeof window.openChapterField!=='function') return;
     const body=hubPanel('월드맵 · 그래머 대륙');
     body.parentElement.classList.add('c2-world','c2-fullfield');
+    syncBgm();
     const panel=node('div',undefined,'c2-world-confirm');
     body.append(panel);
     const sites=map.sites;
