@@ -4004,6 +4004,22 @@
     return localNewer||added;
   };
 
+  // Keep the field tracks in the existing Web Audio cache across battle transitions.
+  const fieldMusic={main:{offset:0},village:{offset:0}};
+  const baseSyncBgm=syncBgm;
+  syncBgm=function(){
+    if(typeof SV==='undefined'||SV?.mode!=='story'||!AU.ctx||document.querySelector('.sb-start'))
+      return baseSyncBgm();
+    const world=document.querySelector('.c2-world[open]');
+    const village=['clear','c2meadow','town','dsel','party','formed'].includes(G.scr)||
+      document.querySelector('.c2-fullfield[open]');
+    if(!world&&!village)return baseSyncBgm();
+    if(!document.hidden&&!AU.muted&&['suspended','interrupted'].includes(AU.ctx.state))
+      AU.ctx.resume().catch(()=>{});
+    const track=world?'main':'village';
+    bgm(track,fieldMusic[track]);
+  };
+
   const originalRender=render;
   render=function() {
     if ((G.dg?.id===meadowId||trailInfo[G.dg?.id]) && ['clear','rresult','fail'].includes(G.scr)) {
