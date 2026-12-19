@@ -324,7 +324,10 @@
           : line.speakerId==='Narrator' ? null
           : atlas?.front?.ready ? atlas.front.sheet
           : options.field);
-        if (source) {
+        if(line.meadowArt){
+          const frame=node('div',undefined,'c2-speaker-photo meadow-face');
+          frame.append(meadowSprite(line.meadowArt));header.append(frame);
+        }else if (source) {
           const portrait=node('img');
           const art=/art\/npc\/sprites\/(npc_[\w]+)\.webp$/.exec(source);
           portrait.src=art?'art/npc/face/'+art[1]+'.webp':source;
@@ -386,7 +389,7 @@
       audio.disabled=!speech;
       const previous=button('이전',()=>{index--;window.speechSynthesis?.cancel();renderLine();section.querySelector('[data-advance]').focus();});
       previous.disabled=index===0;
-      const advance=button(index===lines.length-1?(docked&&!options.confirm?'닫기':'완료'):'다음',()=>{
+      const advance=button(line.advanceLabel||(index===lines.length-1?(docked&&!options.confirm?'닫기':'완료'):'다음'),()=>{
         if (index===lines.length-1) finish();
         else {index++;window.speechSynthesis?.cancel();renderLine();section.querySelector('[data-advance]').focus();}
       });
@@ -1334,7 +1337,7 @@
       ["아이","N:A letter?|S:I V:found O:one|M:under the seat!","1:N:편지요?|3:M:의자 밑에서|2:O:한 통 V:찾았어요!"],
       ["인디","N:The same seal!|O:Who V:is S:it M:for?","1:N:같은 인장이야!|2:S:받는 사람이 C:누구지?"],
       ["아이","S:It V:says,|O:“To Will, the postman in Tensefield.”","2:O:‘텐스필드의 우체부 윌에게’라고|1:V:쓰여 있어요."],
-      ["녹스","M:Then V:go M:to Tensefield.|V:Ask IO:Will|DO:when he mailed this letter.","1:M:그럼 텐스필드로 V:가거라.|3:O:이 편지를 M:언제 V:부쳤는지|2:IO:윌에게 V:물어봐."],
+      ["버벨라","S:Will V:is C:the postman!|V:Let’s go M:to Tensefield N:and V:ask O:him M:about that seal.","1:S:윌은 C:우체부잖아!|2:M:텐스필드로 가서 O:윌에게 M:그 인장에 대해 V:물어보자."],
       ["나","S:I’ll V:take O:it M:to him.|V:Can S:you V:look after O:the cart?","1:S:제가 M:직접 V:전할게요.|2:O:수레를 M:잘 V:지켜 줄래?"],
       ["아이","N:Of course!|S:I’ll V:save IO:you DO:a seat|M:for the ride home.","1:N:물론이죠!|3:M:돌아오실 때 타시게|2:DO:자리 하나 V:비워 둘게요."]
 
@@ -2010,6 +2013,7 @@
         say('나','N:Will, V:warn O:the travelers.|S:We’ll V:go M:to Modalvale|N:and V:check O:the sign.','1:N:윌, O:여행객들에게 V:알려 주세요.|2:S:우리는 M:모달베일로 V:가서|3:O:경고문을 V:확인할게요.')
       ];
     }else return;
+    if(step==='bakery')lines.push(say('오브','S:That cart V:may still smell M:like carrots.|V:Let’s head M:to Be Meadow N:and V:look for O:Ash’s cart.','1:S:그 수레에 M:아직 당근 냄새가 V:날지도 몰라.|2:M:비 초원으로 가서 O:애쉬의 수레를 V:찾아보자.'));
     if(step==='flour'){
       lines[5].proof={label:'BIRTHDAY  /  11:59',motion:'',rows:[[['S','The cake '],['V','is '],['C','ready.']]]};
       lines[6].proof={label:'BIRTHDAY  /  11:58',motion:'rewind',rows:[[['S','The flour '],['V','is '],['M','back in the bag.']]]};
@@ -2021,6 +2025,7 @@
       if(reason==='ink')lines.splice(6,0,say('오브','S:I V:checked O:my fork.|S:It V:has O:chocolate M:this time!','1:S:내가 O:포크를 V:확인했어.|2:M:이번에는 C:초콜릿이야!'));
       if(reason==='party')lines.splice(6,0,say('버벨라','S:Both clocks V:say O:midnight.|S:They M:finally V:agree!','1:S:두 시계가 O:자정을 V:가리켜.|2:M:드디어 V:일치해!'));
     }
+    if(step==='return')lines.push(say('컴플리','S:Travelers V:may already be M:on that bridge.|V:Let’s hurry M:to Modalvale!','1:S:여행객들이 M:벌써 그 다리 위에 V:있을지도 몰라.|2:M:모달베일로 V:서두르자!'));
     show(title,lines,()=>{
       director?.end();
       if(SV.sbArc!==arc||tnStep()!==step)return;
@@ -2133,6 +2138,11 @@
     if(stage===5&&!revisit){
       if(promise==='lamp')script[1]=say('아이','V:Look!|S:Our light|V:is M:on the cart!','1:V:보세요!|2:O:우리 등불을|3:M:수레에 V:달았어요!');
       if(promise==='ride')script[1]=say('아이','S:You V:promised!|V:Get M:in.|S:I V:saved O:your seat.','1:V:같이 타자고 약속했죠?|2:M:어서 V:타세요.|3:O:자리 V:맡아 놨어요.');
+    }
+    if(!revisit){
+      if(stage===0)script.push(say('버벨라','V:Let’s take O:the west road M:to the Quiet Wood.|S:We V:can follow O:the tracks M:from there.','1:M:고요한 숲으로 이어지는 O:서쪽 길을 V:따라가자.|2:S:우리가 M:거기서부터 O:흔적을 V:쫓을 수 있어.'));
+      if(stage===1)script.push(say('오브','S:The water V:flows M:from Slime Cave.|V:Let’s follow O:the stream M:uphill!','1:S:물이 M:슬라임 떼의 동굴에서 V:흘러나와.|2:O:물길을 M:거슬러 V:올라가자!'));
+      if(stage===3)script.push(say('인디','S:I V:have O:our half of the order.|V:Let’s head M:to the caravan east of town N:and V:ask O:the market traders.','1:S:내가 O:우리 쪽 주문서 반쪽을 V:챙겼어.|2:M:마을 동쪽 카라반으로 가서 O:상점가 상인들에게 V:물어보자.'));
     }
     show(title,script,()=>{
       director?.end();
@@ -2518,6 +2528,137 @@
     if (event.target.closest?.('#wmwalk')) overworldField();
   });
 
+  // The first Tensefield visit is a story scene. Field ambushes, later
+  // regional stories and RPG runs must keep their own battle sequences.
+  function firstMeadow(){
+    return G.dg?.id===meadowId&&!G.owFight&&!G.rvm&&!isRpgM()&&tnStep()==='meadow';
+  }
+  function meadowSprite(key){
+    const frame=node('div',undefined,'c2-field-monster meadow-sprite');
+    frame.innerHTML=key==='rabbit'?petc('','pet:rabbit'):sp(key,'','MON');
+    fill(frame);
+    return frame;
+  }
+  function meadowVoice(who,en,ko){
+    const line=sbLine(who,en,ko);
+    if(who==='토끼'||who==='비이'){
+      line.speaker_en=who==='토끼'?'Rabbit':'Bee';
+      line.meadowArt=who==='토끼'?'rabbit':GRMAP.g1.boss.mon;
+      delete line.portrait;
+    }
+    return line;
+  }
+  function meadowTalk(title,lines,finish,cancel){
+    show(title,lines,finish,null,{dock:true,questTitle:title,confirm:true,skip:false,cancel});
+  }
+  function meadowPuzzle(pair,finish){
+    const say=meadowVoice;
+    const question=pair?
+      say('토끼','S:The two labels V:___ M:under the cart.','1:S:배송표 두 장은 M:수레 밑에 V:___!'):
+      say('토끼','S:I V:___ C:a rabbit.','1:S:나는 C:토끼 V:___.');
+    const answer=pair?'are':'am';
+    const success=pair?[
+      say('토끼','S:The two labels V:are M:under the cart!','1:S:배송표 두 장이 M:수레 밑에 V:있어!'),
+      say('오브','S:One V:says O:“FLOUR.”|S:The rest V:is C:blank.','1:S:한 장에 O:‘밀가루’라고 V:적혀 있어.|2:S:나머지는 C:빈칸이야.'),
+      say('버벨라','S:The ink V:is fading!|V:Let’s find O:Bee M:at the altar.','1:S:잉크가 V:사라지고 있어!|2:M:제단으로 가서 O:비이를 V:찾자.')
+    ]:[
+      say('토끼','S:I V:am C:a rabbit!|S:I V:remember O:that smell!','1:S:난 C:토끼야!|2:S:나 O:저 냄새가 V:기억나!'),
+      say('나','N:Carrots?|S:Ash V:delivered O:carrots M:instead of flour!','1:N:당근?|2:S:애쉬가 M:밀가루 대신 O:당근을 V:배달했잖아!'),
+      say('토끼','V:Follow O:the little trail M:to the east.|S:A monster V:is guarding O:the cart.','1:M:동쪽으로 난 O:오솔길을 V:따라가.|2:S:괴물 한 마리가 O:수레를 V:지키고 있어.')
+    ];
+    const hint=pair?say('컴플리','S:We V:have O:two labels.|V:Think of O:“they.”','1:S:우리에겐 O:배송표가 두 장 V:있어.|2:O:‘they’를 V:떠올려 봐.'):
+      say('버벨라','V:Think of O:“I am.”|V:Try M:again.','1:O:‘I am’을 V:떠올려 봐.|2:M:다시 V:해 보자.');
+    // Retry in place. A wrong choice never reaches the success callback.
+    hint.advanceLabel='다시 도전';
+    const ask=()=>{
+      let solved=false;
+      const lines=[question,hint];
+      question.responses=(pair?['is','are','am']:['are','is','am']).map(word=>[word,()=>{
+        solved=word===answer;
+        lines.splice(lines.indexOf(question)+1,Infinity,...(solved?success:[hint]));
+      }]);
+      meadowTalk(pair?'수레 밑에 숨은 두 장':'이름표의 빈칸',lines,()=>solved?finish():ask());
+    };
+    ask();
+  }
+  function storyMeadow(state){
+    const q=SV.sbArc.meadow;
+    const say=meadowVoice;
+    const leave=()=>{
+      closeDialogueIfOpen();
+      q.position=state.position;
+      clearRun();G.c2Meadow=null;
+      Object.assign(G,{scr:'dsel',owDungeon:false,owAuto:false});
+      saveNow();render();overworldField();
+    };
+    const body=hubPanel('비 초원 · 사라진 이름',leave);
+    body.parentElement.classList.add('c2-fullfield','meadow-quest');
+    body.querySelector('button').textContent='월드맵으로';
+    const map=window.chapterFields.meadow;
+    const save=()=>{q.position=state.position;saveNow();saveMeadow(state);};
+    const redraw=()=>{save();storyMeadow(state);};
+    const fight=boss=>{save();beginMeadowFight(state.position,boss);};
+    const phase=!q.rabbit?'rabbit':!q.guard?'guard':!q.labels?'cart':'guardian';
+    const goals={rabbit:'토끼의 이름표',guard:'수레를 지키는 괴물',cart:'수레 밑 배송표',guardian:'비이의 제단'};
+    const tip=node('p','왼쪽 ▸ 버튼을 누르면 목표까지 걸어갑니다.');
+    tip.setAttribute('role','status');body.append(tip);
+    const points={...map.points,rabbit:[6,12],guard:[13,12],cart:[13,12],chest:[6,5]};
+    const targets=[{id:'town',label:'초원 출구',action:leave}];
+    const puzzle=pair=>meadowPuzzle(pair,()=>{q[pair?'labels':'rabbit']=true;redraw();});
+    if(!q.rabbit)targets.push({id:'rabbit',label:'이름 없는 토끼',art:()=>meadowSprite('rabbit'),action:()=>puzzle(false)});
+    if(q.rabbit&&!q.guard)targets.push({id:'guard',label:'수레 앞 괴물',art:()=>meadowSprite(G.run[G.ei].mon),action:()=>{
+      meadowTalk('당근 냄새를 따라',[
+        say('오브','S:That monster V:is eating O:the last carrot!','1:S:저 괴물이 O:마지막 당근을 V:먹고 있어!'),
+        say('나','V:Look M:under the wheel!|V:Let’s save O:the labels!','1:M:바퀴 밑을 V:봐!|2:O:배송표를 V:지키자!')
+      ],()=>fight(false));
+    }});
+    if(q.guard&&!q.labels)targets.push({id:'cart',label:'애쉬의 수레',art:()=>node('div',undefined,'sb-cart meadow-loot'),action:()=>puzzle(true)});
+    if(!q.chest)targets.push({id:'chest',label:'폭포 옆 보물',art:()=>node('div',undefined,'c2-chest-art meadow-loot'),action:()=>{
+      if(q.chest)return;
+      q.chest=true;SV.cry=(SV.cry||0)+2;redraw();
+      meadowTalk('폭포 옆 상자 · 💎 +2',[say('오브','N:Two crystals!|S:This carrot V:has O:tiny teeth marks.','1:N:수정 두 개다!|2:S:이 당근엔 O:작은 이빨 자국이 V:있어.')]);
+    }});
+    targets.push({id:'guardian',label:q.labels?'비이의 제단':'봉인된 제단',art:()=>meadowSprite(GRMAP.g1.boss.mon),action:()=>{
+      if(!q.labels){tip.textContent='제단이 잠겨 있어요. 먼저 '+goals[phase]+'부터 확인하세요.';return;}
+      meadowTalk('이름을 잊은 수호자',[
+        say('비이','S:I V:am C:nobody.|S:You V:are C:nobody, too.','1:S:나는 C:아무도 아니다.|2:S:너희도 C:아무도 아니다.'),
+        say('토끼','N:Bee!|S:You V:gave IO:me DO:my name!','1:N:비이!|2:S:네가 IO:나에게 DO:이름을 V:지어 줬잖아!'),
+        say('버벨라','V:Look at O:that mark M:on his bark!|S:It V:is draining O:the ink.','1:M:나무껍질에 새겨진 O:저 표식을 V:봐!|2:S:저게 O:잉크를 V:빨아들이고 있어.'),
+        say('나','V:Hold on, N:Bee!|S:We V:will break O:the spell!','1:V:조금만 버텨, N:비이!|2:S:우리가 O:주문을 V:깨 줄게!')
+      ],()=>fight(true));
+    }});
+    const guide=button('▸ '+goals[phase],()=>{
+      const select=body.querySelector('select[aria-label="탐험 목적지"]');
+      select.value=phase;select.dispatchEvent(new Event('change'));
+    });
+    guide.classList.add('c2-field-infobtn','has-news');body.append(guide);
+    window.openChapterField(body,{...map,points,stepMs:155},lhero(),targets,{
+      position:state.position,onStep(next){state.position=next;return false;}
+    });
+    if(!q.intro){
+      const intro=()=>{q.intro=true;save();};
+      meadowTalk('글자가 사라지는 초원',[
+        say('버벨라','S:This sign V:says O:“I am …”|S:The name V:is C:gone.','1:S:표지판에 O:‘나는…’이라고 V:적혀 있어.|2:S:이름이 C:없어.'),
+        say('오브','S:That rabbit V:is rubbing O:its name tag.|S:The letters V:are falling M:off!','1:S:저 토끼가 O:이름표를 V:문지르고 있어.|2:S:글자가 M:뚝뚝 V:떨어져!'),
+        say('나','V:Let’s help O:the rabbit M:first.|S:It V:may know O:the way to the cart.','1:M:먼저 O:토끼를 V:도와주자.|2:S:토끼가 O:수레로 가는 길을 V:알지도 몰라.')
+      ],intro,intro);
+    }
+  }
+  function meadowAftermath(){
+    const say=meadowVoice;
+    const field=hubPanel('비 초원 · 돌아온 이름',()=>closeDialogueIfOpen());
+    field.parentElement.classList.add('c2-fullfield');
+    window.openChapterField(field,window.chapterFields.meadow,lhero(),[],{position:[22,5,0]});
+    const finish=()=>closeDialogueIfOpen();
+    meadowTalk('돌아온 이름',[
+      say('비이','S:I V:am C:Bee.|S:I V:am C:the guardian of this meadow!','1:S:나는 C:비이야.|2:S:내가 C:이 초원의 수호자야!'),
+      say('토끼','S:My name V:is M:back!|N:Bee, S:your name V:is M:back, M:too!','1:S:내 이름이 M:다시 V:보여!|2:N:비이, S:네 이름도 M:다시 V:보여!'),
+      say('비이','S:A man in a hood V:carved O:this mark.|V:Take O:the Page of Identity.','1:S:두건을 쓴 남자가 O:이 표식을 V:새겼어.|2:O:정체성의 페이지를 V:받아 줘.'),
+      say('오브','S:The ink V:is coming M:back!|S:The flour V:went M:to Question Cave!','1:S:잉크가 M:다시 V:나타나!|2:S:밀가루는 M:퀘스천 동굴로 V:갔어!'),
+      say('버벨라','V:Look at O:this red thread.|V:Let’s go M:back to Tensefield N:and V:show IO:Ash DO:the label.','1:O:이 빨간 실을 V:봐.|2:M:텐스필드로 돌아가 IO:애쉬에게 DO:배송표를 V:보여 주자.')
+    ],finish,finish);
+  }
+
   function meadowField() {
     const map=window.chapterFields?.meadow;
     if(!map||typeof window.openChapterField!=='function')return;
@@ -2569,6 +2710,16 @@
     if (!rpg && G.scr!=='battle') return false;
     const source=rpg?G.rp:G.run?.[0];
     if (!source) return false;
+    if(!rpg&&firstMeadow()&&!source.c2Meadow&&G.ei===0&&window.chapterFields?.meadow){
+      const q=SV.sbArc.meadow ||= {};
+      // Keep one guard and all three existing guardian phases.
+      G.run=G.run.filter((enemy,i)=>enemy.boss||(!q.guard&&i===0));
+      const initial={storyTrail:true,rpg:false,onField:true,lastFight:0,steps:0,
+        position:q.position||window.chapterFields.meadow.spawn.slice()};
+      G.c2Meadow=G.run[0].c2Meadow=initial;
+      G.scr='c2meadow';syncBgm();saveMeadow(initial);storyMeadow(initial);
+      return true;
+    }
     let state=G.c2Meadow;
     if (state?.pending && state.rpg===rpg) {
       state.pending=false;
@@ -2581,6 +2732,13 @@
     const advanced=meadowIndex(state)>state.lastFight;
     const previous=meadowEnemies(state)[state.lastFight];
     if (!state.onField && (!advanced || !previous || previous.boss)) return false;
+    if(state.storyTrail){
+      if(!firstMeadow())return false;
+      const q=SV.sbArc.meadow ||= {};
+      if(advanced&&previous&&!previous.boss){q.guard=true;q.position=state.position;saveNow();}
+      state.lastFight=G.ei;state.onField=true;G.scr='c2meadow';
+      syncBgm();saveMeadow(state);storyMeadow(state);return true;
+    }
     state.onField=true;
     state.lastFight=meadowIndex(state);
     if (state.steps<=0) state.steps=drawEncounterDistance();
@@ -2681,7 +2839,7 @@
       app.querySelector('.twn')?.setAttribute('data-c2','');
     }
     const boss=G.scr==='battle' ? G.run?.[G.ei]?.boss : G.scr==='rbattle' && G.rp?.en?.[G.rp.ei]?.boss;
-    if (boss && !G.rvm && !(episode.id==='g1'&&chapterEvent()?.id==='g1')) {
+    if (boss && !G.rvm && !G.run?.[0]?.c2Meadow?.storyTrail && !(episode.id==='g1'&&chapterEvent()?.id==='g1')) {
       const entry=button(episodeState(episode.id).seenEvents?.boss?'보스 대화 다시 보기':'보스 대화',
         ()=>show(titleFor(episode),[...episode.boss_intro,...sceneLines(scenesByTown.get(episode.id)?.boss.lines||[])],
           ()=>rememberEpisode(episode.id,'boss'),null,{art:sceneArt(episode,true)}));
@@ -3379,7 +3537,11 @@
     if (dataReady && meadowBeforeRender()) return;
     const result=originalRender.apply(this,arguments);
     decorate();
-    if (G.c2Meadow?.pending && !G.c2Meadow.rpg && G.scr==='formed' && G.dg?.id===meadowId) {
+    if(G.scr==='clear'&&G.clearPaid&&SV.mode==='story'&&G.dg?.id===meadowId&&!G.owFight&&tnReturning('g1')&&G.run?.[0]?.c2Meadow?.storyTrail&&!G.run[0].c2Meadow.celebrated){
+      G.run[0].c2Meadow.celebrated=true;
+      delete SV.sbArc.meadow;saveNow();meadowAftermath();
+    }
+    if (G.scr==='formed' && G.dg?.id===meadowId && ((G.c2Meadow?.pending&&!G.c2Meadow.rpg)||firstMeadow())) {
       document.getElementById('enter')?.click();
     }
     return result;

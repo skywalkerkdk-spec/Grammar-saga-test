@@ -281,3 +281,13 @@
   .c2-reader .c2-advance.has-choices button.btn-s{font-size:1.1rem}
   .c2-reader .c2-actions button{min-height:44px;padding-inline:clamp(4px,1.35vw,8px);font-size:.94rem}
 }
+
+.meadow-quest .c2-field-world{filter:saturate(.72) brightness(.88)}
+.meadow-quest .meadow-sprite,.meadow-loot{filter:drop-shadow(0 3px 4px #12180799);animation:meadowBreath 2.8s ease-in-out infinite}
+.meadow-loot{position:relative;margin-bottom:16px;pointer-events:none}
+.meadow-quest .meadow-sprite canvas{width:66px;height:66px;image-rendering:pixelated}
+.meadow-quest .c2-field-pin span{font-size:14px;background:#18261ff2;border-color:#e9c57e;color:#ffecbd}
+.c2-reader .meadow-face .meadow-sprite,.c2-reader .meadow-face canvas{width:100%;height:100%;image-rendering:pixelated}
+.c2-reader .meadow-face{border:2px solid #d6b16b;background:radial-gradient(#607952,#182e30)}
+@keyframes meadowBreath{50%{transform:translateY(-4px)}}
+@media(prefers-reduced-motion:reduce){.meadow-quest .meadow-sprite,.meadow-loot{animation:none}}
