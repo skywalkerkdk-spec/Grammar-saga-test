@@ -2847,7 +2847,7 @@
     const identity={'마부':['Driver'],'석상':['Stone Owl','owl'],'다우트':['Doubt',GRMAP.g2.boss.mon],'크로노스':['Chronos','demonking']}[who];
     if(identity){
       l.speaker_en=identity[0];
-      if(who==='마부')l.portrait='art/npc/face/npc_ps_extra_6.webp';
+      if(who==='마부')l.portrait='art/npc/face/npc_rp_extra_5.webp';
       else{delete l.portrait;l.meadowArt=identity[1];}
     }
     return l;
