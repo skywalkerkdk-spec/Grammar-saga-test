@@ -12,13 +12,18 @@ function check(scr,layer,expected){
  G.scr=scr;scene=layer;ctx.syncBgm();const [name,resume]=played.at(-1);assert.match(name,expected);return resume;
 }
 const village=check('c2meadow','',/^village$/);
-check('battle','',/^boss0?$/);
+check('battle','',/^boss$/);
 AU.ctx.state='interrupted';assert.equal(check('clear','',/^village$/),village);assert.equal(resumed,1);
 AU.ctx.state='running';assert.equal(check('clear','.c2-fullfield',/^village$/),village);
-const world=check('dsel','.c2-world',/^main$/);
-assert.notEqual(world,village);G.run=[{}];check('battle','',/^battle[12]?$/);
-assert.equal(check('dsel','.c2-world',/^main$/),world);
+const world=check('dsel','.c2-world',/^village$/);
+assert.equal(world,village);G.run=[{}];check('battle','',/^battle[12]$/);
+assert.equal(check('dsel','.c2-world',/^village$/),world);
 assert.equal(check('dsel','.c2-fullfield',/^village$/),village);
 assert.equal(check('town','',/^village$/),village);
-SV.mode='rpg';check('rresult','',/^menu$/);
+for(const scr of ['splash','title','rdlobby','pvp','pvres','ending'])check(scr,'',/^village$/);
+G.endPhase='dark';check('ending','',/^boss$/);
+G.run=[{c2Meadow:{music:{track:'battle',offset:12}}}];
+const restored=check('battle','',/^battle[12]$/);assert.equal(restored.offset,0);
+assert(!html.includes('function bgmTick('));
+SV.mode='rpg';check('rresult','',/^village$/);
 console.log('PASS boss, clear dialogue, world, encounter, return to town and interrupted audio');

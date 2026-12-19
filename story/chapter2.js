@@ -4005,7 +4005,7 @@
   };
 
   // Keep the field tracks in the existing Web Audio cache across battle transitions.
-  const fieldMusic={main:{offset:0},village:{offset:0}};
+  const fieldMusic={offset:0};
   const baseSyncBgm=syncBgm;
   syncBgm=function(){
     if(typeof SV==='undefined'||SV?.mode!=='story'||!AU.ctx||document.querySelector('.sb-start'))
@@ -4016,8 +4016,7 @@
     if(!world&&!village)return baseSyncBgm();
     if(!document.hidden&&!AU.muted&&['suspended','interrupted'].includes(AU.ctx.state))
       AU.ctx.resume().catch(()=>{});
-    const track=world?'main':'village';
-    bgm(track,fieldMusic[track]);
+    bgm('village',fieldMusic);
   };
 
   const originalRender=render;
