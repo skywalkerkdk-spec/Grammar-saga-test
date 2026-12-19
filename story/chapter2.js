@@ -1,6 +1,8 @@
 /* Chapter II uses the live town and clear records from index.html. */
 (() => {
   'use strict';
+  // Slime King already faces right. Keep the original orientation in every scene.
+  if(typeof MON!=='undefined' && MON.slimeking)MON.slimeking.lf=true;
 
   const modes = { literal:'직독직해', english:'영어 전용' };
   const preferencesKey = 'grammar-saga.chapter2.dialogue';

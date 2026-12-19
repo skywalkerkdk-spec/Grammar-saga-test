@@ -302,3 +302,7 @@
 @media(prefers-reduced-motion:no-preference){.story-trail .trail-tree.growing{animation:trailGrow 1s ease-out}.story-trail .trail-bridge.building{animation:trailBuild .85s ease-out}}
 @keyframes trailGrow{from{transform:translate(-50%,-100%) scale(.05)}}
 @keyframes trailBuild{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+
+.arena .monster canvas[data-k="slimeking"]{transform:none!important}
+.arena .monster canvas.big4[data-k="slimeking"]{transform:scale(1.15)!important}
+@media(max-width:640px){.arena .monster canvas.big4[data-k="slimeking"]{transform:scale(1.05)!important}}
