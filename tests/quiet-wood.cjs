@@ -65,7 +65,8 @@ walk('start','west','stump','cross','red','fork','block');ctx.done();assert(q.bl
 walk('fork','red','deer','yard','hut');answer('flies');assert(!q.hut);answer('fly');assert(q.hut);
 walk('yard','post','twig','pine','high','peak','glade','willow');answer('Birds sing.');ctx.done();assert.equal(G.scr,'battle');
 G.ei++;assert(ctx.meadowBeforeRender());assert(q.guard);assert.equal(q.at,'willow');
-walk('willow');ctx.done();assert.equal(G.scr,'battle');assert(G.run[G.ei].boss);
+walk('willow');ctx.done();assert(q.inner);
+walk('oak','fork','moss','cross','roots','bend','spur','creek','yard','willow');ctx.done();assert.equal(G.scr,'battle');assert(G.run[G.ei].boss);
 ctx.woodAftermath();assert.match(ctx.lines.at(-1).ko,/신택스베리/);
 q=start();walk('start','mid','rock','vines');assert(!q.cut);
 walk('rock','mid','start','east','low','far','bank','saw');answer('flows');assert(q.saw);

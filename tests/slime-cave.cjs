@@ -57,13 +57,13 @@ function testSlime(reverse){
    for(const path of paths){
      const here=path.at(-1);if(visited.has(here))continue;visited.add(here);
      if(here===end){path.slice(1).forEach(walk);return}
-     for(const k of cave.links[here])if(k===end||!['throne','spring','sample','wheel','chest'].includes(k))paths.push([...path,k]);
+     for(const k of (q.inner?ctx.innerMap('d2'):cave).links[here])if(k===end||!['throne','spring','sample','wheel','chest'].includes(k))paths.push([...path,k]);
    }
    assert.fail(end);
  }
  function answer(w){ctx.lines[0].responses.find(([a])=>a===w)[1]();ctx.done()}
  walk('start');route('pot');walk('tail');route('wheel');ctx.done();assert(!q.open);
- route('throne');ctx.done();assert(!q.guard);
+ route('rune');ctx.done();assert(!q.guard);
  function spring(){route('spring');answer('clearly');assert(!q.spring);answer('clear');assert(q.spring)}
  function sample(){route('sample');answer('sticky');assert(q.sample)}
  if(reverse){sample();spring()}else{spring();sample()}
@@ -71,9 +71,9 @@ function testSlime(reverse){
  SV.sbArc=JSON.parse(JSON.stringify(SV.sbArc));q=SV.sbArc.slimeCave;
  G.scr='battle';assert(ctx.meadowBeforeRender());assert.equal(q.at,'chest');
  route('wheel');answer('the green stream');assert(!q.open);answer('the waterfall');assert(q.open);
- route('throne');ctx.done();assert.equal(G.scr,'battle');G.ei++;
- assert(ctx.meadowBeforeRender());assert(q.guard);assert.equal(q.at,'throne');
- walk('throne');ctx.done();assert(G.run[G.ei].boss);assert.equal(G.scr,'battle');
+ route('rune');ctx.done();assert.equal(G.scr,'battle');G.ei++;
+ assert(ctx.meadowBeforeRender());assert(q.guard);assert.equal(q.at,'rune');
+ walk('rune');ctx.done();assert(q.inner);route('throne');ctx.done();assert(G.run[G.ei].boss);assert.equal(G.scr,'battle');
  ctx.slimeAftermath();assert.match(ctx.lines.at(-1).ko,/신택스베리/);
 }
 testSlime(false);testSlime(true);
