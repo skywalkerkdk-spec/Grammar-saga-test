@@ -3165,6 +3165,8 @@
       if(k==='chest'&&!q.chest)return '상자 열기';
       return '';
     };
+    // Keep route nodes for movement and save data, but only mark interactions.
+    const marked=k=>k==='exit'||!!inspect(k);
     const track=k=>{
       if(q.at!==k){q.from=q.at;q.at=k;}
       visited[k]=true;
@@ -3264,15 +3266,15 @@
       const near=map.links[q.at];
       for(const k of keys){
         const goal=destinations().includes(k);
-        if(!seen(k)&&!near.includes(k)&&!goal)continue;
+        if(k!==q.at&&(!marked(k)||(!seen(k)&&!near.includes(k)&&!goal)))continue;
         const [x,y]=sites[k],here=k===q.at;
-        const dot=node('i',here?'◆':goal?'★':seen(k)?'●':'○',here||goal?'here':'');
+        const dot=node('i',here?'◆':goal?'★':'●',here||goal?'here':'');
         dot.style.left=x/15.36+'%';dot.style.top=y/10.24+'%';dot.title=name(k);chart.append(dot);
       }
-      journal.append(chart,node('p','◆ 현재 위치　● 지난 길　○ 갈 수 있는 길'+'　★ 목표'),node('b',objective()),
+      journal.append(chart,node('p','◆ 현재 위치　● 이벤트·출입구　★ 목표'),node('b',objective()),
         node('p',(quest?quest.journal():cave?[q.spring?'맑은 폭포':'',q.sample?'끈적한 점액':'',q.open?'수문 개방':'',q.chest?'수정 두 개':'']:[q.hut?'새의 기록':'',q.saw?'작은 톱':'',q.cut?'지름길 개방':'',q.chest?'수정 두 개':'']).filter(Boolean).join(' · ')||'발견한 단서가 여기에 기록됩니다.'));
       const list=node('div',undefined,'wood-list');
-      for(const k of near)list.append(button(direction(k)+' '+name(k),()=>go(k)));
+      for(const k of near.filter(marked))list.append(button(name(k),()=>go(k)));
       journal.append(list);
     }
     function direction(k){
@@ -3295,7 +3297,7 @@
       if(back&&at!=='exit')bar.append(button('↩ '+name(back),()=>go(back)));
       pins.forEach((pin,i)=>{
         const k=keys[i],allowed=near.includes(k)||k===at;
-        pin.classList.toggle('wood-away',!allowed);
+        pin.classList.toggle('wood-away',!allowed||!marked(k));
         pin.classList.toggle('wood-past',!!seen(k)&&!inspect(k));
         pin.disabled=!allowed;
       });
