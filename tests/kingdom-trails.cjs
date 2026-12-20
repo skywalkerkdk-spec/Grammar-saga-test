@@ -97,7 +97,13 @@ for(const [id,story] of Object.entries(stories)){
  }
  if(!castle){go(gate);ctx.done();assert.equal(G.scr,'battle');G.ei++;assert(ctx.meadowBeforeRender());assert(q.guard);transfer()}
  go('boss');ctx.done();assert.equal(G.scr,'battle');assert(G.run[G.ei].boss);
- if(castle){assert.equal(G.run.length,3);assert.equal(G.run[0].c2Hall,'boss')}
+ if(castle){
+   assert(ctx.lines.some(l=>l.ko.includes('왕관')));
+   assert(ctx.lines.some(l=>l.ko.includes('팔을')));
+   assert(ctx.lines.at(-1).ko.includes('가시'));
+   assert(G.run.every(e=>e.talk&&e.taunt.includes('가시')));
+   assert(G.run[2].kill.includes('컴플리'));
+   assert.equal(G.run.length,3);assert.equal(G.run[0].c2Hall,'boss')}
  else{ctx.kingdomAftermath(id);assert.match(ctx.lines.at(-1).ko,/신택스베리/)}
  console.log('PASS',id,points.length,'sites, puzzles, guard, treasure, reload, boss');
 }

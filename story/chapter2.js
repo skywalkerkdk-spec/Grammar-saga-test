@@ -1235,7 +1235,7 @@
     ["빈 수레", [
       ["아이","V:Wait!|S:That’s|C:Dad’s horse!","1:V:잠깐만요!|2:S:저거|3:C:아빠 말이에요!"],
       ["나","N:Easy, girl.|M:Where V:is S:your driver?","1:N:워, 워.|2:M:혼자 V:왔어? S:마부는 M:어디 V:갔지?"],
-      ["아이","S:Dad|V:tied|O:that red ribbon|M:on the cart|M:for me.","3:O:저 빨간 리본,|1:S:아빠가|5:M:저 보라고|4:M:수레에|2:V:묶어 준 거예요."],
+      ["아이","S:Dad V:tied O:that red ribbon M:to the cart.|S:I V:sewed O:a white star M:on it!","1:S:아빠가 O:저 빨간 리본을 M:수레에 V:매셨어요.|2:S:제가 M:거기에 O:하얀 별을 V:수놓았어요!"],
       ["버벨라","M:When|V:did S:you M:last V:see O:him?","2:O:아빠를 M:마지막으로 V:본 게|1:M:언제니?"],
       ["아이","M:At breakfast.|S:He V:took|O:my little saw, M:too.","1:M:아침 먹을 때요.|3:O:제 작은 톱도|2:V:빌려 가셨어요."],
       ["나","M:Why|V:did S:he V:need|O:two saws?","3:O:톱이 두 개나|1:M:왜|2:V:필요했대?"],
@@ -1319,7 +1319,11 @@
       ["아이","V:Get in!|S:I V:saved IO:you DO:a seat.","1:V:타세요!|2:DO:자리 V:맡아 뒀어요!"],
       ["나","S:I V:can see|O:the whole square|M:from up here!","3:M:여기서 V:보니까|2:O:광장이|1:M:한눈에 V:들어오네!"],
       ["연금술사","V:Excuse O:me.|S:I V:found|O:a note|M:inside the broken crystal.","1:M:잠깐 V:실례할게요.|4:M:깨진 결정 속에서|3:O:쪽지를|2:V:찾았어요."],
-      ["녹스","S:That’s C:the seal of|C:the Dark Knight’s castle.","2:C:다크나이트 성의|1:C:인장이군."],
+      ["녹스","N:A sword and a shield in black wax.|S:That’s C:the Dark Knight’s seal.","1:N:검은 밀랍에 검과 방패 문양이라…|2:C:다크나이트의 인장이군."],
+      ["아이","N:A seal?|N:Like a stamp?","1:N:인장이요?|2:N:도장 같은 거예요?"],
+      ["녹스","N:Yes.|S:He V:leads O:the Royal Guard.|S:His seal V:makes O:an order OC:official.","1:N:그래.|2:S:그분은 O:왕실 수호기사단을 V:이끄시지.|3:S:그 도장이 O:명령에 OC:공식 효력을 V:주는 거야."],
+      ["연금술사","S:I V:saw O:that seal.|N:So S:I V:opened O:the parcel M:beside the tank.|S:The crystal V:fell M:in.","1:S:제가 O:그 인장을 V:봤어요.|2:N:그래서 M:물탱크 옆에서 O:소포를 V:열었죠.|3:S:결정이 M:그 안으로 V:떨어졌어요."],
+      ["컴플리","S:He V:taught IO:me DO:my first lesson.|S:“A knight V:protects O:the people.”","1:S:그분이 IO:내게 DO:처음 가르쳐 주신 말씀이 있어.|2:S:‘기사는 O:백성을 V:지킨다.’"],
       ["오브","N:So|S:the Dark Knight|V:sent O:it?","1:N:그럼|2:S:다크나이트가|3:V:보낸 거야?"],
       ["버벨라","V:Wait.|S:Who|M:actually V:signed|O:the note?","1:V:잠시만요.|4:O:쪽지에|3:M:직접 V:서명한|2:S:사람이 누구죠?"],
       ["연금술사","N:Nobody.|S:It M:just V:says,|V:“Open M:before the festival.”","1:N:아무도요.|3:M:‘축제 전에 V:열 것’이라고만|2:V:적혀 있어요."],
@@ -1336,9 +1340,9 @@
       ["나","S:We V:did.|V:Read O:the words on your cart.","1:V:찾았지.|2:O:수레에 적힌 글을 V:읽어 봐."],
       ["아이","S:“Dad V:is C:home.”|S:Even the little dot V:is C:back!","1:S:‘아빠가 V:돌아왔다.’|2:S:작은 마침표까지 V:돌아왔어요!"],
       ["녹스","S:You V:brought O:the gatekeeper’s book.|V:Did S:the Dark Knight V:send O:the crystal?","1:O:성문 관리인의 장부를 V:가져왔구나.|2:O:그 결정을 V:보낸 게 S:다크나이트였니?"],
-      ["버벨라","V:Look at O:the date.|S:His seal V:was stolen|M:the night before the festival.","1:O:날짜를 V:보세요.|3:M:축제 전날 밤에|2:S:그의 인장을 V:도둑맞았어요."],
+      ["버벨라","V:Look at O:the date.|S:Someone V:stole O:his seal|M:the night before the festival.","1:O:날짜를 V:보세요.|3:M:축제 전날 밤에|2:S:누군가 O:그분의 인장을 V:훔쳤어요."],
       ["나","M:Before S:he V:fell,|S:he V:told IO:me DO:one thing.","1:M:쓰러지기 직전에|2:S:그가 DO:한마디 V:했어요."],
-      ["다크나이트","S:The Order of Oblivion V:used O:me.|V:Find O:the letter S:I M:never V:sent.|S:It V:bears O:my seal.","1:S:망각의 교단이 O:나를 V:이용했다.|2:S:내가 M:한 번도 V:보내지 않은 O:편지를 V:찾아라.|3:M:거기 S:내 인장이 V:찍혀 있다."],
+      ["다크나이트","S:The Order of Oblivion V:stole O:my seal.|S:They V:forged O:the order.|V:Find O:the letter S:I M:never V:sent.|S:It V:bears O:my seal.","1:S:망각의 교단이 O:내 인장을 V:훔쳤다.|2:S:놈들이 O:명령서를 V:위조했지.|3:S:내가 M:한 번도 V:보내지 않은 O:편지를 V:찾아라.|4:M:거기 S:내 인장이 V:찍혀 있다."],
       ["아이","N:A letter?|S:I V:found O:one|M:under the seat!","1:N:편지요?|3:M:의자 밑에서|2:O:한 통 V:찾았어요!"],
       ["인디","N:The same seal!|O:Who V:is S:it M:for?","1:N:같은 인장이야!|2:S:받는 사람이 C:누구지?"],
       ["아이","S:It V:says,|O:“To Will, the postman in Tensefield.”","2:O:‘텐스필드의 우체부 윌에게’라고|1:V:쓰여 있어요."],
@@ -1415,12 +1419,12 @@
 3 S:I V:saw O:the child who wore a red cape. / S:전 O:빨간 망토를 입은 아이를 V:봤어요.
 0 S:That V:is C:the child we need! / S:그 아이가 C:우리가 찾는 아이예요!
 ?가시덤불을 살핀다~아이의 노래를 따라 부른다
-옥시 S:A red thread V:hangs M:on a thorn. / S:빨간 실이 M:가시에 V:걸려 있어.
+옥시 S:A thorn V:caught O:a red thread. S:It V:matches O:the child’s wool cape. / S:가시에 O:빨간 털실이 V:걸렸어. S:아이의 양털 망토와 V:같은 실이야.
 버벨라 S:A small voice V:answers M:from the trees. / S:작은 목소리가 M:나무 사이에서 V:답해.
 0 S:That trail V:leads M:into Relative Forest. V:Follow O:the red markers. / S:그 길이 M:렐러티브 숲으로 V:이어져요. O:빨간 표식을 V:따라가세요.
 +
 0 S:You V:found O:her! S:She V:will not let go of O:my hand. / O:아이를 V:찾았군요! S:아이가 O:제 손을 V:놓지 않네요.
-3 S:Her cape V:has O:a black handprint. / S:망토에 O:검은 손자국이 V:있어요.
+3 S:Her cape V:has O:a tear and a black handprint. / S:아이의 망토에 O:찢어진 자국과 검은 손자국이 V:있어요.
 @rp hideout_black_hand 3 가면의 창고
 1 S:Four pages V:show O:the same handprint. / S:네 페이지에 O:같은 손자국이 V:있어요.
 인디 S:Each finger V:points M:to a different tree. / S:손가락마다 M:다른 나무를 V:가리켜.
@@ -1867,7 +1871,8 @@
     if(arc.tnArrival)notes.push('광장 · 종이 울리자 패스티가 똑같은 말을 두 번 했다.');
     if(i>=1)notes.push('우체국 · 처음 편지를 받았을 때 소인에는 다음 날 날짜가 찍혀 있었다.');
     if(i>=2)notes.push('빵집 · 제빵사의 앞치마에 농부라고 쓰였다. 비 초원의 표지판도 바뀌었다.');
-    if(i>=4)notes.push('배송표 · 밀가루는 퀘스천 동굴에 있다. 마부의 경고에서 not이 사라졌다.');
+    if(i===3)notes.push('비 초원 · 배송표 구멍에 빨간 실과 금실 두 가닥이 남았다. 애쉬에게 확인하자.');
+    if(i>=4)notes.push('배송표 · 금색 줄 두 개가 있는 빨간 리본은 밀가루 표시다. 행선지는 퀘스천 동굴이다. 마부의 경고에서 not이 사라졌다.');
     if(i>=6)notes.push('생일상 · 종이 울리자 케이크가 밀가루로 돌아갔다.');
     if(i>=7)notes.push(arc.clue==='cake'?'주문서 · baked가 will bake로 바뀌었다.':'소인 · 오늘 찍은 도장이 어제 날짜로 바뀌었다.');
     if(i>=9)notes.push('자정 · 봉인이 풀렸다. 모달베일 다리의 경고문에서 not이 지워지고 있다.');
@@ -1906,7 +1911,9 @@
         say('배달원 애쉬','S:It V:started M:in Be Meadow.|S:I V:saw O:a strange mark M:on the gate.','1:M:비 초원에서 V:시작됐어요.|2:M:문에서 O:이상한 표식을 V:봤어요.'),
         say('배달원 애쉬','S:The sign V:said S:“I V:am C:Bee.”|M:Then S:it V:said S:“I V:am C:nobody.”','1:S:표지판에 ‘나는 C:비이다’라고 V:적혀 있었죠.|2:M:그러더니 S:‘나는 C:아무도 아니다’로 V:바뀌었어요.'),
         say('버벨라','S:Bee V:is C:the guardian of Be Meadow.|S:He V:protects O:our names.|S:Someone V:changed O:his spell!','1:S:비이는 C:비 초원의 수호자야.|2:S:그가 O:우리 이름을 V:지켜 줘.|3:S:누가 O:그의 주문을 V:바꿨어!'),
-        say('배달원 애쉬','S:My cart V:is M:still there.|S:The rain V:washed O:both labels M:off the boxes.','1:S:제 수레도 M:아직 거기 V:있어요.|2:S:비에 O:상자 배송표가 둘 다 V:떨어졌어요.'),
+        say('배달원 애쉬','S:My cart V:is M:still there.|S:The rain V:washed O:both labels M:off the boxes.','1:S:수레는 M:아직 거기 V:있어요.|2:S:비에 O:배송표 두 장이 M:상자에서 V:떨어졌어요.'),
+        say('제빵사 벨','S:You V:tied O:a ribbon M:around my flour box.|V:Do S:you V:remember O:the color?','1:S:네가 M:내 밀가루 상자에 O:리본을 V:묶어 줬잖니.|2:O:무슨 색이었는지 V:기억나니?'),
+        say('배달원 애쉬','N:Red, M:with two gold stripes.|S:I V:use O:that ribbon M:only for flour.','1:N:빨간색에 M:금색 줄 두 개요.|2:S:저는 M:밀가루에만 O:그 리본을 V:써요.'),
         say('제빵사 벨','S:I V:ordered O:flour M:for the birthday cake.|S:I V:got O:carrots M:instead.','1:M:생일 케이크에 쓸 O:밀가루를 V:주문했어요.|2:M:대신 O:당근이 V:왔죠.'),
         say('나','S:We V:will free O:Bee M:first.|M:Then S:we V:can check O:the labels M:under the cart.','1:S:우리가 M:먼저 O:비이를 V:구할게요.|2:M:그러고 나면 수레 밑의 O:배송표도 V:확인할 수 있어요.'),
       ];
@@ -1918,7 +1925,7 @@
         say('디렉','S:We V:found O:the labels.|S:The flour V:went M:to Question Cave.','1:O:배송표를 V:찾았어.|2:S:밀가루는 M:퀘스천 동굴로 V:갔어.'),
         say('종업원 바질','S:The driver V:sent O:a note M:from the cave.|S:“The road V:is C:safe.”|S:He V:crossed out O:“safe” M:six times!','1:S:마부가 M:동굴에서 O:쪽지를 V:보냈어요.|2:S:‘길이 C:안전하다.’|3:O:‘안전하다’에 M:여섯 번이나 V:줄을 그었어요!'),
         say('나','V:Is S:the road…?|S:My question M:just V:disappeared!','1:S:길이…?|2:M:방금 S:내 질문이 V:사라졌어!'),
-        say('배달원 애쉬','S:The flour box V:has O:a red ribbon.|S:It V:is M:on his cart.','1:S:밀가루 상자에는 O:빨간 리본이 V:달렸어요.|2:M:그 마부의 수레에 V:있어요.'),
+        say('배달원 애쉬','N:Two gold stripes!|S:I V:tied O:the label M:to the flour box M:with that ribbon.|S:The driver V:took O:that box M:to the cave.','1:N:금색 줄이 두 개네요!|2:S:제가 M:그 리본으로 M:밀가루 상자에 O:배송표를 V:매달았어요.|3:S:마부가 O:그 상자를 M:동굴로 V:가져갔어요.'),
         say('버벨라','V:Look at O:his note.|N:There V:is S:a gap M:before “safe.”|S:He V:wrote O:“not”!','1:O:쪽지를 V:봐.|2:M:‘안전하다’ 앞에 S:빈칸이 V:있어.|3:O:‘아니다’라고 V:썼던 거야!'),
         say('컴플리','S:The driver V:needs O:help.|S:Doubt V:is C:the inquisitor of Question Cave.|S:His spell V:has taken O:our questions and our “not.”','1:S:마부는 O:도움이 V:필요해.|2:S:다우트는 C:퀘스천 동굴에서 질문을 던지는 심문관이야.|3:S:그의 주문이 O:질문과 부정어를 V:빼앗았어.'),
         say('나','V:Stop O:the next cart!|S:We V:will go M:into Question Cave on foot.','1:O:다음 수레를 V:막아 주세요!|2:S:우리는 M:걸어서 퀘스천 동굴에 V:들어갈게요.'),
@@ -1926,8 +1933,8 @@
       const tail=lines.slice(5);
       const insert=line=>()=>lines.splice(5,lines.length-5,line,...tail);
       lines[4].responses=[
-        ['포장을 그려 달라고 한다',insert(say('나','N:Ash, V:draw O:the box.|N:A red ribbon!','1:N:애쉬, O:상자를 V:그려 주세요.|2:N:빨간 리본이네!'))],
-        ['일행과 단서를 맞춰 본다',insert(say('옥시','S:A red thread V:is stuck M:to the label.|S:It V:matches O:this ribbon.','1:S:빨간 실이 M:배송표에 V:붙어 있어.|2:O:이 리본과 S:색이 C:같아.'))]
+        ['포장을 그려 달라고 한다',insert(say('나','N:Ash, V:draw O:the box.|N:A red ribbon with two gold stripes!','1:N:애쉬, O:상자를 V:그려 주세요.|2:N:금색 줄 두 개가 있는 빨간 리본이네!'))],
+        ['일행과 단서를 맞춰 본다',insert(say('옥시','N:Red threads and two gold ones.|S:Ash V:described O:a ribbon M:in those colors.','1:N:빨간 실이랑 금실 두 가닥…|2:S:애쉬가 M:이 색깔의 O:리본 얘기를 V:했었지.'))]
       ];
     }else if(step==='flour'){
       title='한 조각 더';
@@ -1939,7 +1946,7 @@
         say('패스티','S:I V:am not C:angry!|S:I V:saved IO:you DO:a seat.|V:Tie O:the ribbon M:to my chair.','1:C:화 V:안 났어요!|2:S:제가 DO:자리도 V:남겨 뒀어요.|3:M:제 의자에 O:리본을 V:묶어 주세요.'),
         say('제빵사 프레스턴','S:The cake V:is C:ready!|S:Who V:wants O:the first slice?','1:S:케이크가 C:완성됐어요!|2:O:첫 조각은 S:누가 V:먹을래요?'),
         say('오브','N:Me!|V:Wait…|M:Why V:is N:there S:flour M:on my fork?','1:N:저요!|2:V:어라…|3:M:왜 포크에 S:밀가루가 V:묻어 있지?'),
-        say('배달원 애쉬','S:The ribbon V:is M:back on the box!|S:I M:just V:tied O:it M:to the chair!','1:S:리본이 M:다시 상자에 V:달려 있어요!|2:M:방금 의자에 V:묶었는데요!'),
+        say('배달원 애쉬','S:The ribbon V:is M:back on the sack!|S:I M:just V:tied O:it M:to the chair!','1:S:리본이 M:다시 포대에 V:달려 있어요!|2:M:방금 의자에 V:묶었는데요!'),
         say('버벨라','S:It V:happened M:when S:the bell V:rang.|S:That V:explains O:the second cake!','1:S:종이 V:울릴 M:때 그렇게 V:됐어.|2:O:케이크가 두 개였던 C:이유가 이거였구나!'),
         say('패스티','S:Grandpa Tick V:looks after O:that clock.|V:Let’s ask O:him M:before S:it V:rings M:again!','1:S:틱 할아버지가 O:그 시계를 V:관리하세요.|2:M:다시 울리기 전에 V:가서 물어봐요!'),
       ];
@@ -2141,6 +2148,10 @@
     }
     if(stage===1&&promise==='ride')script[1]=say('나무꾼','S:I V:hear|S:we V:need O:an extra seat!','2:M:수레에 O:자리가 하나 더|1:V:필요하다면서?');
     if(stage===6&&promise==='lamp')script[12]=say('아이','N:Of course!|S:I’ll V:keep O:the light OC:on|M:until S:you V:come M:home.','1:N:물론이죠!|3:M:돌아오실 때까지|2:O:등불을 V:켜 둘게요.');
+    if(stage===6)script.splice(5,0,
+      say('컴플리','S:The thorn V:controlled O:his arm.|S:He V:fought O:it M:until the end.','1:S:가시가 O:그분의 팔을 V:조종했어요.|2:S:단장님은 M:끝까지 O:가시에 V:맞서셨어요.'),
+      say('녹스','M:Then S:the order V:was C:a fake.|S:He V:was protecting O:us M:all along.','1:M:그럼 S:그 명령서는 C:가짜였군.|2:S:그분은 M:줄곧 O:우릴 V:지키고 계셨던 거야.')
+    );
     if(stage===5&&!revisit){
       if(promise==='lamp')script[1]=say('아이','V:Look!|S:Our light|V:is M:on the cart!','1:V:보세요!|2:O:우리 등불을|3:M:수레에 V:달았어요!');
       if(promise==='ride')script[1]=say('아이','S:You V:promised!|V:Get M:in.|S:I V:saved O:your seat.','1:V:같이 타자고 약속했죠?|2:M:어서 V:타세요.|3:O:자리 V:맡아 놨어요.');
@@ -2883,7 +2894,7 @@
       },
       guard:[['인디','S:The orders V:match.|S:Someone V:locked O:the warehouse.','1:S:주문서가 V:맞아.|2:S:누군가 O:창고를 V:잠갔어.']],
       boss:[['상인','S:The Golden Tycoon V:owns O:this warehouse.|S:He V:wants O:every unclaimed parcel!','1:S:황금 거상이 O:이 창고를 V:소유하고 있어요.|2:S:그는 O:주인 없는 짐을 모두 V:노려요!'],['디렉','S:Every parcel V:has O:a name M:now.|V:Show IO:him DO:the receipts!','1:M:이제 S:짐마다 O:이름이 V:있어.|2:IO:저 사람한테 DO:영수증을 V:보여 줘!']],
-      end:[['상인','S:The tycoon V:gave IO:us DO:the key.|S:The wagons V:are C:ready.','1:S:거상이 IO:우리에게 DO:열쇠를 V:줬어요.|2:S:마차가 C:준비됐어요.'],['인디','S:One parcel V:has O:no sender.|S:It V:bears O:a black seal.','1:S:소포 하나에 O:보낸 사람이 V:없어.|2:O:검은 인장이 V:찍혔어.'],['나','V:Let’s return M:to Syntaxbury.|V:Bring O:that parcel M:with us.','1:M:신택스베리로 V:돌아가자.|2:O:저 소포도 M:함께 V:가져가자.']]
+      end:[['상인','S:The tycoon V:gave IO:us DO:the key.|S:The wagons V:are C:ready.','1:S:거상이 IO:우리에게 DO:열쇠를 V:줬어요.|2:S:마차가 C:준비됐어요.'],['인디','S:One parcel V:has O:no sender.|S:I V:see O:a sword and a shield M:in black wax.','1:S:소포 하나에 O:보낸 사람이 V:없어.|2:M:검은 밀랍에 O:검과 방패가 V:찍혀 있어.'],['나','V:Let’s return M:to Syntaxbury.|V:Take O:the parcel M:to the alchemist.','1:M:신택스베리로 V:돌아가자.|2:O:저 소포를 M:연금술사에게 V:전해 주자.']]
     },
     d5:{
       intro:[['옥시','S:The side door V:is C:wooden.|S:The lock V:is C:glass!','1:S:옆문은 C:나무야.|2:S:자물쇠는 C:유리야!'],['오브','S:The pump V:is C:off.|N:Why V:is S:the water V:moving?','1:S:펌프는 C:꺼져 있어.|2:N:왜 S:물이 V:흐르지?'],['옥시','S:The upper tank V:feeds O:the pipes.|V:Close O:the copper valve M:first.','1:S:위쪽 탱크가 O:관에 물을 V:공급해.|2:M:먼저 O:구리 밸브를 V:잠가.']],
@@ -2909,7 +2920,17 @@
         verdict:['왕좌 앞의 심판','⚖️','옥시','S:The stolen seal V:made O:the order OC:____.','1:S:도난당한 인장이 O:명령서를 OC:진짜처럼 V:보이게 했어.',['look real','to look real','looked real'],0,'S:The order V:looked C:real.|N:But S:who V:wrote O:it?','1:S:명령서는 C:진짜처럼 V:보였어.|2:N:그런데 S:누가 V:썼지?',['나','S:The seal V:proves O:nothing.|V:Let’s ask O:the Dark Knight M:himself.','1:S:인장만으로는 O:아무것도 V:증명할 수 없어.|2:O:다크나이트에게 M:직접 V:묻자.']]
       },
       guard:[['나','S:A guard V:blocks O:the archive.|V:Protect O:the book!','1:S:경비병이 O:기록실을 V:막고 있어.|2:O:장부를 V:지켜!']],
-      boss:[['다크나이트','S:You V:found O:my seal.|V:Can S:you V:break O:its curse?','1:S:너희가 O:내 인장을 V:찾았구나.|2:O:그 저주를 V:풀 수 있겠느냐?'],['옥시','S:The same thorn V:binds O:his armor!|V:Aim M:between the plates.','1:S:같은 가시가 O:갑옷을 V:휘감고 있어!|2:M:갑옷 틈을 V:노려!']]
+      boss:[
+        ['다크나이트','V:Stay M:back!|S:I V:can still hold O:my sword M:down…','1:M:가까이 V:오지 마라!|2:M:아직은 O:검을 V:누르고 있을 수 있다…'],
+        ['컴플리','N:Captain!|S:We V:found O:the gatekeeper’s book.|S:Someone V:stole O:your seal!','1:N:단장님!|2:S:저희가 O:성문 장부를 V:찾았습니다.|3:S:누군가 O:단장님의 인장을 V:훔쳤어요!'],
+        ['다크나이트','S:I V:followed O:the thief M:down here.|S:A thorn V:pierced O:my armor.','1:S:내가 O:도둑을 M:여기까지 V:쫓아왔다.|2:S:가시 하나가 O:갑옷을 V:뚫었지.'],
+        ['다크나이트','S:It V:made O:me OC:shatter O:the Period Crystal.|M:Now S:it V:wants O:you.','1:S:그 가시가 O:내 손으로 O:피리어드 수정을 OC:깨뜨리게 V:했다.|2:M:이젠 S:가시가 O:너희를 V:노린다.'],
+        ['옥시','V:Look M:at his wrist!|S:That’s C:the same black thorn M:as the one in the Slime King’s crown!','1:M:손목을 V:봐!|2:M:슬라임 킹의 왕관에 박혔던 것과 C:같은 검은 가시야!'],
+        ['버벨라','S:His eyes V:are turning C:red!|S:The thorn V:is lifting O:his sword arm!','1:S:눈이 C:빨갛게 V:변하고 있어!|2:S:가시가 O:검을 쥔 팔을 V:들어 올리고 있어!'],
+        ['다크나이트','V:Run, N:Comple!|S:I V:can’t stop O:it!','1:N:컴플리, V:도망쳐라!|2:S:내가 O:이걸 V:막을 수가 없다!'],
+        ['컴플리','S:A knight V:protects O:the people.|M:This time S:I’ll V:protect O:you.','1:S:기사는 O:백성을 V:지킨다.|2:M:이번엔 S:제가 O:단장님을 V:지키겠습니다.'],
+        ['나','V:Block O:the blade!|V:Break O:the thorn M:on his wrist!','1:O:칼날을 V:막아!|2:M:손목에 있는 O:가시를 V:부숴!']
+      ]
     }
   };
   function kingdomMap(id){
@@ -3198,7 +3219,7 @@
         });
       }
       const hints={
-        woodpile:'가느다란 버들가지에 수레와 같은 빨간 실이 걸려 있다. 남쪽의 오두막을 살펴보자.',
+        woodpile:'버들가지에 빨간 리본 조각이 걸려 있다. 아이가 수놓은 하얀 별의 반쪽이다! 남쪽 오두막을 살펴보자.',
         stone:'돌 틈에서 사슴 털을 발견했다. 발자국이 갈라진 곳으로 돌아가자.',
         lookout:'동쪽의 큰 나무에서 새 떼가 맴돈다. 저 아래 오두막에 단서가 있을까?',
         falls:'물이 남쪽으로 흐른다. 떨어진 물건이라면 아래쪽 다리 너머에 있을 것이다.',
@@ -3374,7 +3395,7 @@
         l('나','S:That V:is C:the driver!|V:Let’s chase O:that monster M:away.','1:S:저건 C:마부 목소리야!|2:O:저 괴물을 V:쫓아내자.')],next);
       case 'driver':return ask('빨간 리본의 행방',l('나','V:___ S:you V:see O:a red ribbon M:yesterday?','1:M:어제 O:빨간 리본을 V:보셨나요?'),
         ['Did','Do','Does'],'Did',l('컴플리','V:Look at O:“yesterday.”|S:The question V:is M:about the past.','1:O:yesterday를 V:봐.|2:S:과거에 대해 V:묻고 있잖아.'),
-        [l('마부','N:Yes!|S:I V:tied O:it M:to the flour sack.|S:The cart V:is C:safe M:now!','1:N:네!|2:S:제가 O:그걸 M:밀가루 포대에 V:묶었어요.|3:S:수레도 M:이제 C:안전해요!'),
+        [l('마부','N:Yes!|S:The box V:broke.|S:I V:moved O:the ribbon M:to the flour sack.','1:N:네!|2:S:상자가 V:깨졌어요.|3:S:제가 O:리본을 M:밀가루 포대로 V:옮겨 묶었어요.'),
          l('마부','S:Doubt V:tried to warn O:me.|M:Then S:his voice V:changed.','1:S:다우트가 O:제게 V:경고하려 했어요.|2:M:그런데 S:목소리가 V:바뀌었죠.'),
          l('버벨라','V:Take O:the cart M:home.|S:We V:will find O:Doubt M:at the gate.','1:O:수레를 M:집으로 V:몰고 가세요.|2:S:우리가 M:문 앞에서 O:다우트를 V:찾을게요.')],next);
       case 'bridge':return ask('어제의 다리',l('옥시','M:Yesterday S:a bridge V:___ O:this river.','1:M:어제는 S:다리가 O:이 강을 V:가로질렀어.'),
@@ -3479,7 +3500,7 @@
       l('다우트','V:Is S:the driver C:safe?','1:S:마부는 C:무사한가?'),
       l('나','N:Yes!|S:That V:was C:a question!','1:N:네!|2:S:방금 그거 C:질문이었어요!'),
       l('다우트','S:A hooded man V:stole O:my questions.|V:Take O:the Page of Questions.','1:S:두건을 쓴 남자가 O:내 질문을 V:훔쳤다.|2:O:질문의 페이지를 V:받아라.'),
-      l('버벨라','S:The red ribbon V:is M:still on the sack.|V:Let’s take O:the flour M:back to Belle in Tensefield.','1:S:빨간 리본이 M:아직 포대에 V:있어.|2:M:텐스필드의 벨에게 O:밀가루를 V:가져다주자.')
+      l('버벨라','N:Two gold stripes!|S:The torn edge V:matches O:the threads on our label.|V:Let’s take O:the flour M:back to Belle in Tensefield.','1:N:금색 줄 두 개야!|2:S:리본이 찢어진 자리가 O:배송표의 실과 V:딱 맞아.|3:M:텐스필드의 벨에게 O:밀가루를 V:가져다주자.')
     ]:[
       l('크로노스','S:I V:feared O:tomorrow.|S:I V:almost erased O:her birthday.','1:S:나는 O:내일이 V:두려웠다.|2:O:그 아이의 생일을 M:하마터면 V:지워 버릴 뻔했구나.'),
       l('크로노스','V:Take O:the Page of Time.|S:The sand V:is falling M:again.','1:O:시간의 페이지를 V:받아라.|2:S:모래가 M:다시 V:떨어지고 있다.'),
@@ -3607,8 +3628,11 @@
       say('비이','S:I V:am C:Bee.|S:I V:am C:the guardian of this meadow!','1:S:나는 C:비이야.|2:S:내가 C:이 초원의 수호자야!'),
       say('토끼','S:My name V:is M:back!|N:Bee, S:your name V:is M:back, M:too!','1:S:내 이름이 M:다시 V:보여!|2:N:비이, S:네 이름도 M:다시 V:보여!'),
       say('비이','S:A man in a hood V:carved O:this mark.|V:Take O:the Page of Identity.','1:S:두건을 쓴 남자가 O:이 표식을 V:새겼어.|2:O:정체성의 페이지를 V:받아 줘.'),
-      say('오브','S:The ink V:is coming M:back!|S:The flour V:went M:to Question Cave!','1:S:잉크가 M:다시 V:나타나!|2:S:밀가루는 M:퀘스천 동굴로 V:갔어!'),
-      say('버벨라','V:Look at O:this red thread.|V:Let’s go M:back to Tensefield N:and V:show IO:Ash DO:the label.','1:O:이 빨간 실을 V:봐.|2:M:텐스필드로 돌아가 IO:애쉬에게 DO:배송표를 V:보여 주자.')
+      say('오브','S:The ink V:is coming M:back!|N:Two labels. N:Two addresses.|N:But S:which one V:is C:ours?','1:S:잉크가 M:다시 V:보여!|2:N:배송표 두 장에 주소도 두 개야.|3:N:그런데 S:어느 게 C:우리 거지?'),
+      say('버벨라','V:Look M:under the knot.|N:Red threads…|N:And two gold ones!','1:M:매듭 아래를 V:봐.|2:N:빨간 실 몇 가닥이랑…|3:N:금실 두 가닥이야!'),
+      say('버벨라','S:The ribbon V:tore.|S:These threads V:stayed M:in the hole in the label.','1:S:리본이 V:찢어지면서|2:S:실 몇 가닥이 M:배송표 구멍에 V:남았어.'),
+      say('나','S:Ash V:used O:that ribbon M:only for flour.|S:Which address V:is M:on this label?','1:S:애쉬가 M:밀가루에만 O:그 리본을 V:썼어.|2:M:이 배송표에 S:어느 주소가 V:적혀 있지?'),
+      say('오브','N:Question Cave!|V:Let’s show IO:Ash DO:this label M:back in Tensefield.','1:N:퀘스천 동굴!|2:M:텐스필드로 돌아가서 IO:애쉬에게 DO:이 배송표를 V:보여 주자.')
     ],finish,finish);
   }
 
@@ -3669,7 +3693,14 @@
       // Preserve each guardian's phases and resume only undefeated castle halls.
       if(id==='d6'){
         let phase=0;
-        for(const enemy of G.run)if(enemy.boss)enemy.c2Hall=castleHalls[Math.floor(phase++/2)]||'boss';
+        for(const enemy of G.run)if(enemy.boss){
+          enemy.c2Hall=castleHalls[Math.floor(phase++/2)]||'boss';
+          if(enemy.c2Hall==='boss'){
+            enemy.talk=['도망쳐라… 내 팔이 말을 듣지 않는다!','컴플리, 방패를 들어! 또 검이 움직인다!','지금이다! 손목의 검은 가시를 쳐라!'][phase-9];
+            enemy.taunt='가시가 더 깊이 파고든다… 다시 한번!';
+            enemy.kill=phase===11?'검이… 내 손에서 떨어졌구나. 고맙다, 컴플리.':'';
+          }
+        }
       }
       G.run=G.run.filter((enemy,i)=>enemy.boss?!(id==='d6'&&q[enemy.c2Hall]):(!q.guard&&i===0));
       if(info&&!kingdomRoutes[id]){
