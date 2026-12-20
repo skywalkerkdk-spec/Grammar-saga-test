@@ -2205,7 +2205,7 @@
     body.querySelector('button').textContent='🚶 필드로 돌아가기';
     // 폐기된 옛 마을(Queston·Perfect Oasis·Pronovia·Nounville)의 주민과 의뢰를 이 마을로 옮겨 왔습니다.
     const SB_TOWNS=['g2'];
-    const spots=[[20,24],[34,24],[58,24],[76,24],[21,33],[36,33],[60,33],[75,33],[26,28],[68,28],[40,27],[56,34],[30,22],[46,22],[62,22],[50,34]];
+    const spots=[[20,24],[34,24],[58,24],[74,24],[21,33],[36,33],[60,33],[75,33],[26,28],[68,28],[40,27],[56,34],[30,22],[46,22],[62,22],[50,34]];
     const points={...map.points,exit_east_b:[95,28]};
     const folks=[];
     const place=entry=>{const spot=spots[folks.length];if(!spot)return;points[entry.id]=spot;folks.push(entry);};
@@ -2276,7 +2276,8 @@
       {id:'exit_east_b',label:'➡️ 동쪽 강변길 (필드)',action:()=>leave('exit_east_b')},
     ];
     const positions=G.c2VillagePositions ||= {};
-    if(sbState()?.pending)positions.sb=map.spawn.slice();
+    const saved=positions.sb;
+    if(sbState()?.pending||(saved&&map.tiles[saved[1]]?.[saved[0]]!=='.'))positions.sb=map.spawn.slice();
     window.openChapterField(body,{...map,points},isRpgM()?rhero():lhero(),[...targets,...folks],{position:positions.sb,onStep(pos){positions.sb=pos;}});
     const stage=sbState()?.stage;
     if(stage!=null&&sbState().pending){
