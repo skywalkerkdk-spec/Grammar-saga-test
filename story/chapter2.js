@@ -1357,19 +1357,25 @@
   const regionNames={md:'모달베일',rp:'렐라우드',ps:'패시브 레이크',rv:'웨어포트',sj:'이프헤이븐',cp:'컴페어 힐스'};
   const regionBook=`
 @md md 3 무너진 다리의 명령
-3 S:The sign V:says O:“You must cross.” / S:표지판에 O:‘반드시 건너시오’라고 V:쓰여 있어요.
-1 S:Two beams V:are C:broken! / S:들보 두 개가 C:부러졌어요!
-나 S:Will V:was C:right. S:The word “not” V:is C:gone. / S:윌이 C:옳았어. S:not이 C:없어졌어.
-?표지판을 가린다~건너편에 신호한다
-인디 S:My coat V:covers O:the sign. / S:내 외투로 O:표지판을 V:가렸어.
-버벨라 S:The children V:see O:our flag. S:They V:have stopped. / S:아이들이 O:깃발을 V:봤어. S:다들 V:멈췄어.
-3 S:Every order V:comes M:from the bell in Modal Valley. / S:모든 명령이 M:모달 계곡의 종에서 V:나와요.
-나 V:Guard O:the bridge. S:We V:will silence O:the bell. / O:다리를 V:지켜 주세요. S:우리가 O:종을 V:멈출게요.
+3 S:My son V:is M:on the far bank. S:He V:is leading O:the children M:onto the bridge! / S:내 아들이 M:건너편에 V:있어. S:그 애가 O:아이들을 M:다리 위로 V:데려가고 있어!
+1 S:Two beams V:are C:broken! M:Why V:are S:they V:crossing? / S:들보가 두 개나 C:부러졌어! M:왜 S:애들이 V:건너는 거지?
+3 S:That sign V:says O:“You must cross.” / S:저 표지판에 O:‘반드시 건너라’라고 V:쓰여 있어.
+나 S:Will V:mentioned O:a missing word. V:Look M:between “must” and “cross”! / S:윌이 O:사라진 단어 이야기를 V:했어요. M:must와 cross 사이를 V:보세요!
+버벨라 S:There V:is S:a gap. S:We V:have O:only seconds! / S:빈칸이 V:있어. S:우리한테 O:몇 초밖에 V:안 남았어!
+?외투로 표지판을 가린다~깃발로 정지 신호를 보낸다
+인디 S:The children V:stopped. S:My coat V:picked up O:fresh ink! / S:아이들이 V:멈췄어. S:내 외투에 O:마르지 않은 잉크가 V:묻었어!
+버벨라 S:They V:stopped! S:Your son V:is pointing M:upstream M:with his flag. / S:애들이 V:멈췄어요! S:아드님이 M:깃발로 M:상류를 V:가리켜요.
+3 S:I V:wrote O:“You must not cross.” S:The bell V:rang. N:Then S:“not” V:vanished. / S:내가 O:‘건너면 안 된다’라고 V:썼어. S:종이 V:울렸지. N:그 순간 S:not이 V:사라졌어.
+컴플리 V:Does S:the bell V:change O:every sign? / S:종이 O:모든 표지판을 V:바꾸나요?
+3 S:Mustar, the guardian of Modal Valley, V:rings O:it M:to warn us of danger. / S:모달 계곡의 수호자 머스타는 M:위험을 알리려고 O:그 종을 V:울려.
+나 V:Block O:both ends M:with carts. S:We V:will follow O:the river M:to Modal Valley. / M:수레로 O:다리 양쪽을 V:막아 주세요. S:우린 O:강을 따라 M:모달 계곡으로 V:갈게요.
 +
-2 S:You V:must not cross! N:Oh, S:I V:can say O:it! / V:건너면 안 돼요! N:와, S:제가 O:그 말을 V:할 수 있어요!
-3 S:Mustar V:released O:the warning. S:Everyone V:is C:safe. / S:머스타가 O:경고를 V:풀어 줬군요. S:모두 C:무사해요.
+3 S:My son V:read O:the sign M:aloud. N:“You must not cross!” / S:내 아들이 O:표지판을 M:소리 내어 V:읽었어. N:‘건너면 안 돼요!’
+2 S:We V:took O:the ferry. S:Everyone V:is C:home! / S:우린 O:나룻배를 V:탔어요. S:다들 C:집에 V:왔어요!
+3 S:The ferryman V:brought O:a letter M:for Granny May. S:She V:looks C:pale. / S:뱃사공이 M:메이 할머니께 O:편지를 한 통 V:가져왔어. S:할머니 얼굴이 C:창백하더군.
+나 V:Let’s ask O:her M:about the letter. / O:할머니께 M:편지에 관해 V:여쭤보자.
 @md pf 0 십 년째 도착하는 편지
-0 S:This letter V:came M:across the bridge. S:I V:get O:it M:every morning. / S:이 편지는 M:다리 건너에서 V:왔단다. M:매일 아침 O:같은 걸 V:받아.
+0 S:This letter V:came M:by ferry. S:I V:get O:it M:every morning. / S:이 편지는 M:나룻배로 V:왔단다. M:매일 아침 O:같은 걸 V:받아.
 나 S:It V:says O:“I have waited for ten years.” / O:‘십 년 동안 기다려 왔어요’라고 V:쓰여 있어요.
 0 S:I V:thought O:the wait was over. / S:난 O:기다림이 끝났다고 V:생각했어.
 ?소인의 날짜를 비교한다~봉투의 모래를 살핀다
@@ -1670,7 +1676,7 @@
   }
   // The selected clue is acknowledged after the walk back, including after a reload.
   const regionEcho={
-    md:['2 S:The children V:made IO:you DO:a new coat. / S:아이들이 IO:당신에게 DO:새 외투를 V:만들어 줬어요.',
+    md:['2 S:The children V:washed O:your coat. / S:아이들이 O:외투에 묻은 잉크를 V:빨아 줬어요.',
         '2 S:We V:kept O:your flag M:above the bridge. / S:우리는 O:그 깃발을 M:다리 위에 V:걸어 뒀어요.'],
     rp:['0 S:I V:fixed O:the tear in her red cape. / S:제가 O:빨간 망토의 찢어진 곳을 V:기웠어요.',
         '0 S:She V:is still singing O:your song. / S:아이는 O:당신의 노래를 V:아직 부르고 있어요.'],
@@ -2550,12 +2556,14 @@
   // The first Tensefield visit is a story scene. Field ambushes, later
   // regional stories and RPG runs must keep their own battle sequences.
   function firstMeadow(){
+    if(G.dg?.id==='md')return SV.mode==='story'&&!G.owFight&&!G.rvm&&!isRpgM()&&!devFree()&&SV.sbArc?.journey?.phase==='out'&&chapterEvent()?.id==='md';
     if(/^d[1-6]$/.test(G.dg?.id))return SV.mode==='story'&&!G.owFight&&!G.rvm&&!isRpgM()&&!devFree()&&SV.sbArc?.stage===Number(G.dg.id[1])-1&&!SV.sbArc.pending;
     const key=G.dg?.id===meadowId?'meadow':trailInfo[G.dg?.id]?.key;
     return !!key&&!G.owFight&&!G.rvm&&!isRpgM()&&tnStep()===key;
   }
   // Coordinates are shared by the painted paths, collision grid and story pins.
   const trailInfo={
+    md:{key:'modalBell',name:'모달 계곡',spawn:[76,96,3],title:'조동사의 수호자 머스타'},
     d3:{key:'golem-canyon',name:'골렘의 협곡',spawn:[76,96,3],title:'골렘 대장'},
     d4:{key:'caravan-market',name:'카라반 상점가',spawn:[76,96,3],title:'황금 거상'},
     d5:{key:'crystal-workshop',name:'연금술사의 공방',spawn:[76,96,3],title:'광기의 연금술사'},
@@ -3053,6 +3061,7 @@
   };
   // A second chart has its own collision grid, journal and return pin.
   const nextAreas={
+    md:['ledge','북서쪽 고갯길','종루 아래 계곡','강가로 돌아가기','종루로 가기','boss'],
     d1:['willow','동쪽 숲길','버들나무 숲','고요한 숲으로','동쪽 숲길로','willow'],
     d2:['rune','물밑 계단','지하 1층 · 점액 호수','동굴 위층으로','호수로 내려가기','throne'],
     d3:['rock','동쪽 바윗길','동쪽 협곡','서쪽 협곡으로','동쪽 협곡으로','boss'],
@@ -3061,6 +3070,7 @@
     d6:['boss','왕좌 뒤 계단','지하 성채','왕좌 홀로','성채로 내려가기','boss']
   };
   const crossingTalk={
+    md:['컴플리','S:The chain V:runs M:south.|V:Follow O:it M:to the stone gate!','1:S:사슬이 M:남쪽으로 V:이어져.|2:O:사슬을 따라 M:돌문까지 V:가자!'],
     d1:['버벨라','S:The roots V:run M:east.|V:Follow O:them M:into the next grove.','1:S:뿌리가 M:동쪽으로 V:이어져.|2:O:뿌리를 따라 M:옆 숲으로 V:가자.'],
     d2:['컴플리','S:The throne V:is C:empty.|S:The slime V:flows M:down the steps!','1:S:왕좌는 C:비었어.|2:S:점액이 M:계단 아래로 V:흘러!'],
     d3:['오브','S:The tracks V:cross O:the ridge.|S:The chief V:went M:east.','1:S:발자국이 O:능선을 V:넘어가.|2:S:대장은 M:동쪽으로 V:갔어.'],
@@ -3090,13 +3100,92 @@
       if(map.tiles[y+b]?.[x+a]==='.'&&!occupied.has([x+a,y+b].join(',')))return [x+a,y+b,f];
     throw Error('Unreachable passage: '+key);
   }
+  // Reuse the canyon terrain, with the pass on the northwest ridge and the bell at the south gate.
+  function modalMap(inside){
+    const map=inside?innerMap('d3'):kingdomMap('d3');
+    if(inside){
+      for(const obj of [map.points,map.sites,map.links])[obj.south,obj.boss]=[obj.boss,obj.south];
+      for(const keys of Object.values(map.links))keys.forEach((k,i)=>keys[i]=k==='boss'?'south':k==='south'?'boss':k);
+      map.sites.south[2]='옛 돌문';
+      map.sites.boss[2]='남쪽 종루';
+      map.sites.back[2]='강가로 돌아가기';
+    }else{
+      map.sites.camp[2]='서쪽 인쇄소';
+      map.sites.eastBridge[2]='동쪽 신호대';
+      map.sites.ledge[2]='북서쪽 고갯길';
+      map.sites.boss[2]='바람문';
+    }
+    return map;
+  }
+  function modalVoice(who,en,ko){
+    const line=sbLine(who,en,ko);
+    if(who==='머스타'){
+      delete line.portrait;
+      line.meadowArt=GRMAP.md.boss.mon;
+      line.speaker_en='Mustar';
+    }
+    return line;
+  }
+  function modalQuest(q,redraw,fight){
+    const flag=SV.sbArc.journey.choice===1;
+    const clue=flag?'eastBridge':'camp',l=modalVoice;
+    const goal=()=>q.inner?'남쪽 돌문에서 머스타를 찾으세요':q.guard?'북서쪽 고갯길로 이동하세요':q.proof?'북서쪽 고갯길에서 쇠사슬을 따라가세요':flag?'동쪽 신호대에서 아이의 답신을 읽으세요':'서쪽 인쇄소에서 외투에 묻은 글자를 확인하세요';
+    const inspect=k=>k===clue&&!q.proof?(flag?'깃발 읽기':'잉크 대조하기'):k==='chest'&&!q.chest?'상자 열기':k==='boss'?(q.inner?'종루 조사':'고갯길 조사'):'';
+    function visit(k,tip){
+      if(k==='chest'&&!q.chest){
+        q.chest=true;SV.cry=(SV.cry||0)+2;redraw();
+        return meadowTalk('숨은 보물 · 💎 +2',[l('인디','S:Two crystals V:were M:under the rope.','1:S:수정 두 개가 M:밧줄 밑에 V:있었어.')],()=>{});
+      }
+      if(k===clue&&!q.proof){
+        const ask=flag?l('버벨라','S:The green flag V:means O:permission.|S:You V:___ take O:the ferry.','1:S:초록 깃발은 O:허락을 V:뜻해.|2:S:너희는 O:나룻배를 V:타도 돼.'):
+          l('인디','S:The broken bridge V:is C:unsafe.|S:You V:___ cross.','1:S:부서진 다리는 C:위험해.|2:S:너희는 V:건너면 안 돼.');
+        return trailRiddle(flag?'초록 깃발의 뜻':'원래 경고문',ask,['must','may','must not'],flag?'may':'must not',
+          flag?l('오브','S:It V:is C:a choice.|S:Nobody V:has to go.','1:S:그건 C:선택이야.|2:S:아무도 V:꼭 갈 필요는 없어.'):
+          l('컴플리','S:We V:need O:a warning.|V:Keep O:everyone M:off the bridge.','1:S:우리에게 O:경고가 V:필요해.|2:O:모두가 M:다리에 V:못 올라가게 해.'),
+          [flag?l('버벨라','S:The boy V:is C:safe M:on the ferry.|S:He V:is pointing M:at a black chain!','1:S:아이는 M:배 위에서 C:무사해.|2:S:아이가 M:검은 사슬을 V:가리켜!'):
+            l('인디','S:The ink V:matches O:these letters.|S:A black chain V:is pulling O:the NOT block M:out of the press!','1:S:잉크가 O:이 활자와 V:일치해.|2:S:검은 사슬이 M:인쇄기에서 O:NOT 활자를 V:당겨 빼고 있어!'),
+           l('나','S:The chain V:moves M:with each ring.|V:Follow O:it M:to the northwest pass!','1:S:사슬이 M:종이 울릴 때마다 V:움직여.|2:O:사슬을 따라 M:북서쪽 고개로 V:가자!')],()=>{q.proof=true;redraw();});
+      }
+      if(k==='boss'){
+        if(!q.proof)return meadowTalk('끊어진 흔적',[flag?l('오브','V:Check O:the signal M:at the east bridge first.','1:M:먼저 동쪽 다리에서 O:신호를 V:확인하자.'):l('인디','V:Compare O:the ink M:at the western print shop first.','1:M:먼저 서쪽 인쇄소에서 O:잉크를 V:대조하자.')],redraw);
+        if(!q.inner)return meadowTalk('사슬을 지키는 괴물',[
+          l('컴플리','S:That monster V:is tightening O:the chain!','1:S:저 괴물이 O:사슬을 V:조이고 있어!'),
+          l('나','V:Keep O:it M:away from the winch!','1:O:저 녀석을 M:도르래에서 V:떼어 놔!')],fight);
+        return meadowTalk('조동사의 수호자 머스타',[
+          l('머스타','V:Stay back!|S:My paws V:are tied M:to the bell.','1:V:물러서라!|2:S:내 앞발이 M:종에 V:묶여 있다.'),
+          l('버벨라','S:That chain V:bears O:the mark of the Order of Oblivion.','1:S:저 사슬에 O:망각의 교단 문양이 V:있어.'),
+          l('머스타','S:I V:tried O:to warn the children.|M:With each ring, S:the chain V:pulls O:the word NOT M:out of the press!','1:S:나는 O:아이들에게 경고하려 V:했다.|2:M:종이 울릴 때마다 S:사슬이 M:인쇄기에서 O:NOT 활자를 V:뽑아 버린다!'),
+          l('컴플리','S:The chain V:is lifting O:his claws!|V:Get M:behind my shield!','1:S:사슬이 O:머스타의 발톱을 V:들어 올려!|2:M:내 방패 뒤로 V:숨어!'),
+          l('나','V:Strike O:the links M:between his paws!','1:M:앞발 사이의 O:사슬 고리를 V:쳐!')],fight);
+      }
+      tip.textContent=goal();
+    }
+    return {goal,inspect,visit,journal:()=>q.proof?[flag?'나룻배 신호 확인':'경고문 복원']:[],
+      destinations:()=>[q.proof?'boss':clue],
+      art:k=>k==='boss'?()=>meadowSprite(G.run[G.ei].mon):k===clue&&!q.proof?()=>node('div',flag?'🚩':'🖋️','trail-token'):null,
+      intro:()=>meadowTalk('모달 계곡 · 강가',[flag?
+        l('버벨라','S:The boy V:sent O:a signal M:upstream.|V:Look M:at the east bridge!','1:S:아이가 M:상류로 O:신호를 V:보냈어.|2:M:동쪽 다리를 V:봐!'):
+        l('인디','S:My coat V:shows O:three letters M:in reverse.|V:Find O:the print shop M:to the west.','1:S:내 외투에 O:세 글자가 M:거꾸로 V:찍혔어.|2:M:서쪽의 O:인쇄소를 V:찾아보자.')],()=>{q.intro=true;redraw();})};
+  }
+  function modalAftermath(){
+    const finish=()=>closeDialogueIfOpen(),map=modalMap(true),body=hubPanel('모달 계곡',finish);
+    body.parentElement.classList.add('c2-fullfield');
+    window.openChapterField(body,map,lhero(),[],{position:map.points.boss});
+    meadowTalk('되찾은 한 단어',[
+      modalVoice('머스타','S:The chain V:has snapped.|S:The word NOT V:is M:back in place.','1:S:사슬이 V:끊어졌다.|2:S:NOT이 M:제자리로 V:돌아왔구나.'),
+      modalVoice('머스타','V:Take O:the Page of Possibility.|V:Tell O:the captain M:about the ferry.','1:O:가능성의 페이지를 V:가져가라.|2:O:경비대장에게 M:나룻배 이야기를 V:전해 다오.'),
+      modalVoice('나','S:The bridge V:is M:still C:broken.|V:Let’s go M:back to Modalvale M:to check on the children.','1:S:다리는 M:아직 C:부서진 상태야.|2:M:아이들이 무사한지 확인하러 M:모달베일로 V:돌아가자.')],finish,finish);
+  }
+
   function branchField(state){
     const cave=G.dg.id==='d2',info=trailInfo[G.dg.id];
     const id=G.dg.id,q=SV.sbArc[info.key],l=woodLine;
     const [gate,passage,area,backLabel,forwardLabel,finalKey]=nextAreas[id];
     const inside=!!q.inner,castle=id==='d6';
-    const outerMap=()=>kingdomRoutes[id]?kingdomMap(id):cave?slimeMap():woodMap(q);
-    const map=inside?innerMap(id):outerMap();
+    const modal=id==='md';
+    const outerMap=()=>modal?modalMap(false):kingdomRoutes[id]?kingdomMap(id):cave?slimeMap():woodMap(q);
+    const deeper=()=>modal?modalMap(true):innerMap(id);
+    const map=inside?deeper():outerMap();
     const canCross=()=>castle?q.ice:q.guard;
     const floorName=info.name+' · '+(inside?area:({d2:'지상 입구',d5:'1층',d6:'지상 회랑'}[id]||'입구 구역'));
     // Actual pin ids never change, so old saves retain their position and visited landmarks.
@@ -3107,13 +3196,14 @@
       return k;
     }
     const sites=map.sites||(cave?slimeSites:woodSites);
-    const quest=kingdomRoutes[id]?investigation(id,q,map,()=>redraw(),()=>{save();beginMeadowFight(state.position,!!q.guard);}):null;
+    const fight=()=>{save();beginMeadowFight(state.position,!!q.guard);};
+    const quest=modal?modalQuest(q,()=>redraw(),fight):kingdomRoutes[id]?investigation(id,q,map,()=>redraw(),fight):null;
     q.at||=inside?'back':'exit';
     const visited=inside?(q.innerSeen||={}):(q.seen||={});
     if(!map.points[q.at])q.at=inside?'back':'exit';
     function crossArea(){
       const change=()=>{
-        const dest=inside?outerMap():innerMap(id);
+        const dest=inside?outerMap():deeper();
         q.inner=!inside;q.at=inside?gate:'back';delete q.from;
         state.position=areaArrival(dest,q.at);
         redraw();
@@ -3137,14 +3227,14 @@
       return sites[k][2];
     };
     const destinations=()=>{
-      if(inside)return castle?quest.destinations():[finalKey];
+      if(inside)return castle||modal?quest.destinations():[finalKey];
       if(canCross())return [gate];
       if(quest)return quest.destinations().map(k=>k==='boss'?gate:k);
       if(cave)return q.open?[gate]:q.spring&&q.sample?['wheel']:['spring','sample'].filter(k=>!q[k]);
       return q.saw||q.hut?[gate]:['hut','saw'];
     };
     const objective=()=>{
-      if(inside)return area+' · '+(castle?quest.goal():name(finalKey)+' 찾기');
+      if(inside)return area+' · '+(castle||modal?quest.goal():name(finalKey)+' 찾기');
       if(canCross())return passage+' · '+forwardLabel;
       if(quest&&destinations().includes(gate))return passage+' · 길을 막은 적을 물리치세요';
       return quest?quest.goal():cave?slimeObjective(q):q.guard?'수호목의 뿌리에서 독을 떼어 내세요':q.hut||q.saw?'북쪽의 커다란 버드나무를 찾으세요':'서쪽 오두막이나 동쪽 개울 끝에서 흔적을 찾으세요';
@@ -3685,7 +3775,7 @@
 
   function meadowBeforeRender() {
     if(G.rvm||G.owFight||(G.dg?.id!==meadowId&&!firstMeadow()))return false;
-    const id=G.dg.id,info=trailInfo[id],openTrail=/^d[1-6]$/.test(id)?branchField:info?trailField:storyMeadow;
+    const id=G.dg.id,info=trailInfo[id],openTrail=id==='md'||/^d[1-6]$/.test(id)?branchField:info?trailField:storyMeadow;
     const rpg=G.scr==='rbattle';
     if (!rpg && G.scr!=='battle') return false;
     const source=rpg?G.rp:G.run?.[0];
@@ -3705,7 +3795,15 @@
         }
       }
       G.run=G.run.filter((enemy,i)=>enemy.boss?!(id==='d6'&&q[enemy.c2Hall]):(!q.guard&&i===0));
-      if(info&&!kingdomRoutes[id]){
+      if(id==='md'){
+        const bosses=G.run.filter(enemy=>enemy.boss);
+        bosses.forEach((enemy,i)=>{
+          enemy.mname=info.title;
+          enemy.talk=i?'사슬이 느슨해졌다! 한 번 더!':'내 발을 묶은 사슬을 겨냥해라!';
+          enemy.taunt='종이 다시 울리기 전에 서둘러!';
+          enemy.kill=i===bosses.length-1?'이제 내 목소리가 들리느냐?':'';
+        });
+      }else if(info&&!kingdomRoutes[id]){
         const words=id==='d2'?['My crown feels heavy!','Break the thorn!','I feel stronger!']:id==='d1'?['My roots burn!','The poison spreads!']:id==='g2'?['Where …?','Who …?','What was my question?']:['Stay here forever.','Tomorrow can wait.','I hear the bell!'];
         G.run.filter(e=>e.boss).forEach((enemy,i)=>{
           enemy.mname=info.title;enemy.talk=words[i];enemy.kill=id==='d2'?'The thorn is gone!':id==='d1'?'The roots open!':id==='g2'?'I remember!':'Time flows again.';
@@ -4552,10 +4650,10 @@
     if (dataReady && meadowBeforeRender()) return;
     const result=originalRender.apply(this,arguments);
     decorate();
-    if(G.scr==='clear'&&G.clearPaid&&SV.mode==='story'&&G.dg?.id&&!G.owFight&&(tnReturning(G.dg.id)||(/^d[1-5]$/.test(G.dg.id)&&SV.sbArc?.stage===Number(G.dg.id[1])&&SV.sbArc.pending))&&G.run?.[0]?.c2Meadow?.storyTrail&&!G.run[0].c2Meadow.celebrated){
+    if(G.scr==='clear'&&G.clearPaid&&SV.mode==='story'&&G.dg?.id&&!G.owFight&&((G.dg.id==='md'&&regionalReturn('md'))||tnReturning(G.dg.id)||(/^d[1-5]$/.test(G.dg.id)&&SV.sbArc?.stage===Number(G.dg.id[1])&&SV.sbArc.pending))&&G.run?.[0]?.c2Meadow?.storyTrail&&!G.run[0].c2Meadow.celebrated){
       G.run[0].c2Meadow.celebrated=true;
       delete SV.sbArc[trailInfo[G.dg.id]?.key||'meadow'];saveNow();
-      if(G.dg.id==='d1')woodAftermath();else if(G.dg.id==='d2')slimeAftermath();else if(kingdomRoutes[G.dg.id])kingdomAftermath(G.dg.id);else if(G.dg.id===meadowId)meadowAftermath();else trailAftermath(G.dg.id);
+      if(G.dg.id==='md')modalAftermath();else if(G.dg.id==='d1')woodAftermath();else if(G.dg.id==='d2')slimeAftermath();else if(kingdomRoutes[G.dg.id])kingdomAftermath(G.dg.id);else if(G.dg.id===meadowId)meadowAftermath();else trailAftermath(G.dg.id);
     }
     if (G.scr==='formed' && ((G.dg?.id===meadowId&&G.c2Meadow?.pending&&!G.c2Meadow.rpg)||firstMeadow())) {
       document.getElementById('enter')?.click();
