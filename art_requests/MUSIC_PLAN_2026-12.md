@@ -67,6 +67,31 @@
 | 사막·언덕·고원 | 퍼펙트 사막, 컴패러티브 언덕, 버벌 고원 | bgm_f_dune.mp3 | bgm_b_dune.mp3 | `desert and highland, oud and percussion, wide open, (필드: wandering / 전투: fierce)` |
 | 성·신전 | DK성, 인버전 성, 서브정티브 성채, 인피니티브 신전 | bgm_f_castle.mp3 | bgm_b_castle.mp3 | `ancient castle and temple, organ, choir-less strings, (필드: grand and solemn / 전투: epic and dark)` |
 
+## P7. 짧은 효과 음악 (3~12초, 루프 없음)
+기존 합성 효과음(fanfare 등)과 별개로, 분위기를 살리는 자리에만 씁니다. 공통 머리말에서 `seamless loop`는 빼세요.
+| 파일명 | 쓰이는 곳 | 길이 | 프롬프트 |
+|---|---|---|---|
+| jg_dk_twist.mp3 | **다크나이트가 도와주는 장면 등장 순간 (반전)** | 8~15초 | `dramatic plot twist reveal sting, sudden silence then rising brass and strings hit, ominous turning heroic, a dark ally revealed` |
+| jg_victory.mp3 | 전투 승리 | 5~8초 | `short triumphant victory fanfare, bright brass` |
+| jg_levelup.mp3 | 레벨업 | 3~5초 | `short sparkling level up jingle, harp glissando and bells` |
+| jg_treasure.mp3 | 보물 발견 | 3~5초 | `short treasure found jingle, magical chime` |
+| jg_quest.mp3 | 퀘스트 완료 | 5~8초 | `short quest complete fanfare, warm and rewarding` |
+| jg_gameover.mp3 | 게임 오버 | 8~12초 | `short game over theme, sad descending strings` |
+
+다크나이트 장면은 이야기 안에서 4곳(컴페어 힐스, 이프헤이븐, 렐라우드, 웨어포트 쪽 장면)에서 나오므로 `jg_dk_twist`는 4곳 모두 같은 곡을 쓰고,
+나중에 다크나이트 전투곡(bgm_dk)의 첫 멜로디를 살짝 넣으면 "이 사람이 DK다"라는 복선이 됩니다.
+
+## P8. 추가 화면용 BGM (GPT 의견 반영)
+| 파일명 | 쓰이는 곳 | 길이 | 프롬프트 |
+|---|---|---|---|
+| bgm_world_bright.mp3 | 월드맵 평상시 | 2~3분 | `bright adventure overworld travel theme, hopeful strings and flute, walking pace` |
+| bgm_world_danger.mp3 | 월드맵 위험 지역 | 2~3분 | `dangerous overworld region, uneasy low strings, sparse percussion` |
+| bgm_guild.mp3 | 길드·상점 | 2분 | `lively indoor tavern guild hall, upbeat folk, fiddle and lute` |
+| bgm_shrine.mp3 | 전직 신전 | 2분 | `sacred majestic temple, pipe organ and choir-less strings, solemn` |
+| bgm_opening.mp3 | 오프닝(모험의 시작) | 1~2분 | `the beginning of the journey, variation of the main title melody, gentle then rising` |
+
+권장: 메인 테마(bgm_main)의 멜로디를 오프닝과 엔딩에서 변주하면 게임만의 정체성이 생깁니다.
+
 ## 정리 대상 (코드에서 쓰이지 않는 기존 16곡, 확인 후 삭제)
 bgm_b1~b4, bgm_castle, bgm_cave, bgm_desert, bgm_fire, bgm_forest, bgm_golem, bgm_ice, bgm_intro, bgm_market, bgm_pirate, bgm_temple, bgm_title
 (수노 무료 곡이라 새 곡으로 대체한 뒤 저장소에서도 삭제하는 것을 권장합니다.)
@@ -75,6 +100,7 @@ bgm_b1~b4, bgm_castle, bgm_cave, bgm_desert, bgm_fire, bgm_forest, bgm_golem, bg
 1. P1 9곡 → 올려 주시면 즉시 교체 (저작권 문제가 가장 먼저 해결됨)
 2. P2 최종 보스 2곡 → 코드 연결은 제가 함
 3. P4 마을 7곡 → 마을별 재생 코드는 제가 함
-4. P3, P5, P6 → 순서대로
+4. P7 짧은 효과 음악 (다크나이트 반전 포함) → 제가 재생 코드 연결
+5. P8 월드맵·길드·신전·오프닝, 그다음 P3, P5, P6 → 순서대로
 
-총 곡 수: 9 + 2 + 2 + 7 + 3 + 10 = **33곡**
+총 곡 수: BGM 33곡(P1~P6) + P8 5곡 + 짧은 효과 음악 6곡(P7) = **44곡**. 한꺼번에 만들 필요 없이 아래 순서대로 나눠서 진행합니다.
