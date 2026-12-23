@@ -1062,6 +1062,7 @@
       }}));
     }
     fullscreenField(body,townFor(episode),true);
+    body.parentElement.dataset.townMusic=({tn:'town_tn',md:'town_md',rp:'town_rp',rv:'town_rv',ps:'world_ne',sj:'town_md',cp:'world_sw'})[episode.id]||'village46';
     syncBgm();
     if(tense)refresh();
     const layout=townResidentsOnMap(episode,map,targets,()=>villageField(episode,map));
@@ -2339,6 +2340,7 @@
       {id:'exit_east_b',label:'➡️ 동쪽 강변길 (필드)',action:()=>leave('exit_east_b')},
     ];
     const positions=G.c2VillagePositions ||= {};
+    body.parentElement.dataset.townMusic='village46';
     const saved=positions.sb;
     if(sbState()?.pending||(saved&&map.tiles[saved[1]]?.[saved[0]]!=='.'))positions.sb=map.spawn.slice();
     window.openChapterField(body,{...map,points},isRpgM()?rhero():lhero(),[...targets,...folks],{position:positions.sb,onStep(pos){positions.sb=pos;}});
@@ -2500,12 +2502,14 @@
       const name=(variant[0]||'')+(MNAME[monster]||monster);
       panel.replaceChildren();
       panel.dataset.answer=item.ans;
+      body.parentElement.dataset.fightMusic=terrain46(id)?'b_'+terrain46(id):'battle1_46';
+      syncBgm();
       const portrait=node('div',undefined,'c2-field-monster');
       portrait.innerHTML=sp(monster,'','MON');
       fill(portrait);
       if (variant[1]) portrait.style.filter=variant[1];
       panel.append(portrait,node('b','⚔️ '+name+'이(가) 나타났다!'),node('span',item.s.replace(/____/g,'＿＿＿')));
-      const done=button('계속 걷기',()=>{panel.replaceChildren();delete panel.dataset.answer;resume?.();});
+      const done=button('계속 걷기',()=>{panel.replaceChildren();delete panel.dataset.answer;delete body.parentElement.dataset.fightMusic;syncBgm();resume?.();});
       for (const option of shuffle(item.o)) {
         const choice=button(option,()=>{
           panel.querySelectorAll('button').forEach(b=>{b.disabled=true;});
@@ -2525,7 +2529,9 @@
     window.openChapterField(body,map,isRpgM()?rhero():lhero(),targets,{
       position:positions.world||SV.sbWalkBack,resumeTrip,
       onStep(next,trip,resume) {
+        const beforeMusic=world46(positions.world||SV.sbWalkBack||undefined);
         positions.world=next;
+        if(beforeMusic!==world46(next))syncBgm();
         if(SV.sbWalkBack)SV.sbWalkBack=next.slice();
         const id=siteAt.get(next[0]+','+next[1]);
         if (!id) ignore=null;
@@ -4671,19 +4677,45 @@
     return localNewer||added;
   };
 
-  // Keep the field tracks in the existing Web Audio cache across battle transitions.
-  const fieldMusic={offset:0};
-  const baseSyncBgm=syncBgm;
-  syncBgm=function(){
-    if(typeof SV==='undefined'||SV?.mode!=='story'||!AU.ctx||document.querySelector('.sb-start'))
-      return baseSyncBgm();
+  // December recordings. Keep independent exploration positions across fights.
+  const tracks46=['village46','town_md','town_rp','town_tn','town_rv','world_sw','world_se','world_ne','world_nw','cave','forest','dune','battle1_46','battle2_46','b_castle','b_forest','b_sea','b_dune','b_cave'];
+  const positions46={};
+  const world46=([x,y]=[19,64])=>'world_'+(y<43?'n':'s')+(x<96?'w':'e');
+  const terrain46=id=>{
+    if(['d1','d8','g1','tn','rp','pe'].includes(id))return 'forest';
+    if(['d2','d3','g2','pc','d10','d11'].includes(id))return 'cave';
+    if(['ps','id','rv','rs','pv','ot','d15'].includes(id))return 'sea';
+    if(['pf','cp','iv','d13'].includes(id))return 'dune';
+    if(['d6','d7','sj','sx','d14','TEMPLE'].includes(id))return 'castle';
+    return null;
+  };
+  function route46(){
     const world=document.querySelector('.c2-world[open]');
-    const village=['clear','c2meadow','town','dsel','party','formed'].includes(G.scr)||
-      document.querySelector('.c2-fullfield[open]');
-    if(!world&&!village)return baseSyncBgm();
+    const town=document.querySelector('.c2-fullfield[open]');
+    const id=G.scr==='rbattle'?G.rp?.d||G.dg?.id:G.dg?.id;
+    const terrain=terrain46(id);
+    if(G.scr==='battle'||G.scr==='rbattle'){
+      const enemy=G.scr==='rbattle'?G.rp?.en?.[G.rp.ei]:G.run?.[G.ei];
+      if(enemy?.boss)return 'battle2_46';
+      return terrain?'b_'+terrain:'battle1_46';
+    }
+    if(world)return world.dataset.fightMusic||world46(G.c2VillagePositions?.world||SV.sbWalkBack||undefined);
+    if(town?.dataset.townMusic)return town.dataset.townMusic;
+    if(G.scr==='c2meadow')return ({sea:'world_ne',castle:'world_nw',forest:'forest',dune:'dune',cave:'cave'})[terrain]||
+      ({md:'town_md',d4:'village46',d5:'cave'})[id]||'forest';
+    if(['pvbattle','rdbattle'].includes(G.scr))return 'battle2_46';
+    if(G.scr==='ending')return G.endPhase==='dark'?'world_nw':'town_tn';
+    if(G.scr==='dsel'&&SV.mode==='story')return world46(G.c2VillagePositions?.world||SV.sbWalkBack||undefined);
+    return 'village46';
+  }
+  syncBgm=function(){
+    if(!AU.ctx)return;
     if(!document.hidden&&!AU.muted&&['suspended','interrupted'].includes(AU.ctx.state))
       AU.ctx.resume().catch(()=>{});
-    bgm('village',fieldMusic);
+    AU.STREAM=tracks46;
+    const track=route46();
+    const explore=track.startsWith('world_')||G.scr==='c2meadow';
+    bgm(track,explore?(positions46[track]||={offset:0}):null);
   };
 
   const originalRender=render;
