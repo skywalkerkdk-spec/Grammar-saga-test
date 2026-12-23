@@ -341,7 +341,7 @@
           header.append(frame);
         }
         const identity=node('div',undefined,'c2-speaker-identity');
-        identity.append(node('span',options.questTitle?'퀘스트 대화':'일반 대화','c2-talk-label'));
+        identity.append(node('span',line.aside?'혼잣말 · Aside':options.questTitle?'퀘스트 대화':'일반 대화','c2-talk-label'));
         if(options.questTitle)identity.append(node('span',options.questTitle,'c2-dialogue-quest-title'));
         // job label is shown on the map only
         identity.append(speaker);
@@ -728,6 +728,8 @@
         sbLine('우체부 윌','S:This seal V:will open M:tomorrow.|M:At least, S:I V:hope O:so.','1:S:이 봉인은 M:내일 V:풀릴 거예요.|2:V:그래야 할 텐데요.'),
         sbLine('나','M:Why?|S:What V:happened?','1:M:왜요?|2:S:무슨 일이 V:있었나요?'),
         sbLine('우체부 윌','M:Yesterday S:I V:delivered O:Pasty’s cake.|M:Today S:Preston V:says|S:he M:still V:needs O:flour!','1:M:어제 O:패스티의 케이크를 V:배달했거든요.|2:N:그런데 M:오늘 S:프레스턴이|3:M:아직 O:밀가루가 V:필요하대요!'),
+        sbLine('디렉','M:Maybe S:it V:is C:the same cake.|S:It V:turned M:back M:into flour.','1:M:어쩌면 S:그거 C:같은 케이크예요.|2:M:그냥 M:밀가루로 V:돌아간 거죠.'),
+        sbLine('오브','N:Sure, Direct.|N:And M:tomorrow S:my boots V:will be C:a cow.','1:N:그래, 디렉.|2:N:그럼 M:내일은 S:내 장화가 C:소가 V:되겠네.'),
         sbLine('버벨라','N:Two cakes M:for one birthday?|V:Let’s ask O:Preston M:at the bakery.','1:M:생일 한 번에 N:케이크가 두 개라고요?|2:M:빵집에 가서 O:프레스턴에게 V:물어봐요.')
       ],()=>{
         arc.letterDelivered=true;
@@ -1328,7 +1330,7 @@
       ["버벨라","V:Wait.|S:Who|M:actually V:signed|O:the note?","1:V:잠시만요.|4:O:쪽지에|3:M:직접 V:서명한|2:S:사람이 누구죠?"],
       ["연금술사","N:Nobody.|S:It M:just V:says,|V:“Open M:before the festival.”","1:N:아무도요.|3:M:‘축제 전에 V:열 것’이라고만|2:V:적혀 있어요."],
       ["인디","S:Someone V:cut O:names M:out of a whole ledger.|S:A missing signature|V:matters.","1:M:장부에서 O:이름만 V:골라 오린 S:자가 V:있었어.|2:S:서명이 없다는 게|3:V:마음에 걸려."],
-      ["디렉","S:Even a chest|V:knows|O:a label can be wrong.","1:S:상자인 저도|3:O:이름표가 틀릴 수 있다는 건|2:V:알아요."],
+      ["디렉","M:Um…|V:Can S:a thief V:use O:a real seal?","1:N:저기…|2:S:도둑도 O:진짜 인장을 V:쓸 수 있지 않나요?"],
       ["나","N:Nox,|S:who|V:keeps|O:a record of the seals?","1:N:녹스,|4:O:인장 사용 기록은|2:S:누가|3:V:관리하죠?"],
       ["녹스","N:The keeper at the castle gate.|S:Every seal V:goes M:in his book.","1:N:성문 관리인이지.|2:M:인장을 쓸 때마다 장부에 V:적어 둬."],
       ["컴플리","M:Then|S:we V:go M:to the castle|N:and V:ask O:to see that book.","1:M:그럼|2:M:성으로 V:가서|3:O:그 장부를 V:보여 달라고 하자."],
@@ -1387,13 +1389,21 @@
 0 S:The last line V:has changed. S:It V:says O:“I am home.” / S:마지막 줄이 V:바뀌었어. O:‘집에 왔어요’라고 V:쓰여 있구나.
 2 S:Someone V:is knocking! N:Grandma, V:open O:the door! / S:누가 V:노크해요! N:할머니, O:문을 V:열어 보세요!
 @md pc 1 움직이는 그림
-1 S:Our guest V:brought O:two sketches from Participle Canyon. / S:손님이 O:파티서플 협곡 그림 두 장을 V:가져왔어요.
+1 S:A painter V:brought O:two sketches of Participle Canyon. / S:화가 한 명이 O:파티서플 협곡 그림 두 장을 V:가져왔어요.
+1 M:This morning S:we V:raised O:our new striped flag M:there. / M:오늘 아침 S:우리가 M:거기에 O:새 줄무늬 깃발을 V:달았죠.
 컴플리 S:One V:shows O:falling rocks. S:The other V:shows O:fallen rocks. / S:한 장엔 O:떨어지는 바위가 V:보여. S:다른 장엔 O:이미 떨어진 바위가 V:있어.
+1 S:The painter V:said O:“The first one is from yesterday. The road is safe now.” / S:화가는 O:‘첫 그림은 어제 그렸어요. 이젠 길이 안전해요.’라고 V:했어요.
+디렉 S:That flag V:is C:pretty. M:When V:did S:you V:put O:it M:up again? / S:저 깃발 C:예쁘네요. M:언제 O:저걸 V:다셨다고요?
+오브 N:Direct, S:we V:have O:bigger problems M:than flags! / N:디렉, M:깃발보다 O:급한 일이 V:있잖아!
 1 S:My crew V:is working M:below that cliff! / S:우리 작업반이 M:그 절벽 아래에서 V:일하고 있어요!
 ?그림 속 먼지를 본다~협곡의 메아리를 듣는다
 옥시 S:Dust V:is rising M:behind the workers. / S:먼지가 M:인부들 뒤에서 V:일고 있어.
 오브 S:I V:hear O:rocks OC:hitting the ground! / O:돌이 OC:땅에 부딪히는 소리가 V:들려!
 나 S:The rocks V:are still falling. V:Take O:the lower path! / S:바위가 V:아직 떨어지고 있어. O:아랫길로 V:가자!
+디렉 M:Yesterday… N:with today’s flag? M:Maybe S:that painter V:works M:for the Order… / M:어제 그린 그림에… N:오늘 단 깃발이? M:설마 S:저 화가가 M:교단에서 V:보낸 사람인가…
+오브 N:Direct! V:Quit O:mumbling N:and V:keep up! / N:디렉! O:혼자 중얼거리는 건 V:그만하고 M:빨리 V:안 와?
+디렉 N:Coming! S:I M:just V:need O:one sketch. / N:가요! O:그림 한 장만 V:챙기고요.
+나 V:Take O:it. S:We V:will meet M:at the canyon entrance! / O:챙겨 와. M:협곡 입구에서 V:만나자!
 +
 1 S:Every worker V:is C:back. S:One V:found O:a brass key. / S:인부들이 C:모두 돌아왔어요. S:한 사람이 O:황동 열쇠를 V:찾았어요.
 디렉 S:Two names V:are carved M:on it. / S:두 이름이 M:거기에 V:새겨져 있어.
@@ -1454,6 +1464,9 @@
 @rp rs 2 바뀐 구조 신호
 2 S:The girl V:said O:“Wait for me.” / S:아이가 O:‘나를 기다려 줘’라고 V:했어요.
 3 S:The messenger V:said O:she wanted us to leave! / S:전령은 O:우리가 떠나길 아이가 원한다고 V:했죠!
+디렉 S:One word V:bothers O:me. / S:한 단어가 V:걸려요.
+오브 N:Another flag? / N:또 깃발 얘기야?
+디렉 N:“Me.” S:The girl V:said O:“Wait for me.” M:Why V:does S:his copy V:say O:“Leave her”? / N:‘나’요. S:아이는 O:‘나를 기다려 줘’라고 V:했죠. M:왜 S:사본에는 O:‘그 애를 두고 떠나라’고 V:쓰였을까요?
 ?원문과 사본을 맞춘다~전령의 이동 경로를 묻는다
 인디 S:The copy V:has O:fresh ink. / S:사본에 O:새 잉크가 V:묻어 있어.
 나 S:He V:stopped M:at the harbor. / S:그는 M:항구에서 V:멈췄어.
@@ -1464,13 +1477,19 @@
 @ps ps 2 도둑으로 몰린 청소부
 2 S:The silver cup V:was stolen. S:Done V:was seen M:near the lake. / S:은잔이 V:도난당했어요. S:던이 M:호숫가에서 V:목격됐어요.
 3 S:I V:was cleaning O:the steps! / S:저는 O:계단을 V:청소하고 있었어요!
-컴플리 S:Nobody V:said O:Done took the cup. / S:아무도 O:던이 잔을 가져갔다고 V:말하지 않았어.
+오브 N:So… S:Done V:stole O:it? / N:그럼… S:던이 O:은잔을 V:훔쳤다고?
+디렉 N:Two sentences. / N:두 문장이네요.
+오브 S:I V:can count M:too. / S:나도 V:셀 줄 알아.
+디렉 S:Which one V:says O:he took it? / S:어느 문장에 O:던이 가져갔다고 V:쓰여 있죠?
+오브 N:…Neither. V:Let’s check O:the evidence. / N:…어디에도 없네. O:증거부터 V:확인하자.
 ?계단 아래를 살핀다~목격자의 위치를 확인한다
 나 S:The tracks V:end M:at the water. / S:발자국이 M:물가에서 V:끝나.
 버벨라 S:The witness V:could only see O:a reflection. / S:목격자는 O:물에 비친 모습만 V:볼 수 있었어.
 3 S:Something V:is shining M:under the lake gate. / S:뭔가 M:호수 관문 밑에서 V:빛나요.
 +
 2 S:The cup V:was carried away M:by the current. N:Done, S:I V:am C:sorry. / S:잔은 M:물살에 V:떠내려갔군요. N:던, C:미안해요.
+오브 N:Direct, S:you V:were C:right. / N:디렉, S:네 말이 C:맞았어.
+디렉 N:About the cup N:or the boots? / N:은잔이요, N:장화요?
 3 S:There V:is S:a map M:inside the cup! / M:잔 안에 S:지도가 V:있어요!
 @ps ot 1 물 위에 그린 길
 1 S:The map V:says O:“Go under the bridge.” S:Our boat V:is C:too tall. / S:지도엔 O:‘다리 밑으로 가시오’라고 V:적혀 있어요. S:배가 C:너무 높아요.
@@ -1534,7 +1553,15 @@
 다크나이트 V:Leave O:that gate OC:shut. S:You V:need O:two more seals. / O:그 문은 OC:닫힌 채로 V:둬라. O:인장 두 개가 더 V:필요하다.
 @rv hideout_broken_quill 1 잉크의 금고
 1 S:The captain’s log V:has O:a torn corner. / S:선장의 일지에 O:찢어진 모서리가 V:있어요.
-디렉 S:It V:fits O:the sketch from the canyon! / S:그게 O:협곡에서 가져온 그림에 V:딱 맞아!
+디렉 V:Try O:this. S:I V:kept O:the first sketch from the canyon. / O:이걸 V:대 보세요. S:제가 O:협곡 그림 중 첫 장을 V:갖고 있었어요.
+1 S:The edges V:fit! S:The painter V:tore O:this page M:from the log. / S:찢긴 자리가 V:맞아요! S:화가가 M:이 일지에서 O:종이를 V:찢어 갔군요.
+버벨라 V:Look! S:The ink V:is spreading M:across the tear. S:I V:can read O:the whole order M:now! / V:봐! S:잉크가 M:찢어진 틈을 건너 V:번지고 있어. M:이제 O:명령서 전체가 V:읽혀!
+나 V:“Wear O:the painter’s coat. V:Send O:the crew M:back under the cliff.” / O:‘화가의 외투를 V:입어라. O:인부들을 M:다시 절벽 아래로 V:보내라.’
+1 S:That V:is C:the seal of the Order of Oblivion! / S:저건 C:망각의 교단 인장이에요!
+오브 N:Wait… N:The striped flag. S:You V:asked M:about it. / N:잠깐… N:줄무늬 깃발. S:네가 M:그걸 V:물었잖아.
+디렉 S:They V:put O:it M:up that morning. S:He V:drew O:it M:“yesterday.” / M:그날 아침에 O:단 깃발을 S:그 사람이 M:‘어제’ V:그렸대요.
+오브 S:I V:told O:you OC:to hurry up. / S:난 O:너한테 OC:빨리 오라고만 V:했는데.
+디렉 S:You V:were C:in a hurry. S:I V:was M:too. / S:다들 V:급했잖아요. S:저도 V:그랬고요.
 ?찢어진 선을 따라 접는다~등대 불빛에 비춘다
 나 S:The paper V:forms O:a key. / S:종이가 O:열쇠 모양이 V:돼.
 옥시 S:The ink V:reveals O:a keyhole. / S:잉크가 O:열쇠 구멍을 V:드러내.
@@ -1605,6 +1632,10 @@
 @cp pv 1 한 배를 젓는 법
 1 M:“Where N:there V:is S:a will, N:there V:is S:a way.” / S:뜻이 V:있는 M:곳에 S:길이 V:있다.
 오브 S:The boat V:has O:no oars. S:My will V:is C:strong enough! / S:배에 O:노가 V:없어. S:내 의지는 C:충분히 강한데!
+디렉 N:Hmm… S:This side V:sits M:lower in the water. / N:음… S:이쪽이 M:물에 더 깊이 V:잠기네요.
+나 N:Come on, Direct— / N:디렉, 빨리 좀…
+오브 V:Wait. N:Direct, O:what V:did S:you V:notice? / V:잠깐만. N:디렉, O:뭐가 V:보였어?
+디렉 N:Something heavy M:under the boat. V:Give IO:me DO:a hand. / M:배 밑에 N:무거운 게 있어요. V:좀 도와주실래요?
 ?함께 밀어 본다~배를 뒤집어 본다
 컴플리 S:Two hidden oars V:slide M:out. / S:숨은 노 두 개가 M:밖으로 V:미끄러져 나와.
 나 S:Two oars V:are tied M:under the boat. / S:노 두 개가 M:배 밑에 V:묶여 있어.
@@ -1619,6 +1650,13 @@
 디렉 S:The words V:change M:in reverse order. / S:단어들이 M:역순으로 V:바뀌어.
 옥시 S:A command V:appears M:in the glass. / S:명령문이 M:거울에 V:나타나.
 나 V:Call O:each other M:by name. M:Only then V:will S:the gate V:open! / M:이름으로 O:서로를 V:불러. M:그때야 S:문이 V:열릴 거야!
+컴플리 N:Subject! N:Verbella! N:Ob! N:Oxy! N:Indy! / N:서브젝! N:버벨라! N:오브! N:옥시! N:인디!
+나 N:Comple! N:Modi! M:Why V:is S:it M:still C:closed? / N:컴플리! N:모디! M:왜 M:아직도 V:안 열리지?
+디렉 M:Well… S:I V:can wait M:outside. / N:저… S:전 M:밖에서 V:기다려도 돼요.
+오브 N:Direct! / N:디렉!
+디렉 S:I V:am coming! / V:지금 가요!
+오브 N:No. S:We V:will wait M:for you. S:You V:lead M:this time. / N:아니. S:우리가 O:널 V:기다릴게. M:이번엔 S:네가 V:앞장서.
+버벨라 S:The gate V:is opening! / S:문이 V:열리고 있어!
 다크나이트 S:I V:will hold O:the gate. V:Keep calling O:each other! / S:내가 O:문을 V:지키겠다. O:서로를 V:계속 불러라!
 +
 나 S:The last page V:is C:back. S:The original message V:says O:“Until I return.” / S:마지막 페이지가 C:돌아왔어. S:원문에는 O:‘내가 돌아올 때까지’라고 V:적혀 있어.
@@ -1633,7 +1671,11 @@
 +
 1 S:The witness V:named O:Corectus. S:He V:was C:the assistant librarian. / S:증인이 O:코렉투스를 V:지목했어요. S:그가 C:부사서였어요.
 다크나이트 V:Speak M:clearly. S:Miscom V:twists O:every doubtful word. / M:분명하게 V:말해라. S:미스콤은 O:애매한 말 하나하나를 V:뒤튼다.
-나 S:We V:have O:all eighteen pages. V:Open O:the sanctuary! / S:우리는 O:열여덟 페이지를 모두 V:모았어. O:성역을 V:열자!
+나 N:Direct, O:what V:do S:you V:think? / N:디렉, S:넌 M:어떻게 V:생각해?
+디렉 N:Oh. V:Are S:you M:all V:waiting M:for me? / N:어라. M:다들 O:저를 V:기다리세요?
+오브 N:Yes. N:Even the boots. / N:응. N:장화까지도.
+디렉 V:Keep O:the original M:between us. V:Read O:it M:together. M:Then S:we V:can catch O:every change. / O:원문을 M:우리 사이에 V:펼쳐요. M:같이 O:그걸 V:읽어요. M:그러면 S:우리가 O:바뀐 단어를 하나도 V:놓치지 않을 거예요.
+나 S:We V:have O:all eighteen pages. N:Direct, V:lead O:the way! V:Open O:the sanctuary! / S:우리는 O:열여덟 페이지를 모두 V:모았어. N:디렉, V:앞장서 줘! O:성역을 V:열자!
 `.trim().split(/^@/m).filter(Boolean).map(block=>{
     const [header,...rows]=block.trim().split('\n');
     const [town,id,npc,...words]=header.split(' ');
@@ -1670,6 +1712,7 @@
     const [en,ko]=row.slice(space+1).split(' / ');
     const npc=/^\d$/.test(who)?episodes.get(e.town).residents.find(r=>r.index===+who):null;
     const line=sbLine(npc?.name||who,en,'1:'+ko);
+    if(who==='디렉'&&e.id==='pc'&&en.startsWith('M:Yesterday'))line.aside=true;
     if(npc)line.speaker_en=npc.name_en;
     if(npc)line.portrait='art/npc/face/npc_'+e.town+'_o'+who+'.webp';
     return line;
@@ -1967,6 +2010,8 @@
         say('옥시','V:Watch O:the shadow|O:of the clock on the plain.','2:O:평원에 있는 시계의|1:O:그림자를 V:봐.'),
         say('나','S:The shadow V:is moving M:forward.|S:The hands V:are moving M:backward!','1:S:그림자는 M:앞으로 V:움직이는데|2:S:시곗바늘은 M:거꾸로 V:돌고 있어!'),
         say('시계 할아버지 틱','S:Chronos, the keeper of time, V:turned O:the hourglass OC:upside down.|M:Every time S:the bell V:rings,|S:yesterday V:comes M:back.','1:S:시간의 수문장 크로노스가 O:모래시계를 V:뒤집었구나.|2:S:종이 V:울릴 M:때마다|3:S:어제가 V:돌아오는 거야.'),
+        say('오브','N:…|S:My boots V:are C:fine.','1:N:……|2:S:내 장화는 C:멀쩡하네.'),
+        say('디렉','S:You V:should check O:them M:tomorrow.','1:M:내일 O:장화를 V:확인해 보셔야죠.'),
         say('패스티','M:If S:today V:keeps starting M:over,|V:will S:I M:ever V:turn C:twelve?','1:S:오늘이 M:자꾸 처음부터 V:시작되면|2:S:저는 C:열두 살이 V:될 수 있을까요?'),
         say('나','V:Save IO:me DO:a slice.|S:We’ll V:stop O:the guardian|M:on the Tense Plain.','1:DO:케이크 한 조각 V:남겨 줘.|3:M:텐스 평원에서|2:S:우리가 O:수문장을 V:막을게.')
       ];
