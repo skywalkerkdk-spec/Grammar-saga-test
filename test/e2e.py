@@ -19,7 +19,11 @@ def find(pat, x):
 def wait(pat, s=60):
     e = time.time() + s
     while time.time() < e:
-        x = ui(); q = find(pat, x)
+        x = ui()
+        # 가상 휴대폰 자체의 '응답 없음' 창만 넘긴다. 우리 앱이 멈춘 것이면 실패로 둔다.
+        if 'aerr_wait' in x and '사진 정리' not in x:
+            w = find('^Wait$', x); sh(f'input tap {w[0]} {w[1]}'); time.sleep(3); continue
+        q = find(pat, x)
         if q: return q, x
         time.sleep(1)
     shot('fail'); print(ui()[-6000:]); print(sh('logcat -d -t 200 *:E')[-5000:]); sys.exit(f'FAIL: "{pat}" 이(가) 나타나지 않음')
@@ -28,7 +32,7 @@ def check(c, m):
     print('OK  ' if c else 'FAIL', m)
     if not c: shot('fail'); sys.exit(1)
 ls = lambda: set(sh('ls -a /sdcard/DCIM/Camera /sdcard/DCIM/Screenshots').split())
-sh('settings put system screen_off_timeout 1800000')
+time.sleep(20); sh('settings put system screen_off_timeout 1800000')
 sh(f'am start -n {P}/.MainActivity'); wait('권한 허용하기'); shot('permission')
 tap('권한 허용하기'); tap('^(Allow all|모두 허용|Allow)$'); wait('지울 만한 사진 찾기'); shot('home')
 tap('지울 만한 사진 찾기'); _, x = wait('후보 .*찾았습니다'); shot('result')
