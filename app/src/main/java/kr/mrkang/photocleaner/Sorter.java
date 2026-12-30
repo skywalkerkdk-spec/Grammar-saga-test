@@ -35,7 +35,7 @@ final class Sorter {
         Map<String, Integer> same = new HashMap<>();
         for (int i = 0; i < parent.length; i++) {
             Photo p = rest.get(i);
-            for (int j = i - 1; j >= 0 && j >= i - 3; j--) {
+            for (int j = i - 1; j >= 0 && j >= i - 30; j--) {
                 Photo q = rest.get(j);
                 if (p.taken - q.taken <= 10_000 && Long.bitCount(p.r.hash ^ q.r.hash) <= 13
                         && Math.abs(p.r.mean - q.r.mean) < 25) join(parent, i, j);

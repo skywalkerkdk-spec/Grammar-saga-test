@@ -17,7 +17,7 @@ final class Photo {
     long id, size, modified, taken;
     int w, h, group;
     String path = "";
-    boolean favorite, checked, best;
+    boolean favorite, checked, best, noTime;
     int cat = NONE;
     Analyzer.Result r;
 

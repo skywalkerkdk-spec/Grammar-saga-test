@@ -66,7 +66,7 @@ public class MainActivity extends Activity {
         screen = HOME;
         LinearLayout v = col(20);
         v.addView(text("사진 정리", 28, INK, true));
-        v.addView(text("지울 만한 사진을 찾아 드립니다. 확인하고 고른 것만 지웁니다.", 16, SUB, false), lp(0, 6, 0, 18));
+        v.addView(text("지울 만한 사진을 찾아 드립니다.\n확인하고 고른 것만 지웁니다.", 16, SUB, false), lp(0, 6, 0, 18));
 
         if (scanner != null) {
             status = text("사진을 세고 있습니다", 17, INK, true);
@@ -117,7 +117,7 @@ public class MainActivity extends Activity {
             }
         }
         v.addView(button("휴지통에서 되살리기", false, x -> trash()), lp(0, 8, 0, 0));
-        v.addView(text("이 앱에는 인터넷 권한이 없어 사진이 휴대폰 밖으로 나가지 않습니다.", 14, SUB, false), lp(0, 14, 0, 0));
+        v.addView(text("이 앱에는 인터넷 권한이 없어\n사진이 휴대폰 밖으로 나가지 않습니다.", 14, SUB, false), lp(0, 14, 0, 0));
 
         List<Photo> pick = new ArrayList<>();
         if (all != null) for (Photo p : all) if (p.checked && seen.contains(p.cat)) pick.add(p);

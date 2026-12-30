@@ -13,6 +13,8 @@ public final class Analyzer {
         public float detail;
         public float p5, p50, p99, mean;
         public long hash;
+        /** 사진 안에 적힌 촬영 시각. 갤러리에 시각이 있으면 0 */
+        public long taken;
     }
 
     public static Result analyze(int[] argb, int w, int h) {
