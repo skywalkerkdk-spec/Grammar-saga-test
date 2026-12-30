@@ -68,7 +68,10 @@ public class MainActivity extends Activity {
     }
 
     // ───────── 첫 화면 ─────────
+    ScrollView homeScroll; int homeY;
     void home() {
+        if (screen == HOME && homeScroll != null && homeScroll.isAttachedToWindow() && scanner == null && !scanned) homeY = homeScroll.getScrollY();
+        scanned = false;
         screen = HOME;
         LinearLayout v = col(20);
         v.addView(text("사진 정리", 28, INK, true));
@@ -150,7 +153,7 @@ public class MainActivity extends Activity {
         card.setBackground(round(Color.WHITE, 14, 0xFFDCE4E1));
         card.addView(text(Photo.NAME[k], 18, INK, true));
         card.addView(text(n(c) + "장 · " + mb(size) + (seen.contains(k) ? " · 확인함, " + n(on) + "장 체크" : " · 눌러서 확인"), 15, seen.contains(k) ? GREEN : SUB, false), lp(0, 4, 0, 0));
-        card.setOnClickListener(x -> { cat = k; seen.add(k); gridTop = 0; grid(true); });
+        card.setOnClickListener(x -> { homeY = homeScroll.getScrollY(); cat = k; seen.add(k); gridTop = 0; grid(true); });
         return card;
     }
 
@@ -161,7 +164,9 @@ public class MainActivity extends Activity {
         return l;
     }
 
+    boolean scanned;
     void scan(boolean code) {
+        homeY = code && homeScroll != null ? homeScroll.getScrollY() : 0;
         long before = System.currentTimeMillis() - AGE_DAYS[age] * DAY;
         long since = period == 2 ? 0 : System.currentTimeMillis() - (period == 0 ? 92 : 366) * DAY;
         Scanner s = scanner = new Scanner();
@@ -183,7 +188,7 @@ public class MainActivity extends Activity {
             final List<Photo> done = r; final String msg = err;
             runOnUiThread(() -> {
                 getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
-                scanner = null;
+                scanner = null; scanned = true;
                 if (isDestroyed()) return;
                 if (!s.stop) { if (code) codes = done; else all = done; }
                 if (msg != null) toast("검사하지 못했습니다: " + msg);
@@ -248,7 +253,9 @@ public class MainActivity extends Activity {
     /** 체크하지 않은 사진을 다음 찾기에서 뺀다. 비슷한 묶음은 대표 사진도 함께 빼야 다음에 대표가 후보로 바뀌지 않는다. */
     boolean keep(List<Photo> from) {
         List<Photo> g = new ArrayList<>(), b = new ArrayList<>();
-        for (Photo p : from) if (!p.checked) (p.cat == Photo.CODE ? b : g).add(p);
+        Set<Integer> groups = new HashSet<>();     // 대표 말고도 남긴 사진이 있는 묶음
+        for (Photo p : from) if (!p.checked && !p.best && p.cat == Photo.SIMILAR) groups.add(p.group);
+        for (Photo p : from) if (!p.checked && (!p.best || groups.contains(p.group))) (p.cat == Photo.CODE ? b : g).add(p);
         if (!kept.add(false, g) || !kept.add(true, b)) { toast("저장하지 못했습니다. 저장 공간을 확인해 주세요."); return false; }
         for (Photo p : g) p.cat = Photo.NONE;
         if (codes != null) codes.removeAll(b);
@@ -490,7 +497,11 @@ public class MainActivity extends Activity {
     Button danger(String s, View.OnClickListener f) { Button b = button(s, true, f); b.setBackground(round(RED, 12, 0)); return b; }
     void show(View body, Button foot) {
         if (screen == HOME) restoring = keptView = false;
-        ScrollView s = new ScrollView(this); s.addView(body); shell(s, foot);
+        ScrollView s = homeScroll = new ScrollView(this); s.addView(body); shell(s, foot);
+        final int y = scanner == null ? homeY : 0;
+        s.getViewTreeObserver().addOnGlobalLayoutListener(new android.view.ViewTreeObserver.OnGlobalLayoutListener() {
+            @Override public void onGlobalLayout() { s.getViewTreeObserver().removeOnGlobalLayoutListener(this); s.scrollTo(0, y); }
+        });
     }
     void shell(View body, Button foot) {
         LinearLayout l = new LinearLayout(this); l.setOrientation(LinearLayout.VERTICAL); l.setBackgroundColor(BG); l.setFitsSystemWindows(true);
