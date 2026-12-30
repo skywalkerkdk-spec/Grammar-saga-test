@@ -37,7 +37,7 @@ final class Sorter {
             Photo p = rest.get(i);
             for (int j = i - 1; j >= 0 && j >= i - 3; j--) {
                 Photo q = rest.get(j);
-                if (p.taken - q.taken <= 10_000 && Long.bitCount(p.r.hash ^ q.r.hash) <= 9
+                if (p.taken - q.taken <= 10_000 && Long.bitCount(p.r.hash ^ q.r.hash) <= 13
                         && Math.abs(p.r.mean - q.r.mean) < 25) join(parent, i, j);
             }
             Integer k = same.putIfAbsent(p.size + "/" + p.w + "/" + p.h + "/" + p.r.hash, i);

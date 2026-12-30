@@ -31,6 +31,7 @@ def tap(pat, s=60): (q, _) = wait(pat, s); sh(f'input tap {q[0]} {q[1]}'); time.
 def check(c, m):
     print('OK  ' if c else 'FAIL', m)
     if not c: shot('fail'); sys.exit(1)
+print(sh('content query --uri content://media/external/images/media --projection _id:_display_name:_size:datetaken:date_modified:width:relative_path'))
 ls = lambda: set(sh('ls -a /sdcard/DCIM/Camera /sdcard/DCIM/Screenshots').split())
 time.sleep(20); sh('settings put system screen_off_timeout 1800000')
 sh(f'am start -n {P}/.MainActivity'); wait('권한 허용하기'); shot('permission')
