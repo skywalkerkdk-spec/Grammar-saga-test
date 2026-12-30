@@ -1,0 +1,39 @@
+Row: 0 _id=1000000016, _display_name=same_2.jpg, _size=191824, datetaken=NULL, date_modified=1798632494, width=1188, relative_path=DCIM/Camera/
+Row: 1 _id=1000000017, _display_name=same_1.jpg, _size=191035, datetaken=NULL, date_modified=1798632494, width=1188, relative_path=DCIM/Camera/
+Row: 2 _id=1000000018, _display_name=blur_cat.jpg, _size=53240, datetaken=NULL, date_modified=1798632494, width=902, relative_path=DCIM/Camera/
+Row: 3 _id=1000000019, _display_name=wrong_floor.jpg, _size=91700, datetaken=NULL, date_modified=1798632494, width=1200, relative_path=DCIM/Camera/
+Row: 4 _id=1000000020, _display_name=light_pocket.jpg, _size=90826, datetaken=NULL, date_modified=1798632494, width=1200, relative_path=DCIM/Camera/
+Row: 5 _id=1000000021, _display_name=light_white.jpg, _size=44159, datetaken=NULL, date_modified=1798632494, width=1200, relative_path=DCIM/Camera/
+Row: 6 _id=1000000022, _display_name=keep_astro.jpg, _size=297766, datetaken=NULL, date_modified=1798632494, width=1024, relative_path=DCIM/Camera/
+Row: 7 _id=1000000023, _display_name=keep_coffee.jpg, _size=317258, datetaken=NULL, date_modified=1798632494, width=1200, relative_path=DCIM/Camera/
+Row: 8 _id=1000000024, _display_name=blur_shake.jpg, _size=71471, datetaken=NULL, date_modified=1798632494, width=768, relative_path=DCIM/Camera/
+Row: 9 _id=1000000025, _display_name=blur_coffee.jpg, _size=93148, datetaken=NULL, date_modified=1798632494, width=1200, relative_path=DCIM/Camera/
+Row: 10 _id=1000000026, _display_name=keep_cat.jpg, _size=151064, datetaken=NULL, date_modified=1798632494, width=902, relative_path=DCIM/Camera/
+Row: 11 _id=1000000027, _display_name=same_0.jpg, _size=192066, datetaken=NULL, date_modified=1798632494, width=1188, relative_path=DCIM/Camera/
+Row: 12 _id=1000000029, _display_name=shot_1.jpg, _size=308195, datetaken=NULL, date_modified=1798632494, width=1080, relative_path=DCIM/Screenshots/
+Row: 13 _id=1000000031, _display_name=new_bar.jpg, _size=324771, datetaken=NULL, date_modified=1798632495, width=1080, relative_path=Pictures/KakaoTalk/
+Row: 14 _id=1000000032, _display_name=old_bar.jpg, _size=325920, datetaken=NULL, date_modified=1798632494, width=1080, relative_path=Pictures/KakaoTalk/
+Row: 15 _id=1000000033, _display_name=old_qr.jpg, _size=318058, datetaken=NULL, date_modified=1798632494, width=1080, relative_path=Pictures/KakaoTalk/
+Row: 16 _id=1000000034, _display_name=old_plain.jpg, _size=297766, datetaken=NULL, date_modified=1798632495, width=1024, relative_path=Pictures/KakaoTalk/
+
+['사진 정리', '지울 만한 사진을 찾아 드립니다.&#10;확인하고 고른 것만 지웁니다.', '최근 3개월', '최근 1년', '전체', '다시 찾기', '사진 14장에서 후보 9장을 찾았습니다', '초점이 안 맞거나 흔들린 사진', '3장 · 0.2MB · 눌러서 확인', '잘못 찍힌 사진', '1장 · 0.1MB · 눌러서 확인', '너무 어둡거나 하얀 사진', '2장 · 0.1MB · 눌러서 확인', '거의 똑같은 사진', '2장 · 0.4MB · 눌러서 확인', '화면 캡처', '1장 · 0.3MB · 눌러서 확인', '오래된 바코드·기프티콘', '6개월 지난 것', '1년 지난 것', '2년 지난 것']
+OK   초점이 안 맞거나 흔들린 사진: 3장 (기대 3장)
+OK   잘못 찍힌 사진: 1장 (기대 1장)
+OK   너무 어둡거나 하얀 사진: 2장 (기대 2장)
+OK   거의 똑같은 사진: 2장 (기대 2장)
+OK   화면 캡처: 1장 (기대 1장)
+OK   확인하기 전에는 지우기 단추가 없음
+OK   거부하면 아무것도 지워지지 않음
+['.trashed-1801224741-blur_coffee.jpg', '.trashed-1801224741-blur_shake.jpg', '.trashed-1801224741-light_pocket.jpg', '.trashed-1801224741-light_white.jpg', '.trashed-1801224741-same_1.jpg', '.trashed-1801224741-same_2.jpg', '/sdcard/DCIM/Camera:', '/sdcard/DCIM/Screenshots:', '/sdcard/Pictures/KakaoTalk:', 'blur_cat.jpg', 'keep_astro.jpg', 'keep_cat.jpg', 'keep_coffee.jpg', 'new_bar.jpg', 'old_bar.jpg', 'old_plain.jpg', 'old_qr.jpg', 'same_0.jpg', 'shot_1.jpg', 'wrong_floor.jpg']
+OK   휴지통으로 간 사진 6장
+OK   남겨야 할 사진은 그대로
+OK   똑같은 사진은 한 장 남음
+OK   체크를 푼 흐린 사진은 남음
+OK   6장 모두 되살아남
+OK   남긴 흐린 사진은 다시 찾지 않음 (되살린 2장만 나옴)
+OK   1년 지난 바코드와 QR만 2장 (최근 쿠폰과 바코드 없는 옛 사진은 빠짐)
+OK   바코드는 고른 1장만 지워짐
+OK   앱을 껐다 켜도 남긴 바코드는 다시 찾지 않음
+OK   되돌린 바코드는 다시 찾음
+OK   앱이 꺼지지 않음
+ALL PASS
