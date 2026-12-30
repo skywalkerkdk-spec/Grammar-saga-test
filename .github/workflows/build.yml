@@ -30,7 +30,8 @@ jobs:
           arch: x86_64
           profile: pixel_6
           script: |
-            adb push photos/DCIM /sdcard/
+            sleep 30
+            for i in 1 2 3 4 5; do adb push photos/DCIM /sdcard/ && break; sleep 10; done
             adb shell content call --uri content://media --method scan_volume --arg external_primary
             adb install out/photo-cleaner.apk
             bash -c 'set -o pipefail; python3 -u test/e2e.py 2>&1 | tee out/test.log'
