@@ -20,7 +20,7 @@ final class Sorter {
         List<Photo> rest = new ArrayList<>();
         for (Photo p : photos) {
             p.cat = Photo.NONE; p.checked = false; p.best = false; p.group = 0;
-            if (p.favorite) { if (p.r != null) rest.add(p); continue; }   // 즐겨찾기는 절대 후보로 올리지 않는다
+            if (p.favorite || p.kept) { if (p.r != null) rest.add(p); continue; }   // 즐겨찾기와 남기기로 한 사진은 후보로 올리지 않는다
             if (isShot(p)) { p.cat = Photo.SHOT; continue; }
             Analyzer.Result r = p.r;
             if (r == null) continue;
@@ -48,19 +48,22 @@ final class Sorter {
         int no = 0;
         for (List<Photo> g : groups.values()) {
             if (g.size() < 2) continue;
+            boolean any = false;
+            for (Photo p : g) any |= !p.favorite && !p.kept;
+            if (!any) continue;
             no++;
-            Photo best = null; boolean fav = false;
-            for (Photo p : g) { fav |= p.favorite; if (best == null || score(p) > score(best)) best = p; }
+            Photo best = null;
+            for (Photo p : g) { if (best == null || score(p) > score(best)) best = p; }
             for (Photo p : g) {
                 p.cat = Photo.SIMILAR; p.group = no;
-                p.best = p == best || p.favorite;
+                p.best = p == best || p.favorite || p.kept;
                 p.checked = !p.best;
             }
         }
     }
 
     private static float score(Photo p) {
-        return (p.favorite ? 10 : 0) - (p.r.blur < 0 ? 1 : p.r.blur) + Math.min(1, p.w * (float) p.h / 5e7f) * .1f;
+        return (p.favorite || p.kept ? 10 : 0) - (p.r.blur < 0 ? 1 : p.r.blur) + Math.min(1, p.w * (float) p.h / 5e7f) * .1f;
     }
     private static int root(int[] a, int i) { while (a[i] != i) i = a[i] = a[a[i]]; return i; }
     private static void join(int[] a, int i, int j) { int x = root(a, i), y = root(a, j); a[Math.max(x, y)] = Math.min(x, y); }
