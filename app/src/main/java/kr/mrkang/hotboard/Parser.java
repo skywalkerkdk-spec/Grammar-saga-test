@@ -11,7 +11,7 @@ public class Parser {
     static final Pattern ROW = Pattern.compile("<tr\\b|<li\\b|<div[^>]*class=\"[^\"]*\\blist_item\\b", Pattern.CASE_INSENSITIVE);
     static final Pattern CELL = Pattern.compile("</?(?:td|tr|li|a)\\b", Pattern.CASE_INSENSITIVE);
     static final Pattern TIME = Pattern.compile("(?<![\\d:])(\\d{1,2}:\\d{2})(?::\\d{2})?(?![\\d:])");
-    static final Pattern NOTICE = Pattern.compile("class=\"[^\"]*\\bnotice|>\\s*공지\\s*<|>\\s*AD\\s*<", Pattern.CASE_INSENSITIVE);
+    static final Pattern NOTICE = Pattern.compile("class=\"[^\"]*\\bnotice|>\\s*공지\\s*<|>\\s*AD\\s*<|알리정보", Pattern.CASE_INSENSITIVE);
     static final Pattern ENDED = Pattern.compile("class=\"?[^\"<>]*\\bend2\\b|>\\s*(?:품절|종료|판매종료)\\s*<|\\[(?:품절|종료)\\]");
 
     public static String decode(byte[] b, String type) {
@@ -57,6 +57,8 @@ public class Parser {
             String after = html.substring(a.end(), Math.min(html.length(), a.end() + 500)); Matcher c = CELL.matcher(after); if (c.find()) after = after.substring(0, c.start());
             Matcher f = Pattern.compile("^[\\[(]?\\s*(\\d{1,5})\\b").matcher(text(after.replaceAll("<[^>]*$", ""))); if (f.find()) p.comments = Math.max(p.comments, Integer.parseInt(f.group(1)));
             Matcher tm = TIME.matcher(text(row).replace(t, " ")); if (tm.find()) p.time = tm.group(1);
+            Matcher dt = Pattern.compile("(20\\d\\d)-(\\d\\d-\\d\\d) \\d{1,2}:\\d{2}").matcher(text(row)); // 오늘 글이 아니면 시간 대신 날짜
+            if (dt.find() && !java.time.LocalDate.now(java.time.ZoneId.of("Asia/Seoul")).toString().equals(dt.group(1) + "-" + dt.group(2))) p.time = dt.group(2);
             p.ended = ENDED.matcher(row).find();
         }
         List<Post> out = new ArrayList<>();

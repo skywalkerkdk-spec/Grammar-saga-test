@@ -26,12 +26,12 @@ let sites=[],tab=0,only='',msg='불러오는 중…',off=get('off',['dc']),words
 const el=(t,p={},...c)=>{const e=Object.assign(document.createElement(t),p);e.append(...c);return e},ago=t=>{const m=Math.max(0,Math.round((Date.now()-t)/6e4));return m<1?'방금':m<60?m+'분 전':m<1440?Math.floor(m/60)+'시간 전':Math.floor(m/1440)+'일 전'};
 async function load(){last=Date.now();try{const r=await fetch(DATA+(DATA.includes('?')?'&':'?')+'t='+Math.floor(Date.now()/6e4),{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json();sites=j.sites;put('cache',j);msg=''}catch{const c=get('cache',null);if(c)sites=c.sites;msg=c?'새 목록을 받지 못해 지난 목록을 보여 드립니다.':'목록을 불러오지 못했습니다. 잠시 뒤 새로고침해 주세요.'}draw()}
 function draw(top){
- const mine=sites.filter(s=>s.deal===(tab===1)&&!off.includes(s.id));let L=[];
+ const mine=sites.filter(s=>s.deal===(tab===1)&&!s.link&&!off.includes(s.id));let L=[];
  if(tab===2)L=saved;else{const ls=mine.filter(s=>!only||only===s.id).map(s=>s.data.posts.map(p=>({...p,n:s.name,k:s.color})));for(let i=0;ls.some(l=>i<l.length);i++)for(const l of ls)if(l[i])L.push(l[i]);
   const w=words.split(',').map(x=>x.trim().toLowerCase()).filter(Boolean);L=L.filter(p=>!(hideEnd&&p.e)&&!w.some(x=>p.t.toLowerCase().includes(x)));if(byC)L.sort((a,b)=>b.c-a.c)}
  document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.t===tab));$('sort').hidden=$('chips').hidden=tab===2;$('sort').textContent=byC?'댓글순':'골고루';
  const chip=(t,id)=>{const b=el('button',{textContent:t,onclick(){only=id;draw(1)}});b.setAttribute('aria-pressed',only===id);return b};
- const sx=$('chips').scrollLeft;$('chips').replaceChildren(chip('전체',''),...mine.map(s=>chip(s.name,s.id)),...(tab===0?LINKS.map(([n,u])=>el('a',{textContent:n+' ↗',href:u,target:'_blank',rel:'noopener noreferrer'})):[]));$('chips').scrollLeft=sx;
+ const sx=$('chips').scrollLeft;$('chips').replaceChildren(chip('전체',''),...mine.map(s=>chip(s.name,s.id)),...[...sites.filter(s=>s.link&&s.deal===(tab===1)).map(s=>[s.name,s.link]),...(tab===0?LINKS:[])].map(([n,u])=>el('a',{textContent:n+' ↗',href:u,target:'_blank',rel:'noopener noreferrer'})));$('chips').scrollLeft=sx;
  const ok=mine.filter(s=>s.data.at),newest=Math.max(0,...ok.map(s=>s.data.at)),old=mine.filter(s=>s.data.at<newest-36e5||!s.data.at).map(s=>s.name);
  $('st').textContent=tab===2?(L.length?'':'☆을 누르면 여기에 보관됩니다.'):msg||[newest?ago(newest)+'에 모은 목록':'아직 모은 목록이 없습니다',old.length?'못 불러온 곳: '+old.join(', '):''].filter(Boolean).join(' · ');
  $('l').replaceChildren(...L.map(p=>{const rd=tab!==2&&read.has(p.u),sv=saved.some(s=>s.u===p.u),b=el('b',{textContent:p.n});b.style.background=p.k;
@@ -39,7 +39,7 @@ function draw(top){
   const s=el('button',{className:'s',textContent:sv?'★':'☆',onclick(){saved=sv?saved.filter(x=>x.u!==p.u):[p,...saved];put('saved',saved);draw()}});s.setAttribute('aria-label','보관');s.setAttribute('aria-pressed',sv);return el('li',{className:(rd?'r ':'')+(p.e?'e':'')},a,s)}));
  if(top)scrollTo(0,0)}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{tab=+b.dataset.t;only='';draw(1)});$('sort').onclick=()=>{byC=!byC;put('byc',byC);draw(1)};$('re').onclick=()=>{msg='불러오는 중…';draw();load()};
-$('set').onclick=()=>{const ck=(t,v,id)=>el('label',{},el('input',{type:'checkbox',checked:v,name:id}),t);$('f').replaceChildren(...[0,1].flatMap(d=>[el('h2',{textContent:d?'핫딜에 넣을 곳':'인기글에 넣을 곳'}),...sites.filter(s=>s.deal===!!d).map(s=>ck(s.name,!off.includes(s.id),s.id))]),ck('끝난 핫딜 숨기기',hideEnd,'_e'),el('h2',{textContent:'제목에 이 말이 있으면 숨기기 (쉼표로 구분)'}),el('input',{type:'text',id:'w',value:words,placeholder:'예: 스포, 주식'}));$('d').returnValue='';$('d').showModal()};
-$('d').querySelector('form').onsubmit=()=>{if(sites.length)off=sites.filter(s=>!$('f').querySelector(`[name="${s.id}"]`).checked).map(s=>s.id);hideEnd=$('f').querySelector('[name=_e]').checked;words=$('w').value;put('off',off);put('end',hideEnd);put('words',words);only='';draw(1)};
+$('set').onclick=()=>{const ck=(t,v,id)=>el('label',{},el('input',{type:'checkbox',checked:v,name:id}),t);$('f').replaceChildren(...[0,1].flatMap(d=>[el('h2',{textContent:d?'핫딜에 넣을 곳':'인기글에 넣을 곳'}),...sites.filter(s=>!s.link&&s.deal===!!d).map(s=>ck(s.name,!off.includes(s.id),s.id))]),ck('끝난 핫딜 숨기기',hideEnd,'_e'),el('h2',{textContent:'제목에 이 말이 있으면 숨기기 (쉼표로 구분)'}),el('input',{type:'text',id:'w',value:words,placeholder:'예: 스포, 주식'}));$('d').returnValue='';$('d').showModal()};
+$('d').querySelector('form').onsubmit=()=>{if(sites.length)off=sites.filter(s=>!s.link&&!$('f').querySelector(`[name="${s.id}"]`).checked).map(s=>s.id);hideEnd=$('f').querySelector('[name=_e]').checked;words=$('w').value;put('off',off);put('end',hideEnd);put('words',words);only='';draw(1)};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-last>3e5)load()});draw();load();
 </script></body></html>
