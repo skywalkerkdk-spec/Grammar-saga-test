@@ -6,7 +6,7 @@ public class Collect {
         Path dir = Paths.get(a[0]); Files.createDirectories(dir); long now = System.currentTimeMillis(); int good = 0;
         for (Source s : Source.ALL) {
             try {
-                List<Post> l = Parser.parse(s, Net.get(s.list)); if (l.isEmpty()) throw new Exception("목록 없음");
+                String h = Net.get(s.list); List<Post> l = Parser.parse(s, h); if (l.isEmpty()) { java.util.regex.Matcher t = java.util.regex.Pattern.compile("(?is)<title[^>]*>(.*?)</title>").matcher(h); throw new Exception("목록 없음 길이=" + h.length() + " 제목=" + (t.find() ? t.group(1).trim() : "-") + " 링크수=" + (h.split("<a ").length - 1) + " 규칙맞음=" + s.link.matcher(h.replace("&amp;", "&")).results().count() + (h.length() < 3000 ? " 내용=" + h.replaceAll("\\s+", " ") : "")); }
                 StringBuilder b = new StringBuilder("{\"at\":" + now + ",\"posts\":[");
                 for (int i = 0; i < l.size(); i++) { Post p = l.get(i); if (i > 0) b.append(",\n"); b.append("{\"t\":" + q(p.title) + ",\"u\":" + q(p.url) + ",\"c\":" + p.comments + ",\"m\":" + q(p.time) + ",\"e\":" + p.ended + "}"); }
                 Files.writeString(dir.resolve(s.id + ".json"), b.append("]}")); good++; System.out.println("OK   " + s.id + " " + l.size());
