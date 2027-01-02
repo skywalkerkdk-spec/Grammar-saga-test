@@ -9,7 +9,7 @@ public class Source {
     public static final Source[] ALL = {
         new Source("ppom", "뽐뿌", 0xFF4A7FB5, false, 0, "https://www.ppomppu.co.kr/hot.php", "view\\.php\\?id=(\\w+)&no=(\\d+)", "https://www.ppomppu.co.kr/zboard/view.php?id=$1&no=$2"),
         new Source("ruli", "루리웹", 0xFF2B6CD4, false, 0, "https://bbs.ruliweb.com/best", "/best/board/(\\d+)/read/(\\d+)", "https://bbs.ruliweb.com/best/board/$1/read/$2"),
-        new Source("clien", "클리앙", 0xFF5A7391, false, 10, "https://www.clien.net/service/", "/service/board/park/(\\d+)", "https://www.clien.net/service/board/park/$1"),
+        new Source("clien", "클리앙", 0xFF5A7391, false, 5, "https://www.clien.net/service/", "/service/board/(park|news)/(\\d+)", "https://www.clien.net/service/board/$1/$2"),
         new Source("bobae", "보배드림", 0xFFC0782A, false, 0, "https://www.bobaedream.co.kr/list?code=best", "/view\\?code=best&No=(\\d+)", "https://www.bobaedream.co.kr/view?code=best&No=$1"),
         new Source("theqoo", "더쿠", 0xFF7A5BB0, false, 0, "https://theqoo.net/hot", "/hot/(\\d+)", "https://theqoo.net/hot/$1"),
         new Source("toh", "오늘의유머", 0xFF3E8E6B, false, 0, "https://www.todayhumor.co.kr/board/list.php?table=bestofbest", "view\\.php\\?table=bestofbest&s_no=(\\d+)", "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&s_no=$1"),

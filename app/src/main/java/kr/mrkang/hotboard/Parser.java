@@ -50,7 +50,7 @@ public class Parser {
             String t = text(a.group(2)); int n = num(t);
             if (n >= 0) { if (href.contains("#") || t.startsWith("[") || t.startsWith("(") || !p.title.isEmpty()) p.comments = Math.max(p.comments, n); continue; }
             Matcher tail = TAIL.matcher(t); if (tail.matches()) { t = tail.group(1); p.comments = Math.max(p.comments, Integer.parseInt(tail.group(2))); }
-            if (src.id.equals("clien")) t = t.replaceFirst("^모공\\s+", "");
+            if (src.id.equals("clien")) t = t.replaceFirst("^(?:모공|새소식)\\s+", "");
             if (t.length() <= p.title.length()) continue;
             p.title = t;
             // 제목 바로 뒤, 같은 칸 안에 붙은 숫자는 댓글 수
@@ -63,7 +63,7 @@ public class Parser {
         }
         List<Post> out = new ArrayList<>();
         for (Post p : all.values()) if (p.title.length() > 1 && p.comments >= src.minComments) out.add(p);
-        return out.size() > 40 ? new ArrayList<>(out.subList(0, 40)) : out;
+        return out.size() > 100 ? new ArrayList<>(out.subList(0, 100)) : out;
     }
     /** 사이트마다 1위끼리, 2위끼리 번갈아 섞는다. */
     public static List<Post> mix(List<List<Post>> lists) {
