@@ -6,7 +6,7 @@ public class Net {
     public static String get(String url) throws IOException {
         HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
         c.setConnectTimeout(8000); c.setReadTimeout(10000);
-        c.setRequestProperty("User-Agent", "Mozilla/5.0 (Linux; Android) HotBoard/1.0 (personal reader)");
+        c.setRequestProperty("User-Agent", "Mozilla/5.0 (compatible; HotBoard/1.0; personal reader)");
         c.setRequestProperty("Accept", "text/html,*/*;q=0.8"); c.setRequestProperty("Accept-Language", "ko-KR,ko;q=0.9");
         try {
             int code = c.getResponseCode(); if (code != 200) throw new IOException("응답 " + code);
