@@ -2,6 +2,7 @@ name: hot-board
 on:
   schedule: [{ cron: '7,37 21-23,0-16 * * *' }]   # 한국 시각 오전 6시~새벽 1시대, 30분마다
   workflow_dispatch:
+  push: { branches: [hot-board] }
 permissions: { contents: write }
 concurrency: { group: hot-board }
 jobs:
